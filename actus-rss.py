@@ -33,7 +33,7 @@ from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 # ---------------------------------------------------------------- réglages
 EXTRAIT = 0            # longueur max de l'extrait (0 = pas d'extrait : titre + lien seulement)
-MAX_CATEGORIES = 3     # hashtags tirés des catégories du flux (0 = aucun)
+MAX_CATEGORIES = 3     # hashtags tirés des catégories de l'article (« categories=non » sur un flux pour les retirer)
 KEEP_SEEN = 500        # ids mémorisés par flux
 BASE = Path(__file__).resolve().parent
 FEEDS_FILE = BASE / "feeds.txt"
@@ -256,16 +256,21 @@ ACCOUNT_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,39}$")
 
 
 def parse_feed_line(line):
-    """« URL compte [emoji] [#hashtag ...] [max=N] » -> dict, ou message d'erreur (str)."""
+    """« URL compte [emoji] [#hashtag ...] [max=N] [categories=non] » -> dict, ou message d'erreur (str)."""
     tokens = line.split()
     if len(tokens) < 2 or not re.match(r"^https?://\S+$", tokens[0]):
         return "format attendu « adresse-du-flux compte emoji #hashtags »"
     url, account, rest = tokens[0], tokens[1].lower(), tokens[2:]
     if not ACCOUNT_RE.match(account):
         return f"nom de compte « {tokens[1]} » invalide (lettres, chiffres, - ou _)"
-    emoji, hashtags, limit = "", [], None
+    emoji, hashtags, limit, categories = "", [], None, True
     for tok in rest:
-        if tok.lower().startswith("max="):
+        if tok.lower().startswith("categories="):
+            value = tok.split("=", 1)[1].lower()
+            if value not in ("oui", "non"):
+                return f"« {tok} » invalide : categories=oui ou categories=non"
+            categories = value == "oui"
+        elif tok.lower().startswith("max="):
             value = tok[4:]
             if not value.isdigit() or int(value) < 1:
                 return f"« {tok} » invalide : max= doit être suivi d'un nombre à partir de 1"
@@ -279,15 +284,17 @@ def parse_feed_line(line):
             emoji = tok
         else:
             return f"« {tok} » n'est ni un emoji ni un hashtag (un hashtag commence par #)"
-    return {"url": url, "account": account, "emoji": emoji, "hashtags": hashtags, "max": limit}
+    return {"url": url, "account": account, "emoji": emoji, "hashtags": hashtags,
+            "max": limit, "categories": categories}
 
 
 def load_feeds():
     """Lit feeds.txt : une ligne par flux.
 
-        adresse-du-flux  compte  emoji  #hashtag #hashtag  max=N
+        adresse-du-flux  compte  emoji  #hashtag #hashtag  max=N  categories=non
 
-    L'emoji, les hashtags et max=N (articles maximum par publication) sont facultatifs.
+    Tout est facultatif sauf l'adresse et le compte. max=N : articles maximum par publication.
+    categories=non : pas de hashtags tirés des catégories de l'article.
     Renvoie {compte: [flux, ...]}.
     """
     accounts = {}
@@ -384,7 +391,8 @@ def format_note(e, feed):
         lines += ["", f"Source : {domain}"]
 
     hashtags = list(feed["hashtags"])
-    hashtags += [to_hashtag(t.get("term") or t.get("label")) for t in (e.get("tags") or [])[:MAX_CATEGORIES]]
+    if feed["categories"]:  # catégories de l'article fournies par le média
+        hashtags += [to_hashtag(t.get("term") or t.get("label")) for t in (e.get("tags") or [])[:MAX_CATEGORIES]]
     unique = []
     for h in hashtags:
         if h and h.lower() not in [u.lower() for u in unique]:

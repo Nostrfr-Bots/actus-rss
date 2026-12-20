@@ -18,7 +18,7 @@ sur un ou plusieurs comptes Nostr, à la fréquence de ton choix (20 minutes par
 
 ## Format de feeds.txt
 
-Une ligne par flux : adresse du flux, compte, emoji, hashtags, `max=N`.
+Une ligne par flux : adresse du flux, compte, emoji, hashtags, `max=N`, `categories=non`.
 Seuls l'adresse et le compte sont obligatoires.
 
 ```
@@ -28,6 +28,9 @@ https://www.france24.com/fr/rss monde 📺 #France24 #actualites max=3
 
 `max=N` : au plus N articles de ce flux à chaque publication ; seuls les plus récents
 sont publiés, les autres sont ignorés. Sans `max=N`, tous les nouveaux articles sont publiés.
+
+`categories=non` : pas de hashtags tirés des catégories de l'article. Par défaut, jusqu'à 3
+sont ajoutés quand le média en fournit (rubrique, ville…).
 
 Note publiée :
 
