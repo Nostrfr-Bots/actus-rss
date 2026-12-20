@@ -1,0 +1,65 @@
+name: actus-rss
+
+on:
+  schedule:
+    # Toutes les 10 min (à :04 :14 :24… pour éviter les heures pile, plus chargées).
+    # La vraie fréquence de publication se règle dans settings.txt (20 min par défaut).
+    - cron: "4-59/10 * * * *"
+  workflow_dispatch:          # bouton "Run workflow" : publie tout de suite, sans attendre
+    inputs:
+      apercu:
+        description: "Aperçu seulement (affiche les notes sans rien publier)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write             # pour enregistrer state.json dans le dépôt
+
+concurrency:
+  group: actus-rss
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Lancement automatique : on vérifie d'abord s'il est l'heure de publier
+      # (quelques secondes, sans rien installer).
+      - id: verif
+        if: ${{ github.event_name == 'schedule' }}
+        run: python actus-rss.py --verifier
+
+      - name: Installer les bibliothèques
+        if: ${{ github.event_name != 'schedule' || steps.verif.outputs.a_faire == 'oui' }}
+        run: pip install -r requirements.txt
+
+      - name: Publier
+        if: ${{ github.event_name != 'schedule' || steps.verif.outputs.a_faire == 'oui' }}
+        run: python actus-rss.py ${{ inputs.apercu && '--apercu' || '' }}
+        env:
+          # Donne au script tous les secrets NOSTR_NSEC_* sans modifier ce fichier
+          # à chaque nouveau compte (GitHub masque leurs valeurs dans les journaux).
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+
+      - name: Enregistrer l'état
+        if: ${{ !inputs.apercu && (github.event_name != 'schedule' || steps.verif.outputs.a_faire == 'oui') }}
+        run: |
+          git config user.name "actus-rss"
+          git config user.email "actus-rss@users.noreply.github.com"
+          git add state.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "actus-rss : mise à jour de l'état"
+          # Si la page d'administration a enregistré un fichier pendant le passage,
+          # on récupère sa version avant d'envoyer (state.json n'est modifié que par actus-rss).
+          for i in 1 2 3; do
+            git pull --rebase --quiet && git push --quiet && exit 0
+            sleep 5
+          done
+          exit 1
