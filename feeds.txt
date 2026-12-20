@@ -14,3 +14,5 @@
 #   https://fr.euronews.com/rss monde 🇪🇺 #Euronews #actualites
 
 https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml lexpress 📰 #nostrfr #actualités #lexpress
+
+https://journalducoin.com/feed/ journalducoin 📰 #nostrfr #bitcoin #cryptomonnaies #blockchain #journalducoin
