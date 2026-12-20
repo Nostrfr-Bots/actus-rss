@@ -7,7 +7,8 @@ Utilisation :
   python actus-rss.py            -> publie les nouveaux articles de chaque compte
   python actus-rss.py --genkey   -> génère une nouvelle paire de clés (à faire sur ton ordi)
   python actus-rss.py --apercu   -> affiche les notes qui seraient publiées, sans rien envoyer
-  python actus-rss.py --verifier -> indique au workflow s'il est l'heure de publier
+  python actus-rss.py --preparer -> indique au workflow s'il faut publier, et pour quels comptes
+  python actus-rss.py --compte X -> traite un seul compte (clé dans la variable NOSTR_NSEC)
 
 Fichiers :
   feeds.txt   une ligne par flux : adresse-du-flux compte emoji #hashtags
@@ -28,7 +29,7 @@ import secrets
 import sys
 import time
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 # ---------------------------------------------------------------- réglages
 EXTRAIT = 0            # longueur max de l'extrait (0 = pas d'extrait : titre + lien seulement)
@@ -330,6 +331,20 @@ def to_hashtag(word):
     return tag if 2 <= len(tag) <= 40 else None
 
 
+# Paramètres de suivi publicitaire retirés des liens (utm_source, at_medium, xtor…)
+TRACKING_PREFIXES = ("utm_", "at_", "mc_", "_ga", "_gl")
+TRACKING_PARAMS = {"xtor", "xts", "xtref", "fbclid", "gclid", "dclid", "msclkid", "yclid", "igshid", "mkt_tok"}
+
+
+def clean_link(url):
+    """Retire les paramètres de suivi d'un lien, en gardant les autres paramètres."""
+    parts = urlparse(url)
+    query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+             if not k.lower().startswith(TRACKING_PREFIXES) and k.lower() not in TRACKING_PARAMS]
+    fragment = "" if parts.fragment.lower().startswith(("xtor", "utm_", "at_")) else parts.fragment
+    return urlunparse(parts._replace(query=urlencode(query, safe=":/,"), fragment=fragment))
+
+
 def source_domain(url):
     """https://www.france24.com/fr/... -> france24.com"""
     host = urlparse(url or "").hostname or ""
@@ -348,7 +363,7 @@ def format_note(e, feed):
     #Euronews #actualites #Catégorie
     """
     title = clean_text(e.get("title"))
-    link = (e.get("link") or "").strip()
+    link = clean_link((e.get("link") or "").strip())
 
     lines = [f"{feed['emoji']} {title}" if feed["emoji"] else title]
 
@@ -393,20 +408,27 @@ def main():
     settings = load_settings()
     state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {}
 
-    if "--verifier" in sys.argv:
-        # Lancement automatique : publier maintenant ou attendre le prochain créneau ?
-        due = is_due(state, settings)
+    if "--preparer" in sys.argv:
+        # Première étape du workflow : faut-il publier, et pour quels comptes ?
+        # Lancement automatique (--planifie) : seulement si le créneau est atteint.
+        due = "--planifie" not in sys.argv or is_due(state, settings)
         print(f"Fréquence : toutes les {settings['frequence']} min. "
-              + ("C'est l'heure de publier." if due else "Pas encore l'heure : rien à faire."))
+              + ("Publication." if due else "Pas encore l'heure : rien à faire."))
+        comptes = [{"compte": a, "secret": secret_name_for(a)} for a in load_feeds()]
+        print("Comptes :", ", ".join(c["compte"] for c in comptes) or "aucun")
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a") as out:
-                out.write(f"a_faire={'oui' if due else 'non'}\n")
+                out.write(f"a_faire={'oui' if due and comptes else 'non'}\n")
+                out.write(f"comptes={json.dumps(comptes)}\n")
         return
 
-    import feedparser  # installé par le workflow (après la vérification ci-dessus)
+    import feedparser  # installé par le workflow (après l'étape de préparation)
     preview = "--apercu" in sys.argv
     accounts = load_feeds()
-    secrets_env = json.loads(os.environ.get("ALL_SECRETS") or "{}")
+    if "--compte" in sys.argv:
+        # Le workflow traite un compte à la fois et ne lui donne que sa clé (NOSTR_NSEC).
+        only = sys.argv[sys.argv.index("--compte") + 1]
+        accounts = {only: accounts.get(only, [])}
     relays = load_relays()
     print(f"Fréquence : toutes les {settings['frequence']} min")
     if not preview:
@@ -422,7 +444,7 @@ def main():
             sk = 1  # clé factice : l'aperçu ne publie rien
         else:
             secret_name = secret_name_for(account)
-            nsec = secrets_env.get(secret_name) or os.environ.get(secret_name)
+            nsec = os.environ.get("NOSTR_NSEC") if "--compte" in sys.argv else os.environ.get(secret_name)
             if not nsec:
                 print(f"[{account}] secret {secret_name} manquant : compte ignoré")
                 continue

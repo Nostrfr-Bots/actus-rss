@@ -66,7 +66,8 @@ frequence: 20
 ## Tester sans clé
 
 Actions → « actus-rss » → Run workflow → coche « Aperçu seulement ».
-Le journal affiche les 2 dernières notes de chaque flux, sans rien publier.
+Le journal de chaque compte (étape « Publier ») affiche les 2 dernières notes de chaque flux,
+sans rien publier.
 
 ## Activer un compte
 
@@ -81,10 +82,13 @@ valeur = la clé `nsec1…` du compte. Utilise une clé dédiée à actus-rss, j
   déjà parus sans les publier. Pas de rafale, pas de doublon.
 - Le workflow se lance toutes les 10 minutes et publie seulement quand la fréquence choisie est atteinte ;
   les autres lancements s'arrêtent en quelques secondes. « Run workflow » publie tout de suite.
+- Chaque compte est traité à son tour, dans son propre passage, qui ne reçoit que la clé de ce compte
+  (`NOSTR_NSEC_…`). L'onglet Actions affiche un passage par compte.
 - Si aucun relais n'accepte une note, elle est retentée au passage suivant.
 - Chaque compte déclare automatiquement les relais de `relays.txt` dans son profil,
   et les redéclare quand tu modifies la liste.
 - Le journal de chaque lancement (onglet Actions) affiche le `npub` de chaque compte
   et les relais qui ont accepté les notes.
 - actus-rss se présente aux sites des flux sous le nom « actus-rss ».
+- Les paramètres de suivi publicitaire (`utm_…`, `at_…`, `xtor`…) sont retirés des liens publiés.
 - Les réglages avancés (extrait, hashtags de catégories) sont en haut de `actus-rss.py`.
