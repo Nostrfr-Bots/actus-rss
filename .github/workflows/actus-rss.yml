@@ -3,7 +3,7 @@ name: actus-rss
 on:
   schedule:
     # Toutes les 10 min (à :04 :14 :24… pour éviter les heures pile, plus chargées).
-    # La vraie fréquence de publication se règle dans settings.txt (20 min par défaut).
+    # La vraie fréquence de publication se règle dans settings.txt.
     - cron: "4-59/10 * * * *"
   workflow_dispatch:          # bouton "Run workflow" : publie tout de suite, sans attendre
     inputs:
@@ -20,9 +20,13 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish:
+  # 1. Faut-il publier maintenant ? Pour quels comptes ? (quelques secondes, aucun secret)
+  preparer:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
+    outputs:
+      a_faire: ${{ steps.prep.outputs.a_faire }}
+      comptes: ${{ steps.prep.outputs.comptes }}
     steps:
       - uses: actions/checkout@v5
 
@@ -30,32 +34,46 @@ jobs:
         with:
           python-version: "3.12"
 
-      # Lancement automatique : on vérifie d'abord s'il est l'heure de publier
-      # (quelques secondes, sans rien installer).
-      - id: verif
-        if: ${{ github.event_name == 'schedule' }}
-        run: python actus-rss.py --verifier
+      - id: prep
+        run: python actus-rss.py --preparer ${{ github.event_name == 'schedule' && '--planifie' || '' }}
+
+  # 2. Un passage par compte, l'un après l'autre. Chaque compte ne reçoit que sa propre clé.
+  publier:
+    needs: preparer
+    if: ${{ needs.preparer.outputs.a_faire == 'oui' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        include: ${{ fromJSON(needs.preparer.outputs.comptes) }}
+      max-parallel: 1         # un compte à la fois : pas de conflit sur state.json
+      fail-fast: false        # un compte en erreur n'empêche pas les autres
+    name: ${{ matrix.compte }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}  # dernière version, avec l'état du compte précédent
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
 
       - name: Installer les bibliothèques
-        if: ${{ github.event_name != 'schedule' || steps.verif.outputs.a_faire == 'oui' }}
         run: pip install -r requirements.txt
 
       - name: Publier
-        if: ${{ github.event_name != 'schedule' || steps.verif.outputs.a_faire == 'oui' }}
-        run: python actus-rss.py ${{ inputs.apercu && '--apercu' || '' }}
+        run: python actus-rss.py --compte "${{ matrix.compte }}" ${{ inputs.apercu && '--apercu' || '' }}
         env:
-          # Donne au script tous les secrets NOSTR_NSEC_* sans modifier ce fichier
-          # à chaque nouveau compte (GitHub masque leurs valeurs dans les journaux).
-          ALL_SECRETS: ${{ toJSON(secrets) }}
+          NOSTR_NSEC: ${{ secrets[matrix.secret] }}
 
       - name: Enregistrer l'état
-        if: ${{ !inputs.apercu && (github.event_name != 'schedule' || steps.verif.outputs.a_faire == 'oui') }}
+        if: ${{ !inputs.apercu }}
         run: |
           git config user.name "actus-rss"
           git config user.email "actus-rss@users.noreply.github.com"
           git add state.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
-          git commit -m "actus-rss : mise à jour de l'état"
+          git commit -m "actus-rss : mise à jour de l'état (${{ matrix.compte }})"
           # Si la page d'administration a enregistré un fichier pendant le passage,
           # on récupère sa version avant d'envoyer (state.json n'est modifié que par actus-rss).
           for i in 1 2 3; do
