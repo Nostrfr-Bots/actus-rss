@@ -39,7 +39,8 @@ FEEDS_FILE = BASE / "feeds.txt"
 SETTINGS_FILE = BASE / "settings.txt"
 RELAYS_FILE = BASE / "relays.txt"
 STATE_FILE = BASE / "state.json"
-USER_AGENT = "actus-rss (bot Nostr d'actualités)"  # nom présenté aux sites des flux
+# Nom présenté aux sites des flux (format habituel des lecteurs RSS, que les sites acceptent mieux)
+USER_AGENT = "Mozilla/5.0 (compatible; actus-rss/1.0; lecteur RSS pour Nostr)"
 # Annuaires de relais : on y envoie aussi la liste des relais de chaque compte,
 # pour que les applis trouvent où lire ses notes.
 INDEX_RELAYS = ["wss://purplepag.es"]
@@ -434,9 +435,15 @@ def main():
         for feed in feeds:
             url = feed["url"]
             key = f"{account}|{url}"
-            entries = feedparser.parse(url, agent=USER_AGENT).entries
+            parsed = feedparser.parse(url, agent=USER_AGENT)
+            entries = parsed.entries
             if not entries:
-                print(f"  {url} : aucun article (adresse du flux à vérifier ?)")
+                why = []
+                if parsed.get("status"):
+                    why.append(f"réponse HTTP {parsed.status}")
+                if parsed.get("bozo_exception"):
+                    why.append(f"erreur : {str(parsed.bozo_exception)[:150]}")
+                print(f"  {url} : aucun article ({', '.join(why) or 'flux vide'})")
                 continue
             if preview:
                 print(f"\n===== [{account}] {url} =====")
