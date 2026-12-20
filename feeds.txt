@@ -1,12 +1,13 @@
 # actus-rss : flux à publier, une ligne par flux :
-#   adresse-du-flux  compte  emoji  #hashtag #hashtag  max=N
+#   adresse-du-flux  compte  emoji  #hashtag #hashtag  max=N  categories=non
 #
-# - L'emoji, les hashtags et max=N sont facultatifs.
+# - Seuls l'adresse et le compte sont obligatoires.
 # - max=N : au plus N articles de ce flux à chaque publication (les plus récents).
 #   Sans max=N, tous les nouveaux articles sont publiés.
+# - categories=non : pas de hashtags tirés des catégories de l'article
+#   (par défaut, jusqu'à 3 sont ajoutés quand le flux en fournit).
 # - Plusieurs lignes avec le même compte = plusieurs flux sur ce compte.
 # - Chaque compte a son secret GitHub : rfi -> NOSTR_NSEC_RFI
-# - La source (le domaine de l'article) est ajoutée automatiquement à la note.
 #
 # Exemple, deux médias sur un même compte :
 #   https://www.rfi.fr/fr/rss monde 📻 #RFI #actualites max=3
