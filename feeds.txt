@@ -1,0 +1,18 @@
+# actus-rss : flux à publier, une ligne par flux :
+#   adresse-du-flux  compte  emoji  #hashtag #hashtag  max=N
+#
+# - L'emoji, les hashtags et max=N sont facultatifs.
+# - max=N : au plus N articles de ce flux à chaque publication (les plus récents).
+#   Sans max=N, tous les nouveaux articles sont publiés.
+# - Plusieurs lignes avec le même compte = plusieurs flux sur ce compte.
+# - Chaque compte a son secret GitHub : rfi -> NOSTR_NSEC_RFI
+# - La source (le domaine de l'article) est ajoutée automatiquement à la note.
+#
+# Exemple, deux médias sur un même compte :
+#   https://www.rfi.fr/fr/rss monde 📻 #RFI #actualites max=3
+#   https://fr.euronews.com/rss monde 🇪🇺 #Euronews #actualites
+
+https://www.20minutes.fr/feeds/rss-une.xml 20minutes 🗞️ #20Minutes
+https://www.france24.com/fr/rss france24 📺 #France24
+https://www.rfi.fr/fr/rss rfi 📻 #RFI
+https://fr.euronews.com/rss euronews 🇪🇺 #Euronews

@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>actus-rss · administration</title>
+<style>
+:root {
+  --bg: #f6f6f4; --card: #ffffff; --text: #1d1d1b; --muted: #6b6b66; --line: #e3e3de;
+  --accent: #6d4ad8; --accent-bg: #efeafd; --ok: #2f7d32; --ok-bg: #e7f3e7;
+  --warn: #8a5a00; --warn-bg: #fdf1d8; --danger: #b3261e; --danger-bg: #fbe9e7;
+  --radius: 12px; font-size: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161615; --card: #222220; --text: #ededea; --muted: #a3a39d; --line: #3a3a37;
+    --accent: #a993f5; --accent-bg: #2e2747; --ok: #8fd18f; --ok-bg: #1f3320;
+    --warn: #f0c36b; --warn-bg: #3a2e14; --danger: #f2a49d; --danger-bg: #3d1f1c;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.45; }
+main { max-width: 680px; margin: 0 auto; padding: 16px 14px 120px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; }
+h1 { font-size: 20px; font-weight: 600; margin: 0; }
+h2 { font-size: 17px; font-weight: 600; margin: 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; margin-bottom: 12px; }
+.muted { color: var(--muted); font-size: 14px; }
+.small { font-size: 13px; }
+button { font: inherit; font-size: 15px; border-radius: 10px; border: 1px solid var(--line); background: var(--card);
+  color: var(--text); padding: 9px 14px; min-height: 42px; cursor: pointer; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+@media (prefers-color-scheme: dark) { button.primary { color: #161615; } }
+button.danger { color: var(--danger); }
+button.link { border: none; background: none; color: var(--accent); padding: 6px 4px; min-height: 0; }
+label { display: block; font-size: 14px; color: var(--muted); margin: 12px 0 4px; }
+input, select { width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+.row { display: flex; gap: 8px; align-items: center; }
+.row > .grow { flex: 1; min-width: 0; }
+.actions { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; margin-top: 16px; }
+.badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge.ok { background: var(--ok-bg); color: var(--ok); }
+.badge.warn { background: var(--warn-bg); color: var(--warn); }
+.badge.neutral { background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
+.account-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.feed { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+.feed:first-of-type { border-top: none; }
+.feed .emoji { font-size: 22px; width: 30px; text-align: center; flex-shrink: 0; }
+.feed .info { flex: 1; min-width: 0; }
+.feed .url { font-size: 13px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.feeds { margin-top: 8px; }
+.secret { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+.error { color: var(--danger); font-size: 14px; margin-top: 6px; }
+.notice { border-radius: 10px; padding: 10px 12px; font-size: 14px; margin-bottom: 12px; }
+.notice.error { background: var(--danger-bg); color: var(--danger); }
+.notice.ok { background: var(--ok-bg); color: var(--ok); }
+.notice.warn { background: var(--warn-bg); color: var(--warn); }
+.savebar { position: sticky; bottom: 0; margin: 0 -14px; padding: 12px 14px; background: var(--card);
+  border-top: 1px solid var(--line); display: flex; align-items: center; gap: 8px; }
+.savebar .grow { flex: 1; font-size: 14px; }
+.overlay { background: rgba(0,0,0,.45); position: fixed; inset: 0; display: flex; align-items: flex-end;
+  justify-content: center; z-index: 10; }
+.sheet { background: var(--card); width: 100%; max-width: 680px; max-height: 92vh; overflow: auto;
+  border-radius: 16px 16px 0 0; padding: 18px 16px 24px; }
+@media (min-width: 700px) { .overlay { align-items: center; } .sheet { border-radius: 16px; } }
+.hidden { display: none !important; }
+ol.help { padding-left: 20px; margin: 8px 0 0; font-size: 14px; color: var(--muted); }
+ol.help li { margin-bottom: 4px; }
+code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 5px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>actus-rss</h1>
+    <button class="link" id="btn-settings" type="button">Connexion</button>
+  </header>
+
+  <div id="notice"></div>
+
+  <!-- Connexion -->
+  <section id="view-connect" class="card hidden">
+    <h2>Connexion au dépôt</h2>
+    <p class="muted">La page lit et modifie <code>feeds.txt</code> dans ton dépôt GitHub. Le jeton reste uniquement dans ce navigateur.</p>
+    <label for="in-repo">Dépôt (propriétaire/nom)</label>
+    <input id="in-repo" placeholder="moncompte/actus-rss" autocomplete="off" autocapitalize="none" spellcheck="false">
+    <label for="in-token">Jeton d'accès GitHub</label>
+    <input id="in-token" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+    <div id="connect-error" class="error"></div>
+    <div class="actions">
+      <button id="btn-forget" type="button" class="danger hidden">Oublier le jeton</button>
+      <button id="btn-connect" type="button" class="primary">Se connecter</button>
+    </div>
+    <details style="margin-top:14px">
+      <summary class="muted">Comment créer le jeton ?</summary>
+      <ol class="help">
+        <li>Sur GitHub : photo de profil → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
+        <li><b>Repository access</b> : « Only select repositories » → choisis uniquement le dépôt actus-rss.</li>
+        <li><b>Permissions</b> : <b>Contents</b> = Read and write (obligatoire), <b>Secrets</b> = Read-only (facultatif : affiche les clés manquantes).</li>
+        <li>Choisis une date d'expiration, génère le jeton et colle-le ici.</li>
+      </ol>
+    </details>
+  </section>
+
+  <!-- Gestion -->
+  <section id="view-main" class="hidden">
+    <div class="row" style="margin-bottom:12px">
+      <div class="grow muted small" id="repo-label"></div>
+      <button id="btn-new-account" type="button" class="primary">+ Nouveau compte</button>
+    </div>
+    <div id="accounts"></div>
+    <div id="empty" class="card muted hidden">Aucun compte pour l'instant. Commence par « Nouveau compte ».</div>
+    <div id="invalid" class="card hidden"></div>
+
+    <div class="card" id="settings-card">
+      <h2>Publication</h2>
+      <div class="muted small">Réglages communs à tous les comptes.</div>
+      <label for="s-freq">Fréquence de publication</label>
+      <select id="s-freq">
+        <option value="10">Toutes les 10 minutes</option>
+        <option value="20">Toutes les 20 minutes</option>
+        <option value="30">Toutes les 30 minutes</option>
+        <option value="40">Toutes les 40 minutes</option>
+        <option value="50">Toutes les 50 minutes</option>
+        <option value="60">Toutes les heures</option>
+        <option value="120">Toutes les 2 heures</option>
+        <option value="180">Toutes les 3 heures</option>
+      </select>
+      <div class="muted small">Le nombre d'articles se règle pour chaque flux (« Modifier » sur le flux).</div>
+      <div class="error" id="s-error"></div>
+    </div>
+
+    <div class="card" id="relays-card">
+      <div class="account-head">
+        <div class="grow">
+          <h2>Relais</h2>
+          <div class="muted small">Tous les comptes publient sur ces relais et les déclarent dans leur profil.</div>
+        </div>
+      </div>
+      <div id="relays-notice"></div>
+      <div class="feeds" id="relays"></div>
+      <div class="actions" style="margin-top:8px">
+        <button id="btn-new-relay" type="button">+ Ajouter un relais</button>
+      </div>
+    </div>
+    <div class="savebar hidden" id="savebar">
+      <div class="grow">Modifications non enregistrées</div>
+      <button id="btn-discard" type="button">Annuler</button>
+      <button id="btn-save" type="button" class="primary">Enregistrer</button>
+    </div>
+  </section>
+</main>
+
+<!-- Formulaire flux / compte -->
+<div class="overlay hidden" id="overlay">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="form-title">
+    <h2 id="form-title"></h2>
+    <div id="form-account-wrap">
+      <label for="f-account">Compte</label>
+      <input id="f-account" placeholder="ex. monde" autocomplete="off" autocapitalize="none" spellcheck="false">
+      <div class="muted small" id="f-secret-hint"></div>
+    </div>
+    <div id="form-feed-wrap">
+      <label for="f-url">Adresse du flux RSS</label>
+      <input id="f-url" type="url" placeholder="https://…" autocomplete="off" autocapitalize="none" spellcheck="false">
+      <label for="f-emoji">Emoji (facultatif)</label>
+      <input id="f-emoji" placeholder="📰" autocomplete="off" style="width:90px">
+      <label for="f-tags">Hashtags (facultatif)</label>
+      <input id="f-tags" placeholder="#Euronews #actualites" autocomplete="off" autocapitalize="none">
+      <div class="muted small">La source (le domaine de l'article) est ajoutée automatiquement à la note.</div>
+      <label for="f-max">Articles maximum par publication (facultatif)</label>
+      <input id="f-max" type="number" min="1" step="1" inputmode="numeric" placeholder="Tous" style="width:140px">
+      <div class="muted small">Vide = tous les nouveaux articles. Au-delà, seuls les plus récents sont publiés.</div>
+    </div>
+    <div id="form-relay-wrap">
+      <label for="f-relay">Adresse du relais</label>
+      <input id="f-relay" type="url" placeholder="wss://…" autocomplete="off" autocapitalize="none" spellcheck="false">
+      <label style="display:flex;align-items:center;gap:8px;color:var(--text)">
+        <input id="f-relay-on" type="checkbox" style="width:auto"> Actif
+      </label>
+      <div class="muted small">Un relais inactif reste dans la liste mais n'est plus utilisé.</div>
+    </div>
+    <div id="form-error" class="error"></div>
+    <div class="actions">
+      <button id="btn-delete" type="button" class="danger hidden">Supprimer</button>
+      <span style="flex:1"></span>
+      <button id="btn-cancel" type="button">Annuler</button>
+      <button id="btn-ok" type="button" class="primary">OK</button>
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+const FEEDS_PATH = "feeds.txt";
+const ACCOUNT_RE = /^[a-z0-9][a-z0-9_-]{0,39}$/;
+const STORE_KEY = "actus-rss-admin";
+const $ = (id) => document.getElementById(id);
+
+// ---------- état ----------
+let cfg = { repo: "", token: "" };
+let branch = "main";
+let fileSha = null;
+let header = [];        // lignes de commentaire en tête de feeds.txt (conservées)
+let feeds = [];         // [{account, emoji, name, url, tags}]
+let invalidLines = [];  // lignes non comprises (conservées en commentaire)
+let otherComments = []; // commentaires placés après les flux (conservés à la fin)
+const RELAYS_PATH = "relays.txt";
+const SETTINGS_PATH = "settings.txt";
+const DEFAULT_FREQ = "20";
+let settingsSha = null, settingsSaved = "";
+let settingsHeader = [], settingsOther = [];
+let freq = DEFAULT_FREQ;
+let relaysSha = null, relaysSaved = "";
+let relaysHeader = [], relays = [], relaysOther = []; // relays : [{url, on}]
+let savedText = "";
+let secretNames = null; // Set des secrets existants, ou null si inconnu
+let editing = null;     // {mode: "feed-new"|"feed-edit"|"account-new"|"account-rename", index, account}
+
+// ---------- stockage local ----------
+function loadCfg() {
+  try { const v = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); cfg = { repo: v.repo || "", token: v.token || "" }; }
+  catch (e) { cfg = { repo: "", token: "" }; }
+}
+function saveCfg() { try { localStorage.setItem(STORE_KEY, JSON.stringify(cfg)); } catch (e) {} }
+function forgetToken() { cfg.token = ""; saveCfg(); }
+
+// ---------- utilitaires ----------
+function el(tag, attrs, ...children) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === "class") n.className = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else n.setAttribute(k, v);
+  }
+  for (const c of children) if (c != null) n.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  return n;
+}
+function notify(text, kind) {
+  const box = $("notice"); box.replaceChildren();
+  if (text) box.append(el("div", { class: "notice " + (kind || "ok") }, text));
+  if (kind === "ok") setTimeout(() => { if (box.textContent === text) box.replaceChildren(); }, 4000);
+}
+function secretNameFor(account) {
+  return "NOSTR_NSEC_" + account.toUpperCase().replace(/[^A-Z0-9]/g, "_");
+}
+function decodeB64(b64) {
+  const bin = atob(b64.replace(/\n/g, ""));
+  return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
+}
+function encodeB64(text) {
+  const bytes = new TextEncoder().encode(text);
+  let bin = ""; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+
+// ---------- feeds.txt <-> données ----------
+function parseFeeds(text) {
+  header = []; feeds = []; invalidLines = []; otherComments = [];
+  let inHeader = true;
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (line.startsWith("#")) {
+      if (line === "# Lignes non comprises par la page d'administration :") continue;
+      (inHeader ? header : otherComments).push(raw.replace(/\s+$/, "")); continue;
+    }
+    if (!line) continue;
+    inHeader = false;
+    const f = parseFeedLine(line);
+    if (typeof f === "string") invalidLines.push(line); else feeds.push(f);
+  }
+}
+// Même règle que actus-rss.py : « adresse compte [emoji] [#hashtag ...] [max=N] »
+function parseFeedLine(line) {
+  const tok = line.split(/\s+/);
+  if (tok.length < 2 || !/^https?:\/\/\S+$/.test(tok[0])) return "format";
+  const account = tok[1].toLowerCase();
+  if (!ACCOUNT_RE.test(account)) return "compte";
+  let emoji = "", max = ""; const tags = [];
+  for (const t of tok.slice(2)) {
+    if (/^max=/i.test(t)) { if (!/^[1-9]\d*$/.test(t.slice(4))) return "max"; max = t.slice(4); }
+    else if (t.startsWith("#")) { if (t.length > 1) tags.push(t.slice(1)); }
+    else if (!/[A-Za-z0-9]/.test(t) && !emoji) emoji = t;
+    else return "mot";
+  }
+  return { url: tok[0], account, emoji, tags: tags.join(" "), max };
+}
+function domainOf(url) {
+  try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return url; }
+}
+function accountsInOrder() {
+  const seen = []; for (const f of feeds) if (!seen.includes(f.account)) seen.push(f.account); return seen;
+}
+function serializeFeeds() {
+  const out = header.length ? [...header, ""] : [];
+  for (const acc of accountsInOrder()) {
+    for (const f of feeds.filter((x) => x.account === acc)) {
+      const cols = [f.url, f.account];
+      if (f.emoji) cols.push(f.emoji);
+      for (const t of f.tags.split(/\s+/).filter(Boolean)) cols.push("#" + t);
+      if (f.max) cols.push("max=" + f.max);
+      out.push(cols.join(" "));
+    }
+    out.push("");
+  }
+  if (otherComments.length) out.push(...otherComments, "");
+  if (invalidLines.length) out.push("# Lignes non comprises par la page d'administration :", ...invalidLines, "");
+  return out.join("\n").replace(/\n+$/, "\n");
+}
+
+// ---------- relays.txt <-> données ----------
+const RELAY_RE = /^wss?:\/\/\S+$/;
+function parseRelays(text) {
+  relaysHeader = []; relays = []; relaysOther = [];
+  let inHeader = true;
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line) continue;
+    const off = line.match(/^#\s*(wss?:\/\/\S+)\s*$/);
+    if (off) { inHeader = false; relays.push({ url: off[1].replace(/\/+$/, ""), on: false }); continue; }
+    if (line.startsWith("#")) { (inHeader ? relaysHeader : relaysOther).push(raw.replace(/\s+$/, "")); continue; }
+    inHeader = false;
+    const url = line.split("#")[0].trim();
+    if (RELAY_RE.test(url)) relays.push({ url: url.replace(/\/+$/, ""), on: true });
+    else relaysOther.push("# (adresse invalide) " + line);
+  }
+}
+function serializeRelays() {
+  const out = relaysHeader.length ? [...relaysHeader, ""] : [];
+  for (const r of relays) out.push((r.on ? "" : "# ") + r.url);
+  if (relaysOther.length) out.push("", ...relaysOther);
+  return out.join("\n") + "\n";
+}
+
+// ---------- settings.txt <-> données ----------
+function parseSettings(text) {
+  settingsHeader = []; settingsOther = []; freq = DEFAULT_FREQ;
+  let inHeader = true;
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line) continue;
+    if (line.startsWith("#")) { (inHeader ? settingsHeader : settingsOther).push(raw.replace(/\s+$/, "")); continue; }
+    inHeader = false;
+    const m = line.split("#")[0].match(/^([^:]+):\s*(.*)$/);
+    const key = m ? m[1].trim().toLowerCase().replace("é", "e") : "";
+    if (key === "frequence" && /^\d+$/.test(m[2].trim())) freq = String(parseInt(m[2], 10));
+    else settingsOther.push(raw.replace(/\s+$/, ""));
+  }
+}
+function serializeSettings() {
+  const out = [...(settingsHeader.length ? [...settingsHeader, ""] : []), "frequence: " + freq];
+  if (settingsOther.length) out.push("", ...settingsOther);
+  return out.join("\n") + "\n";
+}
+function settingsError() {
+  if (!/^[1-9]\d*0$/.test(freq)) return "Fréquence : un multiple de 10 minutes.";
+  return "";
+}
+function renderSettingsInputs() {
+  const sel = $("s-freq");
+  if (![...sel.options].some((o) => o.value === freq))  // valeur écrite à la main dans settings.txt
+    sel.append(el("option", { value: freq }, "Toutes les " + freq + " minutes"));
+  sel.value = freq;
+}
+
+// ---------- API GitHub ----------
+async function gh(path, opts) {
+  const res = await fetch("https://api.github.com" + path, {
+    ...(opts || {}),
+    headers: { "Accept": "application/vnd.github+json", "Authorization": "Bearer " + cfg.token,
+               "X-GitHub-Api-Version": "2022-11-28", ...((opts && opts.headers) || {}) },
+  });
+  let body = null; try { body = await res.json(); } catch (e) {}
+  if (!res.ok) { const err = new Error((body && body.message) || ("Erreur " + res.status)); err.status = res.status; throw err; }
+  return body;
+}
+function explain(err) {
+  if (err.status === 401) return "Jeton refusé : il est invalide ou expiré.";
+  if (err.status === 403) return "Accès refusé : vérifie les permissions du jeton (Contents : Read and write).";
+  if (err.status === 404) return "Dépôt ou fichier introuvable : vérifie le nom du dépôt et que le jeton y a accès.";
+  if (err.status === 409) return "Le fichier a changé sur GitHub entre-temps. Recharge la page pour récupérer la dernière version.";
+  if (err.message === "Failed to fetch") return "Impossible de joindre GitHub : vérifie ta connexion.";
+  return err.message;
+}
+
+async function loadAll() {
+  const repoInfo = await gh(`/repos/${cfg.repo}`);
+  branch = repoInfo.default_branch || "main";
+  try {
+    const file = await gh(`/repos/${cfg.repo}/contents/${FEEDS_PATH}?ref=${encodeURIComponent(branch)}`);
+    fileSha = file.sha; savedText = decodeB64(file.content);
+  } catch (e) {
+    if (e.status !== 404) throw e;
+    fileSha = null; savedText = "";
+  }
+  parseFeeds(savedText);
+  savedText = serializeFeeds(); // version de référence, au format de la page
+  const rf = await gh(`/repos/${cfg.repo}/contents/${RELAYS_PATH}?ref=${encodeURIComponent(branch)}`);
+  relaysSha = rf.sha; parseRelays(decodeB64(rf.content));
+  relaysSaved = serializeRelays();
+  const sf = await gh(`/repos/${cfg.repo}/contents/${SETTINGS_PATH}?ref=${encodeURIComponent(branch)}`);
+  settingsSha = sf.sha; parseSettings(decodeB64(sf.content));
+  settingsSaved = serializeSettings();
+  renderSettingsInputs();
+  secretNames = null;
+  try {
+    const s = await gh(`/repos/${cfg.repo}/actions/secrets?per_page=100`);
+    secretNames = new Set((s.secrets || []).map((x) => x.name));
+  } catch (e) { secretNames = null; }
+}
+
+async function putFile(path, text, sha, message) {
+  const body = { message, content: encodeB64(text), branch };
+  if (sha) body.sha = sha;
+  const res = await gh(`/repos/${cfg.repo}/contents/${path}`, { method: "PUT", body: JSON.stringify(body) });
+  return res.content.sha;
+}
+
+async function save() {
+  if (relaysDirty() && !relays.some((r) => r.on)) { notify("Garde au moins un relais actif avant d'enregistrer.", "error"); return; }
+  if (settingsDirty() && settingsError()) { notify(settingsError(), "error"); return; }
+  $("btn-save").disabled = true; $("btn-save").textContent = "Enregistrement…";
+  try {
+    if (feedsDirty()) {
+      const text = serializeFeeds();
+      fileSha = await putFile(FEEDS_PATH, text, fileSha, "actus-rss (administration) : mise à jour des flux");
+      savedText = text;
+    }
+    if (relaysDirty()) {
+      const text = serializeRelays();
+      relaysSha = await putFile(RELAYS_PATH, text, relaysSha, "actus-rss (administration) : mise à jour des relais");
+      relaysSaved = text;
+    }
+    if (settingsDirty()) {
+      const text = serializeSettings();
+      settingsSha = await putFile(SETTINGS_PATH, text, settingsSha, "actus-rss (administration) : mise à jour des réglages");
+      settingsSaved = text;
+    }
+    notify("Enregistré. Les changements s'appliqueront au prochain passage d'actus-rss.", "ok");
+  } catch (e) {
+    notify(explain(e), "error");
+  } finally {
+    $("btn-save").disabled = false; $("btn-save").textContent = "Enregistrer";
+    render();
+  }
+}
+
+// ---------- affichage ----------
+function feedsDirty() { return serializeFeeds() !== savedText; }
+function relaysDirty() { return serializeRelays() !== relaysSaved; }
+function settingsDirty() { return serializeSettings() !== settingsSaved; }
+function isDirty() { return feedsDirty() || relaysDirty() || settingsDirty(); }
+function updateSavebar() {
+  $("s-error").textContent = settingsError();
+  $("savebar").classList.toggle("hidden", !isDirty());
+}
+
+function renderRelays() {
+  const box = $("relays"); box.replaceChildren();
+  const nb = $("relays-notice"); nb.replaceChildren();
+  if (!relays.some((r) => r.on))
+    nb.append(el("div", { class: "notice error", style: "margin:10px 0 0" }, "Aucun relais actif : actus-rss ne pourrait rien publier."));
+  relays.forEach((r, i) => {
+    box.append(el("div", { class: "feed" },
+      el("div", { class: "info" },
+        el("div", { style: r.on ? "" : "color:var(--muted);text-decoration:line-through" }, r.url.replace(/^wss?:\/\//, "")),
+        el("div", { class: "url" }, r.on ? "actif" : "inactif")),
+      el("button", { type: "button", class: "link", onclick: () => openForm({ mode: "relay-edit", index: i }) }, "Modifier")));
+  });
+}
+
+function secretBadge(account) {
+  const name = secretNameFor(account);
+  if (secretNames === null) return el("span", { class: "badge neutral" }, "clé : " + name);
+  return secretNames.has(name)
+    ? el("span", { class: "badge ok" }, "clé configurée")
+    : el("span", { class: "badge warn" }, "clé manquante");
+}
+
+function render() {
+  $("repo-label").textContent = cfg.repo;
+  const list = $("accounts"); list.replaceChildren();
+  const accounts = accountsInOrder();
+  $("empty").classList.toggle("hidden", accounts.length > 0);
+
+  for (const acc of accounts) {
+    const items = feeds.map((f, i) => ({ f, i })).filter((x) => x.f.account === acc);
+    const card = el("div", { class: "card" });
+    const missing = secretNames !== null && !secretNames.has(secretNameFor(acc));
+    card.append(el("div", { class: "account-head" },
+      el("div", { class: "grow" },
+        el("h2", {}, acc),
+        el("div", { class: "muted small" }, items.length + " flux", " · ", secretBadge(acc))),
+      el("button", { type: "button", class: "link", onclick: () => openForm({ mode: "account-rename", account: acc }) }, "Renommer")));
+    if (missing) {
+      card.append(el("div", { class: "notice warn", style: "margin:10px 0 0" },
+        "Crée le secret ", el("span", { class: "secret" }, secretNameFor(acc)),
+        " (Settings → Secrets and variables → Actions) avec la clé nsec de ce compte, sinon il ne publiera pas."));
+    }
+    const box = el("div", { class: "feeds" });
+    for (const { f, i } of items) {
+      box.append(el("div", { class: "feed" },
+        el("div", { class: "emoji" }, f.emoji || "·"),
+        el("div", { class: "info" },
+          el("div", {}, domainOf(f.url), f.tags ? el("span", { class: "muted small" }, "  #" + f.tags.split(/\s+/).join(" #")) : null,
+            f.max ? el("span", { class: "badge neutral", style: "margin-left:6px" }, "max " + f.max) : null),
+          el("div", { class: "url" }, f.url)),
+        el("button", { type: "button", class: "link", onclick: () => openForm({ mode: "feed-edit", index: i }) }, "Modifier")));
+    }
+    card.append(box);
+    card.append(el("div", { class: "actions", style: "margin-top:8px" },
+      el("button", { type: "button", onclick: () => openForm({ mode: "feed-new", account: acc }) }, "+ Ajouter un flux")));
+    list.append(card);
+  }
+
+  const inv = $("invalid"); inv.replaceChildren();
+  inv.classList.toggle("hidden", invalidLines.length === 0);
+  if (invalidLines.length) {
+    inv.append(el("div", { class: "notice warn", style: "margin:0 0 8px" },
+      invalidLines.length + " ligne(s) de feeds.txt ne respectent pas le format « adresse compte emoji #hashtags ». Elles sont conservées en commentaire à l'enregistrement :"));
+    for (const l of invalidLines) inv.append(el("div", { class: "url muted small" }, l));
+  }
+
+  renderRelays();
+  updateSavebar();
+}
+
+function showView(name) {
+  $("view-connect").classList.toggle("hidden", name !== "connect");
+  $("view-main").classList.toggle("hidden", name !== "main");
+}
+
+// ---------- formulaire ----------
+
+function openForm(state) {
+  editing = state;
+  const f = state.mode === "feed-edit" ? feeds[state.index] : null;
+  const isAccountOnly = state.mode === "account-rename";
+  const isRelay = state.mode.startsWith("relay");
+  const titles = { "feed-new": "Ajouter un flux", "feed-edit": "Modifier le flux",
+                   "account-new": "Nouveau compte", "account-rename": "Renommer le compte",
+                   "relay-new": "Ajouter un relais", "relay-edit": "Modifier le relais" };
+  $("form-title").textContent = titles[state.mode];
+  $("form-feed-wrap").classList.toggle("hidden", isAccountOnly || isRelay);
+  $("form-account-wrap").classList.toggle("hidden", state.mode === "feed-new" || isRelay);
+  $("form-relay-wrap").classList.toggle("hidden", !isRelay);
+  const r = state.mode === "relay-edit" ? relays[state.index] : null;
+  $("f-relay").value = r ? r.url : "";
+  $("f-relay-on").checked = r ? r.on : true;
+  $("f-account").value = f ? f.account : (state.account || "");
+  $("f-emoji").value = f ? f.emoji : "";
+  $("f-url").value = f ? f.url : "";
+  $("f-tags").value = f ? f.tags : "";
+  $("f-max").value = f ? f.max : "";
+  $("btn-delete").classList.toggle("hidden", !(state.mode === "feed-edit" || isAccountOnly || state.mode === "relay-edit"));
+  $("btn-delete").textContent = isAccountOnly ? "Supprimer le compte" : "Supprimer";
+  $("form-error").textContent = "";
+  updateSecretHint();
+  $("overlay").classList.remove("hidden");
+  setTimeout(() => (isRelay ? $("f-relay") : state.mode === "feed-new" ? $("f-url") : $("f-account")).focus(), 50);
+}
+function closeForm() { $("overlay").classList.add("hidden"); editing = null; }
+function updateSecretHint() {
+  const v = $("f-account").value.trim().toLowerCase();
+  let hint = v ? "Secret GitHub de ce compte : " + secretNameFor(v) : "Lettres minuscules, chiffres, - ou _.";
+  if (editing && editing.mode === "account-rename" && v && v !== editing.account)
+    hint += ". Après renommage, crée ce nouveau secret ; les articles déjà parus seront mémorisés sans être republiés.";
+  $("f-secret-hint").textContent = hint;
+}
+
+function submitForm() {
+  const err = (m) => { $("form-error").textContent = m; };
+  const account = $("f-account").value.trim().toLowerCase();
+  const emoji = $("f-emoji").value.trim();
+  const url = $("f-url").value.trim();
+  const max = $("f-max").value.trim();
+  const tags = $("f-tags").value.trim().split(/\s+/).map((t) => t.replace(/^#/, "")).filter(Boolean).join(" ");
+  const m = editing.mode;
+  if (m.startsWith("relay")) {
+    let url = $("f-relay").value.trim().replace(/\/+$/, "");
+    if (/^[\w.-]+\.[a-z]{2,}(\/\S*)?$/i.test(url)) url = "wss://" + url; // adresse saisie sans wss://
+    if (!RELAY_RE.test(url)) return err("L'adresse doit commencer par wss:// (ex. wss://nos.lol).");
+    const dupR = relays.findIndex((r, i) => r.url.toLowerCase() === url.toLowerCase() && !(m === "relay-edit" && i === editing.index));
+    if (dupR !== -1) return err("Ce relais est déjà dans la liste.");
+    const item = { url, on: $("f-relay-on").checked };
+    if (m === "relay-edit") relays[editing.index] = item; else relays.push(item);
+    closeForm(); render(); return;
+  }
+
+  if (m !== "feed-new" && !ACCOUNT_RE.test(account))
+    return err("Nom de compte invalide : lettres minuscules, chiffres, - ou _ (40 caractères max).");
+  if (m === "account-rename") {
+    if (account !== editing.account && accountsInOrder().includes(account)) return err("Ce compte existe déjà.");
+    for (const f of feeds) if (f.account === editing.account) f.account = account;
+    closeForm(); render(); return;
+  }
+  if (!/^https?:\/\/\S+$/.test(url)) return err("L'adresse du flux doit commencer par https:// (sans espace).");
+  if (/\s/.test(emoji) || /[A-Za-z0-9#]/.test(emoji)) return err("Mets un seul emoji (ou laisse vide).");
+  if (tags.split(/\s+/).some((t) => /[#]/.test(t))) return err("Hashtags invalides.");
+  if (max && !/^[1-9]\d*$/.test(max)) return err("Articles maximum : un nombre à partir de 1, ou vide pour tous.");
+  if (m === "account-new" && accountsInOrder().includes(account)) return err("Ce compte existe déjà : ajoute le flux depuis sa carte.");
+  const target = m === "feed-new" ? editing.account : account;
+  const dup = feeds.findIndex((f, i) => f.account === target && f.url === url && !(m === "feed-edit" && i === editing.index));
+  if (dup !== -1) return err("Ce flux est déjà dans ce compte.");
+
+  const item = { account: target, emoji, url, tags, max };
+  if (m === "feed-edit") feeds[editing.index] = item; else feeds.push(item);
+  closeForm(); render();
+}
+
+function deleteFromForm() {
+  if (editing.mode === "relay-edit") {
+    if (!confirm("Supprimer ce relais de la liste ?")) return;
+    relays.splice(editing.index, 1);
+    closeForm(); render(); return;
+  }
+  if (editing.mode === "account-rename") {
+    const acc = editing.account;
+    const n = feeds.filter((f) => f.account === acc).length;
+    if (!confirm(`Supprimer le compte « ${acc} » et ses ${n} flux de la liste ? (La clé Nostr n'est pas supprimée.)`)) return;
+    feeds = feeds.filter((f) => f.account !== acc);
+  } else {
+    if (!confirm("Supprimer ce flux ?")) return;
+    feeds.splice(editing.index, 1);
+  }
+  closeForm(); render();
+}
+
+// ---------- démarrage ----------
+async function connect() {
+  $("connect-error").textContent = "";
+  cfg.repo = $("in-repo").value.trim().replace(/^https:\/\/github\.com\//, "").replace(/\/+$/, "");
+  const tok = $("in-token").value.trim();
+  if (tok) cfg.token = tok;
+  if (!/^[\w.-]+\/[\w.-]+$/.test(cfg.repo)) { $("connect-error").textContent = "Indique le dépôt sous la forme propriétaire/nom."; return; }
+  if (!cfg.token) { $("connect-error").textContent = "Colle ton jeton d'accès."; return; }
+  $("btn-connect").disabled = true; $("btn-connect").textContent = "Connexion…";
+  try {
+    await loadAll();
+    saveCfg(); $("in-token").value = "";
+    showView("main"); render(); notify("");
+  } catch (e) {
+    $("connect-error").textContent = explain(e);
+  } finally {
+    $("btn-connect").disabled = false; $("btn-connect").textContent = "Se connecter";
+  }
+}
+
+function openSettings() {
+  if (isDirty() && !confirm("Des modifications ne sont pas enregistrées. Continuer ?")) return;
+  $("in-repo").value = cfg.repo;
+  $("in-token").placeholder = cfg.token ? "Jeton enregistré (laisser vide pour le garder)" : "github_pat_…";
+  $("btn-forget").classList.toggle("hidden", !cfg.token);
+  showView("connect");
+}
+
+$("btn-connect").addEventListener("click", connect);
+$("btn-settings").addEventListener("click", openSettings);
+$("btn-forget").addEventListener("click", () => { forgetToken(); $("btn-forget").classList.add("hidden");
+  $("in-token").placeholder = "github_pat_…"; notify("Jeton supprimé de ce navigateur.", "ok"); });
+$("btn-new-account").addEventListener("click", () => openForm({ mode: "account-new" }));
+$("btn-new-relay").addEventListener("click", () => openForm({ mode: "relay-new" }));
+$("btn-cancel").addEventListener("click", closeForm);
+$("btn-ok").addEventListener("click", submitForm);
+$("btn-delete").addEventListener("click", deleteFromForm);
+$("f-account").addEventListener("input", updateSecretHint);
+$("overlay").addEventListener("click", (e) => { if (e.target === $("overlay")) closeForm(); });
+$("btn-save").addEventListener("click", save);
+$("s-freq").addEventListener("change", () => { freq = $("s-freq").value; updateSavebar(); });
+
+$("btn-discard").addEventListener("click", () => { if (confirm("Annuler toutes les modifications non enregistrées ?")) { parseFeeds(savedText); parseRelays(relaysSaved); parseSettings(settingsSaved); renderSettingsInputs(); render(); } });
+window.addEventListener("beforeunload", (e) => { if (isDirty()) { e.preventDefault(); e.returnValue = ""; } });
+
+loadCfg();
+if (cfg.repo && cfg.token) {
+  showView("main"); $("repo-label").textContent = cfg.repo + " · chargement…";
+  loadAll().then(render).catch((e) => { openSettings(); $("connect-error").textContent = explain(e); });
+} else {
+  openSettings();
+}
+</script>
+</body>
+</html>

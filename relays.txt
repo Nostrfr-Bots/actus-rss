@@ -1,0 +1,8 @@
+# actus-rss : relais où tous les comptes publient, une adresse par ligne.
+# Une ligne qui commence par # est ignorée (pratique pour désactiver un relais).
+# Conseil : 3 à 5 relais, dont ceux réglés dans l'appli Nostr de tes comptes.
+
+wss://relay.nostrmap.net
+wss://relay.noeudlibre.fr
+wss://nos.lol
+wss://relay.primal.net

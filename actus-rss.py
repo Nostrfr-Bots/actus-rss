@@ -1,0 +1,487 @@
+#!/usr/bin/env python3
+"""actus-rss : publie sur Nostr les nouveaux articles de flux RSS/Atom.
+
+Plusieurs comptes Nostr, chacun avec un ou plusieurs flux.
+
+Utilisation :
+  python actus-rss.py            -> publie les nouveaux articles de chaque compte
+  python actus-rss.py --genkey   -> génère une nouvelle paire de clés (à faire sur ton ordi)
+  python actus-rss.py --apercu   -> affiche les notes qui seraient publiées, sans rien envoyer
+  python actus-rss.py --verifier -> indique au workflow s'il est l'heure de publier
+
+Fichiers :
+  feeds.txt   une ligne par flux : adresse-du-flux compte emoji #hashtags
+  relays.txt  relais de publication, communs à tous les comptes
+  settings.txt  fréquence de publication
+  state.json  articles déjà vus (créé et mis à jour automatiquement)
+
+Clés : le compte « rfi » lit sa clé dans le secret GitHub NOSTR_NSEC_RFI,
+le compte « monde » dans NOSTR_NSEC_MONDE, etc.
+"""
+import asyncio
+import hashlib
+import html
+import json
+import os
+import re
+import secrets
+import sys
+import time
+from pathlib import Path
+from urllib.parse import urlparse
+
+# ---------------------------------------------------------------- réglages
+EXTRAIT = 0            # longueur max de l'extrait (0 = pas d'extrait : titre + lien seulement)
+MAX_CATEGORIES = 3     # hashtags tirés des catégories du flux (0 = aucun)
+KEEP_SEEN = 500        # ids mémorisés par flux
+BASE = Path(__file__).resolve().parent
+FEEDS_FILE = BASE / "feeds.txt"
+SETTINGS_FILE = BASE / "settings.txt"
+RELAYS_FILE = BASE / "relays.txt"
+STATE_FILE = BASE / "state.json"
+USER_AGENT = "actus-rss (bot Nostr d'actualités)"  # nom présenté aux sites des flux
+# Annuaires de relais : on y envoie aussi la liste des relais de chaque compte,
+# pour que les applis trouvent où lire ses notes.
+INDEX_RELAYS = ["wss://purplepag.es"]
+
+
+CADENCE_WORKFLOW = 10   # le workflow se lance toutes les 10 minutes
+
+
+def load_settings():
+    """settings.txt : « frequence: 20 » (minutes entre deux publications, multiple de 10)."""
+    settings = {}
+    for num, line in enumerate(SETTINGS_FILE.read_text(encoding="utf-8").splitlines(), 1):
+        line = line.split("#")[0].strip()
+        if not line:
+            continue
+        key, _, value = (part.strip() for part in line.partition(":"))
+        if key.lower().replace("é", "e") != "frequence":
+            sys.exit(f"settings.txt ligne {num} : réglage inconnu « {key} »")
+        if not value.isdigit() or int(value) < CADENCE_WORKFLOW or int(value) % CADENCE_WORKFLOW:
+            sys.exit(f"settings.txt ligne {num} : fréquence « {value} » invalide "
+                     f"(multiple de {CADENCE_WORKFLOW} minutes attendu)")
+        settings["frequence"] = int(value)
+    if "frequence" not in settings:
+        sys.exit("settings.txt : ligne « frequence: … » manquante")
+    return settings
+
+
+def current_slot(frequence, now=None):
+    """Numéro du créneau de publication en cours (change toutes les « frequence » minutes)."""
+    return int((time.time() if now is None else now) // (frequence * 60))
+
+
+def is_due(state, settings, now=None):
+    """Vrai si aucun passage n'a encore eu lieu dans le créneau en cours."""
+    return state.get("_dernier_creneau") != [settings["frequence"], current_slot(settings["frequence"], now)]
+
+
+def load_relays():
+    """relays.txt : une adresse wss:// par ligne (# = ligne ignorée)."""
+    relays = []
+    for num, line in enumerate(RELAYS_FILE.read_text(encoding="utf-8").splitlines(), 1):
+        line = line.split("#")[0].strip()
+        if not line:
+            continue
+        if not re.match(r"^wss?://\S+$", line):
+            sys.exit(f"relays.txt ligne {num} : adresse invalide « {line} » (doit commencer par wss://)")
+        relays.append(line.rstrip("/"))
+    if not relays:
+        sys.exit("relays.txt ne contient aucun relais.")
+    return relays
+
+# ------------------------------------------------- Schnorr BIP340 (secp256k1)
+P = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEFFFFFC2F
+N = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141
+G = (0x79BE667EF9DCBBAC55A06295CE870B07029BFCDB2DCE28D959F2815B16F81798,
+     0x483ADA7726A3C4655DA4FBFC0E1108A8FD17B448A68554199C47D08FFB10D4B8)
+
+
+def _add(a, b):
+    if a is None:
+        return b
+    if b is None:
+        return a
+    if a[0] == b[0] and a[1] != b[1]:
+        return None
+    if a == b:
+        lam = 3 * a[0] * a[0] * pow(2 * a[1], P - 2, P) % P
+    else:
+        lam = (b[1] - a[1]) * pow(b[0] - a[0], P - 2, P) % P
+    x = (lam * lam - a[0] - b[0]) % P
+    return (x, (lam * (a[0] - x) - a[1]) % P)
+
+
+def _mul(pt, k):
+    r = None
+    while k:
+        if k & 1:
+            r = _add(r, pt)
+        pt = _add(pt, pt)
+        k >>= 1
+    return r
+
+
+def _th(tag, msg):
+    t = hashlib.sha256(tag.encode()).digest()
+    return hashlib.sha256(t + t + msg).digest()
+
+
+def _b(x):
+    return x.to_bytes(32, "big")
+
+
+def pubkey(sk):
+    return _b(_mul(G, sk)[0])
+
+
+def sign(msg, sk, aux=None):
+    pt = _mul(G, sk)
+    d = sk if pt[1] % 2 == 0 else N - sk
+    aux = secrets.token_bytes(32) if aux is None else aux
+    t = _b(d ^ int.from_bytes(_th("BIP0340/aux", aux), "big"))
+    k0 = int.from_bytes(_th("BIP0340/nonce", t + _b(pt[0]) + msg), "big") % N
+    r = _mul(G, k0)
+    k = k0 if r[1] % 2 == 0 else N - k0
+    e = int.from_bytes(_th("BIP0340/challenge", _b(r[0]) + _b(pt[0]) + msg), "big") % N
+    return _b(r[0]) + _b((k + e * d) % N)
+
+
+# ------------------------------------------------------------- bech32 (nsec)
+CHARSET = "qpzry9x8gf2tvdw0s3jn54khce6mua7l"
+
+
+def _polymod(values):
+    gen = [0x3B6A57B2, 0x26508E6D, 0x1EA119FA, 0x3D4233DD, 0x2A1462B3]
+    chk = 1
+    for v in values:
+        top = chk >> 25
+        chk = (chk & 0x1FFFFFF) << 5 ^ v
+        for i in range(5):
+            chk ^= gen[i] if (top >> i) & 1 else 0
+    return chk
+
+
+def _hrp_expand(hrp):
+    return [ord(c) >> 5 for c in hrp] + [0] + [ord(c) & 31 for c in hrp]
+
+
+def _convert(data, frm, to, pad):
+    acc = bits = 0
+    out = []
+    for v in data:
+        acc = (acc << frm) | v
+        bits += frm
+        while bits >= to:
+            bits -= to
+            out.append((acc >> bits) & ((1 << to) - 1))
+    if pad and bits:
+        out.append((acc << (to - bits)) & ((1 << to) - 1))
+    return out
+
+
+def bech32_encode(hrp, raw):
+    data = _convert(raw, 8, 5, True)
+    pm = _polymod(_hrp_expand(hrp) + data + [0] * 6) ^ 1
+    return hrp + "1" + "".join(CHARSET[d] for d in data + [(pm >> 5 * (5 - i)) & 31 for i in range(6)])
+
+
+def load_secret(text):
+    text = text.strip().lower()
+    if text.startswith("nsec1"):
+        data = [CHARSET.find(c) for c in text[5:]]
+        if -1 in data or _polymod(_hrp_expand("nsec") + data) != 1:
+            sys.exit("Clé nsec invalide (somme de contrôle).")
+        raw = bytes(_convert(data[:-6], 5, 8, False))
+    else:
+        raw = bytes.fromhex(text)
+    sk = int.from_bytes(raw, "big")
+    if len(raw) != 32 or not 0 < sk < N:
+        sys.exit("Clé privée invalide.")
+    return sk
+
+
+# ------------------------------------------------------------------- Nostr
+def make_event(sk, content, tags, created, kind=1):
+    pub = pubkey(sk).hex()
+    serial = json.dumps([0, pub, created, kind, tags, content],
+                        separators=(",", ":"), ensure_ascii=False)
+    eid = hashlib.sha256(serial.encode()).digest()
+    return {"id": eid.hex(), "pubkey": pub, "created_at": created, "kind": kind,
+            "tags": tags, "content": content, "sig": sign(eid, sk).hex()}
+
+
+async def send_to_relay(url, events):
+    """Envoie les événements à un relais ; renvoie les ids acceptés."""
+    import websockets
+    ok = set()
+    try:
+        async with websockets.connect(url, open_timeout=10, close_timeout=5) as ws:
+            for ev in events:
+                await ws.send(json.dumps(["EVENT", ev], ensure_ascii=False))
+            pending = {ev["id"] for ev in events}
+            deadline = time.monotonic() + 15
+            while pending and time.monotonic() < deadline:
+                try:
+                    msg = json.loads(await asyncio.wait_for(ws.recv(), 5))
+                except asyncio.TimeoutError:
+                    break
+                if msg[0] == "OK" and msg[1] in pending:
+                    pending.discard(msg[1])
+                    if msg[2]:
+                        ok.add(msg[1])
+                    else:
+                        print(f"  {url} a refusé : {msg[3] if len(msg) > 3 else ''}")
+    except Exception as exc:  # relais injoignable : on continue avec les autres
+        print(f"  {url} : erreur {exc!r}")
+    print(f"  {url} : {len(ok)}/{len(events)} accepté(s)")
+    return ok
+
+
+async def publish(events, relays):
+    results = await asyncio.gather(*(send_to_relay(r, events) for r in relays))
+    return set().union(*results) if results else set()
+
+
+def relay_list_event(sk, relays, created):
+    """Liste des relais du compte (NIP-65, kind 10002) : lecture et écriture."""
+    return make_event(sk, "", [["r", r] for r in relays], created, kind=10002)
+
+
+# ------------------------------------------------------------ configuration
+ACCOUNT_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,39}$")
+
+
+def parse_feed_line(line):
+    """« URL compte [emoji] [#hashtag ...] [max=N] » -> dict, ou message d'erreur (str)."""
+    tokens = line.split()
+    if len(tokens) < 2 or not re.match(r"^https?://\S+$", tokens[0]):
+        return "format attendu « adresse-du-flux compte emoji #hashtags »"
+    url, account, rest = tokens[0], tokens[1].lower(), tokens[2:]
+    if not ACCOUNT_RE.match(account):
+        return f"nom de compte « {tokens[1]} » invalide (lettres, chiffres, - ou _)"
+    emoji, hashtags, limit = "", [], None
+    for tok in rest:
+        if tok.lower().startswith("max="):
+            value = tok[4:]
+            if not value.isdigit() or int(value) < 1:
+                return f"« {tok} » invalide : max= doit être suivi d'un nombre à partir de 1"
+            limit = int(value)
+        elif tok.startswith("#"):
+            if len(tok) > 1:
+                hashtags.append(tok[1:])
+        elif not re.search(r"[A-Za-z0-9]", tok):
+            if emoji:
+                return "un seul emoji par ligne"
+            emoji = tok
+        else:
+            return f"« {tok} » n'est ni un emoji ni un hashtag (un hashtag commence par #)"
+    return {"url": url, "account": account, "emoji": emoji, "hashtags": hashtags, "max": limit}
+
+
+def load_feeds():
+    """Lit feeds.txt : une ligne par flux.
+
+        adresse-du-flux  compte  emoji  #hashtag #hashtag  max=N
+
+    L'emoji, les hashtags et max=N (articles maximum par publication) sont facultatifs.
+    Renvoie {compte: [flux, ...]}.
+    """
+    accounts = {}
+    for num, line in enumerate(FEEDS_FILE.read_text(encoding="utf-8").splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        feed = parse_feed_line(line)
+        if isinstance(feed, str):
+            sys.exit(f"feeds.txt ligne {num} : {feed} :\n  {line}")
+        accounts.setdefault(feed["account"], []).append(feed)
+    return accounts
+
+
+def secret_name_for(account):
+    """monde -> NOSTR_NSEC_MONDE ; france-24 -> NOSTR_NSEC_FRANCE_24"""
+    return "NOSTR_NSEC_" + "".join(c if c.isalnum() else "_" for c in account.upper())
+
+
+# ---------------------------------------------------------- mise en forme
+def entry_id(e):
+    return e.get("id") or e.get("link") or e.get("title", "")
+
+
+def clean_text(raw):
+    """HTML -> texte simple sur une ligne."""
+    text = re.sub(r"<[^>]+>", " ", raw or "")
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def shorten(text, limit):
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:.-–—") + "…"
+
+
+def to_hashtag(word):
+    """« Proche-Orient » -> « ProcheOrient », « France 24 » -> « France24 »."""
+    tag = "".join(p[:1].upper() + p[1:] for p in re.split(r"[^\w]+", word or "") if p)
+    return tag if 2 <= len(tag) <= 40 else None
+
+
+def source_domain(url):
+    """https://www.france24.com/fr/... -> france24.com"""
+    host = urlparse(url or "").hostname or ""
+    return host[4:] if host.startswith("www.") else host
+
+
+def format_note(e, feed):
+    """Construit le texte de la note et ses tags Nostr.
+
+    🇪🇺 Titre de l'article
+
+    https://lien-vers-l-article
+
+    Source : fr.euronews.com
+
+    #Euronews #actualites #Catégorie
+    """
+    title = clean_text(e.get("title"))
+    link = (e.get("link") or "").strip()
+
+    lines = [f"{feed['emoji']} {title}" if feed["emoji"] else title]
+
+    if EXTRAIT:
+        summary = clean_text(e.get("summary") or e.get("description"))
+        if summary.lower().startswith(title.lower()):  # certains flux répètent le titre
+            summary = summary[len(title):].lstrip(" .:-–—")
+        if len(summary) > 20:
+            lines += ["", shorten(summary, EXTRAIT)]
+
+    tags = []
+    if link:
+        lines += ["", link]
+        tags.append(["r", link])
+
+    domain = source_domain(link or feed["url"])
+    if domain:
+        lines += ["", f"Source : {domain}"]
+
+    hashtags = list(feed["hashtags"])
+    hashtags += [to_hashtag(t.get("term") or t.get("label")) for t in (e.get("tags") or [])[:MAX_CATEGORIES]]
+    unique = []
+    for h in hashtags:
+        if h and h.lower() not in [u.lower() for u in unique]:
+            unique.append(h)
+    if unique:
+        lines += ["", " ".join("#" + h for h in unique)]
+        tags += [["t", h.lower()] for h in unique]
+
+    return "\n".join(lines), tags
+
+
+# --------------------------------------------------------------- programme
+def main():
+    if "--genkey" in sys.argv:
+        raw = secrets.token_bytes(32)
+        sk = int.from_bytes(raw, "big") % (N - 1) + 1
+        print("Clé privée (secrète, à mettre dans le secret GitHub) :", bech32_encode("nsec", _b(sk)))
+        print("Clé publique (à partager) :", bech32_encode("npub", pubkey(sk)))
+        return
+
+    settings = load_settings()
+    state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {}
+
+    if "--verifier" in sys.argv:
+        # Lancement automatique : publier maintenant ou attendre le prochain créneau ?
+        due = is_due(state, settings)
+        print(f"Fréquence : toutes les {settings['frequence']} min. "
+              + ("C'est l'heure de publier." if due else "Pas encore l'heure : rien à faire."))
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                out.write(f"a_faire={'oui' if due else 'non'}\n")
+        return
+
+    import feedparser  # installé par le workflow (après la vérification ci-dessus)
+    preview = "--apercu" in sys.argv
+    accounts = load_feeds()
+    secrets_env = json.loads(os.environ.get("ALL_SECRETS") or "{}")
+    relays = load_relays()
+    print(f"Fréquence : toutes les {settings['frequence']} min")
+    if not preview:
+        state["_dernier_creneau"] = [settings["frequence"], current_slot(settings["frequence"])]
+    relays_sig = " ".join(sorted(relays))
+    declared = state.setdefault("_relais_declares", {})  # compte -> relais déjà déclarés
+
+    to_send = []      # (clé d'état, entry_id, event)
+    relay_lists = []  # (compte, event)
+    now = int(time.time())
+    for account, feeds in accounts.items():
+        if preview:
+            sk = 1  # clé factice : l'aperçu ne publie rien
+        else:
+            secret_name = secret_name_for(account)
+            nsec = secrets_env.get(secret_name) or os.environ.get(secret_name)
+            if not nsec:
+                print(f"[{account}] secret {secret_name} manquant : compte ignoré")
+                continue
+            sk = load_secret(nsec)
+            print(f"[{account}] {bech32_encode('npub', pubkey(sk))}")
+            if declared.get(account) != relays_sig:
+                relay_lists.append((account, relay_list_event(sk, relays, int(time.time()))))
+                print(f"  liste des relais du compte à (re)déclarer")
+
+        for feed in feeds:
+            url = feed["url"]
+            key = f"{account}|{url}"
+            entries = feedparser.parse(url, agent=USER_AGENT).entries
+            if not entries:
+                print(f"  {url} : aucun article (adresse du flux à vérifier ?)")
+                continue
+            if preview:
+                print(f"\n===== [{account}] {url} =====")
+                for e in entries[:2]:
+                    print("-" * 40 + "\n" + format_note(e, feed)[0])
+                continue
+            if key not in state:
+                # Premier passage : on mémorise sans publier, pour ne pas inonder.
+                state[key] = [entry_id(e) for e in entries][:KEEP_SEEN]
+                print(f"  {url} : nouveau flux, {len(entries)} articles mémorisés sans publier")
+                continue
+            seen = set(state[key])
+            new = [e for e in entries if entry_id(e) not in seen]
+            limit = feed["max"]  # max=N sur la ligne du flux (None = tous les articles)
+            skipped = []
+            if limit and len(new) > limit:
+                # On garde les plus récents ; les autres sont mémorisés sans être publiés.
+                new, skipped = new[:limit], new[limit:]
+                state[key] = ([entry_id(e) for e in skipped] + state[key])[:KEEP_SEEN]
+            for e in reversed(new):  # du plus ancien au plus récent
+                content, tags = format_note(e, feed)
+                now += 1  # horodatages distincts : l'ordre est conservé
+                to_send.append((key, entry_id(e), make_event(sk, content, tags, now)))
+            print(f"  {url} : {len(new)} nouvel(s) article(s)"
+                  + (f", {len(skipped)} ignoré(s) (limite de {limit})" if skipped else ""))
+
+    if preview:
+        return
+    if relay_lists:
+        targets = relays + [r for r in INDEX_RELAYS if r not in relays]
+        print("Déclaration des relais des comptes :")
+        accepted = asyncio.run(publish([ev for _, ev in relay_lists], targets))
+        for account, ev in relay_lists:
+            if ev["id"] in accepted:
+                declared[account] = relays_sig
+    if to_send:
+        print("Publication des articles :")
+        accepted = asyncio.run(publish([ev for _, _, ev in to_send], relays))
+        for key, eid, ev in to_send:
+            if ev["id"] in accepted:  # marqué vu seulement si au moins un relais l'a pris
+                state[key] = ([eid] + state[key])[:KEEP_SEEN]
+        print(f"Publié : {len(accepted)}/{len(to_send)}")
+
+    STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()
