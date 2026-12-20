@@ -352,20 +352,12 @@ def clean_link(url):
     return urlunparse(parts._replace(query=urlencode(query, safe=":/,"), fragment=fragment))
 
 
-def source_domain(url):
-    """https://www.france24.com/fr/... -> france24.com"""
-    host = urlparse(url or "").hostname or ""
-    return host[4:] if host.startswith("www.") else host
-
-
 def format_note(e, feed):
     """Construit le texte de la note et ses tags Nostr.
 
     🇪🇺 Titre de l'article
 
     https://lien-vers-l-article
-
-    Source : fr.euronews.com
 
     #Euronews #actualites #Catégorie
     """
@@ -385,10 +377,6 @@ def format_note(e, feed):
     if link:
         lines += ["", link]
         tags.append(["r", link])
-
-    domain = source_domain(link or feed["url"])
-    if domain:
-        lines += ["", f"Source : {domain}"]
 
     hashtags = list(feed["hashtags"])
     if feed["categories"]:  # catégories de l'article fournies par le média

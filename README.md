@@ -39,8 +39,6 @@ Note publiée :
 
 https://lien-de-l-article
 
-Source : fr.euronews.com
-
 #Euronews #actualites #Catégorie
 ```
 
