@@ -1,14 +1,15 @@
 {
  "_dernier_creneau": [
   20,
-  1498193
+  1498197
  ],
  "_relais_declares": {
-  "lexpress": "wss://nos.lol wss://relay.noeudlibre.fr wss://relay.nostrmap.net wss://relay.primal.net",
+  "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "journalducoin": "wss://nos.lol wss://relay.noeudlibre.fr wss://relay.nostrmap.net wss://relay.primal.net",
   "20minutes": "wss://nos.lol wss://relay.noeudlibre.fr wss://relay.nostrmap.net wss://relay.primal.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/gaz-electricite-pourquoi-les-prix-de-lenergie-resteront-eleves-en-2027-PMOVYG5ZGJECVAWFRUC36ASRWI/",
   "https://www.lexpress.fr/economie/xavier-niel-et-limmobilier-enquete-sur-une-passion-qui-frise-lobsession-YMB36CKC5RAQJE3ZSSQHDMN25U/",
   "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-comment-la-russie-detourne-chatgpt-et-les-reseaux-sociaux-pour-recruter-des-MAQKGEMWANGLLNL2UWHVLWEOKE/",
   "https://www.lexpress.fr/idees-et-debats/les-marches-financiers-voient-en-david-lisnard-un-sauveur-le-decryptage-et-les-doutes-de-lexpert-AEFBH5R72NCKDEVVESKPV3KFYQ/",
