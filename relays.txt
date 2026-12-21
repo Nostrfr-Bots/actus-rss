@@ -5,4 +5,4 @@
 wss://relay.nostrmap.net
 wss://relay.noeudlibre.fr
 wss://nos.lol
-wss://relay.primal.net
+wss://relay.ditto.pub
