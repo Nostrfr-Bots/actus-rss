@@ -6,7 +6,8 @@
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "journalducoin": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
-  "20minutes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
+  "20minutes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
+  "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
   "https://www.lexpress.fr/economie/politique-economique/immobilier-de-letat-le-chantier-colossal-du-premier-proprietaire-de-france-C5H3LJLU2FGVDESU2U7AJWMVBU/",
@@ -212,5 +213,31 @@
   "https://www.20minutes.fr/faits_divers/4271167-20261220-morbihan-nouvelles-violences-apres-placement-enfant-gens-voyage?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/grece/4271166-20261220-grece-roule-depuis-2-5-millions-kilometres-mercedes-loi-oblige-remplacer-voiture-diesel?at_medium=display&at_campaign=149"
  ],
- "_liens": {}
+ "_liens": {},
+ "france24|https://www.france24.com/fr/rss": [
+  "dd403d54-fd82-11f1-b1ec-bfd0a33bb70a",
+  "285a7092-fd84-11f1-a6c8-212d5f925253",
+  "dfe4d7d6-fd82-11f1-ac6f-bfd0a33bb70a",
+  "d774a478-f931-11f1-a61b-bd2107cfb022",
+  "739e0224-fd68-11f1-ad93-ef70a19e5f5d",
+  "6f946618-fd64-11f1-92ee-9ffd7f6d7a22",
+  "99d50e00-fd5f-11f1-8870-c95d07a19daf",
+  "a47c7dc8-fd66-11f1-8902-3b1b4c67c209",
+  "3f8d08ac-fd65-11f1-8d8c-8dd96a138ac1",
+  "d96fc58e-fd62-11f1-9ca3-9dd25046c72d",
+  "6f6efe16-fd5d-11f1-ab65-df8c863fc94d",
+  "f9e1bb9c-fd49-11f1-80d4-ade89fc01103",
+  "b86e1424-fd5a-11f1-be9c-3ffbbd1c4bee",
+  "f2e72c68-fac5-11f1-b5af-73b791af05ff",
+  "f7fde75e-fd55-11f1-b3cb-f5ebcf76f154",
+  "73d7d328-fd54-11f1-87e3-15ebebd954db",
+  "c0ec14fe-fd53-11f1-91ce-99bdc008b3b6",
+  "e706354e-fd52-11f1-99dd-fdfcfaa21520",
+  "0f6d37de-fd4f-11f1-afa6-0999a905a062",
+  "c201c2b0-fd50-11f1-8414-c3e509e20c1b",
+  "132ffed8-fd4f-11f1-8708-477c282355e2",
+  "1ede4e0a-fd46-11f1-997b-452b37426b49",
+  "9ac48a52-fd46-11f1-9177-ffb91849a713",
+  "d7a060dc-fd45-11f1-99b7-61f3614a453c"
+ ]
 }
