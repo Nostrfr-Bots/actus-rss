@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498225
+  1498227
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -9,6 +9,8 @@
   "20minutes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/politique-economique/immobilier-de-letat-le-chantier-colossal-du-premier-proprietaire-de-france-C5H3LJLU2FGVDESU2U7AJWMVBU/",
+  "https://www.lexpress.fr/societe/justice/la-france-est-en-retard-dans-la-prevention-la-mouvance-derriere-le-projet-dattentat-contre-lfi-P7TGVLI6LNCHTISKK7UDIER4SQ/",
   "https://www.lexpress.fr/monde/europe/a7-la-machine-financiere-du-kremlin-dans-laquelle-apparait-loligarque-roman-abramovitch-UPGWMRJH75HYXEW6NJ5WHNS7NY/",
   "https://www.lexpress.fr/societe/si-jean-luc-melenchon-est-elu-cest-lexil-direct-les-francais-fortunes-en-quete-dun-second-passeport-MZ6MDDTUZJDH3BGASUJCXUX53Y/",
   "https://www.lexpress.fr/culture/livre/ventes-de-livres-de-sarah-knafo-a-olivier-faure-les-tops-et-flops-de-2026-avec-les-vrais-chiffres-FUGNAC3EYFD5HN2WHGW6B6CSOY/",
