@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498220
+  1498222
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -9,6 +9,7 @@
   "20minutes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/culture/livre/ventes-de-livres-de-sarah-knafo-a-olivier-faure-les-tops-et-flops-de-2026-avec-les-vrais-chiffres-FUGNAC3EYFD5HN2WHGW6B6CSOY/",
   "https://www.lexpress.fr/sciences-sante/sciences/une-planete-desertique-comme-arrakis-pourrait-exister-le-film-dune-passe-au-crible-par-mathieu-K2HDNHZ2QNEHFFL27AYAOQGUTY/",
   "https://www.lexpress.fr/monde/europe/rearmement-europeen-le-royaume-uni-veut-federer-ses-allies-autour-dachats-militaires-communs-EZ2JBWB4CBFVNHV53RARPG7IUU/",
   "https://www.lexpress.fr/monde/amerique/etats-unis-le-congres-termine-lannee-sans-adopter-la-loi-de-defense-une-premiere-en-65-ans-NJW6KTQFAVFXTIGLP3JGPIV5IU/",
