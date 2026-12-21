@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498197
+  1498201
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -9,6 +9,8 @@
   "20minutes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/europe/accord-commercial-avec-linde-pourquoi-leurope-a-tout-interet-a-miser-sur-narendra-modi-Q65UZ35FLZDPVIA2BUOSSRQUXY/",
+  "https://www.lexpress.fr/campus/education-lambitieuse-methode-du-maroc-pour-remonter-le-classement-pisa-4HL3FWYI25CJTDOGYOVZ5T3OXE/",
   "https://www.lexpress.fr/economie/gaz-electricite-pourquoi-les-prix-de-lenergie-resteront-eleves-en-2027-PMOVYG5ZGJECVAWFRUC36ASRWI/",
   "https://www.lexpress.fr/economie/xavier-niel-et-limmobilier-enquete-sur-une-passion-qui-frise-lobsession-YMB36CKC5RAQJE3ZSSQHDMN25U/",
   "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-comment-la-russie-detourne-chatgpt-et-les-reseaux-sociaux-pour-recruter-des-MAQKGEMWANGLLNL2UWHVLWEOKE/",
