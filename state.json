@@ -5,7 +5,7 @@
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
-  "journalducoin": "wss://nos.lol wss://relay.noeudlibre.fr wss://relay.nostrmap.net wss://relay.primal.net",
+  "journalducoin": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "20minutes": "wss://nos.lol wss://relay.noeudlibre.fr wss://relay.nostrmap.net wss://relay.primal.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
