@@ -14,7 +14,7 @@ sur un ou plusieurs comptes Nostr, à la fréquence de ton choix (20 minutes par
 | `actus-rss.py` | le programme d'actus-rss |
 | `requirements.txt` | les bibliothèques à installer |
 | `.github/workflows/actus-rss.yml` | le lancement automatique (toutes les 10 minutes, publication selon `settings.txt`) |
-| `state.json` | créé par actus-rss : les articles déjà vus (ne pas modifier) |
+| `state.json` | la mémoire d'actus-rss (articles déjà vus), rangée dans la branche `etat` : ne pas modifier ni supprimer |
 
 ## Format de feeds.txt
 
