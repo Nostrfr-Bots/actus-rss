@@ -6,7 +6,7 @@
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "journalducoin": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
-  "20minutes": "wss://nos.lol wss://relay.noeudlibre.fr wss://relay.nostrmap.net wss://relay.primal.net"
+  "20minutes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
   "https://www.lexpress.fr/economie/gaz-electricite-pourquoi-les-prix-de-lenergie-resteront-eleves-en-2027-PMOVYG5ZGJECVAWFRUC36ASRWI/",
@@ -126,6 +126,10 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/4271344-20261221-iran-adolescente-incruste-terrain-voile-enlacer-joueur-stade-acclame?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/culture/musique/4271342-20261221-frankie-valli-crooner-four-seasons-chanteur-can-take-my-eyes-of-you-mort-92-ans?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/politique/4271200-20261221-direct-presidentielle-2027-melenchon-lisnard-bord-bord-selon-dernier-sondage?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4271191-20261221-guerre-ukraine-approche-treve-noel-familles-appelees-evacuer?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sport/handball/4271189-20261220-euro-hand-elles-monstrueuses-comment-gardiennes-laura-glauser-hatadou-sako-degoute-allemagne?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271195-20261220-lyceen-eborgne-tours-laurent-nunez-juge-inappropries-propos-policier?at_medium=display&at_campaign=149",
