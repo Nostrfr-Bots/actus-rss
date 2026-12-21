@@ -213,8 +213,13 @@
   "https://www.20minutes.fr/faits_divers/4271167-20261220-morbihan-nouvelles-violences-apres-placement-enfant-gens-voyage?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/grece/4271166-20261220-grece-roule-depuis-2-5-millions-kilometres-mercedes-loi-oblige-remplacer-voiture-diesel?at_medium=display&at_campaign=149"
  ],
- "_liens": {},
+ "_liens": {
+  "france24": [
+   "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
+  ]
+ },
  "france24|https://www.france24.com/fr/rss": [
+  "4e7ad58c-fd8e-11f1-af27-15d0f8b9cf91",
   "dd403d54-fd82-11f1-b1ec-bfd0a33bb70a",
   "285a7092-fd84-11f1-a6c8-212d5f925253",
   "dfe4d7d6-fd82-11f1-ac6f-bfd0a33bb70a",
