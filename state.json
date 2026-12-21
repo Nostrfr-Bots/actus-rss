@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498204
+  1498207
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -9,6 +9,7 @@
   "20minutes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/amerique/etats-unis-le-congres-termine-lannee-sans-adopter-la-loi-de-defense-une-premiere-en-65-ans-NJW6KTQFAVFXTIGLP3JGPIV5IU/",
   "https://www.lexpress.fr/argent/placements/patrimoine-comment-realiser-une-donation-dans-les-regles-MSMZFT7K3ND3PH4N4LUTUPVPUI/",
   "https://www.lexpress.fr/monde/europe/accord-commercial-avec-linde-pourquoi-leurope-a-tout-interet-a-miser-sur-narendra-modi-Q65UZ35FLZDPVIA2BUOSSRQUXY/",
   "https://www.lexpress.fr/campus/education-lambitieuse-methode-du-maroc-pour-remonter-le-classement-pisa-4HL3FWYI25CJTDOGYOVZ5T3OXE/",
