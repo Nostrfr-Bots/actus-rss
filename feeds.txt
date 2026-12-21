@@ -13,8 +13,8 @@
 #   https://www.rfi.fr/fr/rss monde 📻 #RFI #actualites max=3
 #   https://fr.euronews.com/rss monde 🇪🇺 #Euronews #actualites
 
-https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml lexpress 📰 #actualités #lexpress categories=non
+https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml lexpress 📎 #actualités #lexpress categories=non
 
-https://journalducoin.com/feed/ journalducoin 📰 #nostrfr #bitcoin #cryptomonnaies #journalducoin categories=non
+https://journalducoin.com/feed/ journalducoin 📎 #nostrfr #bitcoin #cryptomonnaies #journalducoin categories=non
 
-https://www.20minutes.fr/feeds/rss-une.xml 20minutes 📰 #actualités #20minutes categories=non
+https://www.20minutes.fr/feeds/rss-une.xml 20minutes 📎 #actualités #20minutes categories=non
