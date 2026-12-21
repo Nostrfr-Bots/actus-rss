@@ -40,8 +40,25 @@ FEEDS_FILE = BASE / "feeds.txt"
 SETTINGS_FILE = BASE / "settings.txt"
 RELAYS_FILE = BASE / "relays.txt"
 STATE_FILE = BASE / "state.json"
-# Nom présenté aux sites des flux (format habituel des lecteurs RSS, que les sites acceptent mieux)
-USER_AGENT = "Mozilla/5.0 (compatible; actus-rss/1.0; lecteur RSS pour Nostr)"
+# Noms présentés aux sites des flux, essayés dans l'ordre : certains sites (20 Minutes)
+# n'acceptent que le premier format, d'autres (France 24) que le second.
+USER_AGENTS = [
+    "Mozilla/5.0 (compatible; actus-rss/1.0; lecteur RSS pour Nostr)",
+    "actus-rss (bot Nostr d'actualités)",
+]
+
+
+def fetch_feed(url):
+    """Lit un flux ; si le site le refuse ou le renvoie vide, réessaie avec l'autre nom."""
+    import feedparser
+    parsed = None
+    for agent in USER_AGENTS:
+        parsed = feedparser.parse(url, agent=agent)
+        if parsed.entries:
+            break
+    return parsed
+
+
 # Annuaires de relais : on y envoie aussi la liste des relais de chaque compte,
 # pour que les applis trouvent où lire ses notes.
 INDEX_RELAYS = ["wss://purplepag.es"]
@@ -431,8 +448,9 @@ def main():
         state["_dernier_creneau"] = [settings["frequence"], current_slot(settings["frequence"])]
     relays_sig = " ".join(sorted(relays))
     declared = state.setdefault("_relais_declares", {})  # compte -> relais déjà déclarés
+    published_links = state.setdefault("_liens", {})     # compte -> derniers liens publiés
 
-    to_send = []      # (clé d'état, entry_id, event)
+    to_send = []      # (compte, clé d'état, entry_id, lien, event)
     relay_lists = []  # (compte, event)
     now = int(time.time())
     for account, feeds in accounts.items():
@@ -453,7 +471,7 @@ def main():
         for feed in feeds:
             url = feed["url"]
             key = f"{account}|{url}"
-            parsed = feedparser.parse(url, agent=USER_AGENT)
+            parsed = fetch_feed(url)
             entries = parsed.entries
             if not entries:
                 why = []
@@ -481,12 +499,23 @@ def main():
                 # On garde les plus récents ; les autres sont mémorisés sans être publiés.
                 new, skipped = new[:limit], new[limit:]
                 state[key] = ([entry_id(e) for e in skipped] + state[key])[:KEEP_SEEN]
+            # Un lien déjà publié sur ce compte (ou déjà prévu dans ce passage) n'est pas republié :
+            # certains médias diffusent le même article sous deux titres.
+            known = set(published_links.get(account, [])) | {l for a, _, _, l, _ in to_send if a == account}
+            duplicates = 0
             for e in reversed(new):  # du plus ancien au plus récent
+                link = clean_link((e.get("link") or "").strip())
+                if link and link in known:
+                    duplicates += 1
+                    state[key] = ([entry_id(e)] + state[key])[:KEEP_SEEN]
+                    continue
+                known.add(link)
                 content, tags = format_note(e, feed)
                 now += 1  # horodatages distincts : l'ordre est conservé
-                to_send.append((key, entry_id(e), make_event(sk, content, tags, now)))
-            print(f"  {url} : {len(new)} nouvel(s) article(s)"
-                  + (f", {len(skipped)} ignoré(s) (limite de {limit})" if skipped else ""))
+                to_send.append((account, key, entry_id(e), link, make_event(sk, content, tags, now)))
+            print(f"  {url} : {len(new) - duplicates} nouvel(s) article(s)"
+                  + (f", {len(skipped)} ignoré(s) (limite de {limit})" if skipped else "")
+                  + (f", {duplicates} en double ignoré(s) (lien déjà publié)" if duplicates else ""))
 
     if preview:
         return
@@ -499,10 +528,12 @@ def main():
                 declared[account] = relays_sig
     if to_send:
         print("Publication des articles :")
-        accepted = asyncio.run(publish([ev for _, _, ev in to_send], relays))
-        for key, eid, ev in to_send:
+        accepted = asyncio.run(publish([ev for *_, ev in to_send], relays))
+        for account, key, eid, link, ev in to_send:
             if ev["id"] in accepted:  # marqué vu seulement si au moins un relais l'a pris
                 state[key] = ([eid] + state[key])[:KEEP_SEEN]
+                if link:
+                    published_links[account] = ([link] + published_links.get(account, []))[:KEEP_SEEN]
         print(f"Publié : {len(accepted)}/{len(to_send)}")
 
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1))

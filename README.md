@@ -92,4 +92,7 @@ valeur = la clé `nsec1…` du compte. Utilise une clé dédiée à actus-rss, j
   et les relais qui ont accepté les notes.
 - actus-rss se présente aux sites des flux sous le nom « actus-rss ».
 - Les paramètres de suivi publicitaire (`utm_…`, `at_…`, `xtor`…) sont retirés des liens publiés.
+- Un lien déjà publié sur un compte n'y est pas republié, même sous un autre titre ou depuis un autre flux.
+- Si un site refuse la lecture d'un flux, actus-rss réessaie aussitôt en se présentant autrement ; en cas d'échec,
+  les articles seront publiés au passage suivant.
 - Les réglages avancés (extrait, hashtags de catégories) sont en haut de `actus-rss.py`.
