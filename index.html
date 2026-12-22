@@ -131,7 +131,9 @@ select { -webkit-appearance: none; appearance: none; padding-right: 40px;
 .url .badge { margin-left: 4px; }
 .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
 .badge.tag { background: var(--accent-bg); color: var(--accent); }
-.chev { color: var(--link); font-size: 28px; line-height: 1; padding: 0 2px; }
+.chev { color: var(--link); display: flex; align-items: center; flex-shrink: 0; }
+.chev svg { width: 22px; height: 22px; stroke-width: 2.4; }
+#runs .item { font-variant-numeric: tabular-nums; }
 .add { margin-top: 6px; }
 
 /* listes simples (filtres, relais, lancements) */
@@ -446,6 +448,8 @@ const SECTION_ICONS = {
   compte: ["M8 8h8a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-5a3 3 0 0 1 3 -3z", "M12 5v3", "M12 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
            "M9 13h.01", "M15 13h.01", "M9.5 16.5h5", "M3 12v3", "M21 12v3"],
 };
+// Chevron › dessiné en SVG : centré verticalement, quelle que soit la police
+function chevron(open) { return el("span", { class: "chev" + (open ? " rot" : "") }, svgIcon(["M9 6l6 6l-6 6"])); }
 function sectionIcon(key) { return svgIcon(SECTION_ICONS[key] || []); }
 function sectionHead(icon, title, desc) {
   return el("div", { class: "sh" }, el("div", { class: "si" }, sectionIcon(icon)),
@@ -796,7 +800,7 @@ function renderRuns() {
       el("div", { class: "grow" }, el("div", { class: "line" }, runLabel(r)),
         r.status !== "completed" ? el("div", { class: "muted small" }, "en cours") : null),
       el("span", { class: "muted small" }, fmtTime(r.created_at)),
-      el("span", { class: "chev" }, "›")), () => window.open(r.html_url, "_blank", "noopener")));
+      chevron()), () => window.open(r.html_url, "_blank", "noopener")));
   }
 }
 
@@ -892,7 +896,7 @@ function renderAccounts() {
             el("span", { class: "badge neutral" }, f.cat ? "catégories en hashtags" : "sans catégories")),
           el("div", { class: "chips" },
             el("span", { class: "badge neutral" }, f.max ? f.max + (f.max === "1" ? " article maximum" : " articles maximum") : "tous les articles"))),
-        el("span", { class: "chev" }, "›")), () => openForm({ mode: "feed-edit", index: i })));
+        chevron()), () => openForm({ mode: "feed-edit", index: i })));
     }
     card.append(box);
     card.append(el("button", { type: "button", class: "link add", onclick: () => openForm({ mode: "feed-new", account: acc }) }, "+ Ajouter un flux"));
@@ -927,7 +931,7 @@ function renderFilters() {
     for (const { f, i } of items) {
       list.append(clickable(el("div", { class: "item" + (saved.includes(filterLine(f)) ? "" : " changed") },
         el("div", { class: "grow line" }, ...rule(f)),
-        el("span", { class: "chev" }, "›")), () => openForm({ mode: "filter-edit", index: i })));
+        chevron()), () => openForm({ mode: "filter-edit", index: i })));
     }
     card.append(list);
     if (g && common.length) {
@@ -953,7 +957,7 @@ function renderRelays() {
     box.append(clickable(el("div", { class: "item" + (saved.includes(relayLine(r)) ? "" : " changed") },
       el("div", { class: "grow line" + (r.on ? "" : " off") }, r.url),
       el("span", { class: "badge " + (r.on ? "ok" : "neutral") }, r.on ? "actif" : "inactif"),
-      el("span", { class: "chev" }, "›")), () => openForm({ mode: "relay-edit", index: i })));
+      chevron()), () => openForm({ mode: "relay-edit", index: i })));
   });
 }
 
@@ -988,7 +992,7 @@ function renderActivity() {
     else sub = (a.derniere ? "dernière note " + fmtTime(new Date(a.derniere * 1000).toISOString()) : "aucune note")
       + " · " + plural(day.notes, "note", "notes") + " aujourd'hui";
     const open = openActivity.has(acc);
-    const chev = el("span", { class: "chev" + (open ? " rot" : "") }, "›");
+    const chev = chevron(open);
     box.append(clickable(el("div", { class: "item" },
       el("span", { class: "sdot " + st }),
       el("div", { class: "grow" }, el("div", { class: "line", style: "font-weight:600" }, acc), el("div", { class: "muted small" }, sub)),
