@@ -33,6 +33,7 @@ import time
 import unicodedata
 from pathlib import Path
 from collections import Counter
+from datetime import datetime, timezone
 from urllib.parse import parse_qsl, unquote, urlencode, urlparse, urlunparse
 
 # ---------------------------------------------------------------- réglages
@@ -73,13 +74,16 @@ CADENCE_WORKFLOW = 10   # le workflow se lance toutes les 10 minutes
 
 
 def load_settings():
-    """settings.txt : « frequence: 20 » (minutes entre deux publications, multiple de 10)."""
+    """settings.txt : « frequence: 20 » (minutes entre deux publications, multiple de 10).
+    La ligne « jeton_expire: AAAA-MM-JJ » sert seulement à la page d'administration."""
     settings = {}
     for num, line in enumerate(SETTINGS_FILE.read_text(encoding="utf-8").splitlines(), 1):
         line = line.split("#")[0].strip()
         if not line:
             continue
         key, _, value = (part.strip() for part in line.partition(":"))
+        if key.lower() == "jeton_expire":
+            continue  # date d'expiration du jeton, utilisée seulement par la page d'administration
         if key.lower().replace("é", "e") != "frequence":
             sys.exit(f"settings.txt ligne {num} : réglage inconnu « {key} »")
         if not value.isdigit() or int(value) < CADENCE_WORKFLOW or int(value) % CADENCE_WORKFLOW:
@@ -97,7 +101,7 @@ def current_slot(frequence, now=None):
 
 
 def is_due(state, settings, now=None):
-    """Vrai si aucun passage n'a encore eu lieu dans le créneau en cours."""
+    """Vrai si aucun lancement n'a encore publié dans le créneau en cours."""
     return state.get("_dernier_creneau") != [settings["frequence"], current_slot(settings["frequence"], now)]
 
 
@@ -263,9 +267,36 @@ async def send_to_relay(url, events):
     return ok
 
 
-async def publish(events, relays):
+async def publish(events, relays, details=None):
+    """Envoie à tous les relais ; renvoie les ids acceptés par au moins un relais.
+    details (dict facultatif) reçoit, pour chaque relais, les ids qu'il a acceptés."""
     results = await asyncio.gather(*(send_to_relay(r, events) for r in relays))
+    if details is not None:
+        details.update(zip(relays, results))
     return set().union(*results) if results else set()
+
+
+# ------------------------------------------------------------ activité (affichée par la page d'administration)
+JOURS_ACTIVITE = 7
+
+
+def today_paris():
+    """Date du jour à l'heure de Paris (AAAA-MM-JJ)."""
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("Europe/Paris")).strftime("%Y-%m-%d")
+    except Exception:
+        return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
+def activity_for(state, account, day):
+    """Activité d'un compte : compteurs du jour, dernière note, dernier lancement, relais."""
+    act = state.setdefault("_activite", {}).setdefault(account, {})
+    jours = act.setdefault("jours", {})
+    jours.setdefault(day, {"notes": 0, "exclus": 0, "doublons": 0, "max": 0})
+    for old in sorted(jours)[:-JOURS_ACTIVITE]:  # on ne garde que les 7 derniers jours
+        del jours[old]
+    return act
 
 
 def relay_list_event(sk, relays, created):
@@ -572,7 +603,7 @@ def analyse_account(account, feeds, filters):
     print(f"    exclus par les filtres : {color(str(excluded), RED if excluded else GREEN)}")
     print(f"    en double (même lien)  : {color(str(len(duplicates)), YELLOW if duplicates else GREEN)}")
     print("    " + color(f"retenus pour publication : {total - excluded - len(duplicates)}", BOLD, GREEN)
-          + "  (seuls les articles pas encore vus partent au passage suivant)")
+          + "  (seuls les articles pas encore vus partent au lancement suivant)")
     for path, src, dup in duplicates[:10]:
         print(f"      {color('doublon', YELLOW)} {path}")
         print(f"        dans {src} et {dup}")
@@ -631,17 +662,25 @@ def main():
     to_send = []      # (compte, clé d'état, entry_id, lien, event)
     relay_lists = []  # (compte, event)
     now = int(time.time())
+    day = today_paris()
     for account, feeds in accounts.items():
         if preview:
             sk = 1  # clé factice : l'aperçu ne publie rien
+            act = run = today = None
         else:
+            act = activity_for(state, account, day)
+            today = act["jours"][day]
+            run = act["lancement"] = {"t": now, "cle_manquante": False, "flux_erreur": [], "nouveaux_flux": []}
             secret_name = secret_name_for(account)
             nsec = os.environ.get("NOSTR_NSEC") if "--compte" in sys.argv else os.environ.get(secret_name)
             if not nsec:
                 print(color(f"[{account}] secret {secret_name} manquant : compte ignoré", YELLOW))
+                run["cle_manquante"] = True
                 continue
             sk = load_secret(nsec)
-            print(color(f"[{account}] {bech32_encode('npub', pubkey(sk))}", BOLD, CYAN))
+            npub = bech32_encode("npub", pubkey(sk))
+            print(color(f"[{account}] {npub}", BOLD, CYAN))
+            state.setdefault("_npub", {})[account] = npub  # affiché par la page d'administration
             if declared.get(account) != relays_sig:
                 relay_lists.append((account, relay_list_event(sk, relays, int(time.time()))))
                 print(f"  liste des relais du compte à (re)déclarer")
@@ -658,6 +697,8 @@ def main():
                 if parsed.get("bozo_exception"):
                     why.append(f"erreur : {str(parsed.bozo_exception)[:150]}")
                 print(color(f"  {url} : aucun article ({', '.join(why) or 'flux vide'})", RED))
+                if run is not None:
+                    run["flux_erreur"].append({"url": url, "raison": ", ".join(why) or "flux vide"})
                 continue
             if preview:
                 kept = [e for e in entries if not excluded_by(e, account, filters)]
@@ -667,9 +708,10 @@ def main():
                     print("-" * 40 + "\n" + format_note(e, feed)[0])
                 continue
             if key not in state:
-                # Premier passage : on mémorise sans publier, pour ne pas inonder.
+                # Premier lancement : on mémorise sans publier, pour ne pas inonder.
                 state[key] = [entry_id(e) for e in entries][:KEEP_SEEN]
                 print(f"  {url} : nouveau flux, {len(entries)} articles mémorisés sans publier")
+                run["nouveaux_flux"].append({"url": url, "articles": len(entries)})
                 continue
             seen = set(state[key])
             new = [e for e in entries if entry_id(e) not in seen]
@@ -687,7 +729,7 @@ def main():
                 # On garde les plus récents ; les autres sont mémorisés sans être publiés.
                 new, skipped = new[:limit], new[limit:]
                 state[key] = ([entry_id(e) for e in skipped] + state[key])[:KEEP_SEEN]
-            # Un lien déjà publié sur ce compte (ou déjà prévu dans ce passage) n'est pas republié :
+            # Un lien déjà publié sur ce compte (ou déjà prévu dans ce lancement) n'est pas republié :
             # certains médias diffusent le même article sous deux titres.
             known = set(published_links.get(account, [])) | {l for a, _, _, l, _ in to_send if a == account}
             duplicates = 0
@@ -701,6 +743,9 @@ def main():
                 content, tags = format_note(e, feed)
                 now += 1  # horodatages distincts : l'ordre est conservé
                 to_send.append((account, key, entry_id(e), link, make_event(sk, content, tags, now)))
+            today["exclus"] += sum(excluded.values())
+            today["doublons"] += duplicates
+            today["max"] += len(skipped)
             print(f"  {url} : " + color(f"{len(new) - duplicates} nouvel(s) article(s)", GREEN)
                   + (color(f", {len(skipped)} ignoré(s) (limite de {limit})", YELLOW) if skipped else "")
                   + (color(f", {duplicates} en double ignoré(s) (lien déjà publié)", YELLOW) if duplicates else "")
@@ -717,12 +762,22 @@ def main():
                 declared[account] = relays_sig
     if to_send:
         print("Publication des articles :")
-        accepted = asyncio.run(publish([ev for *_, ev in to_send], relays))
+        by_relay = {}
+        accepted = asyncio.run(publish([ev for *_, ev in to_send], relays, by_relay))
         for account, key, eid, link, ev in to_send:
             if ev["id"] in accepted:  # marqué vu seulement si au moins un relais l'a pris
                 state[key] = ([eid] + state[key])[:KEEP_SEEN]
                 if link:
                     published_links[account] = ([link] + published_links.get(account, []))[:KEEP_SEEN]
+                act = activity_for(state, account, day)
+                act["jours"][day]["notes"] += 1
+                act["derniere"] = int(time.time())
+        # Relais qui n'ont pas pris toutes les notes d'un compte (affiché par la page d'administration)
+        for account in {a for a, *_ in to_send}:
+            ids = {ev["id"] for a, *_, ev in to_send if a == account}
+            activity_for(state, account, day)["relais"] = {
+                "t": now, "total": len(relays),
+                "echec": [r for r in relays if not ids <= by_relay.get(r, set())]}
         print(color(f"Publié : {len(accepted)}/{len(to_send)}", BOLD, GREEN if accepted else RED))
 
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1))

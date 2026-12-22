@@ -47,9 +47,12 @@ https://lien-de-l-article
 
 ```
 frequence: 20
+jeton_expire: 2027-03-20
 ```
 
-`frequence` : minutes entre deux publications, multiple de 10 (10, 20, 30, 60…).
+- `frequence` : minutes entre deux publications, multiple de 10 (10, 20, 30, 60…).
+- `jeton_expire` (facultatif) : date d'expiration du jeton de la page d'administration.
+  La page affiche les jours restants et prévient 14 jours avant. actus-rss ignore cette ligne.
 
 ## Format de filtres.txt
 
@@ -77,11 +80,13 @@ sont marqués EXCLU) ou « Aperçu seulement ».
    Adresse : `https://ton-compte.github.io/actus-rss/`.
 5. **Jeton pour la page** : Settings (profil) → Developer settings → Personal access tokens →
    Fine-grained tokens. Uniquement le dépôt `actus-rss`. Permissions : Contents = Read and write,
-   Secrets = Read-only (facultatif, pour voir les clés manquantes).
+   Secrets = Read-only (facultatif, pour voir les clés manquantes),
+   Actions = Read and write (facultatif, pour les boutons Analyser, Aperçu et Publier de la page).
 
 ## Tester sans clé
 
-Actions → « actus-rss » → Run workflow → coche « Aperçu seulement ».
+Bouton **Aperçu** de la page d'administration, ou Actions → « actus-rss » → Run workflow →
+coche « Aperçu seulement ».
 Le journal de chaque compte (étape « Publier ») affiche les 2 dernières notes de chaque flux,
 sans rien publier.
 
@@ -94,20 +99,23 @@ valeur = la clé `nsec1…` du compte. Utilise une clé dédiée à actus-rss, j
 ## Bon à savoir
 
 - Un compte sans clé est ignoré, sans erreur.
-- Nouveau flux, flux déplacé ou compte renommé : le premier passage mémorise les articles
+- Nouveau flux, flux déplacé ou compte renommé : le premier lancement mémorise les articles
   déjà parus sans les publier. Pas de rafale, pas de doublon.
 - Le workflow se lance toutes les 10 minutes et publie seulement quand la fréquence choisie est atteinte ;
   les autres lancements s'arrêtent en quelques secondes. « Run workflow » publie tout de suite.
-- Chaque compte est traité à son tour, dans son propre passage, qui ne reçoit que la clé de ce compte
-  (`NOSTR_NSEC_…`). L'onglet Actions affiche un passage par compte.
-- Si aucun relais n'accepte une note, elle est retentée au passage suivant.
+- Chaque compte est traité à son tour, dans sa propre étape, qui ne reçoit que la clé de ce compte
+  (`NOSTR_NSEC_…`). L'onglet Actions affiche une étape par compte.
+- Si aucun relais n'accepte une note, elle est retentée au lancement suivant.
 - Chaque compte déclare automatiquement les relais de `relays.txt` dans son profil,
   et les redéclare quand tu modifies la liste.
 - Le journal de chaque lancement (onglet Actions) affiche le `npub` de chaque compte
   et les relais qui ont accepté les notes.
+- La page d'administration affiche la `npub` de chaque compte et son activité (onglet Suivi) :
+  notes des 7 derniers jours, articles exclus, doublons, flux ou relais en erreur.
+  actus-rss note ces informations dans `state.json` à chaque publication.
 - actus-rss se présente aux sites des flux sous le nom « actus-rss ».
 - Les paramètres de suivi publicitaire (`utm_…`, `at_…`, `xtor`…) sont retirés des liens publiés.
 - Un lien déjà publié sur un compte n'y est pas republié, même sous un autre titre ou depuis un autre flux.
 - Si un site refuse la lecture d'un flux, actus-rss réessaie aussitôt en se présentant autrement ; en cas d'échec,
-  les articles seront publiés au passage suivant.
+  les articles seront publiés au lancement suivant.
 - Les réglages avancés (extrait, hashtags de catégories) sont en haut de `actus-rss.py`.
