@@ -13,6 +13,7 @@
   color-scheme: dark;
   --bg: #161615; --card: #222220; --card2: #1c1c1a; --text: #ededea; --muted: #a3a39d; --faint: #77776f; --line: #3a3a37;
   --accent: #a993f5; --accent-bg: #2e2747;
+  --link: #0A84FF; /* bleu système d'iOS (mode sombre) */
   --ok: #30D158; --ok-bg: rgba(48, 209, 88, .18);
   --warn: #FF9F0A; --warn-bg: rgba(255, 159, 10, .18); --warn-dot: #FF9F0A;
   --danger: #FF453A; --danger-bg: rgba(255, 69, 58, .18);
@@ -35,9 +36,9 @@ h2 { font-size: 17px; font-weight: 600; margin: 0; }
 button { font: inherit; font-size: 15px; border-radius: 10px; border: 1px solid var(--line); background: var(--card);
   color: var(--text); padding: 9px 14px; min-height: 42px; cursor: pointer; }
 button:disabled { opacity: .55; cursor: default; }
-button.primary { background: var(--accent); border-color: var(--accent); color: #161615; }
+button.primary { background: #ffffff; border-color: #ffffff; color: #161615; font-weight: 600; }
 button.danger { color: var(--danger); }
-button.link { border: none; background: none; color: var(--accent); padding: 6px 2px; min-height: 0; }
+button.link { border: none; background: none; color: var(--link); padding: 6px 2px; min-height: 0; }
 button.wide { width: 100%; }
 button.icon { border: none; background: none; color: var(--muted); font-size: 19px; padding: 4px 8px; min-height: 0; }
 label { display: block; font-size: 14px; color: var(--muted); margin: 12px 0 4px; }
@@ -193,9 +194,9 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
   <!-- Gestion -->
   <section id="view-main" class="hidden">
     <div class="launch">
-      <button type="button" id="btn-run-analyse">🔍 Analyser</button>
+      <button type="button" id="btn-run-analyse" class="primary">🔍 Analyser</button>
       <button type="button" id="btn-run-apercu">👁 Aperçu</button>
-      <button type="button" id="btn-run-publier" class="primary">📤 Publier</button>
+      <button type="button" id="btn-run-publier">📤 Publier</button>
     </div>
 
     <nav class="tabs" role="tablist">
@@ -210,7 +211,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
       <div id="accounts"></div>
       <div id="empty" class="card muted hidden">Aucun compte pour l'instant. Commence par « Nouveau compte ».</div>
       <div id="invalid" class="card hidden"></div>
-      <button id="btn-new-account" type="button" class="wide">+ Nouveau compte</button>
+      <button id="btn-new-account" type="button" class="wide primary">+ Nouveau compte</button>
     </div>
 
     <!-- Filtres -->
@@ -264,7 +265,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
         <div class="sh"><div class="si">▶</div><div class="grow"><div class="st">Derniers lancements</div><div class="sd">Lancements automatiques et manuels</div></div>
           <button type="button" class="icon" id="btn-refresh" aria-label="Actualiser">↻</button></div>
         <div id="runs"><div class="muted small" style="padding:10px 0">Chargement…</div></div>
-        <a id="runs-link" class="small" target="_blank" rel="noopener" style="color:var(--accent);display:inline-block;margin-top:8px">Tous les lancements sur GitHub ›</a>
+        <a id="runs-link" class="small" target="_blank" rel="noopener" style="color:var(--link);display:inline-block;margin-top:8px">Tous les lancements sur GitHub ›</a>
       </div>
       <div class="card">
         <div class="sh"><div class="si">🤖</div><div><div class="st">Activité des comptes</div><div class="sd">Aujourd'hui et 7 derniers jours</div></div></div>
