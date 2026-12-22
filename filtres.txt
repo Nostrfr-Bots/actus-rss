@@ -15,6 +15,7 @@ url: notre-selection
 url: /cinema/
 url: /diaporama/
 url: /sport/
+url: /musique/
 
 # Pour un compte seulement
 france24 titre: 🔴
