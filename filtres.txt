@@ -12,12 +12,12 @@ url: diaporama-
 url: /partenaires/
 url: /podcasts/
 url: notre-selection
-titre: 🔴
 url: /cinema/
 url: /diaporama/
 url: /sport/
 
 # Pour un compte seulement
+france24 titre: 🔴
 20minutes url: -direct-
 lexpress url: /styles/
 20minutes url: -toute-info-2-minutes-
