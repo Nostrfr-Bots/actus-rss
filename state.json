@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498310
+  1498312
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -454,5 +454,26 @@
   "1ede4e0a-fd46-11f1-997b-452b37426b49",
   "9ac48a52-fd46-11f1-9177-ffb91849a713",
   "d7a060dc-fd45-11f1-99b7-61f3614a453c"
- ]
+ ],
+ "_activite": {
+  "lexpress": {
+   "jours": {
+    "2026-12-22": {
+     "notes": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1797974524,
+    "cle_manquante": false,
+    "flux_erreur": [],
+    "nouveaux_flux": []
+   }
+  }
+ },
+ "_npub": {
+  "lexpress": "npub132f2suurpj7hrvew2kh73tmhue4ar5yg2ayg8f47v9kk6az4lwhs7ccsgt"
+ }
 }
