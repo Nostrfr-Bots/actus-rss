@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498274
+  1498276
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -10,6 +10,8 @@
   "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/argent/placements/patrimoine-nos-conseils-pour-transmettre-directement-aux-petits-enfants-UXK3HIPXEZGR5H3VSE4FIFCMU4/",
+  "https://www.lexpress.fr/sciences-sante/sciences/les-decouvertes-realisees-par-lia-en-mathematiques-nont-aucune-saveur-nos-lecteurs-reagissent-a-2ILHXRKFUFDNDOGYAQRF6WYFH4/",
   "https://www.lexpress.fr/monde/succession-dantonio-guterres-a-la-tete-de-lonu-cette-election-ressemble-a-un-conclave-qui-seternise-3UOQMFZ4NBELZIMYXXOLS53BGM/",
   "https://www.lexpress.fr/economie/emploi/management/anglais-au-travail-pourquoi-meme-les-bons-eleves-perdent-leurs-moyens-en-reunion-KPMOPJVMIRDVRKQ25JVLHG3XDE/",
   "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/",
@@ -254,6 +256,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/argent/placements/patrimoine-nos-conseils-pour-transmettre-directement-aux-petits-enfants-UXK3HIPXEZGR5H3VSE4FIFCMU4/",
+   "https://www.lexpress.fr/sciences-sante/sciences/les-decouvertes-realisees-par-lia-en-mathematiques-nont-aucune-saveur-nos-lecteurs-reagissent-a-2ILHXRKFUFDNDOGYAQRF6WYFH4/",
    "https://www.lexpress.fr/monde/succession-dantonio-guterres-a-la-tete-de-lonu-cette-election-ressemble-a-un-conclave-qui-seternise-3UOQMFZ4NBELZIMYXXOLS53BGM/",
    "https://www.lexpress.fr/economie/emploi/management/anglais-au-travail-pourquoi-meme-les-bons-eleves-perdent-leurs-moyens-en-reunion-KPMOPJVMIRDVRKQ25JVLHG3XDE/",
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
