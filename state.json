@@ -471,9 +471,26 @@
     "flux_erreur": [],
     "nouveaux_flux": []
    }
+  },
+  "journalducoin": {
+   "jours": {
+    "2026-12-22": {
+     "notes": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1797974539,
+    "cle_manquante": false,
+    "flux_erreur": [],
+    "nouveaux_flux": []
+   }
   }
  },
  "_npub": {
-  "lexpress": "npub132f2suurpj7hrvew2kh73tmhue4ar5yg2ayg8f47v9kk6az4lwhs7ccsgt"
+  "lexpress": "npub132f2suurpj7hrvew2kh73tmhue4ar5yg2ayg8f47v9kk6az4lwhs7ccsgt",
+  "journalducoin": "npub17x7cq2fgatk0vxk0f3j2m349w3zagr8u643z5ewuakeh80m56xlqdmnduq"
  }
 }
