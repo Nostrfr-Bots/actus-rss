@@ -256,10 +256,10 @@ async def send_to_relay(url, events):
                     if msg[2]:
                         ok.add(msg[1])
                     else:
-                        print(f"  {url} a refusé : {msg[3] if len(msg) > 3 else ''}")
+                        print(color(f"  {url} a refusé : {msg[3] if len(msg) > 3 else ''}", RED))
     except Exception as exc:  # relais injoignable : on continue avec les autres
-        print(f"  {url} : erreur {exc!r}")
-    print(f"  {url} : {len(ok)}/{len(events)} accepté(s)")
+        print(color(f"  {url} : erreur {exc!r}", RED))
+    print(color(f"  {url} : {len(ok)}/{len(events)} accepté(s)", GREEN if ok else RED))
     return ok
 
 
@@ -414,6 +414,27 @@ def format_note(e, feed):
     return "\n".join(lines), tags
 
 
+# ------------------------------------------------------- couleurs du journal
+# Le journal de GitHub Actions affiche les couleurs ANSI et les blocs repliables (::group::).
+IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
+USE_COLOR = (IN_ACTIONS or sys.stdout.isatty()) and not os.environ.get("NO_COLOR")
+BOLD, RED, GREEN, YELLOW, BLUE, MAGENTA, CYAN, GRAY = "1", "31", "32", "33", "34", "35", "36", "90"
+
+
+def color(text, *codes):
+    return f"\033[{';'.join(codes)}m{text}\033[0m" if USE_COLOR else text
+
+
+def group(title):
+    """Début d'un bloc repliable dans le journal de GitHub Actions."""
+    print(f"::group::{title}" if IN_ACTIONS else f"\n===== {title} =====", flush=True)
+
+
+def endgroup():
+    if IN_ACTIONS:
+        print("::endgroup::", flush=True)
+
+
 # ----------------------------------------------------------------- filtres
 FILTER_RE = re.compile(r"^(?:([a-z0-9][a-z0-9_-]*)\s+)?(url|titre)\s*:\s*(.+)$", re.IGNORECASE)
 
@@ -484,11 +505,16 @@ def guess_kind(e, path):
 
 
 def analyse_feed(url, parsed, account, filters):
-    """Affiche tous les articles d'un flux et un résumé, pour décider des filtres."""
+    """Affiche tous les articles d'un flux (dans un bloc repliable) et son résumé.
+
+    Renvoie la liste [(article, règle d'exclusion ou None)] pour la synthèse du compte.
+    """
     entries = parsed.entries
-    print(f"\n===== {url} : {len(entries)} article(s) =====")
+    results = [(e, excluded_by(e, account, filters)) for e in entries]
+    nb_excl = sum(1 for _, r in results if r)
+    group(f"{url} : {len(entries)} article(s), {nb_excl} exclu(s) — appuyer pour voir le détail")
     sections, kinds_count, excluded_count = Counter(), Counter(), Counter()
-    for i, e in enumerate(entries, 1):
+    for i, (e, rule) in enumerate(results, 1):
         link = clean_link((e.get("link") or "").strip())
         path = unquote(urlparse(link).path)
         section = "/".join(path.strip("/").split("/")[:2]) or "(racine)"
@@ -496,27 +522,62 @@ def analyse_feed(url, parsed, account, filters):
         kinds = guess_kind(e, path.lower())
         kinds_count.update(kinds)
         cats = [t.get("term") or t.get("label") for t in (e.get("tags") or [])]
-        print(f"{i:>3}. {clean_text(e.get('title'))}")
-        print(f"     adresse : {path}")
+        mark = color("✗", RED) if rule else color("✓", GREEN)
+        title = clean_text(e.get("title"))
+        print(f"{mark} {i:>3}. " + (color(title, GRAY) if rule else color(title, BOLD)))
+        print(f"        adresse : {color(path, BLUE)}")
         if cats:
-            print(f"     catégories : {', '.join(c for c in cats if c)}")
+            print(f"        catégories : {color(', '.join(c for c in cats if c), MAGENTA)}")
         types = content_types(e)
         if types:
-            print(f"     contenu déclaré : {', '.join(types)}")
+            print(f"        contenu déclaré : {', '.join(types)}")
         if kinds:
-            print(f"     >>> {' + '.join(kinds)}")
-        rule = excluded_by(e, account, filters)
+            print("        " + color(f">>> {' + '.join(kinds)}", YELLOW))
         if rule:
             excluded_count[rule] += 1
-            print(f"     xxx EXCLU ({rule})")
-    print(f"--- résumé {url}")
+            print("        " + color(f"EXCLU ({rule})", RED))
+    endgroup()
+    print(color(f"--- résumé {url}", BOLD, CYAN))
     print("    rubriques (début de l'adresse) : "
           + ", ".join(f"/{s} ×{n}" for s, n in sections.most_common()))
     print("    contenus repérés : "
-          + (", ".join(f"{k} ×{n}" for k, n in kinds_count.items()) or "aucun"))
+          + (color(", ".join(f"{k} ×{n}" for k, n in kinds_count.items()), YELLOW) if kinds_count else "aucun"))
     total = sum(excluded_count.values())
-    print(f"    exclus par les filtres : {total} sur {len(entries)}"
+    print("    exclus par les filtres : "
+          + color(f"{total} sur {len(entries)}", RED if total else GREEN)
           + (" (" + ", ".join(f"{r} ×{n}" for r, n in excluded_count.most_common()) + ")" if total else ""))
+    return results
+
+
+def analyse_account(account, feeds, filters):
+    """Analyse chaque flux du compte, puis une synthèse : filtres et doublons entre flux."""
+    print("\n" + color(f"########## compte {account}", BOLD, CYAN))
+    first_seen = {}     # lien -> flux où il apparaît en premier
+    duplicates = []     # (chemin, flux d'origine, flux en double)
+    total = excluded = 0
+    for feed in feeds:
+        url = feed["url"]
+        for e, rule in analyse_feed(url, fetch_feed(url), account, filters):
+            total += 1
+            if rule:
+                excluded += 1
+                continue
+            link = clean_link((e.get("link") or "").strip())
+            if link in first_seen:
+                duplicates.append((unquote(urlparse(link).path), first_seen[link], url))
+            else:
+                first_seen[link] = url
+    print("\n" + color(f"=== synthèse du compte {account}", BOLD, MAGENTA))
+    print(f"    articles dans les flux : {total}")
+    print(f"    exclus par les filtres : {color(str(excluded), RED if excluded else GREEN)}")
+    print(f"    en double (même lien)  : {color(str(len(duplicates)), YELLOW if duplicates else GREEN)}")
+    print("    " + color(f"retenus pour publication : {total - excluded - len(duplicates)}", BOLD, GREEN)
+          + "  (seuls les articles pas encore vus partent au passage suivant)")
+    for path, src, dup in duplicates[:10]:
+        print(f"      {color('doublon', YELLOW)} {path}")
+        print(f"        dans {src} et {dup}")
+    if len(duplicates) > 10:
+        print(f"      … et {len(duplicates) - 10} autre(s)")
 
 
 # --------------------------------------------------------------- programme
@@ -556,9 +617,7 @@ def main():
     if "--analyse" in sys.argv:
         # Liste tous les articles de chaque flux, sans rien publier ni enregistrer.
         for account, feeds in accounts.items():
-            print(f"\n########## compte {account}")
-            for feed in feeds:
-                analyse_feed(feed["url"], fetch_feed(feed["url"]), account, filters)
+            analyse_account(account, feeds, filters)
         return
 
     relays = load_relays()
@@ -579,10 +638,10 @@ def main():
             secret_name = secret_name_for(account)
             nsec = os.environ.get("NOSTR_NSEC") if "--compte" in sys.argv else os.environ.get(secret_name)
             if not nsec:
-                print(f"[{account}] secret {secret_name} manquant : compte ignoré")
+                print(color(f"[{account}] secret {secret_name} manquant : compte ignoré", YELLOW))
                 continue
             sk = load_secret(nsec)
-            print(f"[{account}] {bech32_encode('npub', pubkey(sk))}")
+            print(color(f"[{account}] {bech32_encode('npub', pubkey(sk))}", BOLD, CYAN))
             if declared.get(account) != relays_sig:
                 relay_lists.append((account, relay_list_event(sk, relays, int(time.time()))))
                 print(f"  liste des relais du compte à (re)déclarer")
@@ -598,12 +657,12 @@ def main():
                     why.append(f"réponse HTTP {parsed.status}")
                 if parsed.get("bozo_exception"):
                     why.append(f"erreur : {str(parsed.bozo_exception)[:150]}")
-                print(f"  {url} : aucun article ({', '.join(why) or 'flux vide'})")
+                print(color(f"  {url} : aucun article ({', '.join(why) or 'flux vide'})", RED))
                 continue
             if preview:
                 kept = [e for e in entries if not excluded_by(e, account, filters)]
-                print(f"\n===== [{account}] {url} ===== "
-                      f"({len(entries) - len(kept)} article(s) sur {len(entries)} exclus par les filtres)")
+                print("\n" + color(f"===== [{account}] {url}", BOLD, CYAN) + " "
+                      + color(f"({len(entries) - len(kept)} article(s) sur {len(entries)} exclus par les filtres)", RED))
                 for e in kept[:2]:
                     print("-" * 40 + "\n" + format_note(e, feed)[0])
                 continue
@@ -642,10 +701,10 @@ def main():
                 content, tags = format_note(e, feed)
                 now += 1  # horodatages distincts : l'ordre est conservé
                 to_send.append((account, key, entry_id(e), link, make_event(sk, content, tags, now)))
-            print(f"  {url} : {len(new) - duplicates} nouvel(s) article(s)"
-                  + (f", {len(skipped)} ignoré(s) (limite de {limit})" if skipped else "")
-                  + (f", {duplicates} en double ignoré(s) (lien déjà publié)" if duplicates else "")
-                  + "".join(f", {n} exclu(s) ({r})" for r, n in excluded.items()))
+            print(f"  {url} : " + color(f"{len(new) - duplicates} nouvel(s) article(s)", GREEN)
+                  + (color(f", {len(skipped)} ignoré(s) (limite de {limit})", YELLOW) if skipped else "")
+                  + (color(f", {duplicates} en double ignoré(s) (lien déjà publié)", YELLOW) if duplicates else "")
+                  + "".join(color(f", {n} exclu(s) ({r})", RED) for r, n in excluded.items()))
 
     if preview:
         return
@@ -664,7 +723,7 @@ def main():
                 state[key] = ([eid] + state[key])[:KEEP_SEEN]
                 if link:
                     published_links[account] = ([link] + published_links.get(account, []))[:KEEP_SEEN]
-        print(f"Publié : {len(accepted)}/{len(to_send)}")
+        print(color(f"Publié : {len(accepted)}/{len(to_send)}", BOLD, GREEN if accepted else RED))
 
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
 
