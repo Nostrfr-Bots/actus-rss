@@ -14,6 +14,7 @@ url: /podcasts/
 url: notre-selection
 titre: 🔴
 url: /cinema/
+url: /diaporama/
 
 # Pour un compte seulement
 20minutes url: -direct-
