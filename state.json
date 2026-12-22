@@ -157,6 +157,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/faits_divers/4271752-20261222-seine-saint-denis-milliers-flacons-parfums-decouverts-usine-clandestine?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271751-20261222-narcotrafic-crise-patron-ofast-alerte-explosion-saisies-cocaine?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sante/4271750-20261222-mort-dominique-belpomme-cancerologue-alerte-chlordecone?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271748-20261222-gironde-quatorze-parlementaires-opposent-megaprison-bordeaux-gradignan-ecrivent-darmanin?at_medium=display&at_campaign=149",
@@ -311,6 +312,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/faits_divers/4271752-20261222-seine-saint-denis-milliers-flacons-parfums-decouverts-usine-clandestine",
    "https://www.20minutes.fr/societe/4271751-20261222-narcotrafic-crise-patron-ofast-alerte-explosion-saisies-cocaine",
    "https://www.20minutes.fr/sante/4271750-20261222-mort-dominique-belpomme-cancerologue-alerte-chlordecone",
    "https://www.20minutes.fr/societe/4271748-20261222-gironde-quatorze-parlementaires-opposent-megaprison-bordeaux-gradignan-ecrivent-darmanin",
@@ -487,10 +489,33 @@
     "flux_erreur": [],
     "nouveaux_flux": []
    }
+  },
+  "20minutes": {
+   "jours": {
+    "2026-12-22": {
+     "notes": 1,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1797974569,
+    "cle_manquante": false,
+    "flux_erreur": [],
+    "nouveaux_flux": []
+   },
+   "derniere": 1797974570,
+   "relais": {
+    "t": 1797974570,
+    "total": 4,
+    "echec": []
+   }
   }
  },
  "_npub": {
   "lexpress": "npub132f2suurpj7hrvew2kh73tmhue4ar5yg2ayg8f47v9kk6az4lwhs7ccsgt",
-  "journalducoin": "npub17x7cq2fgatk0vxk0f3j2m349w3zagr8u643z5ewuakeh80m56xlqdmnduq"
+  "journalducoin": "npub17x7cq2fgatk0vxk0f3j2m349w3zagr8u643z5ewuakeh80m56xlqdmnduq",
+  "20minutes": "npub17jduk6pumwu4w5qa8lwrguh48svtf5dfze0p3a70puj3e7v2cmysh3tkyk"
  }
 }
