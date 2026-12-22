@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498312
+  1498313
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -470,7 +470,7 @@
     }
    },
    "lancement": {
-    "t": 1797974524,
+    "t": 1797976720,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
