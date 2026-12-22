@@ -8,7 +8,7 @@
 # Pour tous les flux
 url: /vidéo/
 url: /émissions/
-url: diaporama
+url: diaporama-
 url: /partenaires/
 url: /podcasts/
 url: notre-selection
