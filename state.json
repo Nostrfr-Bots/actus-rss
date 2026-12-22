@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498271
+  1498273
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -10,6 +10,7 @@
   "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/succession-dantonio-guterres-a-la-tete-de-lonu-cette-election-ressemble-a-un-conclave-qui-seternise-3UOQMFZ4NBELZIMYXXOLS53BGM/",
   "https://www.lexpress.fr/economie/emploi/management/anglais-au-travail-pourquoi-meme-les-bons-eleves-perdent-leurs-moyens-en-reunion-KPMOPJVMIRDVRKQ25JVLHG3XDE/",
   "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/",
   "https://www.lexpress.fr/economie/politique-economique/immobilier-de-letat-le-chantier-colossal-du-premier-proprietaire-de-france-C5H3LJLU2FGVDESU2U7AJWMVBU/",
@@ -247,6 +248,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/succession-dantonio-guterres-a-la-tete-de-lonu-cette-election-ressemble-a-un-conclave-qui-seternise-3UOQMFZ4NBELZIMYXXOLS53BGM/",
    "https://www.lexpress.fr/economie/emploi/management/anglais-au-travail-pourquoi-meme-les-bons-eleves-perdent-leurs-moyens-en-reunion-KPMOPJVMIRDVRKQ25JVLHG3XDE/",
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ]
