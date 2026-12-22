@@ -15,6 +15,7 @@ Fichiers :
   feeds.txt   une ligne par flux : adresse-du-flux compte emoji #hashtags
   relays.txt  relais de publication, communs à tous les comptes
   settings.txt  fréquence de publication
+  filtres.txt   articles à ne pas publier (règles url: / titre:)
   state.json  articles déjà vus (créé et mis à jour automatiquement)
 
 Clés : le compte « rfi » lit sa clé dans le secret GitHub NOSTR_NSEC_RFI,
@@ -29,6 +30,7 @@ import re
 import secrets
 import sys
 import time
+import unicodedata
 from pathlib import Path
 from collections import Counter
 from urllib.parse import parse_qsl, unquote, urlencode, urlparse, urlunparse
@@ -41,6 +43,7 @@ BASE = Path(__file__).resolve().parent
 FEEDS_FILE = BASE / "feeds.txt"
 SETTINGS_FILE = BASE / "settings.txt"
 RELAYS_FILE = BASE / "relays.txt"
+FILTERS_FILE = BASE / "filtres.txt"
 STATE_FILE = BASE / "state.json"
 # Noms présentés aux sites des flux, essayés dans l'ordre : certains sites (20 Minutes)
 # n'acceptent que le premier format, d'autres (France 24) que le second.
@@ -411,6 +414,50 @@ def format_note(e, feed):
     return "\n".join(lines), tags
 
 
+# ----------------------------------------------------------------- filtres
+FILTER_RE = re.compile(r"^(?:([a-z0-9][a-z0-9_-]*)\s+)?(url|titre)\s*:\s*(.+)$", re.IGNORECASE)
+
+
+def normalize(text):
+    """Minuscules, sans accents : « Vidéo » -> « video »."""
+    text = unicodedata.normalize("NFKD", text or "")
+    return "".join(c for c in text if not unicodedata.combining(c)).lower()
+
+
+def load_filters():
+    """filtres.txt : une règle par ligne, « [compte] url: texte » ou « [compte] titre: texte ».
+
+    Sans compte, la règle vaut pour tous les flux. Fichier absent : aucun filtre.
+    """
+    filters = []
+    if not FILTERS_FILE.exists():
+        return filters
+    for num, line in enumerate(FILTERS_FILE.read_text(encoding="utf-8").splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        m = FILTER_RE.match(line)
+        if not m:
+            sys.exit(f"filtres.txt ligne {num} : format attendu « [compte] url: texte » "
+                     f"ou « [compte] titre: texte » :\n  {line}")
+        account, field, value = (m.group(1) or "").lower(), m.group(2).lower(), m.group(3).strip()
+        filters.append({"compte": account, "champ": field, "texte": value,
+                        "cle": normalize(value), "regle": line})
+    return filters
+
+
+def excluded_by(e, account, filters):
+    """Renvoie la règle qui exclut l'article, ou None."""
+    link = normalize(unquote(clean_link((e.get("link") or "").strip())))
+    title = normalize(clean_text(e.get("title")))
+    for f in filters:
+        if f["compte"] and f["compte"] != account:
+            continue
+        if f["cle"] in (link if f["champ"] == "url" else title):
+            return f["regle"]
+    return None
+
+
 # ----------------------------------------------------------------- analyse
 def content_types(e):
     """Types de contenu déclarés par le flux pour un article (image, vidéo, audio…)."""
@@ -436,11 +483,11 @@ def guess_kind(e, path):
     return kinds
 
 
-def analyse_feed(url, parsed):
+def analyse_feed(url, parsed, account, filters):
     """Affiche tous les articles d'un flux et un résumé, pour décider des filtres."""
     entries = parsed.entries
     print(f"\n===== {url} : {len(entries)} article(s) =====")
-    sections, kinds_count = Counter(), Counter()
+    sections, kinds_count, excluded_count = Counter(), Counter(), Counter()
     for i, e in enumerate(entries, 1):
         link = clean_link((e.get("link") or "").strip())
         path = unquote(urlparse(link).path)
@@ -458,11 +505,18 @@ def analyse_feed(url, parsed):
             print(f"     contenu déclaré : {', '.join(types)}")
         if kinds:
             print(f"     >>> {' + '.join(kinds)}")
+        rule = excluded_by(e, account, filters)
+        if rule:
+            excluded_count[rule] += 1
+            print(f"     xxx EXCLU ({rule})")
     print(f"--- résumé {url}")
     print("    rubriques (début de l'adresse) : "
           + ", ".join(f"/{s} ×{n}" for s, n in sections.most_common()))
     print("    contenus repérés : "
           + (", ".join(f"{k} ×{n}" for k, n in kinds_count.items()) or "aucun"))
+    total = sum(excluded_count.values())
+    print(f"    exclus par les filtres : {total} sur {len(entries)}"
+          + (" (" + ", ".join(f"{r} ×{n}" for r, n in excluded_count.most_common()) + ")" if total else ""))
 
 
 # --------------------------------------------------------------- programme
@@ -498,12 +552,13 @@ def main():
         # Le workflow traite un compte à la fois et ne lui donne que sa clé (NOSTR_NSEC).
         only = sys.argv[sys.argv.index("--compte") + 1]
         accounts = {only: accounts.get(only, [])}
+    filters = load_filters()
     if "--analyse" in sys.argv:
         # Liste tous les articles de chaque flux, sans rien publier ni enregistrer.
         for account, feeds in accounts.items():
             print(f"\n########## compte {account}")
             for feed in feeds:
-                analyse_feed(feed["url"], fetch_feed(feed["url"]))
+                analyse_feed(feed["url"], fetch_feed(feed["url"]), account, filters)
         return
 
     relays = load_relays()
@@ -546,8 +601,10 @@ def main():
                 print(f"  {url} : aucun article ({', '.join(why) or 'flux vide'})")
                 continue
             if preview:
-                print(f"\n===== [{account}] {url} =====")
-                for e in entries[:2]:
+                kept = [e for e in entries if not excluded_by(e, account, filters)]
+                print(f"\n===== [{account}] {url} ===== "
+                      f"({len(entries) - len(kept)} article(s) sur {len(entries)} exclus par les filtres)")
+                for e in kept[:2]:
                     print("-" * 40 + "\n" + format_note(e, feed)[0])
                 continue
             if key not in state:
@@ -557,6 +614,14 @@ def main():
                 continue
             seen = set(state[key])
             new = [e for e in entries if entry_id(e) not in seen]
+            # Filtres (filtres.txt) : les articles exclus sont mémorisés sans être publiés.
+            excluded = Counter()
+            for e in list(new):
+                rule = excluded_by(e, account, filters)
+                if rule:
+                    excluded[rule] += 1
+                    new.remove(e)
+                    state[key] = ([entry_id(e)] + state[key])[:KEEP_SEEN]
             limit = feed["max"]  # max=N sur la ligne du flux (None = tous les articles)
             skipped = []
             if limit and len(new) > limit:
@@ -579,7 +644,8 @@ def main():
                 to_send.append((account, key, entry_id(e), link, make_event(sk, content, tags, now)))
             print(f"  {url} : {len(new) - duplicates} nouvel(s) article(s)"
                   + (f", {len(skipped)} ignoré(s) (limite de {limit})" if skipped else "")
-                  + (f", {duplicates} en double ignoré(s) (lien déjà publié)" if duplicates else ""))
+                  + (f", {duplicates} en double ignoré(s) (lien déjà publié)" if duplicates else "")
+                  + "".join(f", {n} exclu(s) ({r})" for r, n in excluded.items()))
 
     if preview:
         return

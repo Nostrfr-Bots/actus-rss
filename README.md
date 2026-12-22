@@ -10,7 +10,8 @@ sur un ou plusieurs comptes Nostr, à la fréquence de ton choix (20 minutes par
 | `feeds.txt` | les flux et le compte associé à chacun |
 | `relays.txt` | les relais de publication, communs à tous les comptes |
 | `settings.txt` | la fréquence de publication |
-| `index.html` | la page d'administration (comptes, flux, publication, relais) |
+| `filtres.txt` | les articles à ne pas publier (vidéos, partenaires…) |
+| `index.html` | la page d'administration (comptes, flux, publication, relais, filtres) |
 | `actus-rss.py` | le programme d'actus-rss |
 | `requirements.txt` | les bibliothèques à installer |
 | `.github/workflows/actus-rss.yml` | le lancement automatique (toutes les 10 minutes, publication selon `settings.txt`) |
@@ -50,10 +51,24 @@ frequence: 20
 
 `frequence` : minutes entre deux publications, multiple de 10 (10, 20, 30, 60…).
 
+## Format de filtres.txt
+
+Une règle par ligne. Un article qui correspond à une règle est mémorisé sans être publié.
+
+```
+url: /vidéo/                 l'adresse de l'article contient « /vidéo/ »
+titre: 🔴                    le titre contient « 🔴 »
+lexpress url: /styles/       seulement pour le compte lexpress
+```
+
+Majuscules et accents ne comptent pas. Sans fichier `filtres.txt`, tous les articles sont publiés.
+Pour vérifier des règles sans rien publier : Run workflow → « Analyse des flux » (les articles filtrés
+sont marqués EXCLU) ou « Aperçu seulement ».
+
 ## Mise en route
 
 1. **Dépôt** : crée un dépôt **public** nommé `actus-rss` (Actions et Pages gratuits et illimités).
-2. **Fichiers** : envoie `actus-rss.py`, `feeds.txt`, `relays.txt`, `settings.txt`, `requirements.txt`, `index.html`
+2. **Fichiers** : envoie `actus-rss.py`, `feeds.txt`, `relays.txt`, `settings.txt`, `filtres.txt`, `requirements.txt`, `index.html`
    et `README.md` à la racine (Add file → Upload files). Crée le workflow avec
    Add file → Create new file, nom exact `.github/workflows/actus-rss.yml`, et colle son contenu.
 3. **Droits du workflow** : Settings → Actions → General → Workflow permissions →

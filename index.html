@@ -146,6 +146,15 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
         <button id="btn-new-relay" type="button">+ Ajouter un relais</button>
       </div>
     </div>
+
+    <div class="card" id="filters-card">
+      <h2>Filtres</h2>
+      <div class="muted small">Articles à ne pas publier. Majuscules et accents ne comptent pas.</div>
+      <div class="feeds" id="filters"></div>
+      <div class="actions" style="margin-top:8px">
+        <button id="btn-new-filter" type="button">+ Ajouter un filtre</button>
+      </div>
+    </div>
     <div class="savebar hidden" id="savebar">
       <div class="grow">Modifications non enregistrées</div>
       <button id="btn-discard" type="button">Annuler</button>
@@ -186,6 +195,18 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
       </label>
       <div class="muted small">Un relais inactif reste dans la liste mais n'est plus utilisé.</div>
     </div>
+    <div id="form-filter-wrap">
+      <label for="f-fcompte">S'applique à</label>
+      <select id="f-fcompte"></select>
+      <label for="f-fchamp">Chercher dans</label>
+      <select id="f-fchamp">
+        <option value="url">L'adresse de l'article</option>
+        <option value="titre">Le titre de l'article</option>
+      </select>
+      <label for="f-ftexte">Texte à chercher</label>
+      <input id="f-ftexte" placeholder="ex. /vidéo/" autocomplete="off" autocapitalize="none" spellcheck="false">
+      <div class="muted small">Un article est exclu si ce texte apparaît dans l'adresse (ou le titre). Il est mémorisé sans être publié.</div>
+    </div>
     <div id="form-error" class="error"></div>
     <div class="actions">
       <button id="btn-delete" type="button" class="danger hidden">Supprimer</button>
@@ -213,6 +234,9 @@ let invalidLines = [];  // lignes non comprises (conservées en commentaire)
 let otherComments = []; // commentaires placés après les flux (conservés à la fin)
 const RELAYS_PATH = "relays.txt";
 const SETTINGS_PATH = "settings.txt";
+const FILTERS_PATH = "filtres.txt";
+let filtersSha = null, filtersSaved = "", filtersHeader = [], filtersInvalid = [];
+let filters = []; // [{compte, champ, texte}] ; compte "" = tous les flux
 const DEFAULT_FREQ = "20";
 let settingsSha = null, settingsSaved = "";
 let settingsHeader = [], settingsOther = [];
@@ -371,6 +395,38 @@ function renderSettingsInputs() {
   sel.value = freq;
 }
 
+// ---------- filtres.txt <-> données (même règle que actus-rss.py) ----------
+const FILTER_RE = /^(?:([a-z0-9][a-z0-9_-]*)\s+)?(url|titre)\s*:\s*(.+)$/i;
+const DEFAULT_FILTERS_HEADER = [
+  "# actus-rss : articles à ne pas publier, une règle par ligne.",
+  "#   url: texte     -> exclut les articles dont l'adresse contient ce texte",
+  "#   titre: texte   -> exclut les articles dont le titre contient ce texte",
+  "# Majuscules et accents ne comptent pas (« /vidéo/ » attrape aussi « /video/ »).",
+  "# Un nom de compte devant la règle la limite à ce compte : « lexpress url: /styles/ ».",
+  "# Les articles exclus sont mémorisés sans être publiés."];
+function parseFilters(text) {
+  filtersHeader = []; filters = []; filtersInvalid = [];
+  let inHeader = true;
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line) { inHeader = false; continue; }
+    if (line.startsWith("#")) { if (inHeader) filtersHeader.push(raw.replace(/\s+$/, "")); continue; }
+    inHeader = false;
+    const m = line.match(FILTER_RE);
+    if (m) filters.push({ compte: (m[1] || "").toLowerCase(), champ: m[2].toLowerCase(), texte: m[3].trim() });
+    else filtersInvalid.push(line);
+  }
+}
+function serializeFilters() {
+  const out = [...(filtersHeader.length ? filtersHeader : DEFAULT_FILTERS_HEADER), ""];
+  const rule = (f) => (f.compte ? f.compte + " " : "") + f.champ + ": " + f.texte;
+  const all = filters.filter((f) => !f.compte), one = filters.filter((f) => f.compte);
+  if (all.length) out.push("# Pour tous les flux", ...all.map(rule), "");
+  if (one.length) out.push("# Pour un compte seulement", ...one.map(rule), "");
+  if (filtersInvalid.length) out.push("# Lignes non comprises par la page d'administration :", ...filtersInvalid.map((l) => "# " + l), "");
+  return out.join("\n").replace(/\n+$/, "\n");
+}
+
 // ---------- API GitHub ----------
 async function gh(path, opts) {
   const res = await fetch("https://api.github.com" + path, {
@@ -406,6 +462,13 @@ async function loadAll() {
   const rf = await gh(`/repos/${cfg.repo}/contents/${RELAYS_PATH}?ref=${encodeURIComponent(branch)}`);
   relaysSha = rf.sha; parseRelays(decodeB64(rf.content));
   relaysSaved = serializeRelays();
+  try {
+    const ff = await gh(`/repos/${cfg.repo}/contents/${FILTERS_PATH}?ref=${encodeURIComponent(branch)}`);
+    filtersSha = ff.sha; parseFilters(decodeB64(ff.content)); filtersSaved = serializeFilters();
+  } catch (e) {
+    if (e.status !== 404) throw e;
+    filtersSha = null; parseFilters(""); filtersSaved = serializeFilters(); // pas encore de filtres
+  }
   const sf = await gh(`/repos/${cfg.repo}/contents/${SETTINGS_PATH}?ref=${encodeURIComponent(branch)}`);
   settingsSha = sf.sha; parseSettings(decodeB64(sf.content));
   settingsSaved = serializeSettings();
@@ -439,6 +502,11 @@ async function save() {
       relaysSha = await putFile(RELAYS_PATH, text, relaysSha, "actus-rss (administration) : mise à jour des relais");
       relaysSaved = text;
     }
+    if (filtersDirty()) {
+      const text = serializeFilters();
+      filtersSha = await putFile(FILTERS_PATH, text, filtersSha, "actus-rss (administration) : mise à jour des filtres");
+      filtersSaved = text;
+    }
     if (settingsDirty()) {
       const text = serializeSettings();
       settingsSha = await putFile(SETTINGS_PATH, text, settingsSha, "actus-rss (administration) : mise à jour des réglages");
@@ -457,7 +525,20 @@ async function save() {
 function feedsDirty() { return serializeFeeds() !== savedText; }
 function relaysDirty() { return serializeRelays() !== relaysSaved; }
 function settingsDirty() { return serializeSettings() !== settingsSaved; }
-function isDirty() { return feedsDirty() || relaysDirty() || settingsDirty(); }
+function filtersDirty() { return serializeFilters() !== filtersSaved; }
+function isDirty() { return feedsDirty() || relaysDirty() || settingsDirty() || filtersDirty(); }
+
+function renderFilters() {
+  const box = $("filters"); box.replaceChildren();
+  if (!filters.length) box.append(el("div", { class: "muted small", style: "padding:8px 0" }, "Aucun filtre : tous les articles sont publiés."));
+  filters.forEach((f, i) => {
+    box.append(el("div", { class: "feed" },
+      el("div", { class: "info" },
+        el("div", {}, (f.champ === "url" ? "Adresse contient " : "Titre contient "), el("span", { class: "secret" }, f.texte)),
+        el("div", { class: "url" }, f.compte ? "compte " + f.compte : "tous les flux")),
+      el("button", { type: "button", class: "link", onclick: () => openForm({ mode: "filter-edit", index: i }) }, "Modifier")));
+  });
+}
 function updateSavebar() {
   $("s-error").textContent = settingsError();
   $("savebar").classList.toggle("hidden", !isDirty());
@@ -531,6 +612,7 @@ function render() {
   }
 
   renderRelays();
+  renderFilters();
   updateSavebar();
 }
 
@@ -546,13 +628,24 @@ function openForm(state) {
   const f = state.mode === "feed-edit" ? feeds[state.index] : null;
   const isAccountOnly = state.mode === "account-rename";
   const isRelay = state.mode.startsWith("relay");
+  const isFilter = state.mode.startsWith("filter");
   const titles = { "feed-new": "Ajouter un flux", "feed-edit": "Modifier le flux",
                    "account-new": "Nouveau compte", "account-rename": "Renommer le compte",
-                   "relay-new": "Ajouter un relais", "relay-edit": "Modifier le relais" };
+                   "relay-new": "Ajouter un relais", "relay-edit": "Modifier le relais",
+                   "filter-new": "Ajouter un filtre", "filter-edit": "Modifier le filtre" };
   $("form-title").textContent = titles[state.mode];
-  $("form-feed-wrap").classList.toggle("hidden", isAccountOnly || isRelay);
-  $("form-account-wrap").classList.toggle("hidden", state.mode === "feed-new" || isRelay);
+  $("form-feed-wrap").classList.toggle("hidden", isAccountOnly || isRelay || isFilter);
+  $("form-account-wrap").classList.toggle("hidden", state.mode === "feed-new" || isRelay || isFilter);
   $("form-relay-wrap").classList.toggle("hidden", !isRelay);
+  $("form-filter-wrap").classList.toggle("hidden", !isFilter);
+  if (isFilter) {
+    const fl = state.mode === "filter-edit" ? filters[state.index] : { compte: "", champ: "url", texte: "" };
+    const sel = $("f-fcompte"); sel.replaceChildren(el("option", { value: "" }, "Tous les flux"));
+    const accs = accountsInOrder();
+    if (fl.compte && !accs.includes(fl.compte)) accs.push(fl.compte);
+    for (const a of accs) sel.append(el("option", { value: a }, "Compte " + a));
+    sel.value = fl.compte; $("f-fchamp").value = fl.champ; $("f-ftexte").value = fl.texte;
+  }
   const r = state.mode === "relay-edit" ? relays[state.index] : null;
   $("f-relay").value = r ? r.url : "";
   $("f-relay-on").checked = r ? r.on : true;
@@ -562,12 +655,12 @@ function openForm(state) {
   $("f-tags").value = f ? f.tags : "";
   $("f-max").value = f ? f.max : "";
   $("f-cat").checked = f ? f.cat : true;
-  $("btn-delete").classList.toggle("hidden", !(state.mode === "feed-edit" || isAccountOnly || state.mode === "relay-edit"));
+  $("btn-delete").classList.toggle("hidden", !(state.mode === "feed-edit" || isAccountOnly || state.mode === "relay-edit" || state.mode === "filter-edit"));
   $("btn-delete").textContent = isAccountOnly ? "Supprimer le compte" : "Supprimer";
   $("form-error").textContent = "";
   updateSecretHint();
   $("overlay").classList.remove("hidden");
-  setTimeout(() => (isRelay ? $("f-relay") : state.mode === "feed-new" ? $("f-url") : $("f-account")).focus(), 50);
+  setTimeout(() => (isFilter ? $("f-ftexte") : isRelay ? $("f-relay") : state.mode === "feed-new" ? $("f-url") : $("f-account")).focus(), 50);
 }
 function closeForm() { $("overlay").classList.add("hidden"); editing = null; }
 function updateSecretHint() {
@@ -586,6 +679,16 @@ function submitForm() {
   const max = $("f-max").value.trim();
   const tags = $("f-tags").value.trim().split(/\s+/).map((t) => t.replace(/^#/, "")).filter(Boolean).join(" ");
   const m = editing.mode;
+  if (m.startsWith("filter")) {
+    const item = { compte: $("f-fcompte").value, champ: $("f-fchamp").value, texte: $("f-ftexte").value.trim() };
+    if (!item.texte) return err("Indique le texte à chercher.");
+    if (/[\r\n]/.test(item.texte)) return err("Le texte doit tenir sur une ligne.");
+    const dupF = filters.findIndex((f, i) => f.compte === item.compte && f.champ === item.champ
+      && f.texte.toLowerCase() === item.texte.toLowerCase() && !(m === "filter-edit" && i === editing.index));
+    if (dupF !== -1) return err("Ce filtre existe déjà.");
+    if (m === "filter-edit") filters[editing.index] = item; else filters.push(item);
+    closeForm(); render(); return;
+  }
   if (m.startsWith("relay")) {
     let url = $("f-relay").value.trim().replace(/\/+$/, "");
     if (/^[\w.-]+\.[a-z]{2,}(\/\S*)?$/i.test(url)) url = "wss://" + url; // adresse saisie sans wss://
@@ -619,6 +722,11 @@ function submitForm() {
 }
 
 function deleteFromForm() {
+  if (editing.mode === "filter-edit") {
+    if (!confirm("Supprimer ce filtre ?")) return;
+    filters.splice(editing.index, 1);
+    closeForm(); render(); return;
+  }
   if (editing.mode === "relay-edit") {
     if (!confirm("Supprimer ce relais de la liste ?")) return;
     relays.splice(editing.index, 1);
@@ -670,6 +778,7 @@ $("btn-forget").addEventListener("click", () => { forgetToken(); $("btn-forget")
   $("in-token").placeholder = "github_pat_…"; notify("Jeton supprimé de ce navigateur.", "ok"); });
 $("btn-new-account").addEventListener("click", () => openForm({ mode: "account-new" }));
 $("btn-new-relay").addEventListener("click", () => openForm({ mode: "relay-new" }));
+$("btn-new-filter").addEventListener("click", () => openForm({ mode: "filter-new" }));
 $("btn-cancel").addEventListener("click", closeForm);
 $("btn-ok").addEventListener("click", submitForm);
 $("btn-delete").addEventListener("click", deleteFromForm);
@@ -678,7 +787,7 @@ $("overlay").addEventListener("click", (e) => { if (e.target === $("overlay")) c
 $("btn-save").addEventListener("click", save);
 $("s-freq").addEventListener("change", () => { freq = $("s-freq").value; updateSavebar(); });
 
-$("btn-discard").addEventListener("click", () => { if (confirm("Annuler toutes les modifications non enregistrées ?")) { parseFeeds(savedText); parseRelays(relaysSaved); parseSettings(settingsSaved); renderSettingsInputs(); render(); } });
+$("btn-discard").addEventListener("click", () => { if (confirm("Annuler toutes les modifications non enregistrées ?")) { parseFeeds(savedText); parseRelays(relaysSaved); parseFilters(filtersSaved); parseSettings(settingsSaved); renderSettingsInputs(); render(); } });
 window.addEventListener("beforeunload", (e) => { if (isDirty()) { e.preventDefault(); e.returnValue = ""; } });
 
 loadCfg();

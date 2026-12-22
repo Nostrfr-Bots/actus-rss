@@ -1,0 +1,19 @@
+# actus-rss : articles à ne pas publier, une règle par ligne.
+#   url: texte     -> exclut les articles dont l'adresse contient ce texte
+#   titre: texte   -> exclut les articles dont le titre contient ce texte
+# Majuscules et accents ne comptent pas (« /vidéo/ » attrape aussi « /video/ »).
+# Un nom de compte devant la règle la limite à ce compte : « lexpress url: /styles/ ».
+# Les articles exclus sont mémorisés sans être publiés.
+
+# Pour tous les flux
+url: /vidéo/
+url: /émissions/
+url: diaporama
+url: /partenaires/
+url: /podcasts/
+url: notre-selection
+titre: 🔴
+
+# Pour un compte seulement
+20minutes url: -direct-
+lexpress url: /styles/
