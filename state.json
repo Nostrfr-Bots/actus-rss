@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498267
+  1498271
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -10,6 +10,8 @@
   "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/emploi/management/anglais-au-travail-pourquoi-meme-les-bons-eleves-perdent-leurs-moyens-en-reunion-KPMOPJVMIRDVRKQ25JVLHG3XDE/",
+  "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/",
   "https://www.lexpress.fr/economie/politique-economique/immobilier-de-letat-le-chantier-colossal-du-premier-proprietaire-de-france-C5H3LJLU2FGVDESU2U7AJWMVBU/",
   "https://www.lexpress.fr/societe/justice/la-france-est-en-retard-dans-la-prevention-la-mouvance-derriere-le-projet-dattentat-contre-lfi-P7TGVLI6LNCHTISKK7UDIER4SQ/",
   "https://www.lexpress.fr/monde/europe/a7-la-machine-financiere-du-kremlin-dans-laquelle-apparait-loligarque-roman-abramovitch-UPGWMRJH75HYXEW6NJ5WHNS7NY/",
@@ -243,6 +245,10 @@
    "https://www.20minutes.fr/monde/royaume-uni/4271525-20261221-royaume-uni-ex-prince-andrew-fait-apparition-visio-comme-victime-proces",
    "https://www.20minutes.fr/monde/etats-unis/4271540-20261222-etats-unis-congres-adopte-loi-limiter-exportations-puces-ia-vers-chine",
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
+  ],
+  "lexpress": [
+   "https://www.lexpress.fr/economie/emploi/management/anglais-au-travail-pourquoi-meme-les-bons-eleves-perdent-leurs-moyens-en-reunion-KPMOPJVMIRDVRKQ25JVLHG3XDE/",
+   "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
