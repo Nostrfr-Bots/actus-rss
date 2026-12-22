@@ -279,6 +279,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
    "https://www.france24.com/fr/france/20261222-la-france-traverse-une-crise-de-la-coca%C3%AFne-avec-une-nouvelle-ann%C3%A9e-record-de-saisies",
    "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
    "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
@@ -383,6 +384,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "eca3539c-fe56-11f1-b70a-bddbcaca371f",
   "f066336a-fe3c-11f1-8a32-758574d0d22e",
   "7aaf9af2-fe33-11f1-b1d8-7995da62ce94",
   "4ccd5218-fe43-11f1-8e7d-ef2d249d8fc8",
@@ -543,17 +545,23 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-23": {
+     "notes": 1,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1797979018,
+    "t": 1797981325,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1797974608,
+   "derniere": 1797981326,
    "relais": {
-    "t": 1797974607,
+    "t": 1797981326,
     "total": 4,
     "echec": []
    }
