@@ -11,6 +11,10 @@ on:
         description: "Aperçu seulement (affiche les notes sans rien publier)"
         type: boolean
         default: false
+      analyse:
+        description: "Analyse des flux (liste tous les articles, sans rien publier)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write             # pour enregistrer state.json dans la branche « etat »
@@ -80,12 +84,12 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Publier
-        run: python actus-rss.py --compte "${{ matrix.compte }}" ${{ inputs.apercu && '--apercu' || '' }}
+        run: python actus-rss.py --compte "${{ matrix.compte }}" ${{ inputs.analyse && '--analyse' || inputs.apercu && '--apercu' || '' }}
         env:
           NOSTR_NSEC: ${{ secrets[matrix.secret] }}
 
       - name: Enregistrer l'état
-        if: ${{ !inputs.apercu }}
+        if: ${{ !inputs.apercu && !inputs.analyse }}
         run: |
           [ -f state.json ] || exit 0
           git config --global user.name "actus-rss"
