@@ -15,7 +15,7 @@
 
 https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml lexpress 📎 #actusfr #actualités #lexpress categories=non
 
-https://journalducoin.com/feed/ journalducoin 📎 #nostrfr #actusfr #bitcoin #cryptomonnaies #journalducoin categories=non
+https://journalducoin.com/feed/ journalducoin 📎 #actuscryptosfr #bitcoin #journalducoin categories=non
 
 https://www.20minutes.fr/feeds/rss-une.xml 20minutes 📎 #actusfr #actualités #20minutes categories=non
 
