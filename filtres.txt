@@ -19,3 +19,4 @@ url: /diaporama/
 # Pour un compte seulement
 20minutes url: -direct-
 lexpress url: /styles/
+20minutes url: -toute-info-2-minutes-
