@@ -118,4 +118,4 @@ valeur = la clé `nsec1…` du compte. Utilise une clé dédiée à actus-rss, j
 - Un lien déjà publié sur un compte n'y est pas republié, même sous un autre titre ou depuis un autre flux.
 - Si un site refuse la lecture d'un flux, actus-rss réessaie aussitôt en se présentant autrement ; en cas d'échec,
   les articles seront publiés au lancement suivant.
-- Les réglages avancés (extrait, hashtags de catégories) sont en haut de `actus-rss.py`.
+- Le réglage avancé (nombre maximum de hashtags tirés des catégories) est en haut de `actus-rss.py`.

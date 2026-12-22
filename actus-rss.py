@@ -37,7 +37,6 @@ from datetime import datetime, timezone
 from urllib.parse import parse_qsl, unquote, urlencode, urlparse, urlunparse
 
 # ---------------------------------------------------------------- réglages
-EXTRAIT = 0            # longueur max de l'extrait (0 = pas d'extrait : titre + lien seulement)
 MAX_CATEGORIES = 3     # hashtags tirés des catégories de l'article (« categories=non » sur un flux pour les retirer)
 KEEP_SEEN = 500        # ids mémorisés par flux
 BASE = Path(__file__).resolve().parent
@@ -379,12 +378,6 @@ def clean_text(raw):
     return re.sub(r"\s+", " ", text).strip()
 
 
-def shorten(text, limit):
-    if len(text) <= limit:
-        return text
-    return text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:.-–—") + "…"
-
-
 def to_hashtag(word):
     """« Proche-Orient » -> « ProcheOrient », « France 24 » -> « France24 »."""
     tag = "".join(p[:1].upper() + p[1:] for p in re.split(r"[^\w]+", word or "") if p)
@@ -418,13 +411,6 @@ def format_note(e, feed):
     link = clean_link((e.get("link") or "").strip())
 
     lines = [f"{feed['emoji']} {title}" if feed["emoji"] else title]
-
-    if EXTRAIT:
-        summary = clean_text(e.get("summary") or e.get("description"))
-        if summary.lower().startswith(title.lower()):  # certains flux répètent le titre
-            summary = summary[len(title):].lstrip(" .:-–—")
-        if len(summary) > 20:
-            lines += ["", shorten(summary, EXTRAIT)]
 
     tags = []
     if link:

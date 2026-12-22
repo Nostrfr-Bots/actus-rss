@@ -11,7 +11,7 @@
 :root {
   /* Mode sombre uniquement ; vert, orange et rouge = couleurs système d'iOS (mode sombre) */
   color-scheme: dark;
-  --bg: #161615; --card: #222220; --card2: #1c1c1a; --text: #ededea; --muted: #a3a39d; --faint: #77776f; --line: #3a3a37;
+  --bg: #161615; --card: #222220; --text: #ededea; --muted: #a3a39d; --faint: #77776f; --line: #3a3a37;
   --accent: #64D2FF; --accent-bg: rgba(100, 210, 255, .16); /* cyan système d'iOS (mode sombre) */
   --head: #2d2d2a; /* fond des barres de titre des cartes */
   --link: #0A84FF; /* bleu système d'iOS (mode sombre) */
@@ -26,7 +26,7 @@ body { margin: 0; background: var(--bg); color: var(--text);
 main { max-width: 680px; margin: 0 auto; padding: 16px 14px 130px; }
 header { margin-bottom: 14px; }
 .top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
-h1 { font-size: 22px; font-weight: 600; margin: 0; }
+h1 { font-size: 30px; font-weight: 700; margin: 0; letter-spacing: -.01em; }
 h2 { font-size: 17px; font-weight: 600; margin: 0; }
 .status { font-size: 13px; color: var(--muted); white-space: nowrap; }
 .status.ok { color: var(--ok); } .status.bad { color: var(--danger); }
@@ -46,6 +46,10 @@ label { display: block; font-size: 14px; color: var(--muted); margin: 12px 0 4px
 input, select { width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border-radius: 10px;
   border: 1px solid var(--line); background: var(--bg); color: var(--text); }
 input[type=checkbox] { accent-color: var(--link); width: 20px !important; height: 20px; }
+/* Listes déroulantes : chevrons en bleu système (à la place de ceux du navigateur) */
+select { -webkit-appearance: none; appearance: none; padding-right: 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230A84FF' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 9l4-4 4 4M8 15l4 4 4-4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 12px center; background-size: 20px 20px; }
 .actions { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; margin-top: 16px; }
 .badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: 1px; }
 .badge.ok { background: var(--ok-bg); color: var(--ok); }
@@ -73,7 +77,6 @@ input[type=checkbox] { accent-color: var(--link); width: 20px !important; height
 .alert { font-size: 13px; padding: 7px 10px; border-radius: 8px; margin-top: 5px; overflow-wrap: anywhere; }
 .alert.r { background: var(--danger-bg); color: var(--danger); } .alert.o { background: var(--warn-bg); color: var(--warn); }
 .okline { font-size: 13px; color: var(--ok); }
-.badge.red { background: var(--danger-bg); color: var(--danger); }
 .badge.bad { background: var(--danger-bg); color: var(--danger); }
 .kv.changed { background: var(--warn-bg); border-radius: 10px; margin: 2px -8px; padding-left: 8px; padding-right: 8px; border-bottom-color: transparent; }
 
@@ -84,7 +87,7 @@ input[type=checkbox] { accent-color: var(--link); width: 20px !important; height
 /* onglets */
 .tabs { display: flex; border-bottom: 1px solid var(--line); margin-bottom: 14px; position: sticky; top: 0;
   background: var(--bg); z-index: 5; }
-.tab { flex: 1; border: none; border-radius: 0; background: none; color: var(--muted); font-size: 14px;
+.tab { flex: 1; border: none; border-radius: 0; background: none; color: var(--muted); font-size: 17px;
   padding: 10px 2px; min-height: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .tab.on { color: var(--text); font-weight: 600; border-bottom-color: var(--text); }
 .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--warn-dot);
@@ -103,7 +106,8 @@ input[type=checkbox] { accent-color: var(--link); width: 20px !important; height
 /* cartes de compte */
 .head { display: flex; align-items: flex-start; gap: 10px; }
 .head + .notice { margin-top: 10px !important; }
-.av { width: 42px; height: 42px; border-radius: 50%; background: #ffffff; border: none;
+.av svg { width: 25px; height: 25px; }
+.av { width: 42px; height: 42px; border-radius: 50%; background: #ffffff; border: none; color: var(--link);
   display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
 .grow { flex: 1; min-width: 0; }
 .name { font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
@@ -229,10 +233,9 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 
     <!-- Réglages -->
     <div class="pane" id="tab-reglages">
-      <div class="card" id="settings-card">
+      <div class="card">
         <div class="sh"><div class="si" data-icon="frequence"></div><div><div class="st">Fréquence de publication</div><div class="sd">Intervalle entre deux publications</div></div></div>
-        <label for="s-freq" class="hidden">Fréquence de publication</label>
-        <select id="s-freq" style="margin-top:12px">
+        <select id="s-freq" aria-label="Fréquence de publication" style="margin-top:12px">
           <option value="10">Toutes les 10 minutes</option>
           <option value="20">Toutes les 20 minutes</option>
           <option value="30">Toutes les 30 minutes</option>
@@ -246,14 +249,14 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
         <div class="error" id="s-error"></div>
       </div>
 
-      <div class="card" id="relays-card">
+      <div class="card">
         <div class="sh"><div class="si" data-icon="relais"></div><div><div class="st">Relais</div><div class="sd">Communs à tous les comptes, déclarés dans leur profil</div></div></div>
         <div id="relays-notice"></div>
         <div id="relays"></div>
         <button id="btn-new-relay" type="button" class="link add">+ Ajouter un relais</button>
       </div>
 
-      <div class="card" id="connect-card">
+      <div class="card">
         <div class="sh"><div class="si" data-icon="connexion"></div><div><div class="st">Connexion</div><div class="sd">Dépôt et jeton GitHub</div></div></div>
         <div class="kv"><span>Dépôt</span><span class="v" id="conn-repo"></span></div>
         <div class="kv"><span>Jeton</span><span class="v">accepté par GitHub</span></div>
@@ -295,7 +298,8 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="form-title">
     <h2 id="form-title"></h2>
     <div id="form-account-wrap">
-      <label for="f-account">Compte</label>
+      <label for="f-account" id="f-account-label">Compte</label>
+      <select id="f-account-sel" aria-label="Compte"></select>
       <input id="f-account" placeholder="ex. monde" autocomplete="off" autocapitalize="none" spellcheck="false">
       <div class="muted small" id="f-secret-hint"></div>
     </div>
@@ -359,7 +363,6 @@ const WORKFLOW_FILE = "actus-rss.yml";
 const ACCOUNT_RE = /^[a-z0-9][a-z0-9_-]{0,39}$/;
 const STORE_KEY = "actus-rss-admin";
 const LAUNCH_KEY = "actus-rss-lancements";
-const ACCOUNT_EMOJI = "🤖";
 const $ = (id) => document.getElementById(id);
 
 // ---------- état ----------
@@ -437,7 +440,7 @@ function clickable(node, action) {
 const SECTION_ICONS = {
   frequence: ["M12 13m-8 0a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "M12 9v4l2.5 2.5", "M10 2h4", "M12 2v3"],
   relais: ["M12 12v9", "M8.5 8.5a5 5 0 0 1 7 0", "M5.6 5.6a9 9 0 0 1 12.8 0", "M12 12m-1.5 0a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"],
-  connexion: ["M8 15m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "M10.8 12.2L20 3", "M17 6l3 3", "M14.5 8.5l2 2"],
+  connexion: ["M7 11h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2z", "M8 11v-4a4 4 0 1 1 8 0v4", "M12 16m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"],
   lancements: ["M7 4v16l13-8z"],
   tous: ["M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "M3.6 9h16.8", "M3.6 15h16.8", "M12 3a14 14 0 0 1 0 18", "M12 3a14 14 0 0 0 0 18"],
   compte: ["M8 8h8a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-5a3 3 0 0 1 3 -3z", "M12 5v3", "M12 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
@@ -823,7 +826,7 @@ function updateSavebar() {
   $("dot-comptes").classList.toggle("hidden", !feedsDirty());
   $("dot-filtres").classList.toggle("hidden", !filtersDirty());
   $("dot-reglages").classList.toggle("hidden", !(relaysDirty() || settingsDirty()));
-  $("s-freq").style.background = freq !== freqSaved ? "var(--warn-bg)" : "";
+  $("s-freq").style.backgroundColor = freq !== freqSaved ? "var(--warn-bg)" : "";
 }
 
 function svgIcon(paths, cls, title) {
@@ -866,7 +869,7 @@ function renderAccounts() {
     const items = feeds.map((f, i) => ({ f, i })).filter((x) => x.f.account === acc);
     const card = el("div", { class: "card" });
     card.append(el("div", { class: "head" },
-      el("div", { class: "av" }, ACCOUNT_EMOJI),
+      el("div", { class: "av" }, sectionIcon("compte")),
       el("div", { class: "grow" }, el("div", { class: "name" }, acc),
         el("div", { class: "meta" }, el("span", { class: "mono" }, secretNameFor(acc)), keyIcon(acc)),
         npubLine(acc)),
@@ -1013,7 +1016,7 @@ function activityDetail(acc, a, today) {
   // Tri du jour
   const day = (a.jours || {})[today] || { exclus: 0, doublons: 0, max: 0 };
   det.append(el("div", { class: "alab" }, "Tri du jour"), el("div", { class: "chips" },
-    el("span", { class: "badge " + (day.exclus ? "red" : "neutral") }, plural(day.exclus, "exclu par les filtres", "exclus par les filtres")),
+    el("span", { class: "badge " + (day.exclus ? "bad" : "neutral") }, plural(day.exclus, "exclu par les filtres", "exclus par les filtres")),
     el("span", { class: "badge neutral" }, plural(day.doublons, "doublon", "doublons")),
     el("span", { class: "badge neutral" }, plural(day.max, "au-delà de max", "au-delà de max"))));
   // Dernier lancement
@@ -1120,6 +1123,16 @@ function openForm(state) {
   $("f-relay").value = r ? r.url : "";
   $("f-relay-on").checked = r ? r.on : true;
   $("f-account").value = f ? f.account : (state.account || "");
+  // Modifier un flux : liste des comptes existants (+ « Nouveau compte… » qui fait apparaître le champ texte)
+  const pick = state.mode === "feed-edit";
+  const sel = $("f-account-sel");
+  sel.classList.toggle("hidden", !pick);
+  if (pick) {
+    sel.replaceChildren(...accountsInOrder().map((a) => el("option", { value: a }, a)),
+      el("option", { value: "__nouveau__" }, "Nouveau compte…"));
+    sel.value = f.account;
+  }
+  syncAccountField();
   $("f-emoji").value = f ? f.emoji : "";
   $("f-url").value = f ? f.url : "";
   $("f-tags").value = f ? f.tags : "";
@@ -1130,11 +1143,23 @@ function openForm(state) {
   $("form-error").textContent = "";
   updateSecretHint();
   $("overlay").classList.remove("hidden");
-  setTimeout(() => (isExp ? $("f-exp") : isFilter ? $("f-ftexte") : isRelay ? $("f-relay") : state.mode === "feed-new" ? $("f-url") : $("f-account")).focus(), 50);
+  setTimeout(() => (isExp ? $("f-exp") : isFilter ? $("f-ftexte") : isRelay ? $("f-relay") : (state.mode === "feed-new" || state.mode === "feed-edit") ? $("f-url") : $("f-account")).focus(), 50);
+}
+function syncAccountField() {
+  const pick = editing && editing.mode === "feed-edit";
+  const isNew = pick && $("f-account-sel").value === "__nouveau__";
+  $("f-account").classList.toggle("hidden", pick && !isNew);
+  $("f-account").style.marginTop = isNew ? "8px" : "";
+  if (isNew) { $("f-account").value = ""; setTimeout(() => $("f-account").focus(), 30); }
+  updateSecretHint();
+}
+function accountValue() {
+  if (editing && editing.mode === "feed-edit" && $("f-account-sel").value !== "__nouveau__") return $("f-account-sel").value;
+  return $("f-account").value.trim().toLowerCase();
 }
 function closeForm() { $("overlay").classList.add("hidden"); editing = null; }
 function updateSecretHint() {
-  const v = $("f-account").value.trim().toLowerCase();
+  const v = accountValue();
   let hint = v ? "Secret GitHub de ce compte : " + secretNameFor(v) : "Lettres minuscules, chiffres, - ou _.";
   if (editing && editing.mode === "account-rename" && v && v !== editing.account)
     hint += ". Après renommage, crée ce nouveau secret ; les articles déjà parus seront mémorisés sans être republiés.";
@@ -1143,7 +1168,7 @@ function updateSecretHint() {
 
 function submitForm() {
   const err = (m) => { $("form-error").textContent = m; };
-  const account = $("f-account").value.trim().toLowerCase();
+  const account = accountValue();
   const emoji = $("f-emoji").value.trim();
   const url = $("f-url").value.trim();
   const max = $("f-max").value.trim();
@@ -1192,7 +1217,11 @@ function submitForm() {
   if (dup !== -1) return err("Ce flux est déjà dans ce compte.");
 
   const item = { account: target, emoji, url, tags, max, cat: $("f-cat").checked };
-  if (m === "feed-edit") feeds[editing.index] = item; else feeds.push(item);
+  if (m === "feed-edit" && feeds[editing.index].account !== target) {
+    // Flux déplacé vers un autre compte : il passe en fin de liste, l'ordre des comptes ne bouge pas
+    feeds.splice(editing.index, 1); feeds.push(item);
+  } else if (m === "feed-edit") feeds[editing.index] = item;
+  else feeds.push(item);
   closeForm(); render();
 }
 
@@ -1268,6 +1297,7 @@ $("btn-cancel").addEventListener("click", closeForm);
 $("btn-ok").addEventListener("click", submitForm);
 $("btn-delete").addEventListener("click", deleteFromForm);
 $("f-account").addEventListener("input", updateSecretHint);
+$("f-account-sel").addEventListener("change", syncAccountField);
 $("overlay").addEventListener("click", (e) => { if (e.target === $("overlay")) closeForm(); });
 $("btn-save").addEventListener("click", save);
 $("s-freq").addEventListener("change", () => { freq = $("s-freq").value; updateSavebar(); });
