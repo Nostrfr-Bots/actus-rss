@@ -535,6 +535,22 @@
     "total": 4,
     "echec": []
    }
+  },
+  "test": {
+   "jours": {
+    "2026-12-22": {
+     "notes": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1797974627,
+    "cle_manquante": true,
+    "flux_erreur": [],
+    "nouveaux_flux": []
+   }
   }
  },
  "_npub": {
