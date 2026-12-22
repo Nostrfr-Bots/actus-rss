@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498273
+  1498274
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -141,6 +141,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/diaporama/diaporama-4270897-images-platane-chene-marronnier-sequoia-lequel-arbres-elu-plus-beau-france?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4268378-20261222-pourquoi-fait-encore-gouter-vin-champagne-ados-lors-fetes-alors-tres-mauvaise-idee?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4271470-20261222-terrorisme-impossible-eliminer-totalement-menace-comment-proteges-candidats-presidentielle?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/israel/4271499-20261222-attentes-contradictoires-quoi-attendre-premiere-rencontre-entre-trump-eisenkot?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271453-20261222-presidentielle-2027-ia-applications-qcm-candidats-veulent-inviter-table-noel?at_medium=display&at_campaign=149",
@@ -237,6 +239,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/diaporama/diaporama-4270897-images-platane-chene-marronnier-sequoia-lequel-arbres-elu-plus-beau-france",
+   "https://www.20minutes.fr/societe/4268378-20261222-pourquoi-fait-encore-gouter-vin-champagne-ados-lors-fetes-alors-tres-mauvaise-idee",
    "https://www.20minutes.fr/faits_divers/4271470-20261222-terrorisme-impossible-eliminer-totalement-menace-comment-proteges-candidats-presidentielle",
    "https://www.20minutes.fr/monde/israel/4271499-20261222-attentes-contradictoires-quoi-attendre-premiere-rencontre-entre-trump-eisenkot",
    "https://www.20minutes.fr/politique/4271453-20261222-presidentielle-2027-ia-applications-qcm-candidats-veulent-inviter-table-noel",
