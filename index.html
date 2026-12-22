@@ -2,71 +2,121 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>actus-rss · administration</title>
 <style>
 :root {
-  --bg: #f6f6f4; --card: #ffffff; --text: #1d1d1b; --muted: #6b6b66; --line: #e3e3de;
+  --bg: #f6f6f4; --card: #ffffff; --card2: #fbfbf9; --text: #1d1d1b; --muted: #6b6b66; --faint: #9a9a94; --line: #e3e3de;
   --accent: #6d4ad8; --accent-bg: #efeafd; --ok: #2f7d32; --ok-bg: #e7f3e7;
-  --warn: #8a5a00; --warn-bg: #fdf1d8; --danger: #b3261e; --danger-bg: #fbe9e7;
-  --radius: 12px; font-size: 16px;
+  --warn: #8a5a00; --warn-bg: #fdf1d8; --warn-dot: #e09a12; --danger: #b3261e; --danger-bg: #fbe9e7;
+  --radius: 14px; font-size: 16px;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #161615; --card: #222220; --text: #ededea; --muted: #a3a39d; --line: #3a3a37;
+    --bg: #161615; --card: #222220; --card2: #1c1c1a; --text: #ededea; --muted: #a3a39d; --faint: #77776f; --line: #3a3a37;
     --accent: #a993f5; --accent-bg: #2e2747; --ok: #8fd18f; --ok-bg: #1f3320;
-    --warn: #f0c36b; --warn-bg: #3a2e14; --danger: #f2a49d; --danger-bg: #3d1f1c;
+    --warn: #f0c36b; --warn-bg: #3a2e14; --warn-dot: #f0b13c; --danger: #f2a49d; --danger-bg: #3d1f1c;
   }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.45; }
-main { max-width: 680px; margin: 0 auto; padding: 16px 14px 120px; }
-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; }
-h1 { font-size: 20px; font-weight: 600; margin: 0; }
+main { max-width: 680px; margin: 0 auto; padding: 16px 14px 130px; }
+header { margin-bottom: 14px; }
+.top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+h1 { font-size: 22px; font-weight: 600; margin: 0; }
 h2 { font-size: 17px; font-weight: 600; margin: 0; }
+.status { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.status.ok { color: var(--ok); } .status.bad { color: var(--danger); }
+.sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; margin-bottom: 12px; }
 .muted { color: var(--muted); font-size: 14px; }
 .small { font-size: 13px; }
 button { font: inherit; font-size: 15px; border-radius: 10px; border: 1px solid var(--line); background: var(--card);
   color: var(--text); padding: 9px 14px; min-height: 42px; cursor: pointer; }
+button:disabled { opacity: .55; cursor: default; }
 button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 @media (prefers-color-scheme: dark) { button.primary { color: #161615; } }
 button.danger { color: var(--danger); }
-button.link { border: none; background: none; color: var(--accent); padding: 6px 4px; min-height: 0; }
+button.link { border: none; background: none; color: var(--accent); padding: 6px 2px; min-height: 0; }
+button.wide { width: 100%; }
+button.icon { border: none; background: none; color: var(--muted); font-size: 19px; padding: 4px 8px; min-height: 0; }
 label { display: block; font-size: 14px; color: var(--muted); margin: 12px 0 4px; }
 input, select { width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border-radius: 10px;
   border: 1px solid var(--line); background: var(--bg); color: var(--text); }
-.row { display: flex; gap: 8px; align-items: center; }
-.row > .grow { flex: 1; min-width: 0; }
 .actions { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; margin-top: 16px; }
-.badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: 1px; }
 .badge.ok { background: var(--ok-bg); color: var(--ok); }
 .badge.warn { background: var(--warn-bg); color: var(--warn); }
 .badge.neutral { background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
-.account-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
-.feed { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); }
-.feed:first-of-type { border-top: none; }
-.feed .emoji { font-size: 22px; width: 30px; text-align: center; flex-shrink: 0; }
-.feed .info { flex: 1; min-width: 0; }
-.feed .url { font-size: 13px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.feeds { margin-top: 8px; }
-.secret { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
 .error { color: var(--danger); font-size: 14px; margin-top: 6px; }
 .notice { border-radius: 10px; padding: 10px 12px; font-size: 14px; margin-bottom: 12px; }
 .notice.error { background: var(--danger-bg); color: var(--danger); }
 .notice.ok { background: var(--ok-bg); color: var(--ok); }
 .notice.warn { background: var(--warn-bg); color: var(--warn); }
-.savebar { position: sticky; bottom: 0; margin: 0 -14px; padding: 12px 14px; background: var(--card);
-  border-top: 1px solid var(--line); display: flex; align-items: center; gap: 8px; }
-.savebar .grow { flex: 1; font-size: 14px; }
+.hidden { display: none !important; }
+
+/* boutons de lancement */
+.launch { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
+.launch button { padding: 10px 4px; font-size: 14px; }
+
+/* onglets */
+.tabs { display: flex; border-bottom: 1px solid var(--line); margin-bottom: 14px; position: sticky; top: 0;
+  background: var(--bg); z-index: 5; }
+.tab { flex: 1; border: none; border-radius: 0; background: none; color: var(--muted); font-size: 14px;
+  padding: 10px 2px; min-height: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tab.on { color: var(--text); font-weight: 600; border-bottom-color: var(--text); }
+.dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--warn-dot);
+  margin-left: 5px; vertical-align: 2px; }
+
+/* titres de section */
+.sh { display: flex; align-items: center; gap: 10px; padding-bottom: 10px; margin-bottom: 2px; border-bottom: 1px solid var(--line); }
+.si { width: 34px; height: 34px; border-radius: 10px; background: var(--accent-bg); display: flex;
+  align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; }
+.st { font-size: 17px; font-weight: 600; line-height: 1.2; }
+.sd { font-size: 13px; color: var(--muted); }
+
+/* cartes de compte */
+.head { display: flex; align-items: center; gap: 10px; }
+.av { width: 42px; height: 42px; border-radius: 50%; background: var(--bg); border: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+.grow { flex: 1; min-width: 0; }
+.name { font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+.feeds { margin-top: 10px; border-top: 1px solid var(--line); }
+.item { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); cursor: pointer; }
+.item:last-child { border-bottom: none; }
+.item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.item.changed { background: var(--warn-bg); border-radius: 10px; padding-left: 8px; padding-right: 8px; margin: 2px -8px; border-bottom-color: transparent; }
+.em { width: 26px; flex-shrink: 0; text-align: center; font-size: 19px; align-self: flex-start; line-height: 1.3; }
+.url { font-size: 14px; overflow-wrap: anywhere; }
+.url .badge { margin-left: 4px; }
+.tags { font-size: 13px; color: var(--accent); margin-top: 2px; overflow-wrap: anywhere; }
+.chev { color: var(--faint); font-size: 20px; padding: 0 2px; }
+.add { margin-top: 6px; }
+
+/* listes simples (filtres, relais, lancements) */
+.line { font-size: 15px; overflow-wrap: anywhere; }
+.line .mono { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 5px; }
+.off { color: var(--muted); text-decoration: line-through; }
+.kv { display: flex; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.kv:last-child { border-bottom: none; }
+.kv .v { color: var(--muted); text-align: right; overflow-wrap: anywhere; }
+
+/* barre d'enregistrement */
+.savebar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; background: var(--card);
+  border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgba(0,0,0,.08);
+  padding: 12px 14px calc(12px + env(safe-area-inset-bottom)); }
+.savebar .in { max-width: 652px; margin: 0 auto; display: flex; align-items: center; gap: 8px; }
+.savebar .grow { font-size: 14px; }
+
+/* formulaire */
 .overlay { background: rgba(0,0,0,.45); position: fixed; inset: 0; display: flex; align-items: flex-end;
   justify-content: center; z-index: 10; }
 .sheet { background: var(--card); width: 100%; max-width: 680px; max-height: 92vh; overflow: auto;
-  border-radius: 16px 16px 0 0; padding: 18px 16px 24px; }
+  border-radius: 16px 16px 0 0; padding: 18px 16px calc(24px + env(safe-area-inset-bottom)); }
 @media (min-width: 700px) { .overlay { align-items: center; } .sheet { border-radius: 16px; } }
-.hidden { display: none !important; }
 ol.help { padding-left: 20px; margin: 8px 0 0; font-size: 14px; color: var(--muted); }
 ol.help li { margin-bottom: 4px; }
 code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 5px; }
@@ -75,8 +125,11 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 <body>
 <main>
   <header>
-    <h1>actus-rss</h1>
-    <button class="link" id="btn-settings" type="button">Connexion</button>
+    <div class="top">
+      <h1>actus-rss</h1>
+      <span class="status" id="run-status"></span>
+    </div>
+    <div class="sub" id="repo-label"></div>
   </header>
 
   <div id="notice"></div>
@@ -84,14 +137,14 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
   <!-- Connexion -->
   <section id="view-connect" class="card hidden">
     <h2>Connexion au dépôt</h2>
-    <p class="muted">La page lit et modifie <code>feeds.txt</code> dans ton dépôt GitHub. Le jeton reste uniquement dans ce navigateur.</p>
+    <p class="muted">La page lit et modifie les fichiers de réglage dans ton dépôt GitHub. Le jeton reste uniquement dans ce navigateur.</p>
     <label for="in-repo">Dépôt (propriétaire/nom)</label>
     <input id="in-repo" placeholder="moncompte/actus-rss" autocomplete="off" autocapitalize="none" spellcheck="false">
     <label for="in-token">Jeton d'accès GitHub</label>
     <input id="in-token" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
     <div id="connect-error" class="error"></div>
     <div class="actions">
-      <button id="btn-forget" type="button" class="danger hidden">Oublier le jeton</button>
+      <button id="btn-back" type="button" class="hidden">Retour</button>
       <button id="btn-connect" type="button" class="primary">Se connecter</button>
     </div>
     <details style="margin-top:14px">
@@ -99,7 +152,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
       <ol class="help">
         <li>Sur GitHub : photo de profil → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
         <li><b>Repository access</b> : « Only select repositories » → choisis uniquement le dépôt actus-rss.</li>
-        <li><b>Permissions</b> : <b>Contents</b> = Read and write (obligatoire), <b>Secrets</b> = Read-only (facultatif : affiche les clés manquantes).</li>
+        <li><b>Permissions</b> : <b>Contents</b> = Read and write (obligatoire) ; <b>Secrets</b> = Read-only (facultatif : affiche les clés manquantes) ; <b>Actions</b> = Read and write (facultatif : boutons Analyser, Aperçu et Publier).</li>
         <li>Choisis une date d'expiration, génère le jeton et colle-le ici.</li>
       </ol>
     </details>
@@ -107,63 +160,96 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 
   <!-- Gestion -->
   <section id="view-main" class="hidden">
-    <div class="row" style="margin-bottom:12px">
-      <div class="grow muted small" id="repo-label"></div>
-      <button id="btn-new-account" type="button" class="primary">+ Nouveau compte</button>
-    </div>
-    <div id="accounts"></div>
-    <div id="empty" class="card muted hidden">Aucun compte pour l'instant. Commence par « Nouveau compte ».</div>
-    <div id="invalid" class="card hidden"></div>
-
-    <div class="card" id="settings-card">
-      <h2>Publication</h2>
-      <div class="muted small">Réglages communs à tous les comptes.</div>
-      <label for="s-freq">Fréquence de publication</label>
-      <select id="s-freq">
-        <option value="10">Toutes les 10 minutes</option>
-        <option value="20">Toutes les 20 minutes</option>
-        <option value="30">Toutes les 30 minutes</option>
-        <option value="40">Toutes les 40 minutes</option>
-        <option value="50">Toutes les 50 minutes</option>
-        <option value="60">Toutes les heures</option>
-        <option value="120">Toutes les 2 heures</option>
-        <option value="180">Toutes les 3 heures</option>
-      </select>
-      <div class="muted small">Le nombre d'articles se règle pour chaque flux (« Modifier » sur le flux).</div>
-      <div class="error" id="s-error"></div>
+    <div class="launch">
+      <button type="button" id="btn-run-analyse">🔍 Analyser</button>
+      <button type="button" id="btn-run-apercu">👁 Aperçu</button>
+      <button type="button" id="btn-run-publier" class="primary">📤 Publier</button>
     </div>
 
-    <div class="card" id="relays-card">
-      <div class="account-head">
-        <div class="grow">
-          <h2>Relais</h2>
-          <div class="muted small">Tous les comptes publient sur ces relais et les déclarent dans leur profil.</div>
+    <nav class="tabs" role="tablist">
+      <button type="button" class="tab" role="tab" data-tab="comptes">Comptes<span class="dot hidden" id="dot-comptes"></span></button>
+      <button type="button" class="tab" role="tab" data-tab="filtres">Filtres<span class="dot hidden" id="dot-filtres"></span></button>
+      <button type="button" class="tab" role="tab" data-tab="reglages">Réglages<span class="dot hidden" id="dot-reglages"></span></button>
+      <button type="button" class="tab" role="tab" data-tab="suivi">Suivi</button>
+    </nav>
+
+    <!-- Comptes -->
+    <div class="pane" id="tab-comptes">
+      <div id="accounts"></div>
+      <div id="empty" class="card muted hidden">Aucun compte pour l'instant. Commence par « Nouveau compte ».</div>
+      <div id="invalid" class="card hidden"></div>
+      <button id="btn-new-account" type="button" class="wide">+ Nouveau compte</button>
+    </div>
+
+    <!-- Filtres -->
+    <div class="pane" id="tab-filtres">
+      <div id="filters"></div>
+      <button id="btn-new-filter" type="button" class="wide">+ Ajouter un filtre</button>
+      <p class="muted small">Un article est exclu si le texte apparaît dans son adresse ou son titre. Majuscules et accents ne comptent pas. Les articles exclus sont mémorisés sans être publiés.</p>
+    </div>
+
+    <!-- Réglages -->
+    <div class="pane" id="tab-reglages">
+      <div class="card" id="settings-card">
+        <div class="sh"><div class="si">⏱</div><div><div class="st">Fréquence de publication</div><div class="sd">Intervalle entre deux passages</div></div></div>
+        <label for="s-freq" class="hidden">Fréquence de publication</label>
+        <select id="s-freq" style="margin-top:12px">
+          <option value="10">Toutes les 10 minutes</option>
+          <option value="20">Toutes les 20 minutes</option>
+          <option value="30">Toutes les 30 minutes</option>
+          <option value="40">Toutes les 40 minutes</option>
+          <option value="50">Toutes les 50 minutes</option>
+          <option value="60">Toutes les heures</option>
+          <option value="120">Toutes les 2 heures</option>
+          <option value="180">Toutes les 3 heures</option>
+        </select>
+        <div class="muted small" style="margin-top:8px">Le nombre d'articles se règle pour chaque flux, dans l'onglet Comptes.</div>
+        <div class="error" id="s-error"></div>
+      </div>
+
+      <div class="card" id="relays-card">
+        <div class="sh"><div class="si">📡</div><div><div class="st">Relais</div><div class="sd">Communs à tous les comptes, déclarés dans leur profil</div></div></div>
+        <div id="relays-notice"></div>
+        <div id="relays"></div>
+        <button id="btn-new-relay" type="button" class="link add">+ Ajouter un relais</button>
+      </div>
+
+      <div class="card" id="connect-card">
+        <div class="sh"><div class="si">🔑</div><div><div class="st">Connexion</div><div class="sd">Dépôt et jeton GitHub</div></div></div>
+        <div class="kv"><span>Dépôt</span><span class="v" id="conn-repo"></span></div>
+        <div class="kv"><span>Jeton</span><span class="v">enregistré dans ce navigateur</span></div>
+        <div class="actions">
+          <button id="btn-forget" type="button" class="danger">Oublier le jeton</button>
+          <button id="btn-settings" type="button">Changer</button>
         </div>
       </div>
-      <div id="relays-notice"></div>
-      <div class="feeds" id="relays"></div>
-      <div class="actions" style="margin-top:8px">
-        <button id="btn-new-relay" type="button">+ Ajouter un relais</button>
-      </div>
     </div>
 
-    <div class="card" id="filters-card">
-      <h2>Filtres</h2>
-      <div class="muted small">Articles à ne pas publier. Majuscules et accents ne comptent pas.</div>
-      <div class="feeds" id="filters"></div>
-      <div class="actions" style="margin-top:8px">
-        <button id="btn-new-filter" type="button">+ Ajouter un filtre</button>
+    <!-- Suivi -->
+    <div class="pane" id="tab-suivi">
+      <div class="card">
+        <div class="sh"><div class="si">▶</div><div class="grow"><div class="st">Derniers lancements</div><div class="sd">Passages automatiques et manuels</div></div>
+          <button type="button" class="icon" id="btn-refresh" aria-label="Actualiser">↻</button></div>
+        <div id="runs"><div class="muted small" style="padding:10px 0">Chargement…</div></div>
+        <a id="runs-link" class="small" target="_blank" rel="noopener" style="color:var(--accent);display:inline-block;margin-top:8px">Tous les lancements sur GitHub ›</a>
       </div>
-    </div>
-    <div class="savebar hidden" id="savebar">
-      <div class="grow">Modifications non enregistrées</div>
-      <button id="btn-discard" type="button">Annuler</button>
-      <button id="btn-save" type="button" class="primary">Enregistrer</button>
+      <div class="card">
+        <div class="sh"><div class="si">🤖</div><div><div class="st">Activité des comptes</div><div class="sd">Dernière publication et notes du jour</div></div></div>
+        <div class="muted small" style="padding:10px 0">Bientôt disponible.</div>
+      </div>
     </div>
   </section>
 </main>
 
-<!-- Formulaire flux / compte -->
+<div class="savebar hidden" id="savebar">
+  <div class="in">
+    <div class="grow" id="savebar-text">Modifications non enregistrées</div>
+    <button id="btn-discard" type="button">Annuler</button>
+    <button id="btn-save" type="button" class="primary">Enregistrer</button>
+  </div>
+</div>
+
+<!-- Formulaire flux / compte / relais / filtre -->
 <div class="overlay hidden" id="overlay">
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="form-title">
     <h2 id="form-title"></h2>
@@ -220,32 +306,38 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 <script>
 "use strict";
 const FEEDS_PATH = "feeds.txt";
+const RELAYS_PATH = "relays.txt";
+const SETTINGS_PATH = "settings.txt";
+const FILTERS_PATH = "filtres.txt";
+const WORKFLOW_FILE = "actus-rss.yml";
 const ACCOUNT_RE = /^[a-z0-9][a-z0-9_-]{0,39}$/;
 const STORE_KEY = "actus-rss-admin";
+const LAUNCH_KEY = "actus-rss-lancements";
+const ACCOUNT_EMOJI = "🤖";
 const $ = (id) => document.getElementById(id);
 
 // ---------- état ----------
 let cfg = { repo: "", token: "" };
+let loaded = false;
 let branch = "main";
 let fileSha = null;
 let header = [];        // lignes de commentaire en tête de feeds.txt (conservées)
-let feeds = [];         // [{account, emoji, name, url, tags}]
+let feeds = [];         // [{account, emoji, url, tags, max, cat}]
 let invalidLines = [];  // lignes non comprises (conservées en commentaire)
 let otherComments = []; // commentaires placés après les flux (conservés à la fin)
-const RELAYS_PATH = "relays.txt";
-const SETTINGS_PATH = "settings.txt";
-const FILTERS_PATH = "filtres.txt";
 let filtersSha = null, filtersSaved = "", filtersHeader = [], filtersInvalid = [];
 let filters = []; // [{compte, champ, texte}] ; compte "" = tous les flux
 const DEFAULT_FREQ = "20";
 let settingsSha = null, settingsSaved = "";
 let settingsHeader = [], settingsOther = [];
-let freq = DEFAULT_FREQ;
+let freq = DEFAULT_FREQ, freqSaved = DEFAULT_FREQ;
 let relaysSha = null, relaysSaved = "";
 let relaysHeader = [], relays = [], relaysOther = []; // relays : [{url, on}]
 let savedText = "";
 let secretNames = null; // Set des secrets existants, ou null si inconnu
-let editing = null;     // {mode: "feed-new"|"feed-edit"|"account-new"|"account-rename", index, account}
+let editing = null;     // {mode: "feed-new"|"feed-edit"|"account-new"|"account-rename"|"relay-…"|"filter-…", index, account}
+let currentTab = "comptes";
+let runs = null;        // derniers lancements du workflow (null = pas encore chargés)
 
 // ---------- stockage local ----------
 function loadCfg() {
@@ -269,7 +361,7 @@ function el(tag, attrs, ...children) {
 function notify(text, kind) {
   const box = $("notice"); box.replaceChildren();
   if (text) box.append(el("div", { class: "notice " + (kind || "ok") }, text));
-  if (kind === "ok") setTimeout(() => { if (box.textContent === text) box.replaceChildren(); }, 4000);
+  if (kind === "ok") setTimeout(() => { if (box.textContent === text) box.replaceChildren(); }, 5000);
 }
 function secretNameFor(account) {
   return "NOSTR_NSEC_" + account.toUpperCase().replace(/[^A-Z0-9]/g, "_");
@@ -282,6 +374,23 @@ function encodeB64(text) {
   const bytes = new TextEncoder().encode(text);
   let bin = ""; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
   return btoa(bin);
+}
+// Rend une ligne cliquable (souris, doigt et clavier)
+function clickable(node, action) {
+  node.setAttribute("role", "button"); node.setAttribute("tabindex", "0");
+  node.addEventListener("click", action);
+  node.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); action(); } });
+  return node;
+}
+function sectionHead(icon, title, desc) {
+  return el("div", { class: "sh" }, el("div", { class: "si" }, icon),
+    el("div", {}, el("div", { class: "st" }, title), desc ? el("div", { class: "sd" }, desc) : null));
+}
+// Nombre d'éléments différents entre deux listes de lignes (ajout, suppression ou changement = 1)
+function diffCount(current, saved) {
+  const left = [...saved]; let added = 0;
+  for (const l of current) { const i = left.indexOf(l); if (i === -1) added++; else left.splice(i, 1); }
+  return Math.max(added, left.length);
 }
 
 // ---------- feeds.txt <-> données ----------
@@ -316,8 +425,13 @@ function parseFeedLine(line) {
   }
   return { url: tok[0], account, emoji, tags: tags.join(" "), max, cat };
 }
-function domainOf(url) {
-  try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return url; }
+function feedLine(f) {
+  const cols = [f.url, f.account];
+  if (f.emoji) cols.push(f.emoji);
+  for (const t of f.tags.split(/\s+/).filter(Boolean)) cols.push("#" + t);
+  if (f.max) cols.push("max=" + f.max);
+  if (!f.cat) cols.push("categories=non");
+  return cols.join(" ");
 }
 function accountsInOrder() {
   const seen = []; for (const f of feeds) if (!seen.includes(f.account)) seen.push(f.account); return seen;
@@ -325,19 +439,16 @@ function accountsInOrder() {
 function serializeFeeds() {
   const out = header.length ? [...header, ""] : [];
   for (const acc of accountsInOrder()) {
-    for (const f of feeds.filter((x) => x.account === acc)) {
-      const cols = [f.url, f.account];
-      if (f.emoji) cols.push(f.emoji);
-      for (const t of f.tags.split(/\s+/).filter(Boolean)) cols.push("#" + t);
-      if (f.max) cols.push("max=" + f.max);
-      if (!f.cat) cols.push("categories=non");
-      out.push(cols.join(" "));
-    }
+    for (const f of feeds.filter((x) => x.account === acc)) out.push(feedLine(f));
     out.push("");
   }
   if (otherComments.length) out.push(...otherComments, "");
   if (invalidLines.length) out.push("# Lignes non comprises par la page d'administration :", ...invalidLines, "");
   return out.join("\n").replace(/\n+$/, "\n");
+}
+function savedFeedLines() {
+  return savedText.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#"))
+    .map(parseFeedLine).filter((f) => typeof f !== "string").map(feedLine);
 }
 
 // ---------- relays.txt <-> données ----------
@@ -357,11 +468,15 @@ function parseRelays(text) {
     else relaysOther.push("# (adresse invalide) " + line);
   }
 }
+function relayLine(r) { return (r.on ? "" : "# ") + r.url; }
 function serializeRelays() {
   const out = relaysHeader.length ? [...relaysHeader, ""] : [];
-  for (const r of relays) out.push((r.on ? "" : "# ") + r.url);
+  for (const r of relays) out.push(relayLine(r));
   if (relaysOther.length) out.push("", ...relaysOther);
   return out.join("\n") + "\n";
+}
+function savedRelayLines() {
+  return relaysSaved.split("\n").filter((l) => /^(#\s)?wss?:\/\//.test(l.trim())).map((l) => l.trim());
 }
 
 // ---------- settings.txt <-> données ----------
@@ -387,6 +502,12 @@ function serializeSettings() {
 function settingsError() {
   if (!/^[1-9]\d*0$/.test(freq)) return "Fréquence : un multiple de 10 minutes.";
   return "";
+}
+function freqLabel(v) {
+  const n = parseInt(v, 10);
+  if (n === 60) return "toutes les heures";
+  if (n > 60 && n % 60 === 0) return "toutes les " + (n / 60) + " h";
+  return "toutes les " + n + " min";
 }
 function renderSettingsInputs() {
   const sel = $("s-freq");
@@ -417,14 +538,17 @@ function parseFilters(text) {
     else filtersInvalid.push(line);
   }
 }
+function filterLine(f) { return (f.compte ? f.compte + " " : "") + f.champ + ": " + f.texte; }
 function serializeFilters() {
   const out = [...(filtersHeader.length ? filtersHeader : DEFAULT_FILTERS_HEADER), ""];
-  const rule = (f) => (f.compte ? f.compte + " " : "") + f.champ + ": " + f.texte;
   const all = filters.filter((f) => !f.compte), one = filters.filter((f) => f.compte);
-  if (all.length) out.push("# Pour tous les flux", ...all.map(rule), "");
-  if (one.length) out.push("# Pour un compte seulement", ...one.map(rule), "");
+  if (all.length) out.push("# Pour tous les flux", ...all.map(filterLine), "");
+  if (one.length) out.push("# Pour un compte seulement", ...one.map(filterLine), "");
   if (filtersInvalid.length) out.push("# Lignes non comprises par la page d'administration :", ...filtersInvalid.map((l) => "# " + l), "");
   return out.join("\n").replace(/\n+$/, "\n");
+}
+function savedFilterLines() {
+  return filtersSaved.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#") && FILTER_RE.test(l));
 }
 
 // ---------- API GitHub ----------
@@ -471,13 +595,15 @@ async function loadAll() {
   }
   const sf = await gh(`/repos/${cfg.repo}/contents/${SETTINGS_PATH}?ref=${encodeURIComponent(branch)}`);
   settingsSha = sf.sha; parseSettings(decodeB64(sf.content));
-  settingsSaved = serializeSettings();
+  settingsSaved = serializeSettings(); freqSaved = freq;
   renderSettingsInputs();
   secretNames = null;
   try {
     const s = await gh(`/repos/${cfg.repo}/actions/secrets?per_page=100`);
     secretNames = new Set((s.secrets || []).map((x) => x.name));
   } catch (e) { secretNames = null; }
+  loaded = true;
+  loadRuns();
 }
 
 async function putFile(path, text, sha, message) {
@@ -510,7 +636,7 @@ async function save() {
     if (settingsDirty()) {
       const text = serializeSettings();
       settingsSha = await putFile(SETTINGS_PATH, text, settingsSha, "actus-rss (administration) : mise à jour des réglages");
-      settingsSaved = text;
+      settingsSaved = text; freqSaved = freq;
     }
     notify("Enregistré. Les changements s'appliqueront au prochain passage d'actus-rss.", "ok");
   } catch (e) {
@@ -521,85 +647,163 @@ async function save() {
   }
 }
 
+// ---------- lancements (workflow GitHub Actions) ----------
+const LAUNCHES = {
+  analyse: { label: "Analyse des flux", inputs: { analyse: "true" } },
+  apercu:  { label: "Aperçu des notes", inputs: { apercu: "true" } },
+  publier: { label: "Publication manuelle", inputs: {} },
+};
+function rememberLaunch(kind) {
+  try {
+    const list = JSON.parse(localStorage.getItem(LAUNCH_KEY) || "[]").filter((x) => Date.now() - x.t < 7 * 864e5);
+    list.push({ kind, t: Date.now() }); localStorage.setItem(LAUNCH_KEY, JSON.stringify(list.slice(-30)));
+  } catch (e) {}
+}
+function launchKindFor(run) {
+  // Retrouve si un lancement manuel venait d'un bouton de cette page (analyse, aperçu, publication)
+  try {
+    const t = Date.parse(run.created_at);
+    const hit = JSON.parse(localStorage.getItem(LAUNCH_KEY) || "[]").find((x) => Math.abs(t - x.t) < 90e3);
+    return hit ? hit.kind : null;
+  } catch (e) { return null; }
+}
+async function launch(kind) {
+  if (kind === "publier" && !confirm("Publier maintenant les nouveaux articles de tous les comptes ?")) return;
+  if (isDirty() && !confirm("Des modifications ne sont pas enregistrées : le lancement utilisera la version enregistrée sur GitHub. Continuer ?")) return;
+  const btns = ["btn-run-analyse", "btn-run-apercu", "btn-run-publier"].map($);
+  btns.forEach((b) => (b.disabled = true));
+  try {
+    await gh(`/repos/${cfg.repo}/actions/workflows/${WORKFLOW_FILE}/dispatches`,
+      { method: "POST", body: JSON.stringify({ ref: branch, inputs: LAUNCHES[kind].inputs }) });
+    rememberLaunch(kind);
+    notify(LAUNCHES[kind].label + " demandée. Elle apparaîtra dans l'onglet Suivi d'ici une minute.", "ok");
+    for (const s of [5, 15, 30, 60]) setTimeout(loadRuns, s * 1000);
+  } catch (e) {
+    if (e.status === 403 || e.status === 404)
+      notify("Pour lancer actus-rss depuis la page, ajoute au jeton la permission « Actions : Read and write » (GitHub → Settings → Developer settings → Fine-grained tokens).", "warn");
+    else notify(explain(e), "error");
+  } finally {
+    btns.forEach((b) => (b.disabled = false));
+  }
+}
+async function loadRuns() {
+  const path = `/repos/${cfg.repo}/actions/workflows/${WORKFLOW_FILE}/runs?per_page=10`;
+  try {
+    runs = (await gh(path)).workflow_runs || [];
+  } catch (e) {
+    try { // dépôt public : la liste est lisible sans jeton
+      const res = await fetch("https://api.github.com" + path, { headers: { "Accept": "application/vnd.github+json" } });
+      runs = res.ok ? ((await res.json()).workflow_runs || []) : [];
+    } catch (e2) { runs = []; }
+  }
+  renderRuns();
+}
+function fmtTime(iso) {
+  const d = new Date(iso), now = new Date();
+  const hm = d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+  if (d.toDateString() === now.toDateString()) return hm;
+  return d.toLocaleDateString("fr-FR", { day: "2-digit", month: "2-digit" }) + " " + hm;
+}
+function runIcon(r) {
+  if (r.status !== "completed") return "⏳";
+  return { success: "✅", failure: "❌", cancelled: "⚪", skipped: "⚪", timed_out: "❌" }[r.conclusion] || "⚪";
+}
+function runLabel(r) {
+  if (r.event === "schedule") return "Passage automatique";
+  const k = launchKindFor(r);
+  return k ? LAUNCHES[k].label : "Lancement manuel";
+}
+function renderRuns() {
+  $("runs-link").href = `https://github.com/${cfg.repo}/actions/workflows/${WORKFLOW_FILE}`;
+  const st = $("run-status");
+  const done = (runs || []).find((r) => r.status === "completed");
+  if (!done) { st.textContent = ""; st.className = "status"; }
+  else if (done.conclusion === "success") { st.textContent = "● dernier passage " + fmtTime(done.created_at); st.className = "status ok"; }
+  else { st.textContent = "● dernier passage en échec"; st.className = "status bad"; }
+  const box = $("runs"); box.replaceChildren();
+  if (runs === null) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Chargement…")); return; }
+  if (!runs.length) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Aucun lancement trouvé.")); return; }
+  for (const r of runs) {
+    box.append(clickable(el("div", { class: "item" },
+      el("div", { class: "em" }, runIcon(r)),
+      el("div", { class: "grow" }, el("div", { class: "line" }, runLabel(r)),
+        r.status !== "completed" ? el("div", { class: "muted small" }, "en cours") : null),
+      el("span", { class: "muted small" }, fmtTime(r.created_at)),
+      el("span", { class: "chev" }, "›")), () => window.open(r.html_url, "_blank", "noopener")));
+  }
+}
+
 // ---------- affichage ----------
 function feedsDirty() { return serializeFeeds() !== savedText; }
 function relaysDirty() { return serializeRelays() !== relaysSaved; }
 function settingsDirty() { return serializeSettings() !== settingsSaved; }
 function filtersDirty() { return serializeFilters() !== filtersSaved; }
 function isDirty() { return feedsDirty() || relaysDirty() || settingsDirty() || filtersDirty(); }
-
-function renderFilters() {
-  const box = $("filters"); box.replaceChildren();
-  if (!filters.length) box.append(el("div", { class: "muted small", style: "padding:8px 0" }, "Aucun filtre : tous les articles sont publiés."));
-  filters.forEach((f, i) => {
-    box.append(el("div", { class: "feed" },
-      el("div", { class: "info" },
-        el("div", {}, (f.champ === "url" ? "Adresse contient " : "Titre contient "), el("span", { class: "secret" }, f.texte)),
-        el("div", { class: "url" }, f.compte ? "compte " + f.compte : "tous les flux")),
-      el("button", { type: "button", class: "link", onclick: () => openForm({ mode: "filter-edit", index: i }) }, "Modifier")));
-  });
+function changeCount() {
+  let n = 0;
+  if (feedsDirty()) n += Math.max(1, diffCount(feeds.map(feedLine), savedFeedLines()));
+  if (relaysDirty()) n += Math.max(1, diffCount(relays.map(relayLine), savedRelayLines()));
+  if (filtersDirty()) n += Math.max(1, diffCount(filters.map(filterLine), savedFilterLines()));
+  if (settingsDirty()) n += 1;
+  return n;
 }
+
 function updateSavebar() {
   $("s-error").textContent = settingsError();
-  $("savebar").classList.toggle("hidden", !isDirty());
-}
-
-function renderRelays() {
-  const box = $("relays"); box.replaceChildren();
-  const nb = $("relays-notice"); nb.replaceChildren();
-  if (!relays.some((r) => r.on))
-    nb.append(el("div", { class: "notice error", style: "margin:10px 0 0" }, "Aucun relais actif : actus-rss ne pourrait rien publier."));
-  relays.forEach((r, i) => {
-    box.append(el("div", { class: "feed" },
-      el("div", { class: "info" },
-        el("div", { style: r.on ? "" : "color:var(--muted);text-decoration:line-through" }, r.url.replace(/^wss?:\/\//, "")),
-        el("div", { class: "url" }, r.on ? "actif" : "inactif")),
-      el("button", { type: "button", class: "link", onclick: () => openForm({ mode: "relay-edit", index: i }) }, "Modifier")));
-  });
+  const dirty = isDirty();
+  $("savebar").classList.toggle("hidden", !dirty);
+  if (dirty) {
+    const n = changeCount();
+    $("savebar-text").replaceChildren(el("b", {}, n + (n > 1 ? " modifications" : " modification")), " non enregistrée" + (n > 1 ? "s" : ""));
+  }
+  $("dot-comptes").classList.toggle("hidden", !feedsDirty());
+  $("dot-filtres").classList.toggle("hidden", !filtersDirty());
+  $("dot-reglages").classList.toggle("hidden", !(relaysDirty() || settingsDirty()));
+  $("s-freq").style.background = settingsDirty() ? "var(--warn-bg)" : "";
 }
 
 function secretBadge(account) {
   const name = secretNameFor(account);
-  if (secretNames === null) return el("span", { class: "badge neutral" }, "clé : " + name);
+  if (secretNames === null) return null;
   return secretNames.has(name)
-    ? el("span", { class: "badge ok" }, "clé configurée")
+    ? el("span", { class: "badge ok" }, "clé OK")
     : el("span", { class: "badge warn" }, "clé manquante");
 }
 
-function render() {
-  $("repo-label").textContent = cfg.repo;
+function renderAccounts() {
   const list = $("accounts"); list.replaceChildren();
   const accounts = accountsInOrder();
+  const saved = savedFeedLines();
   $("empty").classList.toggle("hidden", accounts.length > 0);
 
   for (const acc of accounts) {
     const items = feeds.map((f, i) => ({ f, i })).filter((x) => x.f.account === acc);
     const card = el("div", { class: "card" });
-    const missing = secretNames !== null && !secretNames.has(secretNameFor(acc));
-    card.append(el("div", { class: "account-head" },
-      el("div", { class: "grow" },
-        el("h2", {}, acc),
-        el("div", { class: "muted small" }, items.length + " flux", " · ", secretBadge(acc))),
-      el("button", { type: "button", class: "link", onclick: () => openForm({ mode: "account-rename", account: acc }) }, "Renommer")));
-    if (missing) {
+    card.append(el("div", { class: "head" },
+      el("div", { class: "av" }, ACCOUNT_EMOJI),
+      el("div", { class: "grow" }, el("div", { class: "name" }, acc), el("div", { class: "mono muted" }, secretNameFor(acc))),
+      secretBadge(acc),
+      el("button", { type: "button", class: "icon", "aria-label": "Modifier le compte " + acc,
+        onclick: () => openForm({ mode: "account-rename", account: acc }) }, "✎")));
+    if (secretNames !== null && !secretNames.has(secretNameFor(acc))) {
       card.append(el("div", { class: "notice warn", style: "margin:10px 0 0" },
-        "Crée le secret ", el("span", { class: "secret" }, secretNameFor(acc)),
+        "Crée le secret ", el("span", { class: "mono" }, secretNameFor(acc)),
         " (Settings → Secrets and variables → Actions) avec la clé nsec de ce compte, sinon il ne publiera pas."));
     }
     const box = el("div", { class: "feeds" });
     for (const { f, i } of items) {
-      box.append(el("div", { class: "feed" },
-        el("div", { class: "emoji" }, f.emoji || "·"),
-        el("div", { class: "info" },
-          el("div", {}, domainOf(f.url), f.tags ? el("span", { class: "muted small" }, "  #" + f.tags.split(/\s+/).join(" #")) : null,
-            f.max ? el("span", { class: "badge neutral", style: "margin-left:6px" }, "max " + f.max) : null,
-            f.cat ? null : el("span", { class: "badge neutral", style: "margin-left:6px" }, "sans catégories")),
-          el("div", { class: "url" }, f.url)),
-        el("button", { type: "button", class: "link", onclick: () => openForm({ mode: "feed-edit", index: i }) }, "Modifier")));
+      const tags = f.tags.split(/\s+/).filter(Boolean);
+      box.append(clickable(el("div", { class: "item" + (saved.includes(feedLine(f)) ? "" : " changed") },
+        el("div", { class: "em" }, f.emoji || ""),
+        el("div", { class: "grow" },
+          el("div", { class: "url" }, f.url.replace(/^https?:\/\/(www\.)?/, ""),
+            f.max ? el("span", { class: "badge neutral" }, "max " + f.max) : null,
+            f.cat ? null : el("span", { class: "badge neutral" }, "sans catégories")),
+          tags.length ? el("div", { class: "tags" }, tags.map((t) => "#" + t).join(" ")) : null),
+        el("span", { class: "chev" }, "›")), () => openForm({ mode: "feed-edit", index: i })));
     }
     card.append(box);
-    card.append(el("div", { class: "actions", style: "margin-top:8px" },
-      el("button", { type: "button", onclick: () => openForm({ mode: "feed-new", account: acc }) }, "+ Ajouter un flux")));
+    card.append(el("button", { type: "button", class: "link add", onclick: () => openForm({ mode: "feed-new", account: acc }) }, "+ Ajouter un flux"));
     list.append(card);
   }
 
@@ -610,10 +814,70 @@ function render() {
       invalidLines.length + " ligne(s) de feeds.txt ne respectent pas le format « adresse compte emoji #hashtags ». Elles sont conservées en commentaire à l'enregistrement :"));
     for (const l of invalidLines) inv.append(el("div", { class: "url muted small" }, l));
   }
+}
 
-  renderRelays();
+function renderFilters() {
+  const box = $("filters"); box.replaceChildren();
+  const saved = savedFilterLines();
+  if (!filters.length) {
+    box.append(el("div", { class: "card muted" }, "Aucun filtre : tous les articles sont publiés."));
+    return;
+  }
+  const groups = [""];
+  for (const f of filters) if (f.compte && !groups.includes(f.compte)) groups.push(f.compte);
+  for (const g of groups) {
+    const items = filters.map((f, i) => ({ f, i })).filter((x) => x.f.compte === g);
+    if (!items.length && g) continue;
+    const card = el("div", { class: "card" },
+      g ? sectionHead(ACCOUNT_EMOJI, g, accountsInOrder().includes(g) ? "Seulement pour ce compte" : "Compte absent de la liste des flux")
+        : sectionHead("🌐", "Tous les flux", "S'appliquent à tous les comptes"));
+    const list = el("div", {});
+    if (!items.length) list.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Aucun filtre commun."));
+    for (const { f, i } of items) {
+      list.append(clickable(el("div", { class: "item" + (saved.includes(filterLine(f)) ? "" : " changed") },
+        el("div", { class: "grow line" }, f.champ === "url" ? "Adresse contient " : "Titre contient ", el("span", { class: "mono" }, f.texte)),
+        el("span", { class: "chev" }, "›")), () => openForm({ mode: "filter-edit", index: i })));
+    }
+    card.append(list);
+    card.append(el("button", { type: "button", class: "link add", onclick: () => openForm({ mode: "filter-new", compte: g }) },
+      g ? "+ Ajouter un filtre pour " + g : "+ Ajouter un filtre commun"));
+    box.append(card);
+  }
+}
+
+function renderRelays() {
+  const box = $("relays"); box.replaceChildren();
+  const nb = $("relays-notice"); nb.replaceChildren();
+  const saved = savedRelayLines();
+  if (!relays.some((r) => r.on))
+    nb.append(el("div", { class: "notice error", style: "margin:10px 0 0" }, "Aucun relais actif : actus-rss ne pourrait rien publier."));
+  relays.forEach((r, i) => {
+    box.append(clickable(el("div", { class: "item" + (saved.includes(relayLine(r)) ? "" : " changed") },
+      el("div", { class: "grow line" + (r.on ? "" : " off") }, r.url),
+      el("span", { class: "badge " + (r.on ? "ok" : "neutral") }, r.on ? "actif" : "inactif"),
+      el("span", { class: "chev" }, "›")), () => openForm({ mode: "relay-edit", index: i })));
+  });
+}
+
+function render() {
+  $("repo-label").textContent = cfg.repo + " · " + freqLabel(freqSaved);
+  $("conn-repo").textContent = cfg.repo;
+  renderAccounts();
   renderFilters();
+  renderRelays();
   updateSavebar();
+}
+
+function showTab(name) {
+  if (!["comptes", "filtres", "reglages", "suivi"].includes(name)) name = "comptes";
+  currentTab = name;
+  for (const t of document.querySelectorAll(".tab")) {
+    const on = t.dataset.tab === name;
+    t.classList.toggle("on", on); t.setAttribute("aria-selected", on ? "true" : "false");
+  }
+  for (const p of document.querySelectorAll(".pane")) p.classList.toggle("hidden", p.id !== "tab-" + name);
+  try { history.replaceState(null, "", "#" + name); } catch (e) {}
+  if (name === "suivi" && loaded) loadRuns();
 }
 
 function showView(name) {
@@ -629,8 +893,8 @@ function openForm(state) {
   const isAccountOnly = state.mode === "account-rename";
   const isRelay = state.mode.startsWith("relay");
   const isFilter = state.mode.startsWith("filter");
-  const titles = { "feed-new": "Ajouter un flux", "feed-edit": "Modifier le flux",
-                   "account-new": "Nouveau compte", "account-rename": "Renommer le compte",
+  const titles = { "feed-new": "Ajouter un flux à « " + (state.account || "") + " »", "feed-edit": "Modifier le flux",
+                   "account-new": "Nouveau compte", "account-rename": "Modifier le compte",
                    "relay-new": "Ajouter un relais", "relay-edit": "Modifier le relais",
                    "filter-new": "Ajouter un filtre", "filter-edit": "Modifier le filtre" };
   $("form-title").textContent = titles[state.mode];
@@ -639,7 +903,7 @@ function openForm(state) {
   $("form-relay-wrap").classList.toggle("hidden", !isRelay);
   $("form-filter-wrap").classList.toggle("hidden", !isFilter);
   if (isFilter) {
-    const fl = state.mode === "filter-edit" ? filters[state.index] : { compte: "", champ: "url", texte: "" };
+    const fl = state.mode === "filter-edit" ? filters[state.index] : { compte: state.compte || "", champ: "url", texte: "" };
     const sel = $("f-fcompte"); sel.replaceChildren(el("option", { value: "" }, "Tous les flux"));
     const accs = accountsInOrder();
     if (fl.compte && !accs.includes(fl.compte)) accs.push(fl.compte);
@@ -756,7 +1020,7 @@ async function connect() {
   try {
     await loadAll();
     saveCfg(); $("in-token").value = "";
-    showView("main"); render(); notify("");
+    showView("main"); showTab(currentTab); render(); notify("");
   } catch (e) {
     $("connect-error").textContent = explain(e);
   } finally {
@@ -768,17 +1032,27 @@ function openSettings() {
   if (isDirty() && !confirm("Des modifications ne sont pas enregistrées. Continuer ?")) return;
   $("in-repo").value = cfg.repo;
   $("in-token").placeholder = cfg.token ? "Jeton enregistré (laisser vide pour le garder)" : "github_pat_…";
-  $("btn-forget").classList.toggle("hidden", !cfg.token);
+  $("btn-back").classList.toggle("hidden", !(loaded && cfg.token));
+  $("savebar").classList.add("hidden");
   showView("connect");
 }
 
+for (const t of document.querySelectorAll(".tab")) t.addEventListener("click", () => showTab(t.dataset.tab));
 $("btn-connect").addEventListener("click", connect);
 $("btn-settings").addEventListener("click", openSettings);
-$("btn-forget").addEventListener("click", () => { forgetToken(); $("btn-forget").classList.add("hidden");
-  $("in-token").placeholder = "github_pat_…"; notify("Jeton supprimé de ce navigateur.", "ok"); });
+$("btn-back").addEventListener("click", () => { showView("main"); render(); });
+$("btn-forget").addEventListener("click", () => {
+  if (!confirm("Oublier le jeton enregistré dans ce navigateur ? Il faudra le coller à nouveau pour administrer actus-rss.")) return;
+  forgetToken(); loaded = false; openSettings(); $("btn-back").classList.add("hidden");
+  notify("Jeton supprimé de ce navigateur.", "ok");
+});
 $("btn-new-account").addEventListener("click", () => openForm({ mode: "account-new" }));
 $("btn-new-relay").addEventListener("click", () => openForm({ mode: "relay-new" }));
 $("btn-new-filter").addEventListener("click", () => openForm({ mode: "filter-new" }));
+$("btn-run-analyse").addEventListener("click", () => launch("analyse"));
+$("btn-run-apercu").addEventListener("click", () => launch("apercu"));
+$("btn-run-publier").addEventListener("click", () => launch("publier"));
+$("btn-refresh").addEventListener("click", loadRuns);
 $("btn-cancel").addEventListener("click", closeForm);
 $("btn-ok").addEventListener("click", submitForm);
 $("btn-delete").addEventListener("click", deleteFromForm);
@@ -791,6 +1065,8 @@ $("btn-discard").addEventListener("click", () => { if (confirm("Annuler toutes l
 window.addEventListener("beforeunload", (e) => { if (isDirty()) { e.preventDefault(); e.returnValue = ""; } });
 
 loadCfg();
+currentTab = (location.hash || "").replace("#", "") || "comptes";
+showTab(currentTab);
 if (cfg.repo && cfg.token) {
   showView("main"); $("repo-label").textContent = cfg.repo + " · chargement…";
   loadAll().then(render).catch((e) => { openSettings(); $("connect-error").textContent = explain(e); });
