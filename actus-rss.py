@@ -7,6 +7,7 @@ Utilisation :
   python actus-rss.py            -> publie les nouveaux articles de chaque compte
   python actus-rss.py --genkey   -> génère une nouvelle paire de clés (à faire sur ton ordi)
   python actus-rss.py --apercu   -> affiche les notes qui seraient publiées, sans rien envoyer
+  python actus-rss.py --analyse  -> liste tous les articles des flux (adresse, type), pour choisir des filtres
   python actus-rss.py --preparer -> indique au workflow s'il faut publier, et pour quels comptes
   python actus-rss.py --compte X -> traite un seul compte (clé dans la variable NOSTR_NSEC)
 
@@ -29,7 +30,8 @@ import secrets
 import sys
 import time
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
+from collections import Counter
+from urllib.parse import parse_qsl, unquote, urlencode, urlparse, urlunparse
 
 # ---------------------------------------------------------------- réglages
 EXTRAIT = 0            # longueur max de l'extrait (0 = pas d'extrait : titre + lien seulement)
@@ -409,6 +411,60 @@ def format_note(e, feed):
     return "\n".join(lines), tags
 
 
+# ----------------------------------------------------------------- analyse
+def content_types(e):
+    """Types de contenu déclarés par le flux pour un article (image, vidéo, audio…)."""
+    types = []
+    for m in (e.get("media_content") or []) + (e.get("enclosures") or []):
+        t = m.get("medium") or (m.get("type") or "").split("/")[0]
+        if t and t not in types:
+            types.append(t)
+    return types
+
+
+def guess_kind(e, path):
+    """Indices simples (vidéo, audio/podcast, direct) pour repérer les contenus à filtrer."""
+    title = clean_text(e.get("title")).lower()
+    types = content_types(e)
+    kinds = []
+    if "video" in types or re.search(r"vid[eé]os?(/|-|$)", path):
+        kinds.append("VIDÉO")
+    if "audio" in types or "podcast" in path:
+        kinds.append("AUDIO/PODCAST")
+    if "🔴" in title or "en direct" in title or re.search(r"(^|/|-)(live|direct)(/|-|$)", path):
+        kinds.append("DIRECT")
+    return kinds
+
+
+def analyse_feed(url, parsed):
+    """Affiche tous les articles d'un flux et un résumé, pour décider des filtres."""
+    entries = parsed.entries
+    print(f"\n===== {url} : {len(entries)} article(s) =====")
+    sections, kinds_count = Counter(), Counter()
+    for i, e in enumerate(entries, 1):
+        link = clean_link((e.get("link") or "").strip())
+        path = unquote(urlparse(link).path)
+        section = "/".join(path.strip("/").split("/")[:2]) or "(racine)"
+        sections[section] += 1
+        kinds = guess_kind(e, path.lower())
+        kinds_count.update(kinds)
+        cats = [t.get("term") or t.get("label") for t in (e.get("tags") or [])]
+        print(f"{i:>3}. {clean_text(e.get('title'))}")
+        print(f"     adresse : {path}")
+        if cats:
+            print(f"     catégories : {', '.join(c for c in cats if c)}")
+        types = content_types(e)
+        if types:
+            print(f"     contenu déclaré : {', '.join(types)}")
+        if kinds:
+            print(f"     >>> {' + '.join(kinds)}")
+    print(f"--- résumé {url}")
+    print("    rubriques (début de l'adresse) : "
+          + ", ".join(f"/{s} ×{n}" for s, n in sections.most_common()))
+    print("    contenus repérés : "
+          + (", ".join(f"{k} ×{n}" for k, n in kinds_count.items()) or "aucun"))
+
+
 # --------------------------------------------------------------- programme
 def main():
     if "--genkey" in sys.argv:
@@ -442,6 +498,14 @@ def main():
         # Le workflow traite un compte à la fois et ne lui donne que sa clé (NOSTR_NSEC).
         only = sys.argv[sys.argv.index("--compte") + 1]
         accounts = {only: accounts.get(only, [])}
+    if "--analyse" in sys.argv:
+        # Liste tous les articles de chaque flux, sans rien publier ni enregistrer.
+        for account, feeds in accounts.items():
+            print(f"\n########## compte {account}")
+            for feed in feeds:
+                analyse_feed(feed["url"], fetch_feed(feed["url"]))
+        return
+
     relays = load_relays()
     print(f"Fréquence : toutes les {settings['frequence']} min")
     if not preview:
