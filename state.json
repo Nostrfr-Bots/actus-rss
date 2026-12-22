@@ -277,6 +277,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20261222-la-france-traverse-une-crise-de-la-coca%C3%AFne-avec-une-nouvelle-ann%C3%A9e-record-de-saisies",
    "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
    "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
    "https://www.france24.com/fr/%C3%A9co-tech/20261222-pourquoi-scandale-nvidia-trump-huang-fait-trembler-%C3%A9tats-unis-course-ia",
@@ -378,6 +379,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "f066336a-fe3c-11f1-8a32-758574d0d22e",
   "7aaf9af2-fe33-11f1-b1d8-7995da62ce94",
   "4ccd5218-fe43-11f1-8e7d-ef2d249d8fc8",
   "daf4d4c6-fe43-11f1-8af0-1718458b450f",
@@ -511,11 +513,34 @@
     "total": 4,
     "echec": []
    }
+  },
+  "france24": {
+   "jours": {
+    "2026-12-22": {
+     "notes": 1,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1797974606,
+    "cle_manquante": false,
+    "flux_erreur": [],
+    "nouveaux_flux": []
+   },
+   "derniere": 1797974608,
+   "relais": {
+    "t": 1797974607,
+    "total": 4,
+    "echec": []
+   }
   }
  },
  "_npub": {
   "lexpress": "npub132f2suurpj7hrvew2kh73tmhue4ar5yg2ayg8f47v9kk6az4lwhs7ccsgt",
   "journalducoin": "npub17x7cq2fgatk0vxk0f3j2m349w3zagr8u643z5ewuakeh80m56xlqdmnduq",
-  "20minutes": "npub17jduk6pumwu4w5qa8lwrguh48svtf5dfze0p3a70puj3e7v2cmysh3tkyk"
+  "20minutes": "npub17jduk6pumwu4w5qa8lwrguh48svtf5dfze0p3a70puj3e7v2cmysh3tkyk",
+  "france24": "npub1l7a67y9jhgcj724cy46cdtcffnc26232hqnw6geg9eh6093yn3tsz0yndm"
  }
 }
