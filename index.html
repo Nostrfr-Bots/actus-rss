@@ -118,7 +118,7 @@ select { -webkit-appearance: none; appearance: none; padding-right: 40px;
 .npub { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--link);
   background: none; border: none; padding: 0; min-height: 0; margin-top: 2px; text-align: left; cursor: pointer; }
 .npub.none { cursor: default; font-family: inherit; font-style: italic; color: var(--muted); }
-.edit { width: 40px; height: 40px; min-height: 0; padding: 0; border-radius: 50%; border: none; flex-shrink: 0;
+.edit { width: 40px; height: 40px; min-height: 0; padding: 0; margin-top: -8px; margin-right: -8px; border-radius: 50%; border: none; flex-shrink: 0;
   background: none; color: var(--link); display: flex; align-items: center; justify-content: center; align-self: flex-start; }
 .edit svg { width: 24px; height: 24px; }
 .feeds { margin-top: 0; }
@@ -131,7 +131,7 @@ select { -webkit-appearance: none; appearance: none; padding-right: 40px;
 .url .badge { margin-left: 4px; }
 .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
 .badge.tag { background: var(--accent-bg); color: var(--accent); }
-.chev { color: var(--link); font-size: 20px; padding: 0 2px; }
+.chev { color: var(--link); font-size: 28px; line-height: 1; padding: 0 2px; }
 .add { margin-top: 6px; }
 
 /* listes simples (filtres, relais, lancements) */
@@ -889,8 +889,9 @@ function renderAccounts() {
           el("div", { class: "url" }, f.url.replace(/^https?:\/\/(www\.)?/, "")),
           tags.length ? el("div", { class: "chips" }, ...tags.map((t) => el("span", { class: "badge tag" }, "#" + t))) : null,
           el("div", { class: "chips" },
-            el("span", { class: "badge neutral" }, f.max ? f.max + (f.max === "1" ? " article maximum" : " articles maximum") : "tous les articles"),
-            el("span", { class: "badge neutral" }, f.cat ? "catégories en hashtags" : "sans catégories"))),
+            el("span", { class: "badge neutral" }, f.cat ? "catégories en hashtags" : "sans catégories")),
+          el("div", { class: "chips" },
+            el("span", { class: "badge neutral" }, f.max ? f.max + (f.max === "1" ? " article maximum" : " articles maximum") : "tous les articles"))),
         el("span", { class: "chev" }, "›")), () => openForm({ mode: "feed-edit", index: i })));
     }
     card.append(box);
