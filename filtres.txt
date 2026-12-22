@@ -22,3 +22,4 @@ france24 titre: 🔴
 20minutes url: -direct-
 lexpress url: /styles/
 20minutes url: -toute-info-2-minutes-
+france24 url: -en-direct-
