@@ -219,6 +219,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump",
    "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord",
    "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
    "https://www.france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages",
@@ -232,6 +233,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "f8f90d4a-fdb5-11f1-885d-2f24b0bad46d",
   "2fe34f70-fda0-11f1-85d3-6d0f12882406",
   "b14f7f30-fd9a-11f1-b128-09bf3cf39270",
   "c3505452-fd86-11f1-82fb-d10dda036e5e",
