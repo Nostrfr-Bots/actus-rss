@@ -17,4 +17,4 @@ titre: 🔴
 # Pour un compte seulement
 20minutes url: -direct-
 lexpress url: /styles/
-20minutes url: /arts-stars/
+20minutes url: /cinema/
