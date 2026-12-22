@@ -13,8 +13,8 @@ url: /partenaires/
 url: /podcasts/
 url: notre-selection
 titre: 🔴
+url: /cinema/
 
 # Pour un compte seulement
 20minutes url: -direct-
 lexpress url: /styles/
-20minutes url: /cinema/
