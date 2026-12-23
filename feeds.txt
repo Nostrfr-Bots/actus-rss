@@ -25,3 +25,4 @@ https://www.france24.com/fr/info-en-continu/rss test 📎 categories=non
 https://www.france24.com/fr/rss test 📎 categories=non
 
 https://bitcoin.fr/feed/ actusbitcoin
+https://coinacademy.fr/actu/bitcoin?feed=gn actusbitcoin
