@@ -17,6 +17,8 @@ url: /cinema/
 url: /diaporama/
 url: /sport/
 url: /musique/
+url: /arts-stars/
+url: /serie/
 
 # Pour un compte seulement
 test inclusion: oui
