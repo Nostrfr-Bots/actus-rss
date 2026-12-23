@@ -166,6 +166,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/arts-stars/cinema/4270912-20261223-i-play-rocky-biopic-comprendre-sylvester-avant-devenir-stallone?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4271803-20261223-guerre-ukraine-valeri-zaloujny-principal-rival-zelensky-cas-presidentielle?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sport/basketball/pro_a/4271804-20261223-euroligue-jusqu-va-poursuivre-calvaire-asvel-tony-parker-lice-pire-serie-histoire?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271668-20261223-pourquoi-saint-etienne-toujours-prise-comme-exemple-parler-pire-ville-france?at_medium=display&at_campaign=149",
@@ -604,13 +605,13 @@
     },
     "2026-12-23": {
      "notes": 15,
-     "exclus": 6,
+     "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798028739,
+    "t": 1798032871,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
