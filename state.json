@@ -309,6 +309,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/culture/20261223-mort-clint-eastwood-cow-boy-solitaire-antiheros-legendaire",
    "https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9",
    "https://www.france24.com/fr/europe/20261223-ukraine-guerre-russie-stan-soldat-barman-raves-kiev",
    "https://www.france24.com/fr/culture/20261223-clint-eastwood-un-conservateur-qui-a-fini-par-prendre-ses-distances-avec-donald-trump",
@@ -443,6 +444,12 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "60a5f268-fec0-11f1-8e41-b34b48f370c7",
+  "63ed269a-fec4-11f1-b933-7d97e412e953",
+  "1ae54d5a-fec5-11f1-a3fa-5f62cb2fe8de",
+  "02061088-fecc-11f1-809c-0d93ebf6f892",
+  "e6293984-fec7-11f1-896b-77b932d606a1",
+  "75f07716-fec9-11f1-abb8-173c426f0e24",
   "48f638c4-fec2-11f1-b283-abbe027b2a42",
   "4aba3f6a-fec3-11f1-a536-c17a217164be",
   "af65a546-febc-11f1-8bdc-51e0dab16666",
@@ -632,21 +639,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 8,
-     "exclus": 13,
+     "notes": 9,
+     "exclus": 18,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798028758,
+    "t": 1798032887,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798018191,
+   "derniere": 1798032889,
    "relais": {
-    "t": 1798018188,
+    "t": 1798032888,
     "total": 4,
     "echec": []
    }
