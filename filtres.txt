@@ -20,19 +20,19 @@ url: /musique/
 
 # Pour un compte seulement
 test inclusion: oui
-actusbitcoin inclusion: oui
+lefilorange inclusion: oui
 france24 titre: 🔴
 20minutes url: -direct-
 lexpress url: /styles/
 20minutes url: -toute-info-2-minutes-
 france24 url: -en-direct-
-actusbitcoin ignorer url: /vidéo/
-actusbitcoin ignorer url: /émissions/
-actusbitcoin ignorer url: diaporama-
-actusbitcoin ignorer url: /partenaires/
-actusbitcoin ignorer url: /podcasts/
-actusbitcoin ignorer url: notre-selection
-actusbitcoin ignorer url: /cinema/
-actusbitcoin ignorer url: /diaporama/
-actusbitcoin ignorer url: /sport/
-actusbitcoin ignorer url: /musique/
+lefilorange ignorer url: /vidéo/
+lefilorange ignorer url: /émissions/
+lefilorange ignorer url: diaporama-
+lefilorange ignorer url: /partenaires/
+lefilorange ignorer url: /podcasts/
+lefilorange ignorer url: notre-selection
+lefilorange ignorer url: /cinema/
+lefilorange ignorer url: /diaporama/
+lefilorange ignorer url: /sport/
+lefilorange ignorer url: /musique/
