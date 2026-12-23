@@ -20,6 +20,7 @@ url: /musique/
 
 # Pour un compte seulement
 test inclusion: oui
+actusbitcoin inclusion: oui
 france24 titre: 🔴
 20minutes url: -direct-
 lexpress url: /styles/
