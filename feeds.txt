@@ -24,14 +24,14 @@ https://www.france24.com/fr/rss france24 📎 #actusfr #actualités #france24 ca
 https://www.france24.com/fr/info-en-continu/rss test 📎 categories=non
 https://www.france24.com/fr/rss test 📎 categories=non
 
-https://bitcoin.fr/feed/ lefilorange
-https://coinacademy.fr/actu/bitcoin?feed=gn lefilorange
-https://journalducoin.com/feed/ lefilorange
-https://cryptoast.fr/feed/ lefilorange
-https://www.cointribune.com/feed/ lefilorange
-https://www.franceinfo.fr/economie/bitcoin.rss lefilorange
-https://bitcoinmatin.fr/feed/ lefilorange
-https://theconversation.com/topics/bitcoin-29386/articles.atom lefilorange
-https://www.journaldugeek.com/tag/bitcoin/feed/ lefilorange
-https://www.presse-citron.net/tag/bitcoin/feed/ lefilorange
-https://fr.beincrypto.com/feed/ lefilorange
+https://bitcoin.fr/feed/ lefilorange 🔸 categories=non
+https://coinacademy.fr/actu/bitcoin?feed=gn lefilorange 🔸 categories=non
+https://journalducoin.com/feed/ lefilorange 🔸 categories=non
+https://cryptoast.fr/feed/ lefilorange 🔸 categories=non
+https://www.cointribune.com/feed/ lefilorange 🔸 categories=non
+https://www.franceinfo.fr/economie/bitcoin.rss lefilorange 🔸 categories=non
+https://bitcoinmatin.fr/feed/ lefilorange 🔸 categories=non
+https://theconversation.com/topics/bitcoin-29386/articles.atom lefilorange 🔸 categories=non
+https://www.journaldugeek.com/tag/bitcoin/feed/ lefilorange 🔸 categories=non
+https://www.presse-citron.net/tag/bitcoin/feed/ lefilorange 🔸 categories=non
+https://fr.beincrypto.com/feed/ lefilorange 🔸 categories=non
