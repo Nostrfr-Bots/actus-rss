@@ -319,6 +319,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+   "https://www.france24.com/fr/europe/20261223-effacer-m%C3%A9moire-russie-d%C3%A9truit-navires-xviiie-siecle-ukraine-unesco-patrimoine",
    "https://www.france24.com/fr/afrique/20261223-ebola-kenya-annonce-fin-premi%C3%A8re-%C3%A9pid%C3%A9mie-virus-sol",
    "https://www.france24.com/fr/culture/20261223-mort-clint-eastwood-cow-boy-solitaire-antiheros-legendaire",
    "https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9",
@@ -462,6 +464,15 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "90de99b8-fee2-11f1-a293-6fcefa4ebcef",
+  "1ed20792-fe29-11f1-8d49-7da5a71bd263",
+  "e8625cfc-fed7-11f1-a703-df0919104650",
+  "6fde9d5c-fed9-11f1-a013-df3c8cf856a3",
+  "168be5ee-fedd-11f1-9e66-c91f82960137",
+  "ce3de3c2-fedd-11f1-b79f-5533af184298",
+  "9cb49c14-fede-11f1-9243-4bfedb6772a4",
+  "23a75784-fedf-11f1-8d99-4b218f5362aa",
+  "a0cfc400-fee2-11f1-b583-a731ab9706b7",
   "f6d3fe38-fed4-11f1-be37-97829d863e4f",
   "ab568d34-fed6-11f1-ae08-755188220c60",
   "60a5f268-fec0-11f1-8e41-b34b48f370c7",
@@ -659,21 +670,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 10,
-     "exclus": 19,
+     "notes": 12,
+     "exclus": 26,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798036057,
+    "t": 1798039246,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798036058,
+   "derniere": 1798039251,
    "relais": {
-    "t": 1798036058,
+    "t": 1798039248,
     "total": 4,
     "echec": []
    }
