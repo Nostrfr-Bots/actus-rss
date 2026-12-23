@@ -332,6 +332,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/asie-pacifique/20261223-inde-mineurs-paient-prix-fort-essor-charbon-chinakuri-catastrophe-explosion-travail",
+   "https://www.france24.com/fr/europe/20261223-espagne-la-conservatrice-alvarez-de-toledo-%C3%A9lue-pr%C3%A9sidente-du-congr%C3%A8s-des-d%C3%A9put%C3%A9s-avec-le-soutien-de-l-extr%C3%AAme-droite",
    "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
    "https://www.france24.com/fr/europe/20261223-effacer-m%C3%A9moire-russie-d%C3%A9truit-navires-xviiie-siecle-ukraine-unesco-patrimoine",
    "https://www.france24.com/fr/afrique/20261223-ebola-kenya-annonce-fin-premi%C3%A8re-%C3%A9pid%C3%A9mie-virus-sol",
@@ -488,6 +490,9 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "0ff49c0c-fee8-11f1-bfcf-df0c75a3224a",
+  "46dc20dc-fef2-11f1-a893-1111647d98f4",
+  "1bb83518-fedd-11f1-844c-f5ca8fe8beb8",
   "f99c775e-feec-11f1-a55f-bf383e9b2e54",
   "295e41ac-fee8-11f1-8749-23fb60af0e65",
   "1088d9ce-fee5-11f1-82bc-d9611e950261",
@@ -701,21 +706,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 12,
-     "exclus": 33,
+     "notes": 14,
+     "exclus": 34,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798044961,
+    "t": 1798047716,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798039251,
+   "derniere": 1798047717,
    "relais": {
-    "t": 1798039248,
+    "t": 1798047718,
     "total": 4,
     "echec": []
    }
