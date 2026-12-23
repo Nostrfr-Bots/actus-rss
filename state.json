@@ -282,6 +282,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans",
+   "https://www.france24.com/fr/am%C3%A9riques/20261223-etats-unis-exercices-militaires-cuba-donald-trump-miguel-diaz-canel-intervention",
    "https://www.france24.com/fr/afrique/20261222-au-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-et-critiqu%C3%A9-par-l-opposant-sonko",
    "https://www.france24.com/fr/moyen-orient/20261222-apr%C3%A8s-sa-rencontre-avec-eisenkot-trump-minimise-les-chances-d-une-nouvelle-offensive-contre-l-iran",
    "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
@@ -392,6 +394,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "6675cfd0-fe73-11f1-ac2e-a14e67a32d1c",
+  "6e0cb5e8-fe72-11f1-9753-439458ade8ab",
   "f8e0ee7a-fe4d-11f1-ab39-eb43500817d9",
   "844579cc-fe1c-11f1-921a-45da942b5ba2",
   "9236cb4e-fe5d-11f1-ad71-9f8dce3ebd1c",
@@ -558,21 +562,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 3,
+     "notes": 5,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1797989479,
+    "t": 1797992613,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1797989480,
+   "derniere": 1797992615,
    "relais": {
-    "t": 1797989481,
+    "t": 1797992615,
     "total": 4,
     "echec": []
    }
