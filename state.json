@@ -163,6 +163,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/arts-stars/culture/4271786-20261223-mort-clint-eastwood-humaniste-droite-cineaste-fini-detourner-trump?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4270716-20261223-dit-repondra-plus-tard-pourquoi-plus-personne-repond-invitations?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/planete/environnement/4271610-20261223-sapin-celui-vivant-lyon-peut-louer-arbre-noel-rapporter-apres-fetes?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/espagne/4271776-20261223-espagne-centaines-habitants-petite-ville-partagent-gros-lot-loterie-noel?at_medium=display&at_campaign=149",
@@ -340,6 +341,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/arts-stars/culture/4271786-20261223-mort-clint-eastwood-humaniste-droite-cineaste-fini-detourner-trump",
    "https://www.20minutes.fr/societe/4270716-20261223-dit-repondra-plus-tard-pourquoi-plus-personne-repond-invitations",
    "https://www.20minutes.fr/planete/environnement/4271610-20261223-sapin-celui-vivant-lyon-peut-louer-arbre-noel-rapporter-apres-fetes",
    "https://www.20minutes.fr/monde/espagne/4271776-20261223-espagne-centaines-habitants-petite-ville-partagent-gros-lot-loterie-noel",
@@ -572,21 +574,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 10,
+     "notes": 11,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798014926,
+    "t": 1798018168,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798011783,
+   "derniere": 1798018170,
    "relais": {
-    "t": 1798011785,
+    "t": 1798018169,
     "total": 4,
     "echec": []
    }
