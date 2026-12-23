@@ -157,6 +157,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/arts-stars/culture/4237063-20261223-clint-eastwood-pilier-cinema-americain-mort-age-96-ans?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4271771-20261223-guerre-iran-tensions-israel-syrie-sait-rencontre-entre-trump-eisenkot?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/sciences/4271756-20261223-spacex-fusee-starship-elon-musk-reussit-retour-historique-terre?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271755-20261222-conditions-exemplarite-requises-portes-elysee-ferment-hamza-douane?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271754-20261222-presidentielle-2027-melenchon-declare-guerre-medias-selon-directeur-rsf?at_medium=display&at_campaign=149",
@@ -319,6 +321,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/arts-stars/culture/4237063-20261223-clint-eastwood-pilier-cinema-americain-mort-age-96-ans",
+   "https://www.20minutes.fr/monde/etats-unis/4271771-20261223-guerre-iran-tensions-israel-syrie-sait-rencontre-entre-trump-eisenkot",
    "https://www.20minutes.fr/high-tech/sciences/4271756-20261223-spacex-fusee-starship-elon-musk-reussit-retour-historique-terre",
    "https://www.20minutes.fr/societe/4271755-20261222-conditions-exemplarite-requises-portes-elysee-ferment-hamza-douane",
    "https://www.20minutes.fr/politique/4271754-20261222-presidentielle-2027-melenchon-declare-guerre-medias-selon-directeur-rsf",
@@ -526,21 +530,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 2,
+     "notes": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1797989465,
+    "t": 1797992594,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1797985258,
+   "derniere": 1797992596,
    "relais": {
-    "t": 1797985258,
+    "t": 1797992596,
     "total": 4,
     "echec": []
    }
