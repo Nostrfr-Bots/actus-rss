@@ -42,3 +42,7 @@ lefilorange ignorer url: /musique/
 20minutes url: /sport/
 20minutes url: /arts-stars/
 20minutes url: /animaux/
+20minutes url: /gaming/
+20minutes url: /guide-achat/
+20minutes url: /services/
+20minutes url: /jeux/
