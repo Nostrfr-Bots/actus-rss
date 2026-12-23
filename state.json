@@ -492,6 +492,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "dd67e7f8-fef6-11f1-bad0-55056fa136ce",
   "0ff49c0c-fee8-11f1-bfcf-df0c75a3224a",
   "46dc20dc-fef2-11f1-a893-1111647d98f4",
   "1bb83518-fedd-11f1-844c-f5ca8fe8beb8",
@@ -709,16 +710,21 @@
     },
     "2026-12-23": {
      "notes": 14,
-     "exclus": 34,
+     "exclus": 35,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798047716,
+    "t": 1798050296,
     "cle_manquante": false,
     "flux_erreur": [],
-    "nouveaux_flux": []
+    "nouveaux_flux": [
+     {
+      "url": "https://www.france24.com/fr/info-en-continu/rss",
+      "articles": 15
+     }
+    ]
    },
    "derniere": 1798047717,
    "relais": {
@@ -787,5 +793,22 @@
   "journalducoin": "npub17x7cq2fgatk0vxk0f3j2m349w3zagr8u643z5ewuakeh80m56xlqdmnduq",
   "20minutes": "npub17jduk6pumwu4w5qa8lwrguh48svtf5dfze0p3a70puj3e7v2cmysh3tkyk",
   "france24": "npub1l7a67y9jhgcj724cy46cdtcffnc26232hqnw6geg9eh6093yn3tsz0yndm"
- }
+ },
+ "france24|https://www.france24.com/fr/info-en-continu/rss": [
+  "7fa4d806-fefb-11f1-901f-e5edf8d60561",
+  "621db11e-fefa-11f1-8f10-73278cd3d6b2",
+  "42b0fa08-fef9-11f1-9961-ddc6199768f7",
+  "dd67e7f8-fef6-11f1-bad0-55056fa136ce",
+  "beeff7e8-fef6-11f1-8966-d1f348f1c531",
+  "0ff49c0c-fee8-11f1-bfcf-df0c75a3224a",
+  "1cb6c3e2-fef3-11f1-9cc0-b15c5514b6ad",
+  "46dc20dc-fef2-11f1-a893-1111647d98f4",
+  "1bb83518-fedd-11f1-844c-f5ca8fe8beb8",
+  "e2637138-fef0-11f1-bd54-6719580f8a80",
+  "295e41ac-fee8-11f1-8749-23fb60af0e65",
+  "9fe6a174-feee-11f1-a0cd-6d18219a2034",
+  "f99c775e-feec-11f1-a55f-bf383e9b2e54",
+  "e04562b6-fee7-11f1-bacd-970a8eadb8d4",
+  "29986b8c-feea-11f1-83c2-4d1a12f24aad"
+ ]
 }
