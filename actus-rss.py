@@ -315,6 +315,8 @@ def parse_feed_line(line):
     url, account, rest = tokens[0], tokens[1].lower(), tokens[2:]
     if not ACCOUNT_RE.match(account):
         return f"nom de compte « {tokens[1]} » invalide (lettres, chiffres, - ou _)"
+    if account in RESERVED:
+        return f"nom de compte « {account} » réservé aux filtres : choisis un autre nom"
     emoji, hashtags, limit, categories = "", [], None, True
     for tok in rest:
         if tok.lower().startswith("categories="):
@@ -453,7 +455,15 @@ def endgroup():
 
 
 # ----------------------------------------------------------------- filtres
-FILTER_RE = re.compile(r"^(?:([a-z0-9][a-z0-9_-]*)\s+)?(url|titre)\s*:\s*(.+)$", re.IGNORECASE)
+# filtres.txt, une règle par ligne (champ : url, titre ou categorie) :
+#   [compte] champ: texte          exclusion (sans compte : pour tous les flux)
+#   compte seulement champ: texte  inclusion : le compte ne publie que ce qui correspond
+#   compte ignorer champ: texte    règle commune désactivée pour ce compte
+#   compte inclusion: oui          active les règles « seulement » du compte
+FIELDS = {"url": "url", "titre": "titre", "categorie": "categorie", "categories": "categorie"}
+RULE_RE = re.compile(r"^(?P<pre>[^:]*?)\s*\b(?P<champ>url|titre|cat[eé]gories?)\s*:\s*(?P<texte>.+)$", re.IGNORECASE)
+SWITCH_RE = re.compile(r"^(?P<compte>[a-z0-9][a-z0-9_-]*)\s+inclusion\s*:\s*(?P<valeur>oui|non)$", re.IGNORECASE)
+RESERVED = {"seulement", "ignorer", "inclusion"}  # mots interdits comme nom de compte
 
 
 def normalize(text):
@@ -463,37 +473,66 @@ def normalize(text):
 
 
 def load_filters():
-    """filtres.txt : une règle par ligne, « [compte] url: texte » ou « [compte] titre: texte ».
-
-    Sans compte, la règle vaut pour tous les flux. Fichier absent : aucun filtre.
-    """
-    filters = []
+    """Lit filtres.txt (fichier facultatif). Renvoie :
+    communs : exclusions pour tous les flux ; exclusions / inclusions : par compte ;
+    ignorer : par compte, les règles communes désactivées ; inclusion : comptes qui l'ont activée."""
+    filters = {"communs": [], "exclusions": {}, "inclusions": {}, "ignorer": {}, "inclusion": set()}
     if not FILTERS_FILE.exists():
         return filters
     for num, line in enumerate(FILTERS_FILE.read_text(encoding="utf-8").splitlines(), 1):
         line = line.strip()
         if not line or line.startswith("#"):
             continue
-        m = FILTER_RE.match(line)
-        if not m:
-            sys.exit(f"filtres.txt ligne {num} : format attendu « [compte] url: texte » "
-                     f"ou « [compte] titre: texte » :\n  {line}")
-        account, field, value = (m.group(1) or "").lower(), m.group(2).lower(), m.group(3).strip()
-        filters.append({"compte": account, "champ": field, "texte": value,
-                        "cle": normalize(value), "regle": line})
+        sw = SWITCH_RE.match(line)
+        if sw:
+            if sw["valeur"].lower() == "oui":
+                filters["inclusion"].add(sw["compte"].lower())
+            continue
+        m = RULE_RE.match(line)
+        pre = (m["pre"].lower().split() if m else [])
+        ok = m and len(pre) <= 2 and (len(pre) < 2 or pre[1] in ("seulement", "ignorer")) \
+            and not (pre and pre[0] in RESERVED)
+        if not ok:
+            sys.exit(f"filtres.txt ligne {num} : format attendu « [compte] url|titre|categorie: texte », "
+                     f"« compte seulement … », « compte ignorer … » ou « compte inclusion: oui » :\n  {line}")
+        champ = FIELDS[normalize(m["champ"])]
+        rule = {"champ": champ, "texte": m["texte"].strip(), "cle": normalize(m["texte"].strip()), "regle": line}
+        if not pre:
+            filters["communs"].append(rule)
+        elif len(pre) == 1:
+            filters["exclusions"].setdefault(pre[0], []).append(rule)
+        elif pre[1] == "seulement":
+            filters["inclusions"].setdefault(pre[0], []).append(rule)
+        else:
+            filters["ignorer"].setdefault(pre[0], set()).add((champ, rule["cle"]))
     return filters
 
 
-def excluded_by(e, account, filters):
-    """Renvoie la règle qui exclut l'article, ou None."""
-    link = normalize(unquote(clean_link((e.get("link") or "").strip())))
-    title = normalize(clean_text(e.get("title")))
-    for f in filters:
-        if f["compte"] and f["compte"] != account:
-            continue
-        if f["cle"] in (link if f["champ"] == "url" else title):
-            return f["regle"]
-    return None
+def article_fields(e):
+    """Textes comparés aux règles : adresse (décodée, sans pisteurs), titre, catégories."""
+    return {"url": normalize(unquote(clean_link((e.get("link") or "").strip()))),
+            "titre": normalize(clean_text(e.get("title"))),
+            "categorie": normalize("\n".join(t.get("term") or t.get("label") or "" for t in (e.get("tags") or [])))}
+
+
+def judge(e, account, filters):
+    """Décide pour un article : (raison de l'exclusion ou None, règle d'inclusion retenue ou None)."""
+    text = article_fields(e)
+    match = lambda r: r["cle"] in text[r["champ"]]
+    included = None
+    inclusions = filters["inclusions"].get(account) if account in filters["inclusion"] else None
+    if inclusions:  # inclusion activée et au moins une règle : il faut en vérifier une
+        included = next((r["regle"] for r in inclusions if match(r)), None)
+        if not included:
+            return "hors sélection", None
+    ignored = filters["ignorer"].get(account, set())
+    for r in filters["communs"]:
+        if (r["champ"], r["cle"]) not in ignored and match(r):
+            return r["regle"], included
+    for r in filters["exclusions"].get(account, []):
+        if match(r):
+            return r["regle"], included
+    return None, included
 
 
 # ----------------------------------------------------------------- analyse
@@ -524,14 +563,15 @@ def guess_kind(e, path):
 def analyse_feed(url, parsed, account, filters):
     """Affiche tous les articles d'un flux (dans un bloc repliable) et son résumé.
 
-    Renvoie la liste [(article, règle d'exclusion ou None)] pour la synthèse du compte.
+    Renvoie la liste [(article, raison de l'exclusion ou None)] pour la synthèse du compte.
     """
     entries = parsed.entries
-    results = [(e, excluded_by(e, account, filters)) for e in entries]
+    verdicts = [judge(e, account, filters) for e in entries]
+    results = [(e, rule) for e, (rule, _) in zip(entries, verdicts)]
     nb_excl = sum(1 for _, r in results if r)
     group(f"{url} : {len(entries)} article(s), {nb_excl} exclu(s) — appuyer pour voir le détail")
     sections, kinds_count, excluded_count = Counter(), Counter(), Counter()
-    for i, (e, rule) in enumerate(results, 1):
+    for i, ((e, rule), (_, included)) in enumerate(zip(results, verdicts), 1):
         link = clean_link((e.get("link") or "").strip())
         path = unquote(urlparse(link).path)
         section = "/".join(path.strip("/").split("/")[:2]) or "(racine)"
@@ -550,6 +590,8 @@ def analyse_feed(url, parsed, account, filters):
             print(f"        contenu déclaré : {', '.join(types)}")
         if kinds:
             print("        " + color(f">>> {' + '.join(kinds)}", YELLOW))
+        if included:
+            print("        " + color(f"SÉLECTIONNÉ ({included})", GREEN))
         if rule:
             excluded_count[rule] += 1
             print("        " + color(f"EXCLU ({rule})", RED))
@@ -566,9 +608,23 @@ def analyse_feed(url, parsed, account, filters):
     return results
 
 
+def describe_filters(account, filters):
+    """Rappel des règles qui s'appliquent au compte (en tête de son analyse)."""
+    inclusions = filters["inclusions"].get(account, [])
+    if account in filters["inclusion"]:
+        print(color(f"    inclusion activée : {len(inclusions)} règle(s) « seulement »", GREEN)
+              + ("" if inclusions else color(" — aucune : le compte publie tout ce qui n'est pas exclu", YELLOW)))
+    elif inclusions:
+        print(color(f"    {len(inclusions)} règle(s) « seulement » en pause (inclusion non activée)", GRAY))
+    ignored = filters["ignorer"].get(account)
+    if ignored:
+        print(color(f"    filtres communs désactivés pour ce compte : {len(ignored)}", YELLOW))
+
+
 def analyse_account(account, feeds, filters):
     """Analyse chaque flux du compte, puis une synthèse : filtres et doublons entre flux."""
     print("\n" + color(f"########## compte {account}", BOLD, CYAN))
+    describe_filters(account, filters)
     first_seen = {}     # lien -> flux où il apparaît en premier
     duplicates = []     # (chemin, flux d'origine, flux en double)
     total = excluded = 0
@@ -687,7 +743,7 @@ def main():
                     run["flux_erreur"].append({"url": url, "raison": ", ".join(why) or "flux vide"})
                 continue
             if preview:
-                kept = [e for e in entries if not excluded_by(e, account, filters)]
+                kept = [e for e in entries if not judge(e, account, filters)[0]]
                 print("\n" + color(f"===== [{account}] {url}", BOLD, CYAN) + " "
                       + color(f"({len(entries) - len(kept)} article(s) sur {len(entries)} exclus par les filtres)", RED))
                 for e in kept[:2]:
@@ -704,7 +760,7 @@ def main():
             # Filtres (filtres.txt) : les articles exclus sont mémorisés sans être publiés.
             excluded = Counter()
             for e in list(new):
-                rule = excluded_by(e, account, filters)
+                rule = judge(e, account, filters)[0]
                 if rule:
                     excluded[rule] += 1
                     new.remove(e)

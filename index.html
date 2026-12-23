@@ -142,8 +142,17 @@ select { -webkit-appearance: none; appearance: none; padding-right: 40px;
 .line .mono.filtre { color: var(--danger); background: #000000; font-weight: 600; }
 details.common { margin-top: 8px; border-top: 1px solid var(--line); padding-top: 8px; }
 details.common summary { cursor: pointer; font-size: 14px; color: var(--link); padding: 4px 0; }
+.fgrp { font-size: 14px; font-weight: 600; margin-top: 12px; }
+.fgrp.in { color: var(--ok); } .fgrp.out { color: var(--danger); } .fgrp.paused { color: var(--muted); }
+.line .mono.filtre.in { color: var(--ok); }
+.line .mono.filtre.off { color: var(--faint); background: var(--card); font-weight: 400; text-decoration: line-through; }
+.warn-text { color: var(--warn) !important; }
+.switch { width: 48px; height: 28px; min-height: 0; padding: 0; border: none; border-radius: 14px; background: #48484a;
+  position: relative; flex-shrink: 0; transition: background .15s; }
+.switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 24px; height: 24px; border-radius: 50%;
+  background: #fff; transition: transform .15s; }
+.switch.on { background: var(--ok); } .switch.on::after { transform: translateX(20px); }
 .item.ro { cursor: default; color: var(--muted); }
-.item.ro .mono.filtre { color: var(--muted); background: var(--bg); font-weight: 400; }
 .off { color: var(--muted); text-decoration: line-through; }
 .kv { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
 .kv:last-child { border-bottom: none; }
@@ -230,7 +239,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
     <!-- Filtres -->
     <div class="pane" id="tab-filtres">
       <div id="filters"></div>
-      <p class="muted small">Un article est exclu si le texte apparaît dans son URL ou son titre. Majuscules et accents ne comptent pas. Les articles exclus sont mémorisés sans être publiés.</p>
+      <p class="muted small">Le texte est cherché dans l'URL, le titre ou les catégories de l'article. Majuscules et accents ne comptent pas. Les articles écartés sont mémorisés sans être publiés. Pour qu'un compte ne publie que certains articles, coche « Filtres d'inclusion » dans son formulaire (le crayon), ou ajoute-lui une règle d'inclusion.</p>
     </div>
 
     <!-- Réglages -->
@@ -304,6 +313,12 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
       <select id="f-account-sel" aria-label="Compte"></select>
       <input id="f-account" placeholder="ex. monde" autocomplete="off" autocapitalize="none" spellcheck="false">
       <div class="muted small" id="f-secret-hint"></div>
+      <div id="f-acc-incl-wrap">
+        <label style="display:flex;align-items:center;gap:8px;color:var(--text)">
+          <input id="f-acc-incl" type="checkbox" style="width:auto"> Filtres d'inclusion
+        </label>
+        <div class="muted small">Publier seulement les articles qui correspondent à des règles choisies (onglet Filtres). Décochée : ces règles sont gardées en pause.</div>
+      </div>
     </div>
     <div id="form-feed-wrap">
       <label for="f-url">Adresse du flux RSS</label>
@@ -331,14 +346,20 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
     <div id="form-filter-wrap">
       <label for="f-fcompte">S'applique à</label>
       <select id="f-fcompte"></select>
+      <div id="f-fincl-wrap">
+        <label style="display:flex;align-items:center;gap:8px;color:var(--text)">
+          <input id="f-fincl" type="checkbox" style="width:auto"> Règle d'inclusion (publier seulement si…)
+        </label>
+      </div>
       <label for="f-fchamp">Chercher dans</label>
       <select id="f-fchamp">
         <option value="url">L'URL de l'article</option>
         <option value="titre">Le titre de l'article</option>
+        <option value="categorie">Les catégories de l'article</option>
       </select>
       <label for="f-ftexte">Texte à chercher</label>
       <input id="f-ftexte" placeholder="ex. /vidéo/" autocomplete="off" autocapitalize="none" spellcheck="false">
-      <div class="muted small">Un article est exclu si ce texte apparaît dans l'URL (ou le titre). Il est mémorisé sans être publié.</div>
+      <div class="muted small" id="f-fhelp"></div>
     </div>
     <div id="form-exp-wrap">
       <label for="f-exp">Date d'expiration du jeton</label>
@@ -377,7 +398,7 @@ let feeds = [];         // [{account, emoji, url, tags, max, cat}]
 let invalidLines = [];  // lignes non comprises (conservées en commentaire)
 let otherComments = []; // commentaires placés après les flux (conservés à la fin)
 let filtersSha = null, filtersSaved = "", filtersHeader = [], filtersInvalid = [];
-let filters = []; // [{compte, champ, texte}] ; compte "" = tous les flux
+let filters = []; // [{compte, type: "exclure"|"seulement"|"ignorer", champ, texte}] ; compte "" = tous les flux
 const DEFAULT_FREQ = "20";
 let settingsSha = null, settingsSaved = "";
 let settingsHeader = [], settingsOther = [];
@@ -483,7 +504,7 @@ function parseFeedLine(line) {
   const tok = line.split(/\s+/);
   if (tok.length < 2 || !/^https?:\/\/\S+$/.test(tok[0])) return "format";
   const account = tok[1].toLowerCase();
-  if (!ACCOUNT_RE.test(account)) return "compte";
+  if (!ACCOUNT_RE.test(account) || RESERVED.includes(account)) return "compte";
   let emoji = "", max = "", cat = true; const tags = [];
   for (const t of tok.slice(2)) {
     if (/^categories=/i.test(t)) { const v = t.split("=")[1].toLowerCase(); if (v !== "oui" && v !== "non") return "categories"; cat = v === "oui"; }
@@ -587,40 +608,77 @@ function renderSettingsInputs() {
   sel.value = freq;
 }
 
-// ---------- filtres.txt <-> données (même règle que actus-rss.py) ----------
-const FILTER_RE = /^(?:([a-z0-9][a-z0-9_-]*)\s+)?(url|titre)\s*:\s*(.+)$/i;
+// ---------- filtres.txt <-> données (mêmes règles que actus-rss.py) ----------
+//   [compte] champ: texte          exclusion (sans compte : pour tous les flux)
+//   compte seulement champ: texte  inclusion (publier seulement si…)
+//   compte ignorer champ: texte    règle commune désactivée pour ce compte
+//   compte inclusion: oui          filtres d'inclusion activés pour ce compte
+const RULE_RE = /^([^:]*?)\s*\b(url|titre|cat[eé]gories?)\s*:\s*(.+)$/i;
+const SWITCH_RE = /^([a-z0-9][a-z0-9_-]*)\s+inclusion\s*:\s*(oui|non)$/i;
+const RESERVED = ["seulement", "ignorer", "inclusion"]; // mots interdits comme nom de compte
+const FIELD_LABELS = { url: "URL contient ", titre: "Titre contient ", categorie: "Catégories contiennent " };
+let inclusionOn = []; // comptes dont les filtres d'inclusion sont activés
 const DEFAULT_FILTERS_HEADER = [
+  "# actus-rss : filtres des articles, une règle par ligne (champ : url, titre ou categorie).",
+  "#   url: texte                   -> exclut les articles dont l'URL contient ce texte (tous les flux)",
+  "#   lexpress url: /styles/       -> la même chose pour un seul compte",
+  "#   rugby inclusion: oui         -> le compte « rugby » ne publie que ce que ses règles « seulement » retiennent",
+  "#   rugby seulement titre: rugby -> règle d'inclusion",
+  "#   rugby ignorer url: /sport/   -> désactive une règle commune pour ce compte",
+  "# Majuscules et accents ne comptent pas. Les articles écartés sont mémorisés sans être publiés."];
+// En-tête écrit par les versions précédentes de la page : remplacé par le nouveau, qui décrit toutes les règles
+const OLD_FILTERS_HEADER = [
   "# actus-rss : articles à ne pas publier, une règle par ligne.",
   "#   url: texte     -> exclut les articles dont l'adresse contient ce texte",
   "#   titre: texte   -> exclut les articles dont le titre contient ce texte",
   "# Majuscules et accents ne comptent pas (« /vidéo/ » attrape aussi « /video/ »).",
   "# Un nom de compte devant la règle la limite à ce compte : « lexpress url: /styles/ ».",
   "# Les articles exclus sont mémorisés sans être publiés."];
+const SECTION_COMMENTS = ["# Pour tous les flux", "# Pour un compte seulement", "# Lignes non comprises par la page d'administration :"];
+function norm(t) { return (t || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+// Une ligne de règle -> {compte, type, champ, texte}, ou null si elle n'est pas comprise
+function parseRule(line) {
+  const m = line.match(RULE_RE); if (!m) return null;
+  const pre = m[1].toLowerCase().split(/\s+/).filter(Boolean);
+  if (pre.length > 2 || (pre.length === 2 && !["seulement", "ignorer"].includes(pre[1]))
+      || (pre.length === 1 && RESERVED.includes(pre[0])) || (pre.length && !ACCOUNT_RE.test(pre[0]))) return null;
+  return { compte: pre[0] || "", type: pre[1] || "exclure", champ: norm(m[2]).startsWith("cat") ? "categorie" : m[2].toLowerCase(), texte: m[3].trim() };
+}
 function parseFilters(text) {
-  filtersHeader = []; filters = []; filtersInvalid = [];
+  filtersHeader = []; filters = []; filtersInvalid = []; inclusionOn = [];
   let inHeader = true;
   for (const raw of text.split(/\r?\n/)) {
     const line = raw.trim();
     if (!line) { inHeader = false; continue; }
+    if (SECTION_COMMENTS.includes(line)) { inHeader = false; continue; } // titres de section : réécrits à l'enregistrement
     if (line.startsWith("#")) { if (inHeader) filtersHeader.push(raw.replace(/\s+$/, "")); continue; }
     inHeader = false;
-    const m = line.match(FILTER_RE);
-    if (m) filters.push({ compte: (m[1] || "").toLowerCase(), champ: m[2].toLowerCase(), texte: m[3].trim() });
-    else filtersInvalid.push(line);
+    const sw = line.match(SWITCH_RE);
+    if (sw) { const a = sw[1].toLowerCase(); if (sw[2].toLowerCase() === "oui" && !inclusionOn.includes(a)) inclusionOn.push(a); continue; }
+    const f = parseRule(line);
+    if (f) filters.push(f); else filtersInvalid.push(line);
   }
 }
-function filterLine(f) { return (f.compte ? f.compte + " " : "") + f.champ + ": " + f.texte; }
+function filterLine(f) { return (f.compte ? f.compte + " " : "") + (f.type === "exclure" ? "" : f.type + " ") + f.champ + ": " + f.texte; }
+function switchLine(a) { return a + " inclusion: oui"; }
+function currentFilterLines() { return [...inclusionOn.map(switchLine), ...filters.map(filterLine)]; }
 function serializeFilters() {
-  const out = [...(filtersHeader.length ? filtersHeader : DEFAULT_FILTERS_HEADER), ""];
+  const oldHeader = filtersHeader.join("\n") === OLD_FILTERS_HEADER.join("\n");
+  const out = [...(filtersHeader.length && !oldHeader ? filtersHeader : DEFAULT_FILTERS_HEADER), ""];
   const all = filters.filter((f) => !f.compte), one = filters.filter((f) => f.compte);
   if (all.length) out.push("# Pour tous les flux", ...all.map(filterLine), "");
-  if (one.length) out.push("# Pour un compte seulement", ...one.map(filterLine), "");
+  if (one.length || inclusionOn.length) out.push("# Pour un compte seulement", ...inclusionOn.map(switchLine), ...one.map(filterLine), "");
   if (filtersInvalid.length) out.push("# Lignes non comprises par la page d'administration :", ...filtersInvalid.map((l) => "# " + l), "");
   return out.join("\n").replace(/\n+$/, "\n");
 }
 function savedFilterLines() {
-  return filtersSaved.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#") && FILTER_RE.test(l));
+  return filtersSaved.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#"))
+    .map((l) => { const sw = l.match(SWITCH_RE); if (sw) return sw[2].toLowerCase() === "oui" ? switchLine(sw[1].toLowerCase()) : null;
+                  const f = parseRule(l); return f ? filterLine(f) : null; }).filter(Boolean);
 }
+// Une règle commune et une ligne « ignorer » se correspondent (même champ, même texte sans accents ni majuscules)
+function sameRule(a, b) { return a.champ === b.champ && norm(a.texte) === norm(b.texte); }
+function isIgnored(acc, common) { return filters.some((f) => f.compte === acc && f.type === "ignorer" && sameRule(f, common)); }
 
 // ---------- API GitHub ----------
 async function gh(path, opts) {
@@ -814,7 +872,7 @@ function changeCount() {
   let n = 0;
   if (feedsDirty()) n += Math.max(1, diffCount(feeds.map(feedLine), savedFeedLines()));
   if (relaysDirty()) n += Math.max(1, diffCount(relays.map(relayLine), savedRelayLines()));
-  if (filtersDirty()) n += Math.max(1, diffCount(filters.map(filterLine), savedFilterLines()));
+  if (filtersDirty()) n += Math.max(1, diffCount(currentFilterLines(), savedFilterLines()));
   if (settingsDirty()) n += 1;
   return n;
 }
@@ -874,7 +932,8 @@ function renderAccounts() {
     const card = el("div", { class: "card" });
     card.append(el("div", { class: "head" },
       el("div", { class: "av" }, sectionIcon("compte")),
-      el("div", { class: "grow" }, el("div", { class: "name" }, acc),
+      el("div", { class: "grow" }, el("div", { class: "name" }, acc,
+          inclusionOn.includes(acc) ? el("span", { class: "badge ok", style: "margin-left:6px" }, "inclusion") : null),
         el("div", { class: "meta" }, el("span", { class: "mono" }, secretNameFor(acc)), keyIcon(acc)),
         npubLine(acc)),
       el("button", { type: "button", class: "edit", "aria-label": "Modifier le compte " + acc,
@@ -915,36 +974,63 @@ function renderAccounts() {
 function renderFilters() {
   const box = $("filters"); box.replaceChildren();
   const saved = savedFilterLines();
-  const common = filters.map((f, i) => ({ f, i })).filter((x) => !x.f.compte);
-  // Une carte « Tous les flux », puis une carte par compte (comptes des flux, puis comptes cités seulement dans un filtre)
+  const commons = filters.filter((f) => !f.compte);
+  // Une carte « Tous les flux », puis une carte par compte (comptes des flux, puis comptes cités seulement dans les filtres)
   const groups = ["", ...accountsInOrder()];
-  for (const f of filters) if (f.compte && !groups.includes(f.compte)) groups.push(f.compte);
-  const rule = (f) => [f.champ === "url" ? "URL contient " : "Titre contient ", el("span", { class: "mono filtre" }, f.texte)];
+  for (const a of [...filters.map((f) => f.compte), ...inclusionOn]) if (a && !groups.includes(a)) groups.push(a);
+  const rule = (f, cls) => [FIELD_LABELS[f.champ], el("span", { class: "mono filtre " + (cls || "") }, f.texte)];
+  const rows = (items, cls) => items.map(({ f, i }) => clickable(el("div", { class: "item" + (saved.includes(filterLine(f)) ? "" : " changed") },
+    el("div", { class: "grow line" }, ...rule(f, cls)), chevron()), () => openForm({ mode: "filter-edit", index: i })));
+  const note = (text, cls) => el("div", { class: "muted small " + (cls || ""), style: "padding:6px 0" }, text);
   for (const g of groups) {
-    const items = g ? filters.map((f, i) => ({ f, i })).filter((x) => x.f.compte === g) : common;
+    const indexed = filters.map((f, i) => ({ f, i })).filter((x) => x.f.compte === g);
     const card = el("div", { class: "card" },
       g ? sectionHead("compte", g, accountsInOrder().includes(g) ? "Filtres de ce compte" : "Compte absent de la liste des flux")
         : sectionHead("tous", "Tous les flux", "S'appliquent à tous les comptes"));
-    const list = el("div", {});
-    if (!items.length) list.append(el("div", { class: "muted small", style: "padding:10px 0" },
-      g ? "Aucun filtre propre à ce compte." : "Aucun filtre commun."));
-    for (const { f, i } of items) {
-      list.append(clickable(el("div", { class: "item" + (saved.includes(filterLine(f)) ? "" : " changed") },
-        el("div", { class: "grow line" }, ...rule(f)),
-        chevron()), () => openForm({ mode: "filter-edit", index: i })));
-    }
-    card.append(list);
-    if (g && common.length) {
-      // Rappel des filtres communs, en lecture seule (ils se modifient dans la carte « Tous les flux »)
-      card.append(el("details", { class: "common" },
-        el("summary", {}, "Filtres communs (" + common.length + ")"),
-        ...common.map(({ f }) => el("div", { class: "item ro" }, el("div", { class: "grow line" }, ...rule(f)))),
-        el("div", { class: "muted small", style: "padding-top:6px" }, "Ils se modifient dans la carte « Tous les flux ».")));
+    if (!g) {
+      card.append(...(indexed.length ? rows(indexed) : [note("Aucun filtre commun.")]));
+    } else {
+      const incl = indexed.filter((x) => x.f.type === "seulement"), excl = indexed.filter((x) => x.f.type === "exclure");
+      const on = inclusionOn.includes(g);
+      if (on || incl.length) {
+        // Filtres d'inclusion : actifs (vert) ou en pause (gris, case décochée dans le compte)
+        card.append(el("div", { class: "fgrp " + (on ? "in" : "paused") }, on ? "✓ Publier seulement si…" : "Publier seulement si… (en pause)"));
+        if (on && !incl.length) card.append(note("Aucune règle d'inclusion : le compte publie tous les articles non exclus.", "warn-text"));
+        else card.append(note(on ? "Au moins une de ces règles doit correspondre." : "La case « Filtres d'inclusion » du compte est décochée."));
+        card.append(...rows(incl, on ? "in" : "off"));
+        card.append(el("div", { class: "fgrp out" }, "✕ Exclure si…"));
+      }
+      card.append(...(excl.length ? rows(excl) : [note("Aucun filtre propre à ce compte.")]));
+      if (commons.length) {
+        // Filtres communs : un interrupteur par règle pour l'appliquer ou non à ce compte
+        const active = commons.filter((c) => !isIgnored(g, c)).length;
+        const det = el("details", { class: "common" },
+          el("summary", {}, `Filtres communs (${active} actif${active > 1 ? "s" : ""} sur ${commons.length})`),
+          ...commons.map((c) => {
+            const offNow = isIgnored(g, c);
+            const offSaved = saved.includes(filterLine({ compte: g, type: "ignorer", champ: c.champ, texte: c.texte }));
+            const sw = el("button", { type: "button", class: "switch" + (offNow ? "" : " on"), role: "switch",
+              "aria-checked": offNow ? "false" : "true", "aria-label": (offNow ? "Activer" : "Désactiver") + " pour " + g,
+              onclick: () => { toggleCommon(g, c); openCommons.add(g); render(); } });
+            return el("div", { class: "item ro" + (offNow !== offSaved ? " changed" : "") },
+              el("div", { class: "grow line" }, ...rule(c, offNow ? "off" : "")), sw);
+          }),
+          note("Les règles communes se modifient dans « Tous les flux ». Ici, on choisit seulement si elles s'appliquent à ce compte."));
+        if (openCommons.has(g)) det.open = true;
+        det.addEventListener("toggle", () => { det.open ? openCommons.add(g) : openCommons.delete(g); });
+        card.append(det);
+      }
     }
     card.append(el("button", { type: "button", class: "link add", onclick: () => openForm({ mode: "filter-new", compte: g }) },
       g ? "+ Ajouter un filtre pour " + g : "+ Ajouter un filtre commun"));
     box.append(card);
   }
+}
+const openCommons = new Set(); // cartes dont le dépliant des filtres communs est ouvert
+function toggleCommon(acc, common) {
+  const i = filters.findIndex((f) => f.compte === acc && f.type === "ignorer" && sameRule(f, common));
+  if (i === -1) filters.push({ compte: acc, type: "ignorer", champ: common.champ, texte: common.texte });
+  else filters.splice(i, 1);
 }
 
 function renderRelays() {
@@ -1117,13 +1203,17 @@ function openForm(state) {
   $("form-relay-wrap").classList.toggle("hidden", !isRelay);
   $("form-filter-wrap").classList.toggle("hidden", !isFilter);
   if (isFilter) {
-    const fl = state.mode === "filter-edit" ? filters[state.index] : { compte: state.compte || "", champ: "url", texte: "" };
+    const fl = state.mode === "filter-edit" ? filters[state.index] : { compte: state.compte || "", type: "exclure", champ: "url", texte: "" };
     const sel = $("f-fcompte"); sel.replaceChildren(el("option", { value: "" }, "Tous les flux"));
     const accs = accountsInOrder();
     if (fl.compte && !accs.includes(fl.compte)) accs.push(fl.compte);
     for (const a of accs) sel.append(el("option", { value: a }, "Compte " + a));
     sel.value = fl.compte; $("f-fchamp").value = fl.champ; $("f-ftexte").value = fl.texte;
+    $("f-fincl").checked = fl.type === "seulement";
+    syncFilterForm();
   }
+  $("f-acc-incl-wrap").classList.toggle("hidden", !isAccountOnly);
+  if (isAccountOnly) $("f-acc-incl").checked = inclusionOn.includes(state.account);
   const r = state.mode === "relay-edit" ? relays[state.index] : null;
   $("f-relay").value = r ? r.url : "";
   $("f-relay-on").checked = r ? r.on : true;
@@ -1149,6 +1239,16 @@ function openForm(state) {
   updateSecretHint();
   $("overlay").classList.remove("hidden");
   setTimeout(() => (isExp ? $("f-exp") : isFilter ? $("f-ftexte") : isRelay ? $("f-relay") : (state.mode === "feed-new" || state.mode === "feed-edit") ? $("f-url") : $("f-account")).focus(), 50);
+}
+// Formulaire d'un filtre : la case « Règle d'inclusion » n'existe que pour un compte
+function syncFilterForm() {
+  const forAccount = $("f-fcompte").value !== "";
+  if (!forAccount) $("f-fincl").checked = false;
+  $("f-fincl-wrap").classList.toggle("hidden", !forAccount);
+  const where = { url: "l'URL", titre: "le titre", categorie: "les catégories" }[$("f-fchamp").value];
+  $("f-fhelp").textContent = $("f-fincl").checked
+    ? "L'article est publié seulement si ce texte apparaît dans " + where + " (ou s'il correspond à une autre règle d'inclusion du compte)."
+    : "Un article est exclu si ce texte apparaît dans " + where + ". Il est mémorisé sans être publié.";
 }
 function syncAccountField() {
   const pick = editing && editing.mode === "feed-edit";
@@ -1185,14 +1285,25 @@ function submitForm() {
     tokenExp = v; closeForm(); render(); return;
   }
   if (m.startsWith("filter")) {
-    const item = { compte: $("f-fcompte").value, champ: $("f-fchamp").value, texte: $("f-ftexte").value.trim() };
+    const item = { compte: $("f-fcompte").value, type: $("f-fincl").checked ? "seulement" : "exclure",
+                   champ: $("f-fchamp").value, texte: $("f-ftexte").value.trim() };
     if (!item.texte) return err("Indique le texte à chercher.");
     if (/[\r\n]/.test(item.texte)) return err("Le texte doit tenir sur une ligne.");
-    const dupF = filters.findIndex((f, i) => f.compte === item.compte && f.champ === item.champ
-      && f.texte.toLowerCase() === item.texte.toLowerCase() && !(m === "filter-edit" && i === editing.index));
+    const dupF = filters.findIndex((f, i) => f.compte === item.compte && f.type === item.type && sameRule(f, item)
+      && !(m === "filter-edit" && i === editing.index));
     if (dupF !== -1) return err("Ce filtre existe déjà.");
+    const before = m === "filter-edit" ? filters[editing.index] : null;
+    if (before && !before.compte) {
+      // Règle commune modifiée : les comptes qui l'avaient désactivée suivent (ou sont nettoyés si elle ne l'est plus)
+      for (const f of filters) if (f.type === "ignorer" && sameRule(f, before)) { f.champ = item.champ; f.texte = item.texte; }
+      if (item.compte) filters = filters.filter((f) => !(f.type === "ignorer" && sameRule(f, item)));
+    }
     if (m === "filter-edit") filters[editing.index] = item; else filters.push(item);
-    closeForm(); render(); return;
+    let msg = "";
+    if (item.type === "seulement" && !inclusionOn.includes(item.compte)) {
+      inclusionOn.push(item.compte); msg = "Filtres d'inclusion activés pour le compte " + item.compte + ".";
+    }
+    closeForm(); render(); if (msg) notify(msg, "ok"); return;
   }
   if (m.startsWith("relay")) {
     let url = $("f-relay").value.trim().replace(/\/+$/, "");
@@ -1207,9 +1318,15 @@ function submitForm() {
 
   if (m !== "feed-new" && !ACCOUNT_RE.test(account))
     return err("Nom de compte invalide : lettres minuscules, chiffres, - ou _ (40 caractères max).");
+  if (m !== "feed-new" && RESERVED.includes(account)) return err("« " + account + " » est réservé aux filtres : choisis un autre nom.");
   if (m === "account-rename") {
-    if (account !== editing.account && accountsInOrder().includes(account)) return err("Ce compte existe déjà.");
-    for (const f of feeds) if (f.account === editing.account) f.account = account;
+    const old = editing.account;
+    if (account !== old && accountsInOrder().includes(account)) return err("Ce compte existe déjà.");
+    // Le compte emporte ses flux, ses filtres et son réglage d'inclusion
+    for (const f of feeds) if (f.account === old) f.account = account;
+    for (const f of filters) if (f.compte === old) f.compte = account;
+    inclusionOn = inclusionOn.filter((a) => a !== old);
+    if ($("f-acc-incl").checked) inclusionOn.push(account);
     closeForm(); render(); return;
   }
   if (!/^https?:\/\/\S+$/.test(url)) return err("L'adresse du flux doit commencer par https:// (sans espace).");
@@ -1234,7 +1351,14 @@ function deleteFromForm() {
   if (editing.mode === "token-exp") { tokenExp = ""; closeForm(); render(); return; }
   if (editing.mode === "filter-edit") {
     if (!confirm("Supprimer ce filtre ?")) return;
-    filters.splice(editing.index, 1);
+    const [gone] = filters.splice(editing.index, 1);
+    // Règle commune supprimée : les lignes « ignorer » qui la visaient n'ont plus d'objet
+    if (!gone.compte) filters = filters.filter((f) => !(f.type === "ignorer" && sameRule(f, gone)));
+    // Dernière règle d'inclusion d'un compte : proposer de désactiver aussi le réglage
+    if (gone.type === "seulement" && inclusionOn.includes(gone.compte)
+        && !filters.some((f) => f.compte === gone.compte && f.type === "seulement")
+        && confirm("C'était la dernière règle d'inclusion. Désactiver aussi les filtres d'inclusion pour le compte " + gone.compte + " ?"))
+      inclusionOn = inclusionOn.filter((a) => a !== gone.compte);
     closeForm(); render(); return;
   }
   if (editing.mode === "relay-edit") {
@@ -1245,8 +1369,13 @@ function deleteFromForm() {
   if (editing.mode === "account-rename") {
     const acc = editing.account;
     const n = feeds.filter((f) => f.account === acc).length;
-    if (!confirm(`Supprimer le compte « ${acc} » et ses ${n} flux de la liste ? (La clé Nostr n'est pas supprimée.)`)) return;
+    if (!confirm(`Supprimer le compte « ${acc} » et ${n > 1 ? "ses " + n + " flux" : "son flux"} de la liste ? (La clé Nostr n'est pas supprimée.)`)) return;
     feeds = feeds.filter((f) => f.account !== acc);
+    const nf = filters.filter((f) => f.compte === acc).length;
+    if ((nf || inclusionOn.includes(acc)) && confirm(`Supprimer aussi ${nf > 1 ? "les " + nf + " filtres" : "le filtre"} du compte « ${acc} » ?`)) {
+      filters = filters.filter((f) => f.compte !== acc);
+      inclusionOn = inclusionOn.filter((a) => a !== acc);
+    }
   } else {
     if (!confirm("Supprimer ce flux ?")) return;
     feeds.splice(editing.index, 1);
@@ -1303,6 +1432,7 @@ $("btn-ok").addEventListener("click", submitForm);
 $("btn-delete").addEventListener("click", deleteFromForm);
 $("f-account").addEventListener("input", updateSecretHint);
 $("f-account-sel").addEventListener("change", syncAccountField);
+for (const id of ["f-fcompte", "f-fchamp", "f-fincl"]) $(id).addEventListener("change", syncFilterForm);
 $("overlay").addEventListener("click", (e) => { if (e.target === $("overlay")) closeForm(); });
 $("btn-save").addEventListener("click", save);
 $("s-freq").addEventListener("change", () => { freq = $("s-freq").value; updateSavebar(); });

@@ -10,7 +10,7 @@ sur un ou plusieurs comptes Nostr, à la fréquence de ton choix (20 minutes par
 | `feeds.txt` | les flux et le compte associé à chacun |
 | `relays.txt` | les relais de publication, communs à tous les comptes |
 | `settings.txt` | la fréquence de publication |
-| `filtres.txt` | les articles à ne pas publier (vidéos, partenaires…) |
+| `filtres.txt` | les articles à ne pas publier, ou à publier seulement (compte par compte) |
 | `index.html` | la page d'administration (comptes, flux, publication, relais, filtres) |
 | `actus-rss.py` | le programme d'actus-rss |
 | `requirements.txt` | les bibliothèques à installer |
@@ -56,17 +56,34 @@ jeton_expire: 2027-03-20
 
 ## Format de filtres.txt
 
-Une règle par ligne. Un article qui correspond à une règle est mémorisé sans être publié.
+Une règle par ligne. Le texte est cherché dans l'URL (`url`), le titre (`titre`) ou les
+catégories (`categorie`) de l'article. Majuscules et accents ne comptent pas.
+
+**Exclusions** : un article qui correspond est mémorisé sans être publié.
 
 ```
-url: /vidéo/                 l'adresse de l'article contient « /vidéo/ »
-titre: 🔴                    le titre contient « 🔴 »
-lexpress url: /styles/       seulement pour le compte lexpress
+url: /vidéo/                    pour tous les comptes : l'URL contient « /vidéo/ »
+titre: 🔴                       pour tous les comptes : le titre contient « 🔴 »
+lexpress url: /styles/          seulement pour le compte lexpress
 ```
 
-Majuscules et accents ne comptent pas. Sans fichier `filtres.txt`, tous les articles sont publiés.
-Pour vérifier des règles sans rien publier : Run workflow → « Analyse des flux » (les articles filtrés
-sont marqués EXCLU) ou « Aperçu seulement ».
+**Inclusions** (facultatives, compte par compte) : le compte ne publie que les articles qui
+correspondent à au moins une de ses règles `seulement`, puis applique les exclusions.
+
+```
+rugby inclusion: oui            active les règles « seulement » du compte rugby
+rugby seulement titre: rugby
+rugby seulement categorie: Rugby
+rugby ignorer url: /sport/      la règle commune « url: /sport/ » ne s'applique pas à rugby
+```
+
+- Sans la ligne `inclusion: oui`, les règles `seulement` du compte sont en pause.
+- Avec `inclusion: oui` mais aucune règle `seulement`, le compte publie normalement.
+- `seulement`, `ignorer` et `inclusion` ne peuvent pas servir de nom de compte.
+
+Sans fichier `filtres.txt`, tous les articles sont publiés. Pour vérifier des règles sans rien
+publier : bouton **Analyser** de la page (ou Run workflow → « Analyse des flux ») ; les articles
+sont marqués SÉLECTIONNÉ ou EXCLU, avec la règle en cause.
 
 ## Mise en route
 
