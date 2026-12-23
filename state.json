@@ -163,6 +163,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4271683-20261223-ho-ho-ho-bingo-noel-presidentielle-2027?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/sport/football/coupe-de-france/4271784-20261223-coupe-france-velodrome-endoume-defiera-ol-martigues-torches-coincees-jean?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/culture/4271786-20261223-mort-clint-eastwood-humaniste-droite-cineaste-fini-detourner-trump?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4270716-20261223-dit-repondra-plus-tard-pourquoi-plus-personne-repond-invitations?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/planete/environnement/4271610-20261223-sapin-celui-vivant-lyon-peut-louer-arbre-noel-rapporter-apres-fetes?at_medium=display&at_campaign=149",
@@ -342,6 +344,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4271683-20261223-ho-ho-ho-bingo-noel-presidentielle-2027",
    "https://www.20minutes.fr/arts-stars/culture/4271786-20261223-mort-clint-eastwood-humaniste-droite-cineaste-fini-detourner-trump",
    "https://www.20minutes.fr/societe/4270716-20261223-dit-repondra-plus-tard-pourquoi-plus-personne-repond-invitations",
    "https://www.20minutes.fr/planete/environnement/4271610-20261223-sapin-celui-vivant-lyon-peut-louer-arbre-noel-rapporter-apres-fetes",
@@ -576,21 +579,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 11,
-     "exclus": 3,
+     "notes": 12,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798018168,
+    "t": 1798021185,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798018170,
+   "derniere": 1798021187,
    "relais": {
-    "t": 1798018169,
+    "t": 1798021186,
     "total": 4,
     "echec": []
    }
