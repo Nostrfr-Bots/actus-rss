@@ -710,6 +710,22 @@
     "flux_erreur": [],
     "nouveaux_flux": []
    }
+  },
+  "actusbitcoin": {
+   "jours": {
+    "2026-12-23": {
+     "notes": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798039288,
+    "cle_manquante": true,
+    "flux_erreur": [],
+    "nouveaux_flux": []
+   }
   }
  },
  "_npub": {
