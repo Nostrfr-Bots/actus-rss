@@ -280,6 +280,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261222-au-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-et-critiqu%C3%A9-par-l-opposant-sonko",
+   "https://www.france24.com/fr/moyen-orient/20261222-apr%C3%A8s-sa-rencontre-avec-eisenkot-trump-minimise-les-chances-d-une-nouvelle-offensive-contre-l-iran",
    "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
    "https://www.france24.com/fr/france/20261222-la-france-traverse-une-crise-de-la-coca%C3%AFne-avec-une-nouvelle-ann%C3%A9e-record-de-saisies",
    "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
@@ -386,6 +388,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "f8e0ee7a-fe4d-11f1-ab39-eb43500817d9",
+  "844579cc-fe1c-11f1-921a-45da942b5ba2",
   "9236cb4e-fe5d-11f1-ad71-9f8dce3ebd1c",
   "eca3539c-fe56-11f1-b70a-bddbcaca371f",
   "f066336a-fe3c-11f1-8a32-758574d0d22e",
@@ -550,21 +554,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 1,
+     "notes": 3,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1797985291,
+    "t": 1797989479,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1797981326,
+   "derniere": 1797989480,
    "relais": {
-    "t": 1797981326,
+    "t": 1797989481,
     "total": 4,
     "echec": []
    }
