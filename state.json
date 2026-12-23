@@ -160,6 +160,10 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4270716-20261223-dit-repondra-plus-tard-pourquoi-plus-personne-repond-invitations?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/planete/environnement/4271610-20261223-sapin-celui-vivant-lyon-peut-louer-arbre-noel-rapporter-apres-fetes?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/espagne/4271776-20261223-espagne-centaines-habitants-petite-ville-partagent-gros-lot-loterie-noel?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/cinema/4271775-20261223-mort-clint-eastwood-legendaire-emblematique-synonyme-cinema-hommages-pleuvent?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271558-20261223-projet-attentat-terroriste-contre-lfi-ultradroite-etat-islamique-reellement-incompatibles?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271714-20261223-passe-apres-midi-devant-cameras-commercants-demunis-face-augmentation-vols-etalage?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271712-20261223-tous-jours-toutes-nuits-bateaux-ultra-rapides-attendent-haute-mer-recuperer-cocaine?at_medium=display&at_campaign=149",
@@ -331,6 +335,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4270716-20261223-dit-repondra-plus-tard-pourquoi-plus-personne-repond-invitations",
+   "https://www.20minutes.fr/planete/environnement/4271610-20261223-sapin-celui-vivant-lyon-peut-louer-arbre-noel-rapporter-apres-fetes",
+   "https://www.20minutes.fr/monde/espagne/4271776-20261223-espagne-centaines-habitants-petite-ville-partagent-gros-lot-loterie-noel",
    "https://www.20minutes.fr/societe/4271558-20261223-projet-attentat-terroriste-contre-lfi-ultradroite-etat-islamique-reellement-incompatibles",
    "https://www.20minutes.fr/societe/4271714-20261223-passe-apres-midi-devant-cameras-commercants-demunis-face-augmentation-vols-etalage",
    "https://www.20minutes.fr/societe/4271712-20261223-tous-jours-toutes-nuits-bateaux-ultra-rapides-attendent-haute-mer-recuperer-cocaine",
@@ -555,21 +562,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 7,
-     "exclus": 2,
+     "notes": 10,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798007392,
+    "t": 1798011782,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798007394,
+   "derniere": 1798011783,
    "relais": {
-    "t": 1798007395,
+    "t": 1798011785,
     "total": 4,
     "echec": []
    }
