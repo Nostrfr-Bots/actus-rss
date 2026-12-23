@@ -312,6 +312,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261223-ebola-kenya-annonce-fin-premi%C3%A8re-%C3%A9pid%C3%A9mie-virus-sol",
    "https://www.france24.com/fr/culture/20261223-mort-clint-eastwood-cow-boy-solitaire-antiheros-legendaire",
    "https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9",
    "https://www.france24.com/fr/europe/20261223-ukraine-guerre-russie-stan-soldat-barman-raves-kiev",
@@ -450,6 +451,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "f6d3fe38-fed4-11f1-be37-97829d863e4f",
+  "ab568d34-fed6-11f1-ae08-755188220c60",
   "60a5f268-fec0-11f1-8e41-b34b48f370c7",
   "63ed269a-fec4-11f1-b933-7d97e412e953",
   "1ae54d5a-fec5-11f1-a3fa-5f62cb2fe8de",
@@ -645,21 +648,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 9,
-     "exclus": 18,
+     "notes": 10,
+     "exclus": 19,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798032887,
+    "t": 1798036057,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798032889,
+   "derniere": 1798036058,
    "relais": {
-    "t": 1798032888,
+    "t": 1798036058,
     "total": 4,
     "echec": []
    }
