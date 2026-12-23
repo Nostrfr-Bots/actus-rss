@@ -17,8 +17,10 @@ url: /cinema/
 url: /diaporama/
 url: /sport/
 url: /musique/
-url: /arts-stars/
 url: /serie/
+url: /jeux/
+url: /livre/
+url: /art/
 
 # Pour un compte seulement
 test inclusion: oui
@@ -46,3 +48,5 @@ lefilorange ignorer url: /musique/
 20minutes url: /guide-achat/
 20minutes url: /services/
 20minutes url: /jeux/
+lexpress url: /culture/
+lexpress url: /art/
