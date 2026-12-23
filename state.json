@@ -342,6 +342,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
    "https://www.france24.com/fr/info-en-continu/20261223-sk-i-paco-rassat-remporte-sans-trembler-le-slalom-de-madonna-di-campiglio",
    "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
    "https://www.france24.com/fr/info-en-continu/20261223-wall-street-cl%C3%B4ture-en-hausse-apr%C3%A8s-l-inflation-am%C3%A9ricaine",
@@ -517,6 +518,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "08e93262-ff22-11f1-b647-8f7bf4922a61",
   "4c0e26e2-ff1d-11f1-a6f8-8f2d1b0ed62f",
   "c3b207ea-ff18-11f1-9588-b9b45272e3f9",
   "f85180de-ff13-11f1-9c1a-a93cb1a736e8",
@@ -762,17 +764,23 @@
      "exclus": 41,
      "doublons": 2,
      "max": 0
+    },
+    "2026-12-24": {
+     "notes": 1,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798065098,
+    "t": 1798067898,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798065099,
+   "derniere": 1798067899,
    "relais": {
-    "t": 1798065100,
+    "t": 1798067899,
     "total": 4,
     "echec": []
    }
