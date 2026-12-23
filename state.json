@@ -165,6 +165,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/ukraine/4271803-20261223-guerre-ukraine-valeri-zaloujny-principal-rival-zelensky-cas-presidentielle?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/sport/basketball/pro_a/4271804-20261223-euroligue-jusqu-va-poursuivre-calvaire-asvel-tony-parker-lice-pire-serie-histoire?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271668-20261223-pourquoi-saint-etienne-toujours-prise-comme-exemple-parler-pire-ville-france?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/planete/4271785-20261223-rafales-vagues-pluies-quatre-iles-polynesie-menacee-depression-tropicale-zita-avant-tahiti?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271821-20261223-toute-info-2-minutes-clint-eastwood-decede-hamza-douane-recale-ukraine-pilonnee?at_medium=display&at_campaign=149",
@@ -349,6 +351,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/ukraine/4271803-20261223-guerre-ukraine-valeri-zaloujny-principal-rival-zelensky-cas-presidentielle",
    "https://www.20minutes.fr/societe/4271668-20261223-pourquoi-saint-etienne-toujours-prise-comme-exemple-parler-pire-ville-france",
    "https://www.20minutes.fr/planete/4271785-20261223-rafales-vagues-pluies-quatre-iles-polynesie-menacee-depression-tropicale-zita-avant-tahiti",
    "https://www.20minutes.fr/societe/4271683-20261223-ho-ho-ho-bingo-noel-presidentielle-2027",
@@ -596,21 +599,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 14,
-     "exclus": 5,
+     "notes": 15,
+     "exclus": 6,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798026297,
+    "t": 1798028739,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798026299,
+   "derniere": 1798028741,
    "relais": {
-    "t": 1798026299,
+    "t": 1798028740,
     "total": 4,
     "echec": []
    }
