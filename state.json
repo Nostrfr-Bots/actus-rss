@@ -175,6 +175,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/faits_divers/4271911-20261223-pantin-homme-defenestre-jumelles-3-mois-ex-compagne-pronostic-vital-engage?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4271908-20261223-guerre-ukraine-moscou-pilonne-kiev-avant-treve-noel-engin-russe-abattu-finlande?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sante/4271892-20261223-tensions-approvisionnement-clomipramine-prescrite-depressions?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/israel/4271899-20261223-israel-ue-annonce-feuille-route-resserrer-liens-etat-hebreu?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/people/4271898-20261223-mariah-carey-celebre-25-semaines-top-billboard-hot-100-all-i-want-for-christmas-is-you?at_medium=display&at_campaign=149",
@@ -383,6 +386,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/faits_divers/4271911-20261223-pantin-homme-defenestre-jumelles-3-mois-ex-compagne-pronostic-vital-engage",
+   "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates",
+   "https://www.20minutes.fr/monde/ukraine/4271908-20261223-guerre-ukraine-moscou-pilonne-kiev-avant-treve-noel-engin-russe-abattu-finlande",
    "https://www.20minutes.fr/sante/4271892-20261223-tensions-approvisionnement-clomipramine-prescrite-depressions",
    "https://www.20minutes.fr/monde/israel/4271899-20261223-israel-ue-annonce-feuille-route-resserrer-liens-etat-hebreu",
    "https://www.20minutes.fr/societe/4271888-20261223-mort-clint-eastwood-reste-inspecteur-harry-chez-policiers-francais-aujourd-hui",
@@ -681,21 +687,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 25,
+     "notes": 28,
      "exclus": 12,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798050259,
+    "t": 1798053770,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798050261,
+   "derniere": 1798053772,
    "relais": {
-    "t": 1798050260,
+    "t": 1798053773,
     "total": 4,
     "echec": []
    }
