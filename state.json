@@ -341,6 +341,9 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/info-en-continu/20261223-wall-street-cl%C3%B4ture-en-hausse-apr%C3%A8s-l-inflation-am%C3%A9ricaine",
+   "https://www.france24.com/fr/info-en-continu/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+   "https://www.france24.com/fr/info-en-continu/20261223-ski-le-fran%C3%A7ais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio",
    "https://www.france24.com/fr/info-en-continu/20261223-nucl%C3%A9aire-edf-et-orano-signent-plus-de-10-mds-eur-de-contrats-pour-s%C3%A9curiser-le-combustible-au-del%C3%A0-de-2040",
    "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
    "https://www.france24.com/fr/info-en-continu/20261223-nigeria-la-justice-confirme-le-rejet-de-la-candidature-de-l-opposant-abubakar-%C3%A0-la-pr%C3%A9sidentielle",
@@ -511,6 +514,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "c3b207ea-ff18-11f1-9588-b9b45272e3f9",
   "f85180de-ff13-11f1-9c1a-a93cb1a736e8",
   "beeff7e8-fef6-11f1-8966-d1f348f1c531",
   "f77342fa-fefb-11f1-8174-a9a482112604",
@@ -732,21 +736,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 18,
-     "exclus": 39,
+     "notes": 21,
+     "exclus": 41,
      "doublons": 1,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798060640,
+    "t": 1798063084,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798060642,
+   "derniere": 1798063087,
    "relais": {
-    "t": 1798060642,
+    "t": 1798063087,
     "total": 4,
     "echec": []
    }
@@ -829,6 +833,10 @@
   "france24": "npub1l7a67y9jhgcj724cy46cdtcffnc26232hqnw6geg9eh6093yn3tsz0yndm"
  },
  "france24|https://www.france24.com/fr/info-en-continu/rss": [
+  "63125754-ff19-11f1-8101-59fb72cab8d5",
+  "45211876-ff18-11f1-833e-6b03de7e55d2",
+  "7acdef6a-ff15-11f1-b9b7-43d819226eaa",
+  "c3b207ea-ff18-11f1-9588-b9b45272e3f9",
   "e79a233c-ff08-11f1-8e72-691dda56b2ff",
   "f85180de-ff13-11f1-9c1a-a93cb1a736e8",
   "0145a78a-fefe-11f1-a013-c18a4c8a5984",

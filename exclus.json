@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798063085,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
+   "t": 1798063085,
+   "flux": "https://www.france24.com/fr/info-en-continu/rss",
+   "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798060641,
    "flux": "https://www.france24.com/fr/info-en-continu/rss",
    "titre": "L'Assemblée générale de l'ONU nomme Catherine Pollard secrétaire générale par intérim",
