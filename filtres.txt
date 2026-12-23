@@ -8,28 +8,33 @@
 
 # Pour tous les flux
 url: /vidéo/
-url: /émissions/
-url: diaporama-
-url: /partenaires/
-url: /podcasts/
-url: notre-selection
-url: /cinema/
-url: /diaporama/
-url: /sport/
-url: /musique/
-url: /serie/
-url: /jeux/
-url: /livre/
-url: /art/
 url: /vidéos/
-url: /sports/
-url: /livres/
-url: /films/
-url: /séries/
-url: /musiques/
-url: /diaporamas/
-url: /arts/
+url: /podcast/
+url: /podcasts/
 url: /émission/
+url: /émissions/
+url: /diaporama/
+url: /diaporamas/
+url: /sport/
+url: /sports/
+url: /cinema/
+url: /film/
+url: /films/
+url: /serie/
+url: /séries/
+url: /musique/
+url: /musiques/
+url: /livre/
+url: /livres/
+url: /jeu/
+url: /jeux/
+url: /art/
+url: /arts/
+url: /culture/
+url: /partenaire/
+url: /partenaires/
+url: diaporama-
+url: notre-selection
 
 # Pour un compte seulement
 test inclusion: oui
