@@ -21,6 +21,15 @@ url: /serie/
 url: /jeux/
 url: /livre/
 url: /art/
+url: /vidéos/
+url: /sports/
+url: /livres/
+url: /films/
+url: /séries/
+url: /musiques/
+url: /diaporamas/
+url: /arts/
+url: /émission/
 
 # Pour un compte seulement
 test inclusion: oui
@@ -53,3 +62,4 @@ france24 url: /culture/
 france24 url: /émissions/
 france24 url: /sport/
 france24 url: /contenus-sponsorisés/
+lexpress url: /partenaires/
