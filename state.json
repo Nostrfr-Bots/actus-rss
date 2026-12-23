@@ -294,6 +294,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261223-ukraine-guerre-russie-stan-soldat-barman-raves-kiev",
+   "https://www.france24.com/fr/culture/20261223-clint-eastwood-un-conservateur-qui-a-fini-par-prendre-ses-distances-avec-donald-trump",
    "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans",
    "https://www.france24.com/fr/am%C3%A9riques/20261223-etats-unis-exercices-militaires-cuba-donald-trump-miguel-diaz-canel-intervention",
    "https://www.france24.com/fr/afrique/20261222-au-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-et-critiqu%C3%A9-par-l-opposant-sonko",
@@ -415,6 +417,9 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "2070d978-ec0b-11f1-9d91-51a24189379d",
+  "fcedfd42-fe92-11f1-a6bd-1f0f374a146d",
+  "a2f01d66-fe6f-11f1-86bb-093e54456bcc",
   "3e4408dc-fe74-11f1-9dae-2779d0084f04",
   "6675cfd0-fe73-11f1-ac2e-a14e67a32d1c",
   "6e0cb5e8-fe72-11f1-9753-439458ade8ab",
@@ -590,26 +595,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 5,
-     "exclus": 2,
+     "notes": 7,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798007430,
+    "t": 1798011798,
     "cle_manquante": false,
-    "flux_erreur": [
-     {
-      "url": "https://www.france24.com/fr/rss",
-      "raison": "réponse HTTP 403, erreur : <unknown>:10:2: mismatched tag"
-     }
-    ],
+    "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1797992615,
+   "derniere": 1798011800,
    "relais": {
-    "t": 1797992615,
+    "t": 1798011800,
     "total": 4,
     "echec": []
    }
