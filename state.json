@@ -340,6 +340,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/info-en-continu/20261223-nucl%C3%A9aire-edf-et-orano-signent-plus-de-10-mds-eur-de-contrats-pour-s%C3%A9curiser-le-combustible-au-del%C3%A0-de-2040",
+   "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
    "https://www.france24.com/fr/info-en-continu/20261223-nigeria-la-justice-confirme-le-rejet-de-la-candidature-de-l-opposant-abubakar-%C3%A0-la-pr%C3%A9sidentielle",
    "https://www.france24.com/fr/am%C3%A9riques/20261223-aux-%C3%A9tats-unis-la-m%C3%A9t%C3%A9o-perturbe-les-transports-la-veille-des-f%C3%AAtes-de-no%C3%ABl",
    "https://www.france24.com/fr/asie-pacifique/20261223-inde-mineurs-paient-prix-fort-essor-charbon-chinakuri-catastrophe-explosion-travail",
@@ -507,6 +509,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "f85180de-ff13-11f1-9c1a-a93cb1a736e8",
   "beeff7e8-fef6-11f1-8966-d1f348f1c531",
   "f77342fa-fefb-11f1-8174-a9a482112604",
   "1ccf2554-ff02-11f1-a286-23b89c2d2c4a",
@@ -727,21 +730,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 16,
+     "notes": 18,
      "exclus": 39,
-     "doublons": 0,
+     "doublons": 1,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798058345,
+    "t": 1798060640,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798053790,
+   "derniere": 1798060642,
    "relais": {
-    "t": 1798053791,
+    "t": 1798060642,
     "total": 4,
     "echec": []
    }
@@ -808,6 +811,8 @@
   "france24": "npub1l7a67y9jhgcj724cy46cdtcffnc26232hqnw6geg9eh6093yn3tsz0yndm"
  },
  "france24|https://www.france24.com/fr/info-en-continu/rss": [
+  "e79a233c-ff08-11f1-8e72-691dda56b2ff",
+  "f85180de-ff13-11f1-9c1a-a93cb1a736e8",
   "0145a78a-fefe-11f1-a013-c18a4c8a5984",
   "f77342fa-fefb-11f1-8174-a9a482112604",
   "1ccf2554-ff02-11f1-a286-23b89c2d2c4a",

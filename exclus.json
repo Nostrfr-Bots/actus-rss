@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798060641,
+   "flux": "https://www.france24.com/fr/info-en-continu/rss",
+   "titre": "L'Assemblée générale de l'ONU nomme Catherine Pollard secrétaire générale par intérim",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+   "motif": "doublon",
+   "regle": ""
+  },
+  {
    "t": 1798053789,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "TCHAD : la protection des enfants reste un défi majeur",
