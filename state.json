@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498345
+  1498348
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -10,6 +10,7 @@
   "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/argent/placements/assurance-vie-legs-fondation-les-differentes-facons-de-soutenir-une-cause-QP73ZERBZBB43C3YUKDEBN6JIQ/",
   "https://www.lexpress.fr/culture/letoffe-de-lartiste-au-musee-bourdelle-les-vetements-ne-sont-pas-des-objets-comme-les-autres-5GUAWOJA5JD4VM7WB5PMY6WIHA/",
   "https://www.lexpress.fr/culture/cinema/jespere-avoir-fait-du-mieux-que-je-pouvais-sur-terre-quand-clint-eastwood-se-confiait-a-lexpress-WZGVZQGMC5AAVNSJYW22VTEG4Q/",
   "https://www.lexpress.fr/societe/on-sest-un-peu-tous-hurle-dessus-quand-leventualite-dun-second-tour-melenchon-le-pen-dechire-MGXKIG4EDNGKPMD2ATR4M6QQQ4/",
@@ -394,6 +395,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/argent/placements/assurance-vie-legs-fondation-les-differentes-facons-de-soutenir-une-cause-QP73ZERBZBB43C3YUKDEBN6JIQ/",
    "https://www.lexpress.fr/culture/letoffe-de-lartiste-au-musee-bourdelle-les-vetements-ne-sont-pas-des-objets-comme-les-autres-5GUAWOJA5JD4VM7WB5PMY6WIHA/",
    "https://www.lexpress.fr/societe/on-sest-un-peu-tous-hurle-dessus-quand-leventualite-dun-second-tour-melenchon-le-pen-dechire-MGXKIG4EDNGKPMD2ATR4M6QQQ4/",
    "https://www.lexpress.fr/secret-defense/quand-le-mi6-forme-les-espions-francais-des-entrepreneurs-europeens-dans-le-viseur-de-moscou-NVT7EP6AFVAT7K5PJV2W3P6XX4/",
@@ -520,21 +522,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 4,
+     "notes": 5,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798014887,
+    "t": 1798018135,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798014889,
+   "derniere": 1798018137,
    "relais": {
-    "t": 1798014888,
+    "t": 1798018136,
     "total": 4,
     "echec": []
    }
