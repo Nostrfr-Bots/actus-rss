@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498351
+  1498353
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -10,6 +10,8 @@
   "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/politique-economique/le-pire-des-modeles-neerlandais-et-francais-le-projet-de-david-lisnard-sur-la-secu-epingle-par-62HGIQTTYZH5FLYO4A3ZBL6MRE/",
+  "https://www.lexpress.fr/monde/europe/budget-2027-giorgia-meloni-tente-de-seduire-les-electeurs-a-coups-de-baisses-dimpots-LW32MITAYJHQ7HUCRKKOQHIIV4/",
   "https://www.lexpress.fr/argent/placements/assurance-vie-legs-fondation-les-differentes-facons-de-soutenir-une-cause-QP73ZERBZBB43C3YUKDEBN6JIQ/",
   "https://www.lexpress.fr/culture/letoffe-de-lartiste-au-musee-bourdelle-les-vetements-ne-sont-pas-des-objets-comme-les-autres-5GUAWOJA5JD4VM7WB5PMY6WIHA/",
   "https://www.lexpress.fr/culture/cinema/jespere-avoir-fait-du-mieux-que-je-pouvais-sur-terre-quand-clint-eastwood-se-confiait-a-lexpress-WZGVZQGMC5AAVNSJYW22VTEG4Q/",
@@ -401,6 +403,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/economie/politique-economique/le-pire-des-modeles-neerlandais-et-francais-le-projet-de-david-lisnard-sur-la-secu-epingle-par-62HGIQTTYZH5FLYO4A3ZBL6MRE/",
+   "https://www.lexpress.fr/monde/europe/budget-2027-giorgia-meloni-tente-de-seduire-les-electeurs-a-coups-de-baisses-dimpots-LW32MITAYJHQ7HUCRKKOQHIIV4/",
    "https://www.lexpress.fr/argent/placements/assurance-vie-legs-fondation-les-differentes-facons-de-soutenir-une-cause-QP73ZERBZBB43C3YUKDEBN6JIQ/",
    "https://www.lexpress.fr/culture/letoffe-de-lartiste-au-musee-bourdelle-les-vetements-ne-sont-pas-des-objets-comme-les-autres-5GUAWOJA5JD4VM7WB5PMY6WIHA/",
    "https://www.lexpress.fr/societe/on-sest-un-peu-tous-hurle-dessus-quand-leventualite-dun-second-tour-melenchon-le-pen-dechire-MGXKIG4EDNGKPMD2ATR4M6QQQ4/",
@@ -531,21 +535,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 5,
+     "notes": 7,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798021152,
+    "t": 1798023845,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798018137,
+   "derniere": 1798023847,
    "relais": {
-    "t": 1798018136,
+    "t": 1798023847,
     "total": 4,
     "echec": []
    }
