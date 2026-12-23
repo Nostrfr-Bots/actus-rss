@@ -26,3 +26,13 @@ france24 titre: 🔴
 lexpress url: /styles/
 20minutes url: -toute-info-2-minutes-
 france24 url: -en-direct-
+test ignorer url: /vidéo/
+test ignorer url: /émissions/
+test ignorer url: diaporama-
+test ignorer url: /partenaires/
+test ignorer url: /podcasts/
+test ignorer url: notre-selection
+test ignorer url: /cinema/
+test ignorer url: /diaporama/
+test ignorer url: /sport/
+test ignorer url: /musique/
