@@ -1,0 +1,36 @@
+{
+ "france24": [
+  {
+   "t": 1798053789,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "TCHAD : la protection des enfants reste un défi majeur",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798053789,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Malawi : les mines artisanales, nouvel espoir de l'économie",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-malawi-les-mines-artisanales-nouvel-espoir-de-l-%C3%A9conomie",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798053789,
+   "flux": "https://www.france24.com/fr/info-en-continu/rss",
+   "titre": "TCHAD : la protection des enfants reste un défi majeur",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798053789,
+   "flux": "https://www.france24.com/fr/info-en-continu/rss",
+   "titre": "Malawi : les mines artisanales, nouvel espoir de l'économie",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-malawi-les-mines-artisanales-nouvel-espoir-de-l-%C3%A9conomie",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  }
+ ]
+}

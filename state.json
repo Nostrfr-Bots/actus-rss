@@ -336,6 +336,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/info-en-continu/20261223-nigeria-la-justice-confirme-le-rejet-de-la-candidature-de-l-opposant-abubakar-%C3%A0-la-pr%C3%A9sidentielle",
+   "https://www.france24.com/fr/am%C3%A9riques/20261223-aux-%C3%A9tats-unis-la-m%C3%A9t%C3%A9o-perturbe-les-transports-la-veille-des-f%C3%AAtes-de-no%C3%ABl",
    "https://www.france24.com/fr/asie-pacifique/20261223-inde-mineurs-paient-prix-fort-essor-charbon-chinakuri-catastrophe-explosion-travail",
    "https://www.france24.com/fr/europe/20261223-espagne-la-conservatrice-alvarez-de-toledo-%C3%A9lue-pr%C3%A9sidente-du-congr%C3%A8s-des-d%C3%A9put%C3%A9s-avec-le-soutien-de-l-extr%C3%AAme-droite",
    "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
@@ -498,6 +500,9 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "beeff7e8-fef6-11f1-8966-d1f348f1c531",
+  "f77342fa-fefb-11f1-8174-a9a482112604",
+  "1ccf2554-ff02-11f1-a286-23b89c2d2c4a",
   "dd67e7f8-fef6-11f1-bad0-55056fa136ce",
   "0ff49c0c-fee8-11f1-bfcf-df0c75a3224a",
   "46dc20dc-fef2-11f1-a893-1111647d98f4",
@@ -715,26 +720,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 14,
-     "exclus": 35,
+     "notes": 16,
+     "exclus": 39,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798050296,
+    "t": 1798053789,
     "cle_manquante": false,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://www.france24.com/fr/info-en-continu/rss",
-      "articles": 15
-     }
-    ]
+    "nouveaux_flux": []
    },
-   "derniere": 1798047717,
+   "derniere": 1798053790,
    "relais": {
-    "t": 1798047718,
+    "t": 1798053791,
     "total": 4,
     "echec": []
    }
@@ -801,6 +801,9 @@
   "france24": "npub1l7a67y9jhgcj724cy46cdtcffnc26232hqnw6geg9eh6093yn3tsz0yndm"
  },
  "france24|https://www.france24.com/fr/info-en-continu/rss": [
+  "0145a78a-fefe-11f1-a013-c18a4c8a5984",
+  "f77342fa-fefb-11f1-8174-a9a482112604",
+  "1ccf2554-ff02-11f1-a286-23b89c2d2c4a",
   "7fa4d806-fefb-11f1-901f-e5edf8d60561",
   "621db11e-fefa-11f1-8f10-73278cd3d6b2",
   "42b0fa08-fef9-11f1-9961-ddc6199768f7",
