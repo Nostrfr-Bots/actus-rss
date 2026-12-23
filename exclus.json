@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798065099,
+   "flux": "https://www.france24.com/fr/info-en-continu/rss",
+   "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
+   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
+   "motif": "doublon",
+   "regle": ""
+  },
+  {
    "t": 1798063085,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
