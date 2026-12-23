@@ -54,19 +54,10 @@ lefilorange ignorer url: /diaporama/
 lefilorange ignorer url: /sport/
 lefilorange ignorer url: /musique/
 20minutes url: /tempo/
-20minutes url: /sport/
 20minutes url: /arts-stars/
 20minutes url: /animaux/
 20minutes url: /gaming/
 20minutes url: /guide-achat/
 20minutes url: /services/
-20minutes url: /jeux/
-lexpress url: /culture/
-france24 url: /culture/
-france24 url: /émissions/
-france24 url: /sport/
 france24 url: /contenus-sponsorisés/
-lexpress url: /partenaires/
 latribune url: /culture-lifestyle/
-latribune url: /sports/
-latribune url: /partenaires/
