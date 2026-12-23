@@ -77,6 +77,18 @@ select { -webkit-appearance: none; appearance: none; padding-right: 40px;
 .alert { font-size: 13px; padding: 7px 10px; border-radius: 8px; margin-top: 5px; overflow-wrap: anywhere; }
 .alert.r { background: var(--danger-bg); color: var(--danger); } .alert.o { background: var(--warn-bg); color: var(--warn); }
 .okline { font-size: 13px; color: var(--ok); }
+.alab.jl { display: flex; justify-content: space-between; margin-top: 14px; }
+.badge.chip { min-height: 0; padding: 3px 10px; font-size: 12px; border: 1px solid var(--line); background: none; color: var(--muted); border-radius: 999px; }
+.badge.chip.sel { color: var(--link); border-color: var(--link); }
+.jrow { padding: 9px 0; border-bottom: 1px solid var(--line); }
+.jrow:last-of-type { border-bottom: none; }
+.jt { display: block; font-size: 14px; color: var(--link); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jm { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 3px; font-size: 12px; color: var(--muted); }
+.mono.why { font-size: 12px; padding: 1px 5px; border-radius: 5px; background: #000; color: var(--danger); font-weight: 600; }
+.mono.why.s { color: var(--warn); } .mono.why.d { color: var(--muted); font-weight: 400; }
+button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
+@keyframes flash { 0%, 60% { background: rgba(10, 132, 255, .35); } 100% { background: transparent; } }
+.flash { animation: flash 1.6s ease-out; border-radius: 8px; }
 .badge.bad { background: var(--danger-bg); color: var(--danger); }
 .kv.changed { background: var(--warn-bg); border-radius: 10px; margin: 2px -8px; padding-left: 8px; padding-right: 8px; border-bottom-color: transparent; }
 
@@ -414,6 +426,8 @@ let currentTab = "comptes";
 let runs = null;        // derniers lancements du workflow (null = pas encore chargés)
 let npubs = {};         // compte -> npub, lu dans state.json (branche « etat »)
 let activity = null;    // compte -> activité, lue dans state.json (null = pas encore chargée)
+let journal = {};       // compte -> articles écartés (exclus.json, branche « etat »)
+const journalView = {}; // compte -> {motif affiché, liste dépliée}
 const openActivity = new Set(); // comptes dépliés dans l'onglet Suivi
 
 // ---------- stockage local ----------
@@ -722,7 +736,7 @@ async function loadAll() {
   secretNames = sec ? new Set((sec.secrets || []).map((x) => x.name)) : null;
   loaded = true;
   loadRuns();
-  loadNpubs();
+  loadEtat();
 }
 
 async function putFile(path, text, sha, message) {
@@ -806,13 +820,13 @@ async function launch(kind) {
     btns.forEach((b) => (b.disabled = false));
   }
 }
-async function loadNpubs() {
-  // actus-rss note la clé publique de chaque compte dans state.json, sur la branche « etat ».
-  try {
-    // Format « brut » : accepté jusqu'à 100 Mo (le format habituel s'arrête à 1 Mo).
-    const st = await gh(`/repos/${cfg.repo}/contents/state.json?ref=etat`, { headers: { "Accept": "application/vnd.github.raw+json" } });
-    npubs = st._npub || {}; activity = st._activite || {};
-  } catch (e) { npubs = {}; activity = {}; }
+async function loadEtat() {
+  // Branche « etat » : state.json (npub et activité des comptes) et exclus.json (articles écartés).
+  // Format « brut » : accepté jusqu'à 100 Mo (le format habituel s'arrête à 1 Mo). Fichier absent : valeur vide.
+  const raw = (name) => gh(`/repos/${cfg.repo}/contents/${name}?ref=etat`, { headers: { "Accept": "application/vnd.github.raw+json" } }).catch(() => null);
+  const [st, ex] = await Promise.all([raw("state.json"), raw("exclus.json")]);
+  npubs = (st && st._npub) || {}; activity = (st && st._activite) || {};
+  journal = ex && typeof ex === "object" ? ex : {};
   if (loaded) { renderAccounts(); renderActivity(); }
 }
 async function loadRuns() {
@@ -979,12 +993,12 @@ function renderFilters() {
   const groups = ["", ...accountsInOrder()];
   for (const a of [...filters.map((f) => f.compte), ...inclusionOn]) if (a && !groups.includes(a)) groups.push(a);
   const rule = (f, cls) => [FIELD_LABELS[f.champ], el("span", { class: "mono filtre " + (cls || "") }, f.texte)];
-  const rows = (items, cls) => items.map(({ f, i }) => clickable(el("div", { class: "item" + (saved.includes(filterLine(f)) ? "" : " changed") },
+  const rows = (items, cls) => items.map(({ f, i }) => clickable(el("div", { class: "item" + (saved.includes(filterLine(f)) ? "" : " changed"), "data-rule": filterLine(f) },
     el("div", { class: "grow line" }, ...rule(f, cls)), chevron()), () => openForm({ mode: "filter-edit", index: i })));
   const note = (text, cls) => el("div", { class: "muted small " + (cls || ""), style: "padding:6px 0" }, text);
   for (const g of groups) {
     const indexed = filters.map((f, i) => ({ f, i })).filter((x) => x.f.compte === g);
-    const card = el("div", { class: "card" },
+    const card = el("div", { class: "card", "data-group": g },
       g ? sectionHead("compte", g, accountsInOrder().includes(g) ? "Filtres de ce compte" : "Compte absent de la liste des flux")
         : sectionHead("tous", "Tous les flux", "S'appliquent à tous les comptes"));
     if (!g) {
@@ -1121,7 +1135,49 @@ function activityDetail(acc, a, today) {
     det.append(el("div", { class: "alert o" }, "Relais en échec au dernier envoi (" + fmtTime(new Date(a.relais.t * 1000).toISOString()) + ") : "
       + a.relais.echec.join(", ") + " (" + (a.relais.total - a.relais.echec.length) + "/" + a.relais.total + " relais OK)")); }
   if (!problems) det.append(el("div", { class: "okline" }, "✓ Tous les flux et relais ont fonctionné"));
+  det.append(journalSection(acc));
   return det;
+}
+// Journal des articles écartés d'un compte (7 jours), filtrable par motif
+const MOTIFS = { filtre: "Filtres", selection: "Hors sélection", doublon: "Doublons" };
+function journalSection(acc) {
+  const all = Array.isArray(journal[acc]) ? journal[acc] : [];
+  const view = journalView[acc] || (journalView[acc] = { motif: "", all: false });
+  const box = el("div", {}, el("div", { class: "alab jl" }, el("span", {}, "Articles écartés · 7 jours"), el("span", {}, String(all.length))));
+  if (!all.length) { box.append(el("div", { class: "muted small" }, "Aucun article écarté enregistré.")); return box; }
+  const chip = (motif, label, n) => el("button", { type: "button", class: "badge chip" + (view.motif === motif ? " sel" : ""),
+    onclick: () => { view.motif = motif; view.all = false; renderActivity(); } }, label + " " + n);
+  box.append(el("div", { class: "chips" }, chip("", "Tous", all.length),
+    ...Object.entries(MOTIFS).map(([m, l]) => [m, l, all.filter((x) => x.motif === m).length]).filter(([, , n]) => n).map(([m, l, n]) => chip(m, l, n))));
+  const list = view.motif ? all.filter((x) => x.motif === view.motif) : all;
+  for (const x of view.all ? list : list.slice(0, 4)) {
+    const why = x.motif === "doublon" ? el("span", { class: "mono why d" }, "doublon · déjà publié")
+      : el("span", { class: "mono why" + (x.motif === "selection" ? " s" : "") }, x.regle || "filtre");
+    const go = x.motif === "doublon" ? null
+      : el("button", { type: "button", class: "link go", onclick: () => showRule(acc, x) }, "Voir la règle ›");
+    box.append(el("div", { class: "jrow" },
+      x.lien ? el("a", { class: "jt", href: x.lien, target: "_blank", rel: "noopener" }, x.titre || x.lien) : el("div", { class: "jt" }, x.titre),
+      el("div", { class: "jm" }, el("span", {}, fmtTime(new Date(x.t * 1000).toISOString())), why, go)));
+  }
+  if (!view.all && list.length > 4)
+    box.append(el("button", { type: "button", class: "link", onclick: () => { view.all = true; renderActivity(); } },
+      "Voir " + (list.length - 4 > 1 ? "les " + (list.length - 4) + " autres" : "l'autre")));
+  return box;
+}
+// « Voir la règle » : onglet Filtres, carte concernée, règle mise en évidence
+function showRule(acc, x) {
+  showTab("filtres");
+  let target = null;
+  if (x.motif === "selection") {
+    target = document.querySelector(`#filters .card[data-group="${CSS.escape(acc)}"] .fgrp.in`);
+  } else {
+    const f = parseRule(x.regle || "");
+    if (f) target = document.querySelector(`#filters .card[data-group="${CSS.escape(f.compte)}"] .item[data-rule="${CSS.escape(filterLine(f))}"]`);
+  }
+  if (!target) { notify("Cette règle n'existe plus dans les filtres.", "warn"); return; }
+  target.scrollIntoView({ behavior: "smooth", block: "center" });
+  for (const n of document.querySelectorAll(".flash")) n.classList.remove("flash");
+  void target.offsetWidth; target.classList.add("flash");
 }
 
 // ---------- jeton : expiration et permissions ----------
@@ -1174,7 +1230,7 @@ function showTab(name) {
   }
   for (const p of document.querySelectorAll(".pane")) p.classList.toggle("hidden", p.id !== "tab-" + name);
   try { history.replaceState(null, "", "#" + name); } catch (e) {}
-  if (name === "suivi" && loaded) { loadRuns(); loadNpubs(); }
+  if (name === "suivi" && loaded) { loadRuns(); loadEtat(); }
 }
 
 function showView(name) {
@@ -1426,7 +1482,7 @@ $("btn-new-relay").addEventListener("click", () => openForm({ mode: "relay-new" 
 $("btn-run-analyse").addEventListener("click", () => launch("analyse"));
 $("btn-run-apercu").addEventListener("click", () => launch("apercu"));
 $("btn-run-publier").addEventListener("click", () => launch("publier"));
-$("btn-refresh").addEventListener("click", () => { loadRuns(); loadNpubs(); });
+$("btn-refresh").addEventListener("click", () => { loadRuns(); loadEtat(); });
 $("btn-cancel").addEventListener("click", closeForm);
 $("btn-ok").addEventListener("click", submitForm);
 $("btn-delete").addEventListener("click", deleteFromForm);

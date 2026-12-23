@@ -45,6 +45,9 @@ SETTINGS_FILE = BASE / "settings.txt"
 RELAYS_FILE = BASE / "relays.txt"
 FILTERS_FILE = BASE / "filtres.txt"
 STATE_FILE = BASE / "state.json"
+EXCLUS_FILE = BASE / "exclus.json"   # journal des articles écartés (affiché par la page d'administration)
+JOURNAL_JOURS = 7                    # durée de conservation du journal
+JOURNAL_MAX = 300                    # entrées gardées au plus par compte
 # Noms présentés aux sites des flux, essayés dans l'ordre : certains sites (20 Minutes)
 # n'acceptent que le premier format, d'autres (France 24) que le second.
 USER_AGENTS = [
@@ -273,6 +276,39 @@ async def publish(events, relays, details=None):
     if details is not None:
         details.update(zip(relays, results))
     return set().union(*results) if results else set()
+
+
+# ------------------------------------------------------------ journal des articles écartés
+def journal_entry(e, feed_url, motif, regle=""):
+    """Une ligne du journal : motif = filtre, selection (hors sélection) ou doublon."""
+    return {"t": int(time.time()), "flux": feed_url, "titre": clean_text(e.get("title"))[:200],
+            "lien": clean_link((e.get("link") or "").strip()), "motif": motif, "regle": regle}
+
+
+def save_journal(new_entries):
+    """Ajoute les entrées de ce lancement à exclus.json ({compte: [entrées, la plus récente d'abord]}).
+    Une erreur ici ne doit jamais empêcher la publication : on prévient et on continue."""
+    if not new_entries:
+        return
+    try:
+        try:
+            journal = json.loads(EXCLUS_FILE.read_text(encoding="utf-8")) if EXCLUS_FILE.exists() else {}
+            if not isinstance(journal, dict):
+                raise ValueError
+        except ValueError:
+            print(color("exclus.json illisible : journal recommencé", YELLOW))
+            journal = {}
+        limit = int(time.time()) - JOURNAL_JOURS * 86400
+        for account, entries in new_entries.items():
+            old = [x for x in journal.get(account, []) if isinstance(x, dict) and x.get("t", 0) >= limit]
+            journal[account] = (entries + old)[:JOURNAL_MAX]
+        for account in list(journal):  # comptes sans entrée récente : retirés
+            journal[account] = [x for x in journal[account] if isinstance(x, dict) and x.get("t", 0) >= limit]
+            if not journal[account]:
+                del journal[account]
+        EXCLUS_FILE.write_text(json.dumps(journal, ensure_ascii=False, indent=1), encoding="utf-8")
+    except Exception as err:  # noqa: BLE001 - le journal est secondaire
+        print(color(f"journal des articles écartés non enregistré : {err}", YELLOW))
 
 
 # ------------------------------------------------------------ activité (affichée par la page d'administration)
@@ -705,6 +741,7 @@ def main():
     relay_lists = []  # (compte, event)
     now = int(time.time())
     day = today_paris()
+    journal = {}      # compte -> articles écartés pendant ce lancement (exclus.json)
     for account, feeds in accounts.items():
         if preview:
             sk = 1  # clé factice : l'aperçu ne publie rien
@@ -763,6 +800,8 @@ def main():
                 rule = judge(e, account, filters)[0]
                 if rule:
                     excluded[rule] += 1
+                    journal.setdefault(account, []).append(journal_entry(
+                        e, url, "selection" if rule == "hors sélection" else "filtre", rule))
                     new.remove(e)
                     state[key] = ([entry_id(e)] + state[key])[:KEEP_SEEN]
             limit = feed["max"]  # max=N sur la ligne du flux (None = tous les articles)
@@ -779,6 +818,7 @@ def main():
                 link = clean_link((e.get("link") or "").strip())
                 if link and link in known:
                     duplicates += 1
+                    journal.setdefault(account, []).append(journal_entry(e, url, "doublon"))
                     state[key] = ([entry_id(e)] + state[key])[:KEEP_SEEN]
                     continue
                 known.add(link)
@@ -823,6 +863,7 @@ def main():
         print(color(f"Publié : {len(accepted)}/{len(to_send)}", BOLD, GREEN if accepted else RED))
 
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
+    save_journal(journal)
 
 
 if __name__ == "__main__":

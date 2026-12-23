@@ -16,6 +16,7 @@ sur un ou plusieurs comptes Nostr, à la fréquence de ton choix (20 minutes par
 | `requirements.txt` | les bibliothèques à installer |
 | `.github/workflows/actus-rss.yml` | le lancement automatique (toutes les 10 minutes, publication selon `settings.txt`) |
 | `state.json` | la mémoire d'actus-rss (articles déjà vus), rangée dans la branche `etat` : ne pas modifier ni supprimer |
+| `exclus.json` | le journal des articles écartés (filtres, hors sélection, doublons) des 7 derniers jours, dans la branche `etat` |
 
 ## Format de feeds.txt
 
@@ -130,6 +131,10 @@ valeur = la clé `nsec1…` du compte. Utilise une clé dédiée à actus-rss, j
 - La page d'administration affiche la `npub` de chaque compte et son activité (onglet Suivi) :
   notes des 7 derniers jours, articles exclus, doublons, flux ou relais en erreur.
   actus-rss note ces informations dans `state.json` à chaque publication.
+- Le détail de chaque compte (onglet Suivi) liste aussi les articles écartés des 7 derniers jours,
+  avec la règle en cause : toucher un titre ouvre l'article, « Voir la règle » mène au filtre.
+  Ce journal (`exclus.json`) est limité à 300 entrées par compte ; une erreur d'écriture n'empêche
+  jamais la publication.
 - actus-rss se présente aux sites des flux sous le nom « actus-rss ».
 - Les paramètres de suivi publicitaire (`utm_…`, `at_…`, `xtor`…) sont retirés des liens publiés.
 - Un lien déjà publié sur un compte n'y est pas republié, même sous un autre titre ou depuis un autre flux.
