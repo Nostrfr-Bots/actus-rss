@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498350
+  1498351
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -428,6 +428,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "18f5148c-feb4-11f1-a899-dfca05638f0d",
+  "8be4ed6e-feb4-11f1-92d0-d57bd94ab106",
   "b22c639e-feaa-11f1-90f0-d170f90e3bcf",
   "2070d978-ec0b-11f1-9d91-51a24189379d",
   "fcedfd42-fe92-11f1-a6bd-1f0f374a146d",
@@ -608,13 +610,13 @@
     },
     "2026-12-23": {
      "notes": 8,
-     "exclus": 3,
+     "exclus": 5,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798018187,
+    "t": 1798021222,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
