@@ -19,6 +19,7 @@ url: /sport/
 url: /musique/
 
 # Pour un compte seulement
+test inclusion: oui
 france24 titre: 🔴
 20minutes url: -direct-
 lexpress url: /styles/
