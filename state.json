@@ -175,6 +175,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4271910-20261223-etats-unis-routes-fermees-vols-annules-deplacements-noel-perturbes-neige-vent?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/faits_divers/faits-divers-bordeaux/4271915-20261223-bordeaux-femme-35-ans-reconnait-avoir-poignarde-mort-homme-apres-violente-dispute?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/serie/4269363-20261223-emily-in-paris-doit-terminer-serie-imagine-plusieurs-scenarios?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/justice/4271914-20261223-meurtre-thomas-crepol-parquet-general-pourvoit-cassation-contre-circonstance-aggravante-racisme?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4271911-20261223-pantin-homme-defenestre-jumelles-3-mois-ex-compagne-pronostic-vital-engage?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates?at_medium=display&at_campaign=149",
@@ -389,6 +392,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4271910-20261223-etats-unis-routes-fermees-vols-annules-deplacements-noel-perturbes-neige-vent",
+   "https://www.20minutes.fr/faits_divers/faits-divers-bordeaux/4271915-20261223-bordeaux-femme-35-ans-reconnait-avoir-poignarde-mort-homme-apres-violente-dispute",
    "https://www.20minutes.fr/justice/4271914-20261223-meurtre-thomas-crepol-parquet-general-pourvoit-cassation-contre-circonstance-aggravante-racisme",
    "https://www.20minutes.fr/faits_divers/4271911-20261223-pantin-homme-defenestre-jumelles-3-mois-ex-compagne-pronostic-vital-engage",
    "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates",
@@ -694,21 +699,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 29,
-     "exclus": 12,
+     "notes": 31,
+     "exclus": 13,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798058327,
+    "t": 1798060622,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798058329,
+   "derniere": 1798060624,
    "relais": {
-    "t": 1798058328,
+    "t": 1798060624,
     "total": 4,
     "echec": []
    }

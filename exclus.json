@@ -32,5 +32,15 @@
    "motif": "filtre",
    "regle": "url: /vidéo/"
   }
+ ],
+ "20minutes": [
+  {
+   "t": 1798060622,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Emily in Paris » : Avec qui doit-elle terminer la série ? On a imaginé plusieurs scénarios",
+   "lien": "https://www.20minutes.fr/arts-stars/serie/4269363-20261223-emily-in-paris-doit-terminer-serie-imagine-plusieurs-scenarios",
+   "motif": "filtre",
+   "regle": "url: /serie/"
+  }
  ]
 }
