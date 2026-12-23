@@ -32,3 +32,5 @@ https://www.cointribune.com/feed/ actusbitcoin
 https://www.franceinfo.fr/economie/bitcoin.rss actusbitcoin
 https://bitcoinmatin.fr/feed/ actusbitcoin
 https://theconversation.com/topics/bitcoin-29386/articles.atom actusbitcoin
+https://www.journaldugeek.com/tag/bitcoin/feed/ actusbitcoin
+https://www.presse-citron.net/tag/bitcoin/feed/ actusbitcoin
