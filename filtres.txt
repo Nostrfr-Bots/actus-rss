@@ -49,4 +49,7 @@ lefilorange ignorer url: /musique/
 20minutes url: /services/
 20minutes url: /jeux/
 lexpress url: /culture/
-lexpress url: /art/
+france24 url: /culture/
+france24 url: /émissions/
+france24 url: /sport/
+france24 url: /contenus-sponsorisés/
