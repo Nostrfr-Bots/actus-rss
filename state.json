@@ -175,6 +175,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/israel/4271899-20261223-israel-ue-annonce-feuille-route-resserrer-liens-etat-hebreu?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/people/4271898-20261223-mariah-carey-celebre-25-semaines-top-billboard-hot-100-all-i-want-for-christmas-is-you?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/culture/4271895-20261223-mort-clint-eastwood-film-regarder-chaines-bouleversent-grilles?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271888-20261223-mort-clint-eastwood-reste-inspecteur-harry-chez-policiers-francais-aujourd-hui?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4271890-20261223-terrorisme-mail-annonce-attentat-brest-jour-noel-enquete-ouverte?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/consommation/4271891-20261223-danone-kronenbourg-magnum-produits-marques-vont-disparaitre-rayons-intermarche-netto?at_medium=display&at_campaign=149",
@@ -377,6 +380,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/israel/4271899-20261223-israel-ue-annonce-feuille-route-resserrer-liens-etat-hebreu",
    "https://www.20minutes.fr/societe/4271888-20261223-mort-clint-eastwood-reste-inspecteur-harry-chez-policiers-francais-aujourd-hui",
    "https://www.20minutes.fr/faits_divers/4271890-20261223-terrorisme-mail-annonce-attentat-brest-jour-noel-enquete-ouverte",
    "https://www.20minutes.fr/consommation/4271891-20261223-danone-kronenbourg-magnum-produits-marques-vont-disparaitre-rayons-intermarche-netto",
@@ -669,21 +673,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 23,
-     "exclus": 10,
+     "notes": 24,
+     "exclus": 12,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798044943,
+    "t": 1798047700,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798044945,
+   "derniere": 1798047702,
    "relais": {
-    "t": 1798044946,
+    "t": 1798047701,
     "total": 4,
     "echec": []
    }
