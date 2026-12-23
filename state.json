@@ -157,6 +157,11 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4271558-20261223-projet-attentat-terroriste-contre-lfi-ultradroite-etat-islamique-reellement-incompatibles?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4271714-20261223-passe-apres-midi-devant-cameras-commercants-demunis-face-augmentation-vols-etalage?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4271712-20261223-tous-jours-toutes-nuits-bateaux-ultra-rapides-attendent-haute-mer-recuperer-cocaine?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/politique/4271769-20261223-direct-presidentielle-2027-amine-kessaci-rejoint-glucksmann-nunez-veut-proteger-campagne-liberte-reunion?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4271757-20261223-direct-guerre-ukraine-russie-abattu-nuit-852-drones-ukrainiens-avant-treve-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/culture/4237063-20261223-clint-eastwood-pilier-cinema-americain-mort-age-96-ans?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4271771-20261223-guerre-iran-tensions-israel-syrie-sait-rencontre-entre-trump-eisenkot?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/sciences/4271756-20261223-spacex-fusee-starship-elon-musk-reussit-retour-historique-terre?at_medium=display&at_campaign=149",
@@ -323,6 +328,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4271558-20261223-projet-attentat-terroriste-contre-lfi-ultradroite-etat-islamique-reellement-incompatibles",
+   "https://www.20minutes.fr/societe/4271714-20261223-passe-apres-midi-devant-cameras-commercants-demunis-face-augmentation-vols-etalage",
+   "https://www.20minutes.fr/societe/4271712-20261223-tous-jours-toutes-nuits-bateaux-ultra-rapides-attendent-haute-mer-recuperer-cocaine",
    "https://www.20minutes.fr/arts-stars/culture/4237063-20261223-clint-eastwood-pilier-cinema-americain-mort-age-96-ans",
    "https://www.20minutes.fr/monde/etats-unis/4271771-20261223-guerre-iran-tensions-israel-syrie-sait-rencontre-entre-trump-eisenkot",
    "https://www.20minutes.fr/high-tech/sciences/4271756-20261223-spacex-fusee-starship-elon-musk-reussit-retour-historique-terre",
@@ -535,21 +543,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 4,
-     "exclus": 0,
+     "notes": 7,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798004154,
+    "t": 1798007392,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1797992596,
+   "derniere": 1798007394,
    "relais": {
-    "t": 1797992596,
+    "t": 1798007395,
     "total": 4,
     "echec": []
    }
