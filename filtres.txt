@@ -67,3 +67,6 @@ france24 url: /émissions/
 france24 url: /sport/
 france24 url: /contenus-sponsorisés/
 lexpress url: /partenaires/
+latribune url: /culture-lifestyle/
+latribune url: /sports/
+latribune url: /partenaires/
