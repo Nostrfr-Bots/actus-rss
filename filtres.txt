@@ -1,9 +1,10 @@
-# actus-rss : articles à ne pas publier, une règle par ligne.
-#   url: texte     -> exclut les articles dont l'adresse contient ce texte
-#   titre: texte   -> exclut les articles dont le titre contient ce texte
-# Majuscules et accents ne comptent pas (« /vidéo/ » attrape aussi « /video/ »).
-# Un nom de compte devant la règle la limite à ce compte : « lexpress url: /styles/ ».
-# Les articles exclus sont mémorisés sans être publiés.
+# actus-rss : filtres des articles, une règle par ligne (champ : url, titre ou categorie).
+#   url: texte                   -> exclut les articles dont l'URL contient ce texte (tous les flux)
+#   lexpress url: /styles/       -> la même chose pour un seul compte
+#   rugby inclusion: oui         -> le compte « rugby » ne publie que ce que ses règles « seulement » retiennent
+#   rugby seulement titre: rugby -> règle d'inclusion
+#   rugby ignorer url: /sport/   -> désactive une règle commune pour ce compte
+# Majuscules et accents ne comptent pas. Les articles écartés sont mémorisés sans être publiés.
 
 # Pour tous les flux
 url: /vidéo/
@@ -18,6 +19,7 @@ url: /sport/
 url: /musique/
 
 # Pour un compte seulement
+france24 inclusion: oui
 france24 titre: 🔴
 20minutes url: -direct-
 lexpress url: /styles/
