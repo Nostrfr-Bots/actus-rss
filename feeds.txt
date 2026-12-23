@@ -23,3 +23,5 @@ https://www.france24.com/fr/rss france24 📎 #actusfr #actualités #france24 ca
 
 https://www.france24.com/fr/info-en-continu/rss test 📎 categories=non
 https://www.france24.com/fr/rss test 📎 categories=non
+
+https://bitcoin.fr/feed/ actusbitcoin
