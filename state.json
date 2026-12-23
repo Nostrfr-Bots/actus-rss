@@ -174,6 +174,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4271888-20261223-mort-clint-eastwood-reste-inspecteur-harry-chez-policiers-francais-aujourd-hui?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/faits_divers/4271890-20261223-terrorisme-mail-annonce-attentat-brest-jour-noel-enquete-ouverte?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/consommation/4271891-20261223-danone-kronenbourg-magnum-produits-marques-vont-disparaitre-rayons-intermarche-netto?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271881-20261223-presidentielle-2027-premier-tour-avance-11-avril-second-lieu-25-avril?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/tempo/food/4270607-20261222-thes-bieres-cocktails-accords-mets-alcool-mixologue-margot-lecarpentier-reveillon-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271850-20261223-mort-clint-eastwood-toutes-fois-internet-annonce-deces-tort?at_medium=display&at_campaign=149",
@@ -373,6 +376,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4271888-20261223-mort-clint-eastwood-reste-inspecteur-harry-chez-policiers-francais-aujourd-hui",
+   "https://www.20minutes.fr/faits_divers/4271890-20261223-terrorisme-mail-annonce-attentat-brest-jour-noel-enquete-ouverte",
+   "https://www.20minutes.fr/consommation/4271891-20261223-danone-kronenbourg-magnum-produits-marques-vont-disparaitre-rayons-intermarche-netto",
    "https://www.20minutes.fr/politique/4271881-20261223-presidentielle-2027-premier-tour-avance-11-avril-second-lieu-25-avril",
    "https://www.20minutes.fr/tempo/food/4270607-20261222-thes-bieres-cocktails-accords-mets-alcool-mixologue-margot-lecarpentier-reveillon-noel",
    "https://www.20minutes.fr/societe/4271850-20261223-mort-clint-eastwood-toutes-fois-internet-annonce-deces-tort",
@@ -661,21 +667,21 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 20,
+     "notes": 23,
      "exclus": 10,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798042106,
+    "t": 1798044943,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798042108,
+   "derniere": 1798044945,
    "relais": {
-    "t": 1798042107,
+    "t": 1798044946,
     "total": 4,
     "echec": []
    }
