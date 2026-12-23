@@ -7,7 +7,8 @@
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "journalducoin": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "20minutes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
-  "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
+  "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
+  "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
   "https://www.lexpress.fr/idees-et-debats/la-france-est-devenue-un-enfer-neoliberal-comment-repondre-a-vos-petits-enfants-melenchonistes-a-F6F2QQZ6N5E4RBVL7OZGPKZ4UA/",
@@ -822,10 +823,15 @@
     }
    },
    "lancement": {
-    "t": 1798063123,
-    "cle_manquante": true,
+    "t": 1798065147,
+    "cle_manquante": false,
     "flux_erreur": [],
-    "nouveaux_flux": []
+    "nouveaux_flux": [
+     {
+      "url": "https://www.latribune.fr/rss/homepage",
+      "articles": 20
+     }
+    ]
    }
   }
  },
@@ -833,7 +839,8 @@
   "lexpress": "npub132f2suurpj7hrvew2kh73tmhue4ar5yg2ayg8f47v9kk6az4lwhs7ccsgt",
   "journalducoin": "npub17x7cq2fgatk0vxk0f3j2m349w3zagr8u643z5ewuakeh80m56xlqdmnduq",
   "20minutes": "npub17jduk6pumwu4w5qa8lwrguh48svtf5dfze0p3a70puj3e7v2cmysh3tkyk",
-  "france24": "npub1l7a67y9jhgcj724cy46cdtcffnc26232hqnw6geg9eh6093yn3tsz0yndm"
+  "france24": "npub1l7a67y9jhgcj724cy46cdtcffnc26232hqnw6geg9eh6093yn3tsz0yndm",
+  "latribune": "npub1g5apjf8nh7ahlm8frate29un6kvgnd9wdge7f6je783u3x3kcc8sz0rc7f"
  },
  "france24|https://www.france24.com/fr/info-en-continu/rss": [
   "5776bb0e-ff1b-11f1-8384-c95cf6f21c8a",
@@ -862,5 +869,27 @@
   "f99c775e-feec-11f1-a55f-bf383e9b2e54",
   "e04562b6-fee7-11f1-bacd-970a8eadb8d4",
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
+ ],
+ "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/25609926297902/en-ukraine-l-espoir-d-un-cessez-le-feu-avec-la-russie-pour-les-fetes-s-amoindrit",
+  "https://air-cosmos.latribune.fr/article/aviation-civile/compagnies-aeriennes/45948372962289/eva-air-approuve-l-achat-de-16-boeing-787-9-dreamliner-pour-pres-de-7-milliards-de-dollars",
+  "https://www.latribune.fr/article/la-tribune-dimanche/politique/3463030069139/presidentielle-les-dates-de-lelection-avancees-dune-semaine-aux-11-et-25-avril-2027",
+  "https://www.latribune.fr/article/idees/73219993343281/opinion-joyeux-noel-beyrouth-michel-santi",
+  "https://air-cosmos.latribune.fr/article/espace/33169169940557/hera-la-visite-prochaine-dun-asteroide-inconnu",
+  "https://air-cosmos.latribune.fr/article/espace/32843073262826/panne-d-un-systeme-de-refroidissement-de-l-iss-la-nasa-programme-d-urgence-des-sorties-en-scaphandre-pour-noel",
+  "https://www.latribune.fr/article/economie/4535198104353714/la-libye-a-la-recherche-de-partenaires-francais",
+  "https://www.latribune.fr/article/economie/finances-publiques/12490603840996/en-2027-la-france-va-encore-vivre-a-decouvert-en-empruntant-340-milliards-deuros",
+  "https://air-cosmos.latribune.fr/article/espace/51840759148161/ariane-6-n-aura-vole-que-cinq-fois-cette-annee",
+  "https://www.latribune.fr/article/tech/61576194121083/face-a-openai-et-anthropic-mistral-cree-une-nouvelle-equipe-pour-peser-dans-les-sciences-fondamentales",
+  "https://www.latribune.fr/article/entreprises-finance/industrie/43961227567278/la-france-va-subventionner-l-achat-d-electricite-pour-900-sites-industriels",
+  "https://www.latribune.fr/article/la-tribune-dimanche/opinions/4471349030037314/opinion-viols-sur-mineurs-l-imprescriptibilite-rendra-t-elle-vraiment-justice-aux-victimes-par-anne-desriaux-et-baptiste-bellet-avocats-au-barreau-de-paris",
+  "https://air-cosmos.latribune.fr/article/espace/lanceurs/4410352911949514/starship-spacex-franchit-une-etape-historique-vers-la-reutilisation-integrale-de-son-lanceur",
+  "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/4377559779819214/clint-eastwood-acteur-et-realisateur-legendaire-est-mort-a-96-ans",
+  "https://www.latribune.fr/article/tech/telecoms/67278245340269/frequences-satellitaires-sans-regles-internationales-starlink-pourrait-emettre-un-peu-plus-fort-et-ecraser-tout-le-monde-eric-fournier-uit",
+  "https://www.latribune.fr/article/tech/38420544897915/face-a-la-vague-de-l-ia-lallemand-sap-veut-mettre-la-main-sur-pigment-pepite-de-la-french-tech",
+  "https://www.latribune.fr/article/defense-aerospatiale/aeronautique-defense/18286067964531/pourquoi-safran-mise-plus-d-un-demi-milliard-d-euros-pour-s-offrir-un-acteur-americain-de-la-defense",
+  "https://www.latribune.fr/article/idees/15707282727822/opinion-une-vision-pour-le-systeme-energetique-europeen-des-factures-moins-elevees-des-crises-moins-nombreuses-de-meilleures-connexions",
+  "https://www.latribune.fr/article/idees/3773589154017114/opinion-pekin-orchestre-leurope-improvise-comment-les-industriels-europeens-peuvent-reprendre-la-main-sur-leurs-filieres-strategiques",
+  "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ]
 }
