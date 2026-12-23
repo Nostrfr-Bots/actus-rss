@@ -37,7 +37,6 @@ url: diaporama-
 url: notre-selection
 
 # Pour un compte seulement
-test inclusion: oui
 lefilorange inclusion: oui
 france24 titre: 🔴
 20minutes url: -direct-
