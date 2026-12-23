@@ -38,3 +38,4 @@ lefilorange ignorer url: /cinema/
 lefilorange ignorer url: /diaporama/
 lefilorange ignorer url: /sport/
 lefilorange ignorer url: /musique/
+20minutes url: /tempo/
