@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498368
+  1498370
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -10,6 +10,7 @@
   "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/politique/elections/presidentielle-2027-les-deux-tours-auront-finalement-lieu-les-11-et-25-avril-W4QLLCCXG5BUFHWNDB2UKKSIQ4/",
   "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-ces-forets-fictives-derriere-lesquelles-moscou-cache-ses-installations-militaires-HRTNCKU2X5B5XNDWNJDQDF3KJQ/",
   "https://www.lexpress.fr/monde/afrique/maroc-de-la-quasi-faillite-a-lessor-industriel-recit-dune-spectaculaire-metamorphose-economique-DZ37SWBKRNANFOQEZPCCJY6TBI/",
   "https://www.lexpress.fr/sciences-sante/sante/des-cas-mysterieux-de-mers-en-chine-il-est-important-de-trouver-la-source-de-ce-coronavirus-F7PLZCYQ3ZABZMAUMMUAAMQNZY/",
@@ -437,6 +438,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/politique/elections/presidentielle-2027-les-deux-tours-auront-finalement-lieu-les-11-et-25-avril-W4QLLCCXG5BUFHWNDB2UKKSIQ4/",
    "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-ces-forets-fictives-derriere-lesquelles-moscou-cache-ses-installations-militaires-HRTNCKU2X5B5XNDWNJDQDF3KJQ/",
    "https://www.lexpress.fr/monde/afrique/maroc-de-la-quasi-faillite-a-lessor-industriel-recit-dune-spectaculaire-metamorphose-economique-DZ37SWBKRNANFOQEZPCCJY6TBI/",
    "https://www.lexpress.fr/sciences-sante/sante/des-cas-mysterieux-de-mers-en-chine-il-est-important-de-trouver-la-source-de-ce-coronavirus-F7PLZCYQ3ZABZMAUMMUAAMQNZY/",
@@ -607,23 +609,25 @@
      "max": 0
     },
     "2026-12-23": {
-     "notes": 15,
+     "notes": 16,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798042071,
+    "t": 1798044904,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798042074,
+   "derniere": 1798044911,
    "relais": {
-    "t": 1798042075,
+    "t": 1798044905,
     "total": 4,
-    "echec": []
+    "echec": [
+     "wss://relay.nostrmap.net"
+    ]
    }
   },
   "journalducoin": {
