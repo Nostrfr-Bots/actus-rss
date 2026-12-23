@@ -17,7 +17,7 @@ on:
         default: false
 
 permissions:
-  contents: write             # pour enregistrer state.json dans la branche « etat »
+  contents: write             # pour enregistrer state.json et exclus.json dans la branche « etat »
 
 concurrency:
   group: actus-rss
@@ -78,6 +78,8 @@ jobs:
         run: |
           if git fetch --quiet origin etat 2>/dev/null; then
             git show FETCH_HEAD:state.json > state.json
+            # Journal des articles écartés (absent tant qu'aucun article n'a été écarté)
+            git show FETCH_HEAD:exclus.json > exclus.json 2>/dev/null || rm -f exclus.json
           fi
 
       - name: Installer les bibliothèques
@@ -95,6 +97,7 @@ jobs:
           git config --global user.name "actus-rss"
           git config --global user.email "actus-rss@users.noreply.github.com"
           cp state.json "$RUNNER_TEMP/state.json"
+          if [ -f exclus.json ]; then cp exclus.json "$RUNNER_TEMP/exclus.json"; fi
           # Copie de travail de la branche « etat » (créée au premier passage).
           if git fetch --quiet origin etat 2>/dev/null; then
             git worktree add --quiet "$RUNNER_TEMP/etat" FETCH_HEAD
@@ -105,6 +108,10 @@ jobs:
           fi
           cp "$RUNNER_TEMP/state.json" state.json
           git add state.json
+          if [ -f "$RUNNER_TEMP/exclus.json" ]; then
+            cp "$RUNNER_TEMP/exclus.json" exclus.json
+            git add exclus.json
+          fi
           git diff --cached --quiet && exit 0
           git commit --quiet -m "actus-rss : mise à jour de l'état (${{ matrix.compte }})"
           for i in 1 2 3; do
