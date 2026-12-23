@@ -26,3 +26,9 @@ https://www.france24.com/fr/rss test 📎 categories=non
 
 https://bitcoin.fr/feed/ actusbitcoin
 https://coinacademy.fr/actu/bitcoin?feed=gn actusbitcoin
+https://journalducoin.com/feed/ actusbitcoin
+https://cryptoast.fr/feed/ actusbitcoin
+https://www.cointribune.com/feed/ actusbitcoin
+https://www.franceinfo.fr/economie/bitcoin.rss actusbitcoin
+https://bitcoinmatin.fr/feed/ actusbitcoin
+https://theconversation.com/topics/bitcoin-29386/articles.atom actusbitcoin
