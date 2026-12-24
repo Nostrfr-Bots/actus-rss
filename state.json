@@ -390,6 +390,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox",
    "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
    "https://www.france24.com/fr/afrique/20261224-namibie-el-nino-redouter-crise-eau-sans-precedent",
    "https://www.france24.com/fr/info-en-continu/20261224-bethl%C3%A9em-f%C3%AAte-no%C3%ABl-dans-l-espoir-de-jours-meilleurs-apr%C3%A8s-la-guerre",
@@ -617,6 +618,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "a6e231e4-ffa9-11f1-aad4-ab598e59037d",
   "14bf456c-ffa5-11f1-bd76-fb42bf4ad77f",
   "5f085576-ffa2-11f1-9e1d-59b9369408a0",
   "1abac234-ffa5-11f1-b31b-e1e98c42b20b",
@@ -900,21 +902,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 12,
+     "notes": 13,
      "exclus": 24,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798125904,
+    "t": 1798128771,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798125906,
+   "derniere": 1798128772,
    "relais": {
-    "t": 1798125905,
+    "t": 1798128772,
     "total": 4,
     "echec": []
    }
