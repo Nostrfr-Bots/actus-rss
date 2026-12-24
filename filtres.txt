@@ -37,22 +37,11 @@ url: diaporama-
 url: notre-selection
 
 # Pour un compte seulement
-lefilorange inclusion: oui
 france24 titre: 🔴
 20minutes url: -direct-
 lexpress url: /styles/
 20minutes url: -toute-info-2-minutes-
 france24 url: -en-direct-
-lefilorange ignorer url: /vidéo/
-lefilorange ignorer url: /émissions/
-lefilorange ignorer url: diaporama-
-lefilorange ignorer url: /partenaires/
-lefilorange ignorer url: /podcasts/
-lefilorange ignorer url: notre-selection
-lefilorange ignorer url: /cinema/
-lefilorange ignorer url: /diaporama/
-lefilorange ignorer url: /sport/
-lefilorange ignorer url: /musique/
 20minutes url: /tempo/
 20minutes url: /arts-stars/
 20minutes url: /animaux/
@@ -61,3 +50,10 @@ lefilorange ignorer url: /musique/
 20minutes url: /services/
 france24 url: /contenus-sponsorisés/
 latribune url: /culture-lifestyle/
+latribune url: /l-instant-selection/
+latribune url: air-cosmos.latribune.fr/
+latribune url: /la-tribune-dimanche/opinions/
+latribune url: /article/idees/
+latribune url: /article/afrique/
+latribune url: /la-tribune-dimanche/dans-le-monde/
+latribune url: /la-tribune-dimanche/politique/
