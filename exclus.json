@@ -1,6 +1,38 @@
 {
  "france24": [
   {
+   "t": 1798119975,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Des jouets dopés à l'IA, quels sont les dangers pour nos enfants ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-des-jouets-dop%C3%A9s-%C3%A0-l-ia-quel-est-le-danger-pour-nos-enfants",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798119975,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Fêtes de Noël : découvrez les célébrations à travers le monde !",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-f%C3%AAtes-de-no%C3%ABl-d%C3%A9couvrez-les-c%C3%A9l%C3%A9brations-%C3%A0-travers-le-monde",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798119975,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Le père Noël part pour sa tournée mondiale de distribution de cadeaux !",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-p%C3%A8re-no%C3%ABl-part-pour-sa-tourn%C3%A9e-mondiale-de-distribution-de-cadeaux",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798119975,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Noël en Ukraine : reportage auprès d'une ONG d'aide aux enfants",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-no%C3%ABl-en-ukraine-reportage-aupr%C3%A8s-d-une-ong-d-aide-aux-enfants",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798116760,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Sommet de l'AES : la tentative de rapprochement de pays européens critiquée",

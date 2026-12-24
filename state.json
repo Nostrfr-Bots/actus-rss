@@ -378,6 +378,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261224-namibie-el-nino-redouter-crise-eau-sans-precedent",
+   "https://www.france24.com/fr/info-en-continu/20261224-bethl%C3%A9em-f%C3%AAte-no%C3%ABl-dans-l-espoir-de-jours-meilleurs-apr%C3%A8s-la-guerre",
    "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts",
    "https://www.france24.com/fr/asie-pacifique/20261224-mont%C3%A9e-de-tensions-au-bangladesh-soudain-il-a-sorti-une-machette",
    "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
@@ -593,6 +595,12 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "f7da1c18-fede-11f1-b3bd-fdec5aea193f",
+  "a1c0a278-ff99-11f1-bb86-b9fdf3d75a79",
+  "e67aa992-ff79-11f1-8667-f9f935c1bab1",
+  "b4a4e486-ff98-11f1-a6ea-b169354c545a",
+  "72d2645c-ff98-11f1-ae86-3d1f7eb0471a",
+  "06b39a88-ff99-11f1-a310-b169354c545a",
   "754259c2-ff8e-11f1-b4f3-196754084cd1",
   "382c7802-ff8d-11f1-9382-eb02fad2058a",
   "72168330-ff80-11f1-b254-0fc2791b0b37",
@@ -862,21 +870,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 9,
-     "exclus": 13,
+     "notes": 11,
+     "exclus": 17,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798116760,
+    "t": 1798119974,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798116761,
+   "derniere": 1798119976,
    "relais": {
-    "t": 1798116761,
+    "t": 1798119976,
     "total": 4,
     "echec": []
    }
