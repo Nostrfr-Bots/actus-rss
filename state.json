@@ -177,6 +177,10 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4271935-20261224-direct-guerre-ukraine-cessez-feu-respecte-nuit-treve-reste-fragile?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/politique/4271934-20261224-direct-presidentielle-2027-deux-tours-lieu-11-25-avril-grosse-colere-lfi-ecologistes?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/diaporama/diaporama-4271364-images-proposent-candidats-election-presidentielle-outre-mer?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/planete/rechauffement-climatique/4271922-20261224-el-nino-perou-bolivie-paraguay-equateur-catastrophes-climatiques-enchainent-faisant-dizaines-morts?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4271918-20261223-onu-guyanienne-catherine-pollard-prend-fonctions-secretaire-generale-interim?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4271910-20261223-etats-unis-routes-fermees-vols-annules-deplacements-noel-perturbes-neige-vent?at_medium=display&at_campaign=149",
@@ -404,6 +408,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote",
    "https://www.20minutes.fr/planete/rechauffement-climatique/4271922-20261224-el-nino-perou-bolivie-paraguay-equateur-catastrophes-climatiques-enchainent-faisant-dizaines-morts",
    "https://www.20minutes.fr/monde/4271918-20261223-onu-guyanienne-catherine-pollard-prend-fonctions-secretaire-generale-interim",
    "https://www.20minutes.fr/monde/etats-unis/4271910-20261223-etats-unis-routes-fermees-vols-annules-deplacements-noel-perturbes-neige-vent",
@@ -736,21 +741,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 1,
-     "exclus": 0,
+     "notes": 2,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798092028,
+    "t": 1798095359,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798072040,
+   "derniere": 1798095361,
    "relais": {
-    "t": 1798072039,
+    "t": 1798095360,
     "total": 4,
     "echec": []
    }

@@ -67,6 +67,30 @@
  ],
  "20minutes": [
   {
+   "t": 1798095360,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "En images : Que proposent les candidats à l’élection présidentielle pour les Outre-mer ?",
+   "lien": "https://www.20minutes.fr/diaporama/diaporama-4271364-images-proposent-candidats-election-presidentielle-outre-mer",
+   "motif": "filtre",
+   "regle": "url: /diaporama/"
+  },
+  {
+   "t": 1798095360,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN DIRECT Présidentielle 2027 : Les deux tours auront lieu les 11 et 25 avril, grosse colère de LFI et des Ecologistes…",
+   "lien": "https://www.20minutes.fr/politique/4271934-20261224-direct-presidentielle-2027-deux-tours-lieu-11-25-avril-grosse-colere-lfi-ecologistes",
+   "motif": "filtre",
+   "regle": "20minutes url: -direct-"
+  },
+  {
+   "t": 1798095360,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN DIRECT Guerre en Ukraine : Le cessez-le-feu respecté cette nuit, la trêve reste fragile…",
+   "lien": "https://www.20minutes.fr/monde/ukraine/4271935-20261224-direct-guerre-ukraine-cessez-feu-respecte-nuit-treve-reste-fragile",
+   "motif": "filtre",
+   "regle": "20minutes url: -direct-"
+  },
+  {
    "t": 1798060622,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« Emily in Paris » : Avec qui doit-elle terminer la série ? On a imaginé plusieurs scénarios",
