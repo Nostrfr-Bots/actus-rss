@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798099303,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cristiano Ronaldo encore un peu plus près des 1 000 buts en carrière",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261224-cristiano-ronaldo-encore-un-peu-plus-pr%C3%A8s-des-1-000-buts-en-carri%C3%A8re",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798095376,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "En direct : un gouverneur russe fait état d'une frappe ukrainienne meurtrière, trêve de Noël en vigueur",
