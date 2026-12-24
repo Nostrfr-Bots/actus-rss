@@ -399,6 +399,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
    "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
    "https://www.france24.com/fr/%C3%A9co-tech/20261224-la-veille-de-no%C3%ABl-une-sortie-spatiale-men%C3%A9e-en-urgence-pour-effectuer-des-r%C3%A9parations-sur-l-iss",
    "https://www.france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
@@ -638,6 +639,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "15485840-ffd0-11f1-bd69-b1f3c270e222",
+  "c7ae630a-ffc9-11f1-a0dd-f1c893ee2f63",
   "3aa315ba-ffbe-11f1-9901-a9973b21d08a",
   "70442e44-ffc2-11f1-bef8-e1ee4966c69c",
   "a8b7ee8e-ffb1-11f1-9064-2581b443c39e",
@@ -929,21 +932,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 16,
-     "exclus": 28,
+     "notes": 17,
+     "exclus": 29,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798139527,
+    "t": 1798141888,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798139529,
+   "derniere": 1798141896,
    "relais": {
-    "t": 1798139528,
+    "t": 1798141889,
     "total": 4,
     "echec": []
    }

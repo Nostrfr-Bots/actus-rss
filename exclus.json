@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798141894,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Des célébrations de Noël plus festives à Bethléem",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-des-c%C3%A9l%C3%A9brations-de-no%C3%ABl-plus-festives-%C3%A0-bethl%C3%A9em",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798139527,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid",
