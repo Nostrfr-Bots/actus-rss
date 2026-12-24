@@ -1,6 +1,46 @@
 {
  "france24": [
   {
+   "t": 1798125905,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-61-morts",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798125905,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-les-%C3%A9tats-unis-m%C3%A8nent-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798125905,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Elections présidentielles françaises en 2027 : comment s'organiser ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-elections-pr%C3%A9sidentielles-fran%C3%A7aises-en-2027-comment-s-organiser",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798125905,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "JOJ Dakar 2026 : des employés du COJOJ manifestent pour réclamer leurs salaires",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-joj-dakar-2026-des-employ%C3%A9s-du-cojoj-manifestent-pour-r%C3%A9clamer-leurs-salaires",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798125905,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "La détresse des palestiniens à Gaza submergés par les intempéries",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-d%C3%A9tresse-des-palestiniens-%C3%A0-gaza-submerg%C3%A9s-par-les-intemp%C3%A9ries",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798122915,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Présidentielle française avancée d'une semaine, des réactions mitigées",

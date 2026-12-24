@@ -386,6 +386,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
    "https://www.france24.com/fr/afrique/20261224-namibie-el-nino-redouter-crise-eau-sans-precedent",
    "https://www.france24.com/fr/info-en-continu/20261224-bethl%C3%A9em-f%C3%AAte-no%C3%ABl-dans-l-espoir-de-jours-meilleurs-apr%C3%A8s-la-guerre",
    "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts",
@@ -609,6 +610,12 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "14bf456c-ffa5-11f1-bd76-fb42bf4ad77f",
+  "5f085576-ffa2-11f1-9e1d-59b9369408a0",
+  "1abac234-ffa5-11f1-b31b-e1e98c42b20b",
+  "ad84305a-ffa5-11f1-a7a3-c90e7140a809",
+  "dd08b2ce-ffa5-11f1-bb0e-8d61a288777b",
+  "b7171c52-ffa7-11f1-8a80-d1d5fd53084e",
   "e561e200-ffa1-11f1-87f1-1f0e585d8441",
   "8cb713f4-ffa2-11f1-9620-6193b2a660c6",
   "f7da1c18-fede-11f1-b3bd-fdec5aea193f",
@@ -886,21 +893,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 11,
-     "exclus": 19,
+     "notes": 12,
+     "exclus": 24,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798122915,
+    "t": 1798125904,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798119976,
+   "derniere": 1798125906,
    "relais": {
-    "t": 1798119976,
+    "t": 1798125905,
     "total": 4,
     "echec": []
    }
