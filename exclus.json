@@ -1,6 +1,46 @@
 {
  "france24": [
   {
+   "t": 1798105160,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "2027: l'avancée du scrutin pour éviter le 1er mai indigne LFI",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-2027-l-avanc%C3%A9e-du-scrutin-pour-%C3%A9viter-le-1er-mai-indigne-lfi",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798105160,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Trump mène des exercices militaires près de Cuba sur fond de tensions accrues",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-trump-m%C3%A8ne-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions-accrues",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798105160,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798105160,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Ukraine : entrée en vigueur d'un cessez-le-feu de 48h pour Noël",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-entr%C3%A9e-en-vigueur-d-un-cessez-le-feu-de-48h-pour-no%C3%ABl",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798105160,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "🔴 Ukraine en direct : cinq pays de l'UE, dont la France, appellent à un cessez-le-feu en continu jusqu'au 8 janvier",
+   "lien": "https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
+   "motif": "filtre",
+   "regle": "france24 titre: 🔴"
+  },
+  {
    "t": 1798099303,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Cristiano Ronaldo encore un peu plus près des 1 000 buts en carrière",

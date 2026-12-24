@@ -360,6 +360,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/sciences/20261224-en-images-mexique-%C3%A9tats-unis-turquie-ph%C3%A9nom%C3%A8ne-super-lune-observ%C3%A9e-monde",
    "https://www.france24.com/fr/france/20261223-polyn%C3%A9sie-les-habitants-du-nord-des-tuamotu-confin%C3%A9s-face-%C3%A0-la-d%C3%A9pression-zita",
    "https://www.france24.com/fr/france/20261224-pr%C3%A9sidentielle-candidats-sortent-grand-jeu-pour-convaincre-no%C3%ABl-7-familles-ia-lfi",
    "https://www.france24.com/fr/am%C3%A9riques/20261224-le-bilan-de-la-coul%C3%A9e-de-boue-dans-les-andes-au-p%C3%A9rou-s-alourdit-%C3%A0-61-morts",
@@ -557,6 +558,12 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "1a246f4e-ff75-11f1-ae51-9dae14b9f9a0",
+  "071e0632-ff78-11f1-b166-bf8e6ea852cc",
+  "0c7a2f10-ff74-11f1-a61f-55336e00b096",
+  "c189b8a2-ff75-11f1-8ad0-d958ed0e7237",
+  "c36edb28-ff77-11f1-a862-51bbcf223a69",
+  "816c1dee-ff77-11f1-9e08-0f39fcad8edc",
   "9fe6a174-feee-11f1-a0cd-6d18219a2034",
   "f0b6785a-ff2e-11f1-8c56-91312c20d6eb",
   "404076f8-ff13-11f1-b625-d975d7ee44f6",
@@ -810,21 +817,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 4,
-     "exclus": 2,
+     "notes": 5,
+     "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798102463,
+    "t": 1798105160,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798099303,
+   "derniere": 1798105161,
    "relais": {
-    "t": 1798099303,
+    "t": 1798105161,
     "total": 4,
     "echec": []
    }
