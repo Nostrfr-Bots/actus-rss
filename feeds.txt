@@ -33,4 +33,4 @@ https://www.journaldugeek.com/tag/bitcoin/feed/ lefilorange 🔸 categories=non
 https://www.presse-citron.net/tag/bitcoin/feed/ lefilorange 🔸 categories=non
 https://fr.beincrypto.com/feed/ lefilorange 🔸 categories=non
 
-https://www.latribune.fr/rss/homepage latribune 📎 #latribune categories=non
+https://www.latribune.fr/rss/homepage latribune 📎 categories=non
