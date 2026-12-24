@@ -374,6 +374,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/asie-pacifique/20261224-mont%C3%A9e-de-tensions-au-bangladesh-soudain-il-a-sorti-une-machette",
    "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
    "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
    "https://www.france24.com/fr/sciences/20261224-en-images-mexique-%C3%A9tats-unis-turquie-ph%C3%A9nom%C3%A8ne-super-lune-observ%C3%A9e-monde",
@@ -583,6 +584,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "72168330-ff80-11f1-b254-0fc2791b0b37",
   "e3edbd18-ff7e-11f1-83ec-d7afc6701993",
   "c48eb832-ff7e-11f1-ac6d-67e068d7af30",
   "ec687f5a-ff74-11f1-ae95-d3f4d0033ef2",
@@ -849,21 +851,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 7,
+     "notes": 8,
      "exclus": 12,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798111322,
+    "t": 1798113727,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798111324,
+   "derniere": 1798113728,
    "relais": {
-    "t": 1798111323,
+    "t": 1798113728,
     "total": 4,
     "echec": []
    }
