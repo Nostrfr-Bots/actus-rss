@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798133925,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "La mère Noël est-elle une icône féministe ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-m%C3%A8re-no%C3%ABl-est-elle-ic%C3%B4ne-f%C3%A9ministe-f%C3%A9minisme-femmes-culture-prime",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798133925,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798131377,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Ebola : le Kenya annonce la fin de l’épidémie sur son territoire",

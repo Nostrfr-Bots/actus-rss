@@ -395,6 +395,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/%C3%A9co-tech/20261224-la-veille-de-no%C3%ABl-une-sortie-spatiale-men%C3%A9e-en-urgence-pour-effectuer-des-r%C3%A9parations-sur-l-iss",
    "https://www.france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
    "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox",
    "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
@@ -628,6 +629,9 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "a8b7ee8e-ffb1-11f1-9064-2581b443c39e",
+  "fcb55f2a-ffb7-11f1-a6e9-c3c91728de14",
+  "884ac4b2-f577-11f1-a6c2-c997999f18cc",
   "e2ea15cc-fee0-11f1-8e2b-59532c71e3a3",
   "8e403104-ffae-11f1-a251-bd805fd4ae78",
   "a6e231e4-ffa9-11f1-aad4-ab598e59037d",
@@ -916,21 +920,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 14,
-     "exclus": 25,
+     "notes": 15,
+     "exclus": 27,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798131377,
+    "t": 1798133924,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798131378,
+   "derniere": 1798133927,
    "relais": {
-    "t": 1798131378,
+    "t": 1798133925,
     "total": 4,
     "echec": []
    }
