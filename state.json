@@ -190,6 +190,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272035-20261224-qualifiee-ramassis-gauchistes-pen-ligue-droits-homme-enregistre-bond-adhesions?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/culture/4272011-20261224-grand-mechant-loup-petits-cinemas-independants-cibles-liste-noire-mastodonte-ugc?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271958-20261224-impression-etre-riche-reseaux-gen-z-amuse-all-inclusive-chez-papa-maman-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/insolite/4272024-20261224-pere-noel-tournee-cadeaux-sites-suivre-direct?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron?at_medium=display&at_campaign=149",
@@ -458,6 +461,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie",
+   "https://www.20minutes.fr/societe/4272035-20261224-qualifiee-ramassis-gauchistes-pen-ligue-droits-homme-enregistre-bond-adhesions",
    "https://www.20minutes.fr/societe/4271958-20261224-impression-etre-riche-reseaux-gen-z-amuse-all-inclusive-chez-papa-maman-noel",
    "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron",
    "https://www.20minutes.fr/societe/4271982-20261224-gens-voyage-malgre-placement-jeune-denzel-passera-fetes-fin-annee-chez-tante",
@@ -861,21 +866,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 16,
-     "exclus": 15,
+     "notes": 18,
+     "exclus": 16,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798125884,
+    "t": 1798128752,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798125886,
+   "derniere": 1798128754,
    "relais": {
-    "t": 1798125885,
+    "t": 1798128754,
     "total": 4,
     "echec": []
    }
