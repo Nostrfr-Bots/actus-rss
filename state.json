@@ -191,6 +191,10 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/ukraine/4272050-20261224-guerre-ukraine-poutine-assure-treve-noel-tient-zelensky-veut-prolonger-cessez-feu?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/4272052-20261224-venezuela-34-800-personnes-mortes-lors-double-seisme-juin-selon-etude-loin-bilan-officiel?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/high-tech/sciences/4272048-20261224-iss-deux-astronautes-jouent-plombiers-espace-noel?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/faits_divers/4272051-20261224-grenoble-tirs-policiers-blessent-homme-recherche-apres-refus-obtemperer?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272047-20261224-calvados-agression-raciste-contre-trois-enfants-lisieux-affaire-prend-dimension-nationale?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272041-20261224-groupes-prives-anti-voleurs-commercants-limite-legalite?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/justice/4272043-20261224-violences-sexuelles-periscolaire-colere-familles-apres-liberation-animateur-parisien?at_medium=display&at_campaign=149",
@@ -469,6 +473,10 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/ukraine/4272050-20261224-guerre-ukraine-poutine-assure-treve-noel-tient-zelensky-veut-prolonger-cessez-feu",
+   "https://www.20minutes.fr/monde/4272052-20261224-venezuela-34-800-personnes-mortes-lors-double-seisme-juin-selon-etude-loin-bilan-officiel",
+   "https://www.20minutes.fr/high-tech/sciences/4272048-20261224-iss-deux-astronautes-jouent-plombiers-espace-noel",
+   "https://www.20minutes.fr/faits_divers/4272051-20261224-grenoble-tirs-policiers-blessent-homme-recherche-apres-refus-obtemperer",
    "https://www.20minutes.fr/faits_divers/4272047-20261224-calvados-agression-raciste-contre-trois-enfants-lisieux-affaire-prend-dimension-nationale",
    "https://www.20minutes.fr/societe/4272041-20261224-groupes-prives-anti-voleurs-commercants-limite-legalite",
    "https://www.20minutes.fr/justice/4272043-20261224-violences-sexuelles-periscolaire-colere-familles-apres-liberation-animateur-parisien",
@@ -884,25 +892,23 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 21,
+     "notes": 25,
      "exclus": 17,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798136200,
+    "t": 1798139512,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798133911,
+   "derniere": 1798139514,
    "relais": {
-    "t": 1798133905,
+    "t": 1798139516,
     "total": 4,
-    "echec": [
-     "wss://nos.lol"
-    ]
+    "echec": []
    }
   },
   "france24": {
