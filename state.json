@@ -191,6 +191,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272062-20261224-cyberattaque-service-paiement-ligne-contraventions-suspendu?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4272060-20261224-cuba-trump-decidera-prochaines-semaines-eventuelle-intervention-militaire?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/4272058-20261224-paris-direction-annonce-fermeture-definitive-bhv-27-decembre-soir?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272055-20261224-etats-unis-trump-fait-adopter-loi-menacant-appellations-europeennes-protegees?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4272050-20261224-guerre-ukraine-poutine-assure-treve-noel-tient-zelensky-veut-prolonger-cessez-feu?at_medium=display&at_campaign=149",
@@ -478,6 +480,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272062-20261224-cyberattaque-service-paiement-ligne-contraventions-suspendu",
+   "https://www.20minutes.fr/monde/etats-unis/4272060-20261224-cuba-trump-decidera-prochaines-semaines-eventuelle-intervention-militaire",
    "https://www.20minutes.fr/economie/4272058-20261224-paris-direction-annonce-fermeture-definitive-bhv-27-decembre-soir",
    "https://www.20minutes.fr/monde/etats-unis/4272055-20261224-etats-unis-trump-fait-adopter-loi-menacant-appellations-europeennes-protegees",
    "https://www.20minutes.fr/monde/ukraine/4272050-20261224-guerre-ukraine-poutine-assure-treve-noel-tient-zelensky-veut-prolonger-cessez-feu",
@@ -904,23 +908,25 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 27,
+     "notes": 29,
      "exclus": 17,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798148702,
+    "t": 1798151128,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798146668,
+   "derniere": 1798151130,
    "relais": {
-    "t": 1798146667,
+    "t": 1798151130,
     "total": 4,
-    "echec": []
+    "echec": [
+     "wss://relay.noeudlibre.fr"
+    ]
    }
   },
   "france24": {
@@ -1051,7 +1057,7 @@
  "_npub": {
   "lexpress": "npub17tk4kkkrvrz9atjmzshk9mlljpdff8w2hha00q2s935qf0krq95q0k3juc",
   "journalducoin": "npub17x7cq2fgatk0vxk0f3j2m349w3zagr8u643z5ewuakeh80m56xlqdmnduq",
-  "20minutes": "npub17jduk6pumwu4w5qa8lwrguh48svtf5dfze0p3a70puj3e7v2cmysh3tkyk",
+  "20minutes": "npub17tk4kkkrvrz9atjmzshk9mlljpdff8w2hha00q2s935qf0krq95q0k3juc",
   "france24": "npub1l7a67y9jhgcj724cy46cdtcffnc26232hqnw6geg9eh6093yn3tsz0yndm",
   "latribune": "npub1g5apjf8nh7ahlm8frate29un6kvgnd9wdge7f6je783u3x3kcc8sz0rc7f"
  },
