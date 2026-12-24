@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498416
+  1498418
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -11,6 +11,7 @@
   "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/europe/nous-sommes-tous-des-etudiants-serbes-par-catherine-fieschi-OBTSAQLV4RGLBFW77CB24KMABU/",
   "https://www.lexpress.fr/secret-defense/on-peut-gagner-des-batailles-et-perdre-la-guerre-le-general-de-montgros-un-nouveau-chef-de-larmee-de-EWDKRPBQGBGHXB4Y4QN4AYQY5Y/",
   "https://www.lexpress.fr/politique/elections/le-duel-marine-le-pen-jean-luc-melenchon-et-la-solution-david-lisnard-gare-au-malentendu-TTPUY5VKMZAZ5MN3UMKYANERVM/",
   "https://www.lexpress.fr/economie/politique-economique/budget-2027-ce-que-le-rn-pourra-vraiment-defaire-en-cas-delection-LBRPV3NVJBCNZB5NFV7K37UNSQ/",
@@ -499,6 +500,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/europe/nous-sommes-tous-des-etudiants-serbes-par-catherine-fieschi-OBTSAQLV4RGLBFW77CB24KMABU/",
    "https://www.lexpress.fr/secret-defense/on-peut-gagner-des-batailles-et-perdre-la-guerre-le-general-de-montgros-un-nouveau-chef-de-larmee-de-EWDKRPBQGBGHXB4Y4QN4AYQY5Y/",
    "https://www.lexpress.fr/politique/elections/le-duel-marine-le-pen-jean-luc-melenchon-et-la-solution-david-lisnard-gare-au-malentendu-TTPUY5VKMZAZ5MN3UMKYANERVM/",
    "https://www.lexpress.fr/economie/politique-economique/budget-2027-ce-que-le-rn-pourra-vraiment-defaire-en-cas-delection-LBRPV3NVJBCNZB5NFV7K37UNSQ/",
@@ -703,21 +705,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 4,
+     "notes": 5,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798099220,
+    "t": 1798102407,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798099223,
+   "derniere": 1798102409,
    "relais": {
-    "t": 1798099223,
+    "t": 1798102408,
     "total": 4,
     "echec": []
    }
