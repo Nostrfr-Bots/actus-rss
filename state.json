@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498435
+  1498438
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -11,6 +11,8 @@
   "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/entreprises/les-grands-vins-de-bordeaux-ce-tresor-que-la-france-na-pas-laisse-filer-V7SLDC5CSNHOFMQLXSOA64GFMM/",
+  "https://www.lexpress.fr/monde/guerre-en-ukraine-dzhamaldin-pashaev-le-milliardaire-russe-au-coeur-des-livraisons-darmes-iraniennes-DJEFCBLFWJEADAK45AMCMOKP7A/",
   "https://www.lexpress.fr/monde/europe/ukraine-valeri-zaloujny-avance-ses-pions-face-a-volodymyr-zelensky-TJXKMRMQPNBI5LDJUKAMA3UYS4/",
   "https://www.lexpress.fr/economie/politique-economique/pour-une-remise-a-plat-du-systeme-dimposition-francais-les-propositions-du-specialiste-du-droit-K5NZV4UEDZFPRJMBUCVPEAVB4E/",
   "https://www.lexpress.fr/monde/proche-moyen-orient/manifestations-au-liban-le-hezbollah-intensifie-la-pression-sur-le-gouvernement-6YVVKYRR5ZB3BJX6VQUK76BN7M/",
@@ -544,6 +546,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/economie/entreprises/les-grands-vins-de-bordeaux-ce-tresor-que-la-france-na-pas-laisse-filer-V7SLDC5CSNHOFMQLXSOA64GFMM/",
+   "https://www.lexpress.fr/monde/guerre-en-ukraine-dzhamaldin-pashaev-le-milliardaire-russe-au-coeur-des-livraisons-darmes-iraniennes-DJEFCBLFWJEADAK45AMCMOKP7A/",
    "https://www.lexpress.fr/monde/europe/ukraine-valeri-zaloujny-avance-ses-pions-face-a-volodymyr-zelensky-TJXKMRMQPNBI5LDJUKAMA3UYS4/",
    "https://www.lexpress.fr/economie/politique-economique/pour-une-remise-a-plat-du-systeme-dimposition-francais-les-propositions-du-specialiste-du-droit-K5NZV4UEDZFPRJMBUCVPEAVB4E/",
    "https://www.lexpress.fr/monde/proche-moyen-orient/manifestations-au-liban-le-hezbollah-intensifie-la-pression-sur-le-gouvernement-6YVVKYRR5ZB3BJX6VQUK76BN7M/",
@@ -783,21 +787,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 11,
+     "notes": 13,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798122855,
+    "t": 1798125852,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798122857,
+   "derniere": 1798125854,
    "relais": {
-    "t": 1798122856,
+    "t": 1798125854,
     "total": 4,
     "echec": []
    }
