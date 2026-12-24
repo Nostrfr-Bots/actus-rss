@@ -377,6 +377,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts",
    "https://www.france24.com/fr/asie-pacifique/20261224-mont%C3%A9e-de-tensions-au-bangladesh-soudain-il-a-sorti-une-machette",
    "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
    "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
@@ -589,6 +590,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "754259c2-ff8e-11f1-b4f3-196754084cd1",
+  "382c7802-ff8d-11f1-9382-eb02fad2058a",
   "72168330-ff80-11f1-b254-0fc2791b0b37",
   "e3edbd18-ff7e-11f1-83ec-d7afc6701993",
   "c48eb832-ff7e-11f1-ac6d-67e068d7af30",
@@ -856,21 +859,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 8,
-     "exclus": 12,
+     "notes": 9,
+     "exclus": 13,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798113727,
+    "t": 1798116760,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798113728,
+   "derniere": 1798116761,
    "relais": {
-    "t": 1798113728,
+    "t": 1798116761,
     "total": 4,
     "echec": []
    }
