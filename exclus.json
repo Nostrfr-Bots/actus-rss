@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798095376,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En direct : un gouverneur russe fait état d'une frappe ukrainienne meurtrière, trêve de Noël en vigueur",
+   "lien": "https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
+   "motif": "filtre",
+   "regle": "france24 url: -en-direct-"
+  },
+  {
    "t": 1798065099,
    "flux": "https://www.france24.com/fr/info-en-continu/rss",
    "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
