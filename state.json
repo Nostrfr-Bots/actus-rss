@@ -366,6 +366,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
    "https://www.france24.com/fr/sciences/20261224-en-images-mexique-%C3%A9tats-unis-turquie-ph%C3%A9nom%C3%A8ne-super-lune-observ%C3%A9e-monde",
    "https://www.france24.com/fr/france/20261223-polyn%C3%A9sie-les-habitants-du-nord-des-tuamotu-confin%C3%A9s-face-%C3%A0-la-d%C3%A9pression-zita",
    "https://www.france24.com/fr/france/20261224-pr%C3%A9sidentielle-candidats-sortent-grand-jeu-pour-convaincre-no%C3%ABl-7-familles-ia-lfi",
@@ -568,6 +569,12 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "c48eb832-ff7e-11f1-ac6d-67e068d7af30",
+  "ec687f5a-ff74-11f1-ae95-d3f4d0033ef2",
+  "ed4ca66a-ff76-11f1-ad67-87bf2f865c9d",
+  "a914da3c-ff74-11f1-b430-ab7822494ba8",
+  "9b0f065c-ff73-11f1-97d6-c3e0dfe49330",
+  "4691fdf6-ff77-11f1-9353-f52b984673b2",
   "1a246f4e-ff75-11f1-ae51-9dae14b9f9a0",
   "071e0632-ff78-11f1-b166-bf8e6ea852cc",
   "0c7a2f10-ff74-11f1-a61f-55336e00b096",
@@ -827,21 +834,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 5,
-     "exclus": 7,
+     "notes": 6,
+     "exclus": 12,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798105160,
+    "t": 1798108408,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798105161,
+   "derniere": 1798108409,
    "relais": {
-    "t": 1798105161,
+    "t": 1798108409,
     "total": 4,
     "echec": []
    }
