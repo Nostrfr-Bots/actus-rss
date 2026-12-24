@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498426
+  1498428
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -11,6 +11,7 @@
   "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/politique-economique/pour-une-remise-a-plat-du-systeme-dimposition-francais-les-propositions-du-specialiste-du-droit-K5NZV4UEDZFPRJMBUCVPEAVB4E/",
   "https://www.lexpress.fr/monde/proche-moyen-orient/manifestations-au-liban-le-hezbollah-intensifie-la-pression-sur-le-gouvernement-6YVVKYRR5ZB3BJX6VQUK76BN7M/",
   "https://www.lexpress.fr/sciences-sante/thomas-andrillon-neuroscientifique-nous-pensons-souvent-a-rien-et-nous-ne-nous-en-rendons-meme-pas-FI4VMKC7KFA7ZB2FXTTM3QP4WQ/",
   "https://www.lexpress.fr/economie/high-tech/on-na-jamais-vu-un-tel-niveau-de-cybermenace-en-france-lalerte-de-johanna-brousse-la-magistrate-qui-6MVCAMUFLBD7RFYCWZ572I6DR4/",
@@ -527,6 +528,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/economie/politique-economique/pour-une-remise-a-plat-du-systeme-dimposition-francais-les-propositions-du-specialiste-du-droit-K5NZV4UEDZFPRJMBUCVPEAVB4E/",
    "https://www.lexpress.fr/monde/proche-moyen-orient/manifestations-au-liban-le-hezbollah-intensifie-la-pression-sur-le-gouvernement-6YVVKYRR5ZB3BJX6VQUK76BN7M/",
    "https://www.lexpress.fr/sciences-sante/thomas-andrillon-neuroscientifique-nous-pensons-souvent-a-rien-et-nous-ne-nous-en-rendons-meme-pas-FI4VMKC7KFA7ZB2FXTTM3QP4WQ/",
    "https://www.lexpress.fr/economie/high-tech/on-na-jamais-vu-un-tel-niveau-de-cybermenace-en-france-lalerte-de-johanna-brousse-la-magistrate-qui-6MVCAMUFLBD7RFYCWZ572I6DR4/",
@@ -751,21 +753,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 9,
+     "notes": 10,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798111240,
+    "t": 1798113670,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798111242,
+   "derniere": 1798113672,
    "relais": {
-    "t": 1798111243,
+    "t": 1798113671,
     "total": 4,
     "echec": []
    }
