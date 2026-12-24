@@ -21,16 +21,4 @@ https://www.20minutes.fr/feeds/rss-une.xml 20minutes 📎 #actusfr #actualités 
 
 https://www.france24.com/fr/rss france24 📎 #actusfr #actualités #france24 categories=non
 
-https://bitcoin.fr/feed/ lefilorange 🔸 categories=non
-https://coinacademy.fr/actu/bitcoin?feed=gn lefilorange 🔸 categories=non
-https://journalducoin.com/feed/ lefilorange 🔸 categories=non
-https://cryptoast.fr/feed/ lefilorange 🔸 categories=non
-https://www.cointribune.com/feed/ lefilorange 🔸 categories=non
-https://www.franceinfo.fr/economie/bitcoin.rss lefilorange 🔸 categories=non
-https://bitcoinmatin.fr/feed/ lefilorange 🔸 categories=non
-https://theconversation.com/topics/bitcoin-29386/articles.atom lefilorange 🔸 categories=non
-https://www.journaldugeek.com/tag/bitcoin/feed/ lefilorange 🔸 categories=non
-https://www.presse-citron.net/tag/bitcoin/feed/ lefilorange 🔸 categories=non
-https://fr.beincrypto.com/feed/ lefilorange 🔸 categories=non
-
 https://www.latribune.fr/rss/homepage latribune 📎 categories=non
