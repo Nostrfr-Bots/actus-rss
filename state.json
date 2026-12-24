@@ -648,6 +648,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "e2e100be-ffde-11f1-8f87-e9576dc8e9e8",
   "bf83caee-ffd3-11f1-bec0-2745fa049e9f",
   "15485840-ffd0-11f1-bd69-b1f3c270e222",
   "c7ae630a-ffc9-11f1-a0dd-f1c893ee2f63",
@@ -945,13 +946,13 @@
     },
     "2026-12-24": {
      "notes": 18,
-     "exclus": 29,
+     "exclus": 30,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798148716,
+    "t": 1798151147,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
@@ -1058,7 +1059,7 @@
   "lexpress": "npub17tk4kkkrvrz9atjmzshk9mlljpdff8w2hha00q2s935qf0krq95q0k3juc",
   "journalducoin": "npub17x7cq2fgatk0vxk0f3j2m349w3zagr8u643z5ewuakeh80m56xlqdmnduq",
   "20minutes": "npub17tk4kkkrvrz9atjmzshk9mlljpdff8w2hha00q2s935qf0krq95q0k3juc",
-  "france24": "npub1l7a67y9jhgcj724cy46cdtcffnc26232hqnw6geg9eh6093yn3tsz0yndm",
+  "france24": "npub17tk4kkkrvrz9atjmzshk9mlljpdff8w2hha00q2s935qf0krq95q0k3juc",
   "latribune": "npub1g5apjf8nh7ahlm8frate29un6kvgnd9wdge7f6je783u3x3kcc8sz0rc7f"
  },
  "france24|https://www.france24.com/fr/info-en-continu/rss": [

@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798151147,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798141894,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Des célébrations de Noël plus festives à Bethléem",
