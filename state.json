@@ -176,6 +176,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/planete/rechauffement-climatique/4271922-20261224-el-nino-perou-bolivie-paraguay-equateur-catastrophes-climatiques-enchainent-faisant-dizaines-morts?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4271918-20261223-onu-guyanienne-catherine-pollard-prend-fonctions-secretaire-generale-interim?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4271910-20261223-etats-unis-routes-fermees-vols-annules-deplacements-noel-perturbes-neige-vent?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/faits-divers-bordeaux/4271915-20261223-bordeaux-femme-35-ans-reconnait-avoir-poignarde-mort-homme-apres-violente-dispute?at_medium=display&at_campaign=149",
@@ -402,6 +403,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/planete/rechauffement-climatique/4271922-20261224-el-nino-perou-bolivie-paraguay-equateur-catastrophes-climatiques-enchainent-faisant-dizaines-morts",
    "https://www.20minutes.fr/monde/4271918-20261223-onu-guyanienne-catherine-pollard-prend-fonctions-secretaire-generale-interim",
    "https://www.20minutes.fr/monde/etats-unis/4271910-20261223-etats-unis-routes-fermees-vols-annules-deplacements-noel-perturbes-neige-vent",
    "https://www.20minutes.fr/faits_divers/faits-divers-bordeaux/4271915-20261223-bordeaux-femme-35-ans-reconnait-avoir-poignarde-mort-homme-apres-violente-dispute",
@@ -732,21 +734,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798070041,
+    "t": 1798072038,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798063068,
+   "derniere": 1798072040,
    "relais": {
-    "t": 1798063067,
+    "t": 1798072039,
     "total": 4,
     "echec": []
    }
