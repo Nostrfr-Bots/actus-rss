@@ -191,6 +191,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4272055-20261224-etats-unis-trump-fait-adopter-loi-menacant-appellations-europeennes-protegees?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4272050-20261224-guerre-ukraine-poutine-assure-treve-noel-tient-zelensky-veut-prolonger-cessez-feu?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272052-20261224-venezuela-34-800-personnes-mortes-lors-double-seisme-juin-selon-etude-loin-bilan-officiel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/sciences/4272048-20261224-iss-deux-astronautes-jouent-plombiers-espace-noel?at_medium=display&at_campaign=149",
@@ -475,6 +476,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4272055-20261224-etats-unis-trump-fait-adopter-loi-menacant-appellations-europeennes-protegees",
    "https://www.20minutes.fr/monde/ukraine/4272050-20261224-guerre-ukraine-poutine-assure-treve-noel-tient-zelensky-veut-prolonger-cessez-feu",
    "https://www.20minutes.fr/monde/4272052-20261224-venezuela-34-800-personnes-mortes-lors-double-seisme-juin-selon-etude-loin-bilan-officiel",
    "https://www.20minutes.fr/high-tech/sciences/4272048-20261224-iss-deux-astronautes-jouent-plombiers-espace-noel",
@@ -898,21 +900,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 25,
+     "notes": 26,
      "exclus": 17,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798141873,
+    "t": 1798143993,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798139514,
+   "derniere": 1798143994,
    "relais": {
-    "t": 1798139516,
+    "t": 1798143994,
     "total": 4,
     "echec": []
    }
