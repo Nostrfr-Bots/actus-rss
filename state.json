@@ -185,6 +185,10 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/arts-stars/serie/4271955-20261224-ouverts-idee-lily-collins-tease-deja-suite-serie-emily-in-paris?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/people/4271979-20261224-pere-noel-livre-cadeau-peu-avance-chez-amandine-petit-enceinte?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/sport/cyclisme/4271966-20261224-presidentielle-2027-decalee-paris-roubaix-piege-rugby-embete-consequences-calendrier-sportif?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4271978-20261224-toute-info-2-minutes-jumelle-decedee-tickets-resto-valides-sylvie-star-emily-in-paris?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/sciences/4271956-20261224-branches-boules-guirlandes-nasa-capture-sapin-noel-celeste-rayons-x?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4271941-20261224-etats-unis-nom-lutte-contre-narcotrafic-20-personnalites-guatemala-voient-visa-restreint?at_medium=display&at_campaign=149",
@@ -807,13 +811,13 @@
     },
     "2026-12-24": {
      "notes": 11,
-     "exclus": 7,
+     "exclus": 11,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798108392,
+    "t": 1798111292,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []

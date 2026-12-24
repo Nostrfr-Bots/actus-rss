@@ -163,6 +163,38 @@
  ],
  "20minutes": [
   {
+   "t": 1798111292,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Toute l’info en 2 minutes : Une jumelle décédée, les tickets-resto validés et Sylvie, star d'« Emily in Paris »",
+   "lien": "https://www.20minutes.fr/societe/4271978-20261224-toute-info-2-minutes-jumelle-decedee-tickets-resto-valides-sylvie-star-emily-in-paris",
+   "motif": "filtre",
+   "regle": "20minutes url: -toute-info-2-minutes-"
+  },
+  {
+   "t": 1798111292,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Présidentielle 2027 décalée : Paris-Roubaix piégé, Le rugby embêté… Les conséquences sur le calendrier sportif",
+   "lien": "https://www.20minutes.fr/sport/cyclisme/4271966-20261224-presidentielle-2027-decalee-paris-roubaix-piege-rugby-embete-consequences-calendrier-sportif",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
+   "t": 1798111292,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Le Père Noël a livré son cadeau avec un peu d’avance chez Amandine Petit… Elle est enceinte !",
+   "lien": "https://www.20minutes.fr/arts-stars/people/4271979-20261224-pere-noel-livre-cadeau-peu-avance-chez-amandine-petit-enceinte",
+   "motif": "filtre",
+   "regle": "20minutes url: /arts-stars/"
+  },
+  {
+   "t": 1798111292,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Nous sommes ouverts à cette idée »… Lily Collins tease déjà la suite de la série « Emily in Paris »",
+   "lien": "https://www.20minutes.fr/arts-stars/serie/4271955-20261224-ouverts-idee-lily-collins-tease-deja-suite-serie-emily-in-paris",
+   "motif": "filtre",
+   "regle": "url: /serie/"
+  },
+  {
    "t": 1798108392,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« C’est un film pour les adultes, non ? »… « Le père Noël est une ordure » fait-il toujours autant rire les ados ?",
