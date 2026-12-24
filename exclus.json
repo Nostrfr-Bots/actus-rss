@@ -259,6 +259,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798131359,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Ce thriller psychologique est le roman le plus lu par les Français en 2026 (sur liseuse tout du moins)",
+   "lien": "https://www.20minutes.fr/arts-stars/culture/4272037-20261224-thriller-psychologique-roman-plus-lu-francais-2026-liseuse-tout-moins",
+   "motif": "filtre",
+   "regle": "url: /culture/"
+  },
+  {
    "t": 1798128752,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« C’est le grand méchant loup ! »… Des petits cinémas indépendants ciblés par une « liste noire » du mastodonte UGC",
