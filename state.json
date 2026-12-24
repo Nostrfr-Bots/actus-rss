@@ -393,6 +393,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
    "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox",
    "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
    "https://www.france24.com/fr/afrique/20261224-namibie-el-nino-redouter-crise-eau-sans-precedent",
@@ -623,6 +624,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "e2ea15cc-fee0-11f1-8e2b-59532c71e3a3",
+  "8e403104-ffae-11f1-a251-bd805fd4ae78",
   "a6e231e4-ffa9-11f1-aad4-ab598e59037d",
   "14bf456c-ffa5-11f1-bd76-fb42bf4ad77f",
   "5f085576-ffa2-11f1-9e1d-59b9369408a0",
@@ -907,21 +910,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 13,
-     "exclus": 24,
+     "notes": 14,
+     "exclus": 25,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798128771,
+    "t": 1798131377,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798128772,
+   "derniere": 1798131378,
    "relais": {
-    "t": 1798128772,
+    "t": 1798131378,
     "total": 4,
     "echec": []
    }
