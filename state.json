@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498423
+  1498426
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -11,6 +11,9 @@
   "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/proche-moyen-orient/manifestations-au-liban-le-hezbollah-intensifie-la-pression-sur-le-gouvernement-6YVVKYRR5ZB3BJX6VQUK76BN7M/",
+  "https://www.lexpress.fr/sciences-sante/thomas-andrillon-neuroscientifique-nous-pensons-souvent-a-rien-et-nous-ne-nous-en-rendons-meme-pas-FI4VMKC7KFA7ZB2FXTTM3QP4WQ/",
+  "https://www.lexpress.fr/economie/high-tech/on-na-jamais-vu-un-tel-niveau-de-cybermenace-en-france-lalerte-de-johanna-brousse-la-magistrate-qui-6MVCAMUFLBD7RFYCWZ572I6DR4/",
   "https://www.lexpress.fr/secret-defense/grece-le-predatorgate-ce-scandale-despionnage-qui-embarrasse-le-premier-ministre-TQRUD5RLCRAHXJD6OKXPJLZQSQ/",
   "https://www.lexpress.fr/monde/europe/nous-sommes-tous-des-etudiants-serbes-par-catherine-fieschi-OBTSAQLV4RGLBFW77CB24KMABU/",
   "https://www.lexpress.fr/secret-defense/on-peut-gagner-des-batailles-et-perdre-la-guerre-le-general-de-montgros-un-nouveau-chef-de-larmee-de-EWDKRPBQGBGHXB4Y4QN4AYQY5Y/",
@@ -519,6 +522,9 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/proche-moyen-orient/manifestations-au-liban-le-hezbollah-intensifie-la-pression-sur-le-gouvernement-6YVVKYRR5ZB3BJX6VQUK76BN7M/",
+   "https://www.lexpress.fr/sciences-sante/thomas-andrillon-neuroscientifique-nous-pensons-souvent-a-rien-et-nous-ne-nous-en-rendons-meme-pas-FI4VMKC7KFA7ZB2FXTTM3QP4WQ/",
+   "https://www.lexpress.fr/economie/high-tech/on-na-jamais-vu-un-tel-niveau-de-cybermenace-en-france-lalerte-de-johanna-brousse-la-magistrate-qui-6MVCAMUFLBD7RFYCWZ572I6DR4/",
    "https://www.lexpress.fr/secret-defense/grece-le-predatorgate-ce-scandale-despionnage-qui-embarrasse-le-premier-ministre-TQRUD5RLCRAHXJD6OKXPJLZQSQ/",
    "https://www.lexpress.fr/monde/europe/nous-sommes-tous-des-etudiants-serbes-par-catherine-fieschi-OBTSAQLV4RGLBFW77CB24KMABU/",
    "https://www.lexpress.fr/secret-defense/on-peut-gagner-des-batailles-et-perdre-la-guerre-le-general-de-montgros-un-nouveau-chef-de-larmee-de-EWDKRPBQGBGHXB4Y4QN4AYQY5Y/",
@@ -738,21 +744,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 6,
+     "notes": 9,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798108346,
+    "t": 1798111240,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798105103,
+   "derniere": 1798111242,
    "relais": {
-    "t": 1798105102,
+    "t": 1798111243,
     "total": 4,
     "echec": []
    }
