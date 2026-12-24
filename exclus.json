@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798122915,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Présidentielle française avancée d'une semaine, des réactions mitigées",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-pr%C3%A9sidentielle-fran%C3%A7aise-avanc%C3%A9e-d-une-semaine-des-r%C3%A9actions-mitig%C3%A9es",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798122915,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Le cessez-le-feu de Noël en place entre la Russie et l'Ukraine",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-cessez-le-feu-de-no%C3%ABl-en-place-entre-la-russie-et-l-ukraine",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798119975,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Des jouets dopés à l'IA, quels sont les dangers pour nos enfants ?",
