@@ -219,6 +219,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798125885,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Où est le Père Noël dans sa tournée de cadeaux ? Ces sites pour le suivre en direct",
+   "lien": "https://www.20minutes.fr/arts-stars/insolite/4272024-20261224-pere-noel-tournee-cadeaux-sites-suivre-direct",
+   "motif": "filtre",
+   "regle": "20minutes url: /arts-stars/"
+  },
+  {
    "t": 1798122886,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Jeux de carte, cahier de vacances, jeux vidéos...Comment les candidats à la présidentielle essaient de s'emparer de Noël",

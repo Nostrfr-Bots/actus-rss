@@ -189,6 +189,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4271958-20261224-impression-etre-riche-reseaux-gen-z-amuse-all-inclusive-chez-papa-maman-noel?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/insolite/4272024-20261224-pere-noel-tournee-cadeaux-sites-suivre-direct?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/television/4271973-20261224-magie-sauve-confie-kader-bueno-grand-gagnant-france-incroyable-talent-m6?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/tv/videos/4271990-20261224-jeux-carte-cahier-vacances-jeux-videos-comment-candidats-presidentielle-essaient-emparer-noel?at_medium=display&at_campaign=149",
@@ -454,6 +456,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4271958-20261224-impression-etre-riche-reseaux-gen-z-amuse-all-inclusive-chez-papa-maman-noel",
    "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron",
    "https://www.20minutes.fr/societe/4271982-20261224-gens-voyage-malgre-placement-jeune-denzel-passera-fetes-fin-annee-chez-tante",
    "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
@@ -849,21 +852,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 15,
-     "exclus": 14,
+     "notes": 16,
+     "exclus": 15,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798122886,
+    "t": 1798125884,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798122888,
+   "derniere": 1798125886,
    "relais": {
-    "t": 1798122887,
+    "t": 1798125885,
     "total": 4,
     "echec": []
    }
