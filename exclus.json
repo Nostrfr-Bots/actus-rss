@@ -123,6 +123,30 @@
  ],
  "20minutes": [
   {
+   "t": 1798108392,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« C’est un film pour les adultes, non ? »… « Le père Noël est une ordure » fait-il toujours autant rire les ados ?",
+   "lien": "https://www.20minutes.fr/arts-stars/cinema/4271030-20261224-film-adultes-non-pere-noel-ordure-fait-toujours-autant-rire-ados",
+   "motif": "filtre",
+   "regle": "url: /cinema/"
+  },
+  {
+   "t": 1798108392,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Les jeux vidéo qui rassemblent les familles à Noël… ou les détruisent",
+   "lien": "https://www.20minutes.fr/gaming/jeux_video/4270214-20261224-jeux-video-rassemblent-familles-noel-detruisent",
+   "motif": "filtre",
+   "regle": "20minutes url: /gaming/"
+  },
+  {
+   "t": 1798108392,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "En République tchèque, cette tradition de Noël insolite pourrait prédire votre avenir amoureux",
+   "lien": "https://www.20minutes.fr/tempo/4267667-20261224-republique-tcheque-tradition-noel-insolite-pourrait-predire-avenir-amoureux",
+   "motif": "filtre",
+   "regle": "20minutes url: /tempo/"
+  },
+  {
    "t": 1798105143,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« Emily in Paris » : Le final nous prouve (encore une fois) que Sylvie est la véritable star de la série",

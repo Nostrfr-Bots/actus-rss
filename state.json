@@ -182,6 +182,12 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/high-tech/sciences/4271956-20261224-branches-boules-guirlandes-nasa-capture-sapin-noel-celeste-rayons-x?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4271941-20261224-etats-unis-nom-lutte-contre-narcotrafic-20-personnalites-guatemala-voient-visa-restreint?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/tempo/4267667-20261224-republique-tcheque-tradition-noel-insolite-pourrait-predire-avenir-amoureux?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/gaming/jeux_video/4270214-20261224-jeux-video-rassemblent-familles-noel-detruisent?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/cinema/4271030-20261224-film-adultes-non-pere-noel-ordure-fait-toujours-autant-rire-ados?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/justice/4037384-20230519-infanticide-tuer-enfant-faire-mal-ex-enquete-feminicides-procuration?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4271946-20261224-guerre-ukraine-debut-treve-fragile-apres-journee-sous-bombes-russes?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/serie/4271455-20261224-emily-in-paris-final-prouve-encore-fois-sylvie-veritable-star-serie?at_medium=display&at_campaign=149",
@@ -424,6 +430,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/high-tech/sciences/4271956-20261224-branches-boules-guirlandes-nasa-capture-sapin-noel-celeste-rayons-x",
+   "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen",
+   "https://www.20minutes.fr/monde/etats-unis/4271941-20261224-etats-unis-nom-lutte-contre-narcotrafic-20-personnalites-guatemala-voient-visa-restreint",
    "https://www.20minutes.fr/justice/4037384-20230519-infanticide-tuer-enfant-faire-mal-ex-enquete-feminicides-procuration",
    "https://www.20minutes.fr/monde/ukraine/4271946-20261224-guerre-ukraine-debut-treve-fragile-apres-journee-sous-bombes-russes",
    "https://www.20minutes.fr/faits_divers/4271948-20261224-bebes-jetes-fenetre-pantin-deux-jumelles-decedee",
@@ -784,21 +793,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 8,
-     "exclus": 4,
+     "notes": 11,
+     "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798105142,
+    "t": 1798108392,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798105145,
+   "derniere": 1798108393,
    "relais": {
-    "t": 1798105144,
+    "t": 1798108395,
     "total": 4,
     "echec": []
    }
