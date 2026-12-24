@@ -83,6 +83,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798105143,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Emily in Paris » : Le final nous prouve (encore une fois) que Sylvie est la véritable star de la série",
+   "lien": "https://www.20minutes.fr/arts-stars/serie/4271455-20261224-emily-in-paris-final-prouve-encore-fois-sylvie-veritable-star-serie",
+   "motif": "filtre",
+   "regle": "url: /serie/"
+  },
+  {
    "t": 1798095360,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "En images : Que proposent les candidats à l’élection présidentielle pour les Outre-mer ?",

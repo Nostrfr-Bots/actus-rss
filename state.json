@@ -182,6 +182,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/justice/4037384-20230519-infanticide-tuer-enfant-faire-mal-ex-enquete-feminicides-procuration?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4271946-20261224-guerre-ukraine-debut-treve-fragile-apres-journee-sous-bombes-russes?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/serie/4271455-20261224-emily-in-paris-final-prouve-encore-fois-sylvie-veritable-star-serie?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4271948-20261224-bebes-jetes-fenetre-pantin-deux-jumelles-decedee?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sante/4271581-20261224-virus-hivernaux-diagnostic-ia-panique-apres-repas-pourquoi-urgences-risquent-etre-saturees-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/planete/4270418-20261224-pourquoi-sole-fait-plus-plus-rare-assiettes?at_medium=display&at_campaign=149",
@@ -420,6 +423,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/justice/4037384-20230519-infanticide-tuer-enfant-faire-mal-ex-enquete-feminicides-procuration",
+   "https://www.20minutes.fr/monde/ukraine/4271946-20261224-guerre-ukraine-debut-treve-fragile-apres-journee-sous-bombes-russes",
    "https://www.20minutes.fr/faits_divers/4271948-20261224-bebes-jetes-fenetre-pantin-deux-jumelles-decedee",
    "https://www.20minutes.fr/sante/4271581-20261224-virus-hivernaux-diagnostic-ia-panique-apres-repas-pourquoi-urgences-risquent-etre-saturees-noel",
    "https://www.20minutes.fr/planete/4270418-20261224-pourquoi-sole-fait-plus-plus-rare-assiettes",
@@ -771,21 +776,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 6,
-     "exclus": 3,
+     "notes": 8,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798102442,
+    "t": 1798105142,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798102443,
+   "derniere": 1798105145,
    "relais": {
-    "t": 1798102443,
+    "t": 1798105144,
     "total": 4,
     "echec": []
    }
