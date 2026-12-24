@@ -203,6 +203,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798122886,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Jeux de carte, cahier de vacances, jeux vidéos...Comment les candidats à la présidentielle essaient de s'emparer de Noël",
+   "lien": "https://www.20minutes.fr/tv/videos/4271990-20261224-jeux-carte-cahier-vacances-jeux-videos-comment-candidats-presidentielle-essaient-emparer-noel",
+   "motif": "filtre",
+   "regle": "url: /vidéos/"
+  },
+  {
+   "t": 1798122886,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« La magie m’a sauvé », confie Kader Bueno, le grand gagnant de « La France a un incroyable talent » sur M6",
+   "lien": "https://www.20minutes.fr/arts-stars/television/4271973-20261224-magie-sauve-confie-kader-bueno-grand-gagnant-france-incroyable-talent-m6",
+   "motif": "filtre",
+   "regle": "20minutes url: /arts-stars/"
+  },
+  {
    "t": 1798116744,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« Nous regrettons profondément »… Shakira contrainte d’annuler deux concerts au Brésil",

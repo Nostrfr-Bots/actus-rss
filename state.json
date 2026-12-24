@@ -187,6 +187,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/television/4271973-20261224-magie-sauve-confie-kader-bueno-grand-gagnant-france-incroyable-talent-m6?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/tv/videos/4271990-20261224-jeux-carte-cahier-vacances-jeux-videos-comment-candidats-presidentielle-essaient-emparer-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271982-20261224-gens-voyage-malgre-placement-jeune-denzel-passera-fetes-fin-annee-chez-tante?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271994-20261224-euromillions-touchez-jackpot-fisc-prend-rien-sauf-si-gatez-proches?at_medium=display&at_campaign=149",
@@ -449,6 +452,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron",
    "https://www.20minutes.fr/societe/4271982-20261224-gens-voyage-malgre-placement-jeune-denzel-passera-fetes-fin-annee-chez-tante",
    "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
    "https://www.20minutes.fr/societe/4271994-20261224-euromillions-touchez-jackpot-fisc-prend-rien-sauf-si-gatez-proches",
@@ -838,21 +842,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 14,
-     "exclus": 12,
+     "notes": 15,
+     "exclus": 14,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798119940,
+    "t": 1798122886,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798119941,
+   "derniere": 1798122888,
    "relais": {
-    "t": 1798119941,
+    "t": 1798122887,
     "total": 4,
     "echec": []
    }
