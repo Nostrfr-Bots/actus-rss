@@ -191,6 +191,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/faits_divers/4272047-20261224-calvados-agression-raciste-contre-trois-enfants-lisieux-affaire-prend-dimension-nationale?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272041-20261224-groupes-prives-anti-voleurs-commercants-limite-legalite?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/justice/4272043-20261224-violences-sexuelles-periscolaire-colere-familles-apres-liberation-animateur-parisien?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/culture/4272037-20261224-thriller-psychologique-roman-plus-lu-francais-2026-liseuse-tout-moins?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
@@ -466,6 +468,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/faits_divers/4272047-20261224-calvados-agression-raciste-contre-trois-enfants-lisieux-affaire-prend-dimension-nationale",
+   "https://www.20minutes.fr/societe/4272041-20261224-groupes-prives-anti-voleurs-commercants-limite-legalite",
    "https://www.20minutes.fr/justice/4272043-20261224-violences-sexuelles-periscolaire-colere-familles-apres-liberation-animateur-parisien",
    "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie",
    "https://www.20minutes.fr/societe/4272035-20261224-qualifiee-ramassis-gauchistes-pen-ligue-droits-homme-enregistre-bond-adhesions",
@@ -876,23 +880,25 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 19,
+     "notes": 21,
      "exclus": 17,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798131358,
+    "t": 1798133903,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798131360,
+   "derniere": 1798133911,
    "relais": {
-    "t": 1798131359,
+    "t": 1798133905,
     "total": 4,
-    "echec": []
+    "echec": [
+     "wss://nos.lol"
+    ]
    }
   },
   "france24": {
