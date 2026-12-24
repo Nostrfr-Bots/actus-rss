@@ -180,6 +180,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/sante/4271581-20261224-virus-hivernaux-diagnostic-ia-panique-apres-repas-pourquoi-urgences-risquent-etre-saturees-noel?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/planete/4270418-20261224-pourquoi-sole-fait-plus-plus-rare-assiettes?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4271858-20261224-etats-unis-vetos-retoques-grandes-largeurs-donald-trump-marque-histoire-mauvais-sens?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4271935-20261224-direct-guerre-ukraine-cessez-feu-respecte-nuit-treve-reste-fragile?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271934-20261224-direct-presidentielle-2027-deux-tours-lieu-11-25-avril-grosse-colere-lfi-ecologistes?at_medium=display&at_campaign=149",
@@ -413,6 +416,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/sante/4271581-20261224-virus-hivernaux-diagnostic-ia-panique-apres-repas-pourquoi-urgences-risquent-etre-saturees-noel",
+   "https://www.20minutes.fr/planete/4270418-20261224-pourquoi-sole-fait-plus-plus-rare-assiettes",
+   "https://www.20minutes.fr/monde/etats-unis/4271858-20261224-etats-unis-vetos-retoques-grandes-largeurs-donald-trump-marque-histoire-mauvais-sens",
    "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote",
    "https://www.20minutes.fr/planete/rechauffement-climatique/4271922-20261224-el-nino-perou-bolivie-paraguay-equateur-catastrophes-climatiques-enchainent-faisant-dizaines-morts",
    "https://www.20minutes.fr/monde/4271918-20261223-onu-guyanienne-catherine-pollard-prend-fonctions-secretaire-generale-interim",
@@ -756,21 +762,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 2,
+     "notes": 5,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798095359,
+    "t": 1798099284,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798095361,
+   "derniere": 1798099286,
    "relais": {
-    "t": 1798095360,
+    "t": 1798099287,
     "total": 4,
     "echec": []
    }
