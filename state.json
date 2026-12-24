@@ -186,6 +186,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4271994-20261224-euromillions-touchez-jackpot-fisc-prend-rien-sauf-si-gatez-proches?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/culture/4271981-20261224-regrettons-profondement-shakira-contrainte-annuler-deux-concerts-bresil?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/serie/4271955-20261224-ouverts-idee-lily-collins-tease-deja-suite-serie-emily-in-paris?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/people/4271979-20261224-pere-noel-livre-cadeau-peu-avance-chez-amandine-petit-enceinte?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sport/cyclisme/4271966-20261224-presidentielle-2027-decalee-paris-roubaix-piege-rugby-embete-consequences-calendrier-sportif?at_medium=display&at_campaign=149",
@@ -441,6 +444,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+   "https://www.20minutes.fr/societe/4271994-20261224-euromillions-touchez-jackpot-fisc-prend-rien-sauf-si-gatez-proches",
    "https://www.20minutes.fr/high-tech/sciences/4271956-20261224-branches-boules-guirlandes-nasa-capture-sapin-noel-celeste-rayons-x",
    "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen",
    "https://www.20minutes.fr/monde/etats-unis/4271941-20261224-etats-unis-nom-lutte-contre-narcotrafic-20-personnalites-guatemala-voient-visa-restreint",
@@ -817,21 +822,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 11,
-     "exclus": 11,
+     "notes": 13,
+     "exclus": 12,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798113711,
+    "t": 1798116743,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798108393,
+   "derniere": 1798116745,
    "relais": {
-    "t": 1798108395,
+    "t": 1798116745,
     "total": 4,
     "echec": []
    }
