@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498412
+  1498416
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -11,6 +11,9 @@
   "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/secret-defense/on-peut-gagner-des-batailles-et-perdre-la-guerre-le-general-de-montgros-un-nouveau-chef-de-larmee-de-EWDKRPBQGBGHXB4Y4QN4AYQY5Y/",
+  "https://www.lexpress.fr/politique/elections/le-duel-marine-le-pen-jean-luc-melenchon-et-la-solution-david-lisnard-gare-au-malentendu-TTPUY5VKMZAZ5MN3UMKYANERVM/",
+  "https://www.lexpress.fr/economie/politique-economique/budget-2027-ce-que-le-rn-pourra-vraiment-defaire-en-cas-delection-LBRPV3NVJBCNZB5NFV7K37UNSQ/",
   "https://www.lexpress.fr/monde/afrique/cette-brouille-etait-une-heresie-entre-la-france-et-le-maroc-les-secrets-dune-lune-de-miel-retrouvee-Z5MT4Q2ZLZC4NDMYMUZNPAVCDY/",
   "https://www.lexpress.fr/idees-et-debats/la-france-est-devenue-un-enfer-neoliberal-comment-repondre-a-vos-petits-enfants-melenchonistes-a-F6F2QQZ6N5E4RBVL7OZGPKZ4UA/",
   "https://www.lexpress.fr/politique/elections/presidentielle-2027-les-deux-tours-auront-finalement-lieu-les-11-et-25-avril-W4QLLCCXG5BUFHWNDB2UKKSIQ4/",
@@ -489,6 +492,9 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/secret-defense/on-peut-gagner-des-batailles-et-perdre-la-guerre-le-general-de-montgros-un-nouveau-chef-de-larmee-de-EWDKRPBQGBGHXB4Y4QN4AYQY5Y/",
+   "https://www.lexpress.fr/politique/elections/le-duel-marine-le-pen-jean-luc-melenchon-et-la-solution-david-lisnard-gare-au-malentendu-TTPUY5VKMZAZ5MN3UMKYANERVM/",
+   "https://www.lexpress.fr/economie/politique-economique/budget-2027-ce-que-le-rn-pourra-vraiment-defaire-en-cas-delection-LBRPV3NVJBCNZB5NFV7K37UNSQ/",
    "https://www.lexpress.fr/monde/afrique/cette-brouille-etait-une-heresie-entre-la-france-et-le-maroc-les-secrets-dune-lune-de-miel-retrouvee-Z5MT4Q2ZLZC4NDMYMUZNPAVCDY/",
    "https://www.lexpress.fr/idees-et-debats/la-france-est-devenue-un-enfer-neoliberal-comment-repondre-a-vos-petits-enfants-melenchonistes-a-F6F2QQZ6N5E4RBVL7OZGPKZ4UA/",
    "https://www.lexpress.fr/politique/elections/presidentielle-2027-les-deux-tours-auront-finalement-lieu-les-11-et-25-avril-W4QLLCCXG5BUFHWNDB2UKKSIQ4/",
@@ -688,21 +694,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 1,
+     "notes": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798095322,
+    "t": 1798099220,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798095324,
+   "derniere": 1798099223,
    "relais": {
-    "t": 1798095323,
+    "t": 1798099223,
     "total": 4,
     "echec": []
    }
