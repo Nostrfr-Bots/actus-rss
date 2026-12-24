@@ -338,5 +338,15 @@
    "motif": "filtre",
    "regle": "url: /serie/"
   }
+ ],
+ "latribune": [
+  {
+   "t": 1798122944,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "« Les bonnes manières », « Mon amour », « Joyeux Noël, Chien pourri »… Notre sélection de livres qui ramènent en enfance",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/livres/53565025301146/les-bonnes-manieres-mon-amour-joyeux-noel-chien-pourri-notre-selection-de-livres-qui-ramenent-en-enfance",
+   "motif": "filtre",
+   "regle": "url: /livres/"
+  }
  ]
 }
