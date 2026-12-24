@@ -583,6 +583,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/idees/82619805649745/opinion-presidentielle-2027-pas-de-democratie-sans-les-personnes-en-situation-de-handicap",
    "https://www.latribune.fr/article/idees/62837060627273/opinion-la-fuite-des-capitaux-francais-quand-lepargne-devient-vote-de-defiance",
    "https://www.latribune.fr/article/la-tribune-dimanche/opinions/40813063585235/opinion-incinerateur-de-vitry-sur-seine-l-egalite-metropolitaine-a-l-epreuve-du-feu-par-marine-calmet-thomas-le-roux-myriam-goujjane-et-isabelle-lorand",
    "https://air-cosmos.latribune.fr/article/espace/2179114987574/nanolab-academy-ils-apprennent-le-spatial-en-construisant-des-satellites",
@@ -947,21 +948,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 4,
+     "notes": 5,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798113757,
+    "t": 1798116807,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798111358,
+   "derniere": 1798116809,
    "relais": {
-    "t": 1798111357,
+    "t": 1798116808,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
@@ -1005,6 +1006,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/idees/82619805649745/opinion-presidentielle-2027-pas-de-democratie-sans-les-personnes-en-situation-de-handicap",
   "https://www.latribune.fr/article/idees/62837060627273/opinion-la-fuite-des-capitaux-francais-quand-lepargne-devient-vote-de-defiance",
   "https://www.latribune.fr/article/la-tribune-dimanche/opinions/40813063585235/opinion-incinerateur-de-vitry-sur-seine-l-egalite-metropolitaine-a-l-epreuve-du-feu-par-marine-calmet-thomas-le-roux-myriam-goujjane-et-isabelle-lorand",
   "https://air-cosmos.latribune.fr/article/espace/2179114987574/nanolab-academy-ils-apprennent-le-spatial-en-construisant-des-satellites",
