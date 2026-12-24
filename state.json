@@ -526,6 +526,10 @@
    "https://www.lexpress.fr/monde/succession-dantonio-guterres-a-la-tete-de-lonu-cette-election-ressemble-a-un-conclave-qui-seternise-3UOQMFZ4NBELZIMYXXOLS53BGM/",
    "https://www.lexpress.fr/economie/emploi/management/anglais-au-travail-pourquoi-meme-les-bons-eleves-perdent-leurs-moyens-en-reunion-KPMOPJVMIRDVRKQ25JVLHG3XDE/",
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
+  ],
+  "latribune": [
+   "https://air-cosmos.latribune.fr/article/espace/2179114987574/nanolab-academy-ils-apprennent-le-spatial-en-construisant-des-satellites",
+   "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
@@ -868,17 +872,25 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 0,
+     "notes": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798092102,
+    "t": 1798095418,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
+   },
+   "derniere": 1798095420,
+   "relais": {
+    "t": 1798095420,
+    "total": 4,
+    "echec": [
+     "wss://relay.noeudlibre.fr"
+    ]
    }
   }
  },
@@ -918,6 +930,8 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://air-cosmos.latribune.fr/article/espace/2179114987574/nanolab-academy-ils-apprennent-le-spatial-en-construisant-des-satellites",
+  "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle",
   "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/25609926297902/en-ukraine-l-espoir-d-un-cessez-le-feu-avec-la-russie-pour-les-fetes-s-amoindrit",
   "https://air-cosmos.latribune.fr/article/aviation-civile/compagnies-aeriennes/45948372962289/eva-air-approuve-l-achat-de-16-boeing-787-9-dreamliner-pour-pres-de-7-milliards-de-dollars",
   "https://www.latribune.fr/article/la-tribune-dimanche/politique/3463030069139/presidentielle-les-dates-de-lelection-avancees-dune-semaine-aux-11-et-25-avril-2027",
