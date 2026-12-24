@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498410
+  1498412
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -11,6 +11,7 @@
   "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/afrique/cette-brouille-etait-une-heresie-entre-la-france-et-le-maroc-les-secrets-dune-lune-de-miel-retrouvee-Z5MT4Q2ZLZC4NDMYMUZNPAVCDY/",
   "https://www.lexpress.fr/idees-et-debats/la-france-est-devenue-un-enfer-neoliberal-comment-repondre-a-vos-petits-enfants-melenchonistes-a-F6F2QQZ6N5E4RBVL7OZGPKZ4UA/",
   "https://www.lexpress.fr/politique/elections/presidentielle-2027-les-deux-tours-auront-finalement-lieu-les-11-et-25-avril-W4QLLCCXG5BUFHWNDB2UKKSIQ4/",
   "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-ces-forets-fictives-derriere-lesquelles-moscou-cache-ses-installations-militaires-HRTNCKU2X5B5XNDWNJDQDF3KJQ/",
@@ -481,6 +482,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/afrique/cette-brouille-etait-une-heresie-entre-la-france-et-le-maroc-les-secrets-dune-lune-de-miel-retrouvee-Z5MT4Q2ZLZC4NDMYMUZNPAVCDY/",
    "https://www.lexpress.fr/idees-et-debats/la-france-est-devenue-un-enfer-neoliberal-comment-repondre-a-vos-petits-enfants-melenchonistes-a-F6F2QQZ6N5E4RBVL7OZGPKZ4UA/",
    "https://www.lexpress.fr/politique/elections/presidentielle-2027-les-deux-tours-auront-finalement-lieu-les-11-et-25-avril-W4QLLCCXG5BUFHWNDB2UKKSIQ4/",
    "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-ces-forets-fictives-derriere-lesquelles-moscou-cache-ses-installations-militaires-HRTNCKU2X5B5XNDWNJDQDF3KJQ/",
@@ -672,21 +674,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798091996,
+    "t": 1798095322,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798047665,
+   "derniere": 1798095324,
    "relais": {
-    "t": 1798047665,
+    "t": 1798095323,
     "total": 4,
     "echec": []
    }
