@@ -181,6 +181,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/faits_divers/4271948-20261224-bebes-jetes-fenetre-pantin-deux-jumelles-decedee?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sante/4271581-20261224-virus-hivernaux-diagnostic-ia-panique-apres-repas-pourquoi-urgences-risquent-etre-saturees-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/planete/4270418-20261224-pourquoi-sole-fait-plus-plus-rare-assiettes?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4271858-20261224-etats-unis-vetos-retoques-grandes-largeurs-donald-trump-marque-histoire-mauvais-sens?at_medium=display&at_campaign=149",
@@ -418,6 +419,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/faits_divers/4271948-20261224-bebes-jetes-fenetre-pantin-deux-jumelles-decedee",
    "https://www.20minutes.fr/sante/4271581-20261224-virus-hivernaux-diagnostic-ia-panique-apres-repas-pourquoi-urgences-risquent-etre-saturees-noel",
    "https://www.20minutes.fr/planete/4270418-20261224-pourquoi-sole-fait-plus-plus-rare-assiettes",
    "https://www.20minutes.fr/monde/etats-unis/4271858-20261224-etats-unis-vetos-retoques-grandes-largeurs-donald-trump-marque-histoire-mauvais-sens",
@@ -767,21 +769,21 @@
      "max": 0
     },
     "2026-12-24": {
-     "notes": 5,
+     "notes": 6,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798099284,
+    "t": 1798102442,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798099286,
+   "derniere": 1798102443,
    "relais": {
-    "t": 1798099287,
+    "t": 1798102443,
     "total": 4,
     "echec": []
    }
