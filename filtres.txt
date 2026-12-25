@@ -61,3 +61,5 @@ france24 url: -rétrospective-
 france24 url: -quiz-
 bvoltaire url: /cinema-
 bvoltaire url: /calendrier-de-lavent-
+bvoltaire url: /donnez-votre-avis-
+bvoltaire url: /votre-avis-
