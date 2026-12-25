@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798204630,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Sophie Adenot, Deb Haaland, Demi Vollering... Les dix femmes qui ont marqué l'année 2026",
+   "lien": "https://www.france24.com/fr/culture/20261225-sophie-adenot-deb-haaland-demi-vollering-dix-femmes-marqu%C3%A9-ann%C3%A9e-2026",
+   "motif": "filtre",
+   "regle": "url: /culture/"
+  },
+  {
    "t": 1798201064,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "\"Harry Potter\", ou comment traduire des mots imaginaires",
