@@ -726,6 +726,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/autant-en-emporte-la-france-noel-le-nouveau-spectacle/",
    "https://www.bvoltaire.fr/mieux-vaut-en-rire-les-10-perles-de-2026/",
    "https://www.bvoltaire.fr/cote-droit-blocage-de-ou-va-ma-france-la-verite-provoquerait-a-la-haine/",
    "https://www.bvoltaire.fr/25-decembre-1811-le-cadeau-de-napoleon-aux-armees-de-lempire-et-daujourdhui/"
@@ -1212,21 +1213,21 @@
   "bvoltaire": {
    "jours": {
     "2026-12-25": {
-     "notes": 3,
+     "notes": 4,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798217482,
+    "t": 1798219662,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798217483,
+   "derniere": 1798219663,
    "relais": {
-    "t": 1798217483,
+    "t": 1798219663,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
@@ -1326,6 +1327,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940405",
   "https://www.bvoltaire.fr/?p=940392",
   "https://www.bvoltaire.fr/?p=940034",
   "https://www.bvoltaire.fr/?p=938427",
