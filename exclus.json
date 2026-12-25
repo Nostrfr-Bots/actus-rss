@@ -555,6 +555,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798224362,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à Saint-Ouen",
+   "lien": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen",
+   "motif": "filtre",
+   "regle": "20minutes url: /arts-stars/"
+  },
+  {
    "t": 1798196511,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« J’ai gagné, non ? »… Mis KO par Cédric Doumbé, Jake Paul ironise",
