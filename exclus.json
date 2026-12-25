@@ -1,6 +1,30 @@
 {
  "france24": [
   {
+   "t": 1798193789,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Les Ukrainiens profitent des 48 heures de trêve pour célébrer Noël avec leurs proches",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798193789,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "La trêve fragile entre Kiev et Moscou tient malgré des violations évoquées de part et d'autre",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-tr%C3%AAve-fragile-entre-kiev-et-moscou-tient-malgr%C3%A9-des-violations-%C3%A9voqu%C3%A9es-de-part-et-d-autre",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798193789,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Pourquoi met-on une étoile au sommet du sapin de Noël ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-pourquoi-%C3%A9toile-sommet-sapin-no%C3%ABl-histoire-culture-prime",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798180799,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Guerre en Ukraine en direct : au moins quatre blessés à Zaporijjia en 24 heures malgré la trêve",

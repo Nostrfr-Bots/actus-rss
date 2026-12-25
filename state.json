@@ -421,6 +421,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
+   "https://www.france24.com/fr/asie-pacifique/20261225-bangladesh-sous-tension-avant-retour-samedi-ex-premi%C3%A8re-ministre-sheikh-hasina-condamn%C3%A9e-mort-contumace",
    "https://www.france24.com/fr/afrique/20261225-ebola-vaincu-au-kenya-accord-entre-le-fmi-et-dakar-la-monusco-prolong%C3%A9e-d-un-an-l-hebdo-afrique",
    "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire",
    "https://www.france24.com/fr/europe/20261225-le-pape-prie-pour-la-paix-de-no%C3%ABl-avant-sa-b%C3%A9n%C3%A9diction",
@@ -681,6 +683,11 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "e060e360-0045-11f2-88c9-db227b2a1f3f",
+  "394cade2-0041-11f2-a23b-572b57244bfd",
+  "41352eac-f930-11f1-8a3e-b5ceecab5cc4",
+  "0e99eadc-0047-11f2-93c4-f9bb954d3344",
+  "407286d0-0048-11f2-9c98-6dca64fe3f35",
   "db345ed0-ffa0-11f1-917c-51f74f915283",
   "c4e02af2-0035-11f2-8c2d-1bd828a1f376",
   "d2a3852e-000f-11f2-8b23-9f2decece026",
@@ -1009,21 +1016,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 4,
-     "exclus": 1,
+     "notes": 6,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798190790,
+    "t": 1798193789,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798190792,
+   "derniere": 1798193790,
    "relais": {
-    "t": 1798190791,
+    "t": 1798193791,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
