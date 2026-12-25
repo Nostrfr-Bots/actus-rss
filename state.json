@@ -416,6 +416,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire",
    "https://www.france24.com/fr/europe/20261225-le-pape-prie-pour-la-paix-de-no%C3%ABl-avant-sa-b%C3%A9n%C3%A9diction",
    "https://www.france24.com/fr/europe/20261225-en-images-inde-mexique-russie-f%C3%AAtes-p%C3%A8res-no%C3%ABl-travers-monde",
    "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
@@ -670,6 +671,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "c4e02af2-0035-11f2-8c2d-1bd828a1f376",
   "d2a3852e-000f-11f2-8b23-9f2decece026",
   "d270e680-002a-11f2-b548-7127bf02b23d",
   "b74249a6-fee7-11f1-85de-970a8eadb8d4",
@@ -996,21 +998,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 2,
+     "notes": 3,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798184968,
+    "t": 1798187930,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798180800,
+   "derniere": 1798187931,
    "relais": {
-    "t": 1798180800,
+    "t": 1798187931,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
