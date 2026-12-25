@@ -68,3 +68,4 @@ bvoltaire url: /theatre-
 bvoltaire url: /expo-
 bvoltaire url: /romans-dete-
 bvoltaire url: /le-genie-francais-
+bvoltaire url: /chanter-noel-
