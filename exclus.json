@@ -339,6 +339,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798196511,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« J’ai gagné, non ? »… Mis KO par Cédric Doumbé, Jake Paul ironise",
+   "lien": "https://www.20minutes.fr/sport/boxe/4272086-20261225-gagne-non-mis-ko-cedric-doumbe-jake-paul-ironise",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
+   "t": 1798196511,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Tout sur le repas de Noël de la famille royale britannique",
+   "lien": "https://www.20minutes.fr/arts-stars/people/4269476-20261225-tout-repas-noel-famille-royale-britannique",
+   "motif": "filtre",
+   "regle": "20minutes url: /arts-stars/"
+  },
+  {
    "t": 1798193772,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« Harry Potter » sur HBO Max : Peut-on retomber en enfance une deuxième fois ?",
