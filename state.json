@@ -1165,6 +1165,22 @@
     "total": 4,
     "echec": []
    }
+  },
+  "bvoltaire": {
+   "jours": {
+    "2026-12-25": {
+     "notes": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798201126,
+    "cle_manquante": true,
+    "flux_erreur": [],
+    "nouveaux_flux": []
+   }
   }
  },
  "_npub": {
