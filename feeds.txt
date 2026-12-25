@@ -26,3 +26,12 @@ https://www.latribune.fr/rss/homepage latribune 📎 categories=non
 https://www.bvoltaire.fr/feed/ bvoltaire ▫️ categories=non
 
 https://www.ojim.fr/feed/ ojim ▫️ categories=non
+
+https://contrepoints.org/feed/ contrepoints ▫️ categories=non
+https://contrepoints.org/thematique/politique/feed/ contrepoints ▫️ categories=non
+https://contrepoints.org/thematique/economie/feed/ contrepoints ▫️ categories=non
+https://contrepoints.org/thematique/societe/feed/ contrepoints ▫️ categories=non
+https://contrepoints.org/thematique/sciences-et-technologies/feed/ contrepoints ▫️ categories=non
+https://contrepoints.org/thematique/culture/feed/ contrepoints ▫️ categories=non
+https://contrepoints.org/thematique/culture/histoire/feed/ contrepoints ▫️ categories=non
+https://contrepoints.org/thematique/societe/religion/feed/ contrepoints ▫️ categories=non
