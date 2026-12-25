@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798201064,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "\"Harry Potter\", ou comment traduire des mots imaginaires",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-harry-potter-ou-comment-traduire-des-mots-imaginaires-film-cin%C3%A9ma-litt%C3%A9rature-s%C3%A9rie-hbo-pass-culture-prime",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798198787,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Philippines : quatre mois et neuf messes d'affilée pour le Noël le plus long du monde",
