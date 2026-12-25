@@ -1080,13 +1080,13 @@
     },
     "2026-12-25": {
      "notes": 0,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798180844,
+    "t": 1798185027,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
@@ -1137,6 +1137,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/la-tribune-dimanche/sports/56473170795284/j-ai-decouvert-les-legumes-a-20-ans-comment-jimmy-gressier-champion-du-monde-du-10-000-metres-concilie-performance-et-plaisir",
   "https://www.latribune.fr/article/tech/2010910634743/lunettes-connectees-l-interdiction-infligee-par-la-justice-neerlandaise-assombrit-l-horizon-europeen-des-montures-de-meta",
   "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/livres/53565025301146/les-bonnes-manieres-mon-amour-joyeux-noel-chien-pourri-notre-selection-de-livres-qui-ramenent-en-enfance",
   "https://www.latribune.fr/article/idees/82619805649745/opinion-presidentielle-2027-pas-de-democratie-sans-les-personnes-en-situation-de-handicap",

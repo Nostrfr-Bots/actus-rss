@@ -469,6 +469,14 @@
  ],
  "latribune": [
   {
+   "t": 1798185027,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "« J’ai découvert les légumes à 20 ans » : comment Jimmy Gressier, champion du monde du 10 000 mètres, concilie performance et plaisir",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/56473170795284/j-ai-decouvert-les-legumes-a-20-ans-comment-jimmy-gressier-champion-du-monde-du-10-000-metres-concilie-performance-et-plaisir",
+   "motif": "filtre",
+   "regle": "url: /sports/"
+  },
+  {
    "t": 1798122944,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "« Les bonnes manières », « Mon amour », « Joyeux Noël, Chien pourri »… Notre sélection de livres qui ramènent en enfance",
