@@ -10,7 +10,8 @@
   "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "bvoltaire": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
-  "ojim": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
+  "ojim": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
+  "contrepoints": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
   "https://www.lexpress.fr/politique/presidentielle-2027-ce-que-disaient-les-sondages-a-noel-il-y-a-cinq-ans-6QEHILG5BZAX5NQFHPZN33K5KU/",
@@ -1259,6 +1260,27 @@
     "flux_erreur": [],
     "nouveaux_flux": []
    }
+  },
+  "contrepoints": {
+   "jours": {
+    "2026-12-25": {
+     "notes": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798237791,
+    "cle_manquante": false,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://contrepoints.org/feed/",
+      "articles": 10
+     }
+    ]
+   }
   }
  },
  "_npub": {
@@ -1268,7 +1290,8 @@
   "france24": "npub17tk4kkkrvrz9atjmzshk9mlljpdff8w2hha00q2s935qf0krq95q0k3juc",
   "latribune": "npub1g5apjf8nh7ahlm8frate29un6kvgnd9wdge7f6je783u3x3kcc8sz0rc7f",
   "bvoltaire": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
-  "ojim": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
+  "ojim": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
+  "contrepoints": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "france24|https://www.france24.com/fr/info-en-continu/rss": [
   "5776bb0e-ff1b-11f1-8384-c95cf6f21c8a",
@@ -1376,5 +1399,17 @@
   "https://www.ojim.fr/?p=98507",
   "https://www.ojim.fr/?p=98504",
   "https://www.ojim.fr/?p=98500"
+ ],
+ "contrepoints|https://contrepoints.org/feed/": [
+  "https://contrepoints.org/?p=52434",
+  "https://contrepoints.org/?p=52439",
+  "https://contrepoints.org/?p=52444",
+  "https://contrepoints.org/?p=52415",
+  "https://contrepoints.org/?p=52419",
+  "https://contrepoints.org/?p=52421",
+  "https://contrepoints.org/?p=52426",
+  "https://contrepoints.org/?p=52397",
+  "https://contrepoints.org/?p=52402",
+  "https://contrepoints.org/?p=52405"
  ]
 }
