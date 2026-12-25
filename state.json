@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498497
+  1498498
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -194,6 +194,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/economie/4272090-20261225-trump-contre-france-mille-fromages-face-aop-menacees-appel-surtaxer-produits-americains?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/4272093-20261225-reine-camilla-grippee-manque-messe-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272088-20261225-republique-democratique-congo-moins-115-morts-apres-pluies-diluviennes-kinshasa?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/people/4269476-20261225-tout-repas-noel-famille-royale-britannique?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sport/boxe/4272086-20261225-gagne-non-mis-ko-cedric-doumbe-jake-paul-ironise?at_medium=display&at_campaign=149",
@@ -507,6 +509,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/economie/4272090-20261225-trump-contre-france-mille-fromages-face-aop-menacees-appel-surtaxer-produits-americains",
+   "https://www.20minutes.fr/monde/4272093-20261225-reine-camilla-grippee-manque-messe-noel",
    "https://www.20minutes.fr/monde/4272088-20261225-republique-democratique-congo-moins-115-morts-apres-pluies-diluviennes-kinshasa",
    "https://www.20minutes.fr/societe/4271845-20261225-cyberattaque-convaincue-risque-reel-pourquoi-certains-gardent-argent-liquide-chez",
    "https://www.20minutes.fr/sante/4271737-20261225-epidemie-grippe-arrive-plus-tot-virus-va-empoisonner-noel",
@@ -984,21 +988,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 8,
+     "notes": 10,
      "exclus": 10,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798196510,
+    "t": 1798198771,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798196511,
+   "derniere": 1798198772,
    "relais": {
-    "t": 1798196511,
+    "t": 1798198773,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
