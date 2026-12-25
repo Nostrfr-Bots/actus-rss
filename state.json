@@ -11,6 +11,7 @@
   "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/un-patrimoine-considerable-des-ressources-qui-sepuisent-le-casse-tete-de-limmobilier-de-leglise-YR2A6PIN3NBZVHSYJOYRER7RVU/",
   "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-et-moscou-observent-un-fragile-cessez-le-feu-pour-noel-LERIEQXR5VDKBIPJIF3VAYA66Q/",
   "https://www.lexpress.fr/idees-et-debats/hunger-games-thelma-et-louise-wall-e-quand-lfi-vante-des-films-liberaux-pour-noel-WYBZ4YJ3X5EPFKRRRXYTQRCAVE/",
   "https://www.lexpress.fr/economie/entreprises/les-grands-vins-de-bordeaux-ce-tresor-que-la-france-na-pas-laisse-filer-V7SLDC5CSNHOFMQLXSOA64GFMM/",
@@ -593,6 +594,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/economie/un-patrimoine-considerable-des-ressources-qui-sepuisent-le-casse-tete-de-limmobilier-de-leglise-YR2A6PIN3NBZVHSYJOYRER7RVU/",
    "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-et-moscou-observent-un-fragile-cessez-le-feu-pour-noel-LERIEQXR5VDKBIPJIF3VAYA66Q/",
    "https://www.lexpress.fr/idees-et-debats/hunger-games-thelma-et-louise-wall-e-quand-lfi-vante-des-films-liberaux-pour-noel-WYBZ4YJ3X5EPFKRRRXYTQRCAVE/",
    "https://www.lexpress.fr/economie/entreprises/les-grands-vins-de-bordeaux-ce-tresor-que-la-france-na-pas-laisse-filer-V7SLDC5CSNHOFMQLXSOA64GFMM/",
@@ -863,23 +865,25 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798180812,
+    "t": 1798184985,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798131330,
+   "derniere": 1798184987,
    "relais": {
-    "t": 1798131329,
+    "t": 1798184986,
     "total": 4,
-    "echec": []
+    "echec": [
+     "wss://relay.noeudlibre.fr"
+    ]
    }
   },
   "journalducoin": {
