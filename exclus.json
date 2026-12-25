@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798180799,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Guerre en Ukraine en direct : au moins quatre blessés à Zaporijjia en 24 heures malgré la trêve",
+   "lien": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
+   "motif": "filtre",
+   "regle": "france24 url: -en-direct-"
+  },
+  {
    "t": 1798151147,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
