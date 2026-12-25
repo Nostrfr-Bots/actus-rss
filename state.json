@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498492
+  1498494
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -194,6 +194,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4271845-20261225-cyberattaque-convaincue-risque-reel-pourquoi-certains-gardent-argent-liquide-chez?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/diaporama/diaporama-4272085-images-paris-hong-kong-tour-monde-insolite-spirituel-noel?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/culture/4271993-20261225-harry-potter-hbo-max-peut-retomber-enfance-deuxieme-fois?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sante/4271737-20261225-epidemie-grippe-arrive-plus-tot-virus-va-empoisonner-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271800-20261225-presidentielle-2027-faire-chantage-affectif-noel-strategie-risquee?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272084-20261225-allons-trouver-trump-veut-elucider-explosions-usine-armement-serbie?at_medium=display&at_campaign=149",
@@ -499,6 +502,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4271845-20261225-cyberattaque-convaincue-risque-reel-pourquoi-certains-gardent-argent-liquide-chez",
    "https://www.20minutes.fr/sante/4271737-20261225-epidemie-grippe-arrive-plus-tot-virus-va-empoisonner-noel",
    "https://www.20minutes.fr/politique/4271800-20261225-presidentielle-2027-faire-chantage-affectif-noel-strategie-risquee",
    "https://www.20minutes.fr/monde/4272084-20261225-allons-trouver-trump-veut-elucider-explosions-usine-armement-serbie",
@@ -963,21 +967,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 6,
-     "exclus": 6,
+     "notes": 7,
+     "exclus": 8,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798190776,
+    "t": 1798193772,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798187916,
+   "derniere": 1798193773,
    "relais": {
-    "t": 1798187918,
+    "t": 1798193773,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"

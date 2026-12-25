@@ -315,6 +315,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798193772,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Harry Potter » sur HBO Max : Peut-on retomber en enfance une deuxième fois ?",
+   "lien": "https://www.20minutes.fr/arts-stars/culture/4271993-20261225-harry-potter-hbo-max-peut-retomber-enfance-deuxieme-fois",
+   "motif": "filtre",
+   "regle": "url: /culture/"
+  },
+  {
+   "t": 1798193772,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN IMAGES. De Paris à Hong Kong, un tour du monde insolite et spirituel de Noël",
+   "lien": "https://www.20minutes.fr/diaporama/diaporama-4272085-images-paris-hong-kong-tour-monde-insolite-spirituel-noel",
+   "motif": "filtre",
+   "regle": "url: /diaporama/"
+  },
+  {
    "t": 1798187915,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« Cela nous oblige à nous interroger »… Regarder ou pas la série « Harry Potter » sur HBO, un dilemme pour les fans",
