@@ -70,3 +70,4 @@ bvoltaire url: /romans-dete-
 bvoltaire url: /le-genie-francais-
 bvoltaire url: /chanter-noel-
 france24 url: -récap-hebdo
+bvoltaire url: /vos-commentaires-
