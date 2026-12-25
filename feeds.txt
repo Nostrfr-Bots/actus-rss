@@ -28,3 +28,5 @@ https://www.bvoltaire.fr/feed/ bvoltaire ▫️ categories=non
 https://www.ojim.fr/feed/ ojim ▫️ categories=non
 
 https://contrepoints.org/feed/ contrepoints ▫️ categories=non
+
+https://lincorrect.org/feed/ lincorrect ▫️ categories=non
