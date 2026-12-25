@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798212536,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798210236,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Noël au cœur de la junte birmane : une trêve de 36 heures pour les chrétiens",
