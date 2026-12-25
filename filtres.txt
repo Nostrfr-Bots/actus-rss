@@ -59,3 +59,5 @@ latribune url: /la-tribune-dimanche/dans-le-monde/
 latribune url: /la-tribune-dimanche/politique/
 france24 url: -hebdo-afrique
 france24 url: -en-images
+france24 url: -rétrospective-
+france24 url: -quiz-
