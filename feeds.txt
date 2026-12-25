@@ -19,9 +19,9 @@ https://www.france24.com/fr/rss france24 📎 #actusfr #france24 categories=non
 
 https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml lexpress 📎 #actusfr #lexpress categories=non
 
-https://journalducoin.com/feed/ journalducoin 📎 #actuscryptosfr #bitcoin #journalducoin categories=non
-
 https://www.latribune.fr/rss/homepage latribune 📎 categories=non
+
+https://journalducoin.com/feed/ journalducoin 📎 #actuscryptosfr #bitcoin #journalducoin categories=non
 
 https://www.bvoltaire.fr/feed/ bvoltaire ▫️ categories=non
 
