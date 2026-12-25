@@ -9,7 +9,8 @@
   "20minutes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
-  "bvoltaire": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
+  "bvoltaire": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
+  "ojim": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
   "https://www.lexpress.fr/monde/amerique/sirenes-dalerte-et-lance-roquettes-comment-cuba-se-prepare-a-une-intervention-militaire-americaine-JNA2I2K5BNHM5GZN4YN6OLXNOY/",
@@ -1213,10 +1214,15 @@
     }
    },
    "lancement": {
-    "t": 1798204713,
-    "cle_manquante": true,
+    "t": 1798207843,
+    "cle_manquante": false,
     "flux_erreur": [],
-    "nouveaux_flux": []
+    "nouveaux_flux": [
+     {
+      "url": "https://www.ojim.fr/feed/",
+      "articles": 12
+     }
+    ]
    }
   }
  },
@@ -1226,7 +1232,8 @@
   "20minutes": "npub17tk4kkkrvrz9atjmzshk9mlljpdff8w2hha00q2s935qf0krq95q0k3juc",
   "france24": "npub17tk4kkkrvrz9atjmzshk9mlljpdff8w2hha00q2s935qf0krq95q0k3juc",
   "latribune": "npub1g5apjf8nh7ahlm8frate29un6kvgnd9wdge7f6je783u3x3kcc8sz0rc7f",
-  "bvoltaire": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
+  "bvoltaire": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
+  "ojim": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "france24|https://www.france24.com/fr/info-en-continu/rss": [
   "5776bb0e-ff1b-11f1-8384-c95cf6f21c8a",
@@ -1313,5 +1320,19 @@
   "https://www.bvoltaire.fr/?p=940059",
   "https://www.bvoltaire.fr/?p=939898",
   "https://www.bvoltaire.fr/?p=939964"
+ ],
+ "ojim|https://www.ojim.fr/feed/": [
+  "https://www.ojim.fr/?page_id=88363",
+  "https://www.ojim.fr/?p=98566",
+  "https://www.ojim.fr/?p=98558",
+  "https://www.ojim.fr/?p=98555",
+  "https://www.ojim.fr/?p=98534",
+  "https://www.ojim.fr/?p=98530",
+  "https://www.ojim.fr/?p=98524",
+  "https://www.ojim.fr/?p=98520",
+  "https://www.ojim.fr/?p=98515",
+  "https://www.ojim.fr/?p=98507",
+  "https://www.ojim.fr/?p=98504",
+  "https://www.ojim.fr/?p=98500"
  ]
 }
