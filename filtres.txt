@@ -59,3 +59,4 @@ france24 url: -hebdo-afrique
 france24 url: -en-images
 france24 url: -rétrospective-
 france24 url: -quiz-
+bvoltaire url: /cinema-
