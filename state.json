@@ -444,6 +444,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
    "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
    "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
    "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
@@ -738,6 +739,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "1f1aa196-009f-11f2-9092-dfc9932277db",
+  "f692571c-008c-11f2-bba6-6f77139ca3ca",
   "939c019c-0084-11f2-b45a-6f286838aa37",
   "ab5e9810-0077-11f2-bc86-073015beffbc",
   "a6cf2188-0078-11f2-a670-595918681918",
@@ -1101,21 +1104,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 8,
-     "exclus": 31,
+     "notes": 9,
+     "exclus": 32,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798229242,
+    "t": 1798231435,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798210237,
+   "derniere": 1798231437,
    "relais": {
-    "t": 1798210238,
+    "t": 1798231436,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
