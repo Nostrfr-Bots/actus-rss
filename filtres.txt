@@ -64,3 +64,7 @@ bvoltaire url: /calendrier-de-lavent-
 bvoltaire url: /donnez-votre-avis-
 bvoltaire url: /votre-avis-
 bvoltaire url: /livre-
+bvoltaire url: /theatre-
+bvoltaire url: /expo-
+bvoltaire url: /romans-dete-
+bvoltaire url: /le-genie-francais-
