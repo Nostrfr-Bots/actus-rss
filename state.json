@@ -721,6 +721,9 @@
    "https://www.latribune.fr/article/la-tribune-dimanche/opinions/40813063585235/opinion-incinerateur-de-vitry-sur-seine-l-egalite-metropolitaine-a-l-epreuve-du-feu-par-marine-calmet-thomas-le-roux-myriam-goujjane-et-isabelle-lorand",
    "https://air-cosmos.latribune.fr/article/espace/2179114987574/nanolab-academy-ils-apprennent-le-spatial-en-construisant-des-satellites",
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
+  ],
+  "bvoltaire": [
+   "https://www.bvoltaire.fr/25-decembre-1811-le-cadeau-de-napoleon-aux-armees-de-lempire-et-daujourdhui/"
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
@@ -1201,17 +1204,25 @@
   "bvoltaire": {
    "jours": {
     "2026-12-25": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798210330,
+    "t": 1798212599,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
+   },
+   "derniere": 1798212600,
+   "relais": {
+    "t": 1798212600,
+    "total": 4,
+    "echec": [
+     "wss://relay.noeudlibre.fr"
+    ]
    }
   },
   "ojim": {
@@ -1306,6 +1317,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=938427",
   "https://www.bvoltaire.fr/?p=939847",
   "https://www.bvoltaire.fr/?p=939932",
   "https://www.bvoltaire.fr/?p=939519",
