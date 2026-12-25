@@ -1,6 +1,54 @@
 {
  "france24": [
   {
+   "t": 1798207733,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Panne sur l'ISS : une réparation urgente donne du fil à retordre aux astronautes",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-panne-sur-l-iss-une-r%C3%A9paration-urgente-donne-du-fil-%C3%A0-retordre-aux-astronautes",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798207733,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Quelle est la vraie histoire du sapin de Noël ? Voyage aux origines de Noël",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-quelle-est-la-vraie-histoire-du-sapin-de-no%C3%ABl-voyage-aux-origines-de-no%C3%ABl",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798207733,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "France : Près de 3 millions de contraventions piratée sur la plateforme de paiement",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-france-pr%C3%A8s-de-3-millions-de-contraventions-pirat%C3%A9e-sur-la-plateforme-de-paiement",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798207733,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Au moins 115 morts suite à des pluies et inondations en RD Congo",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798207733,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798207733,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Sénégal : l'OFNAC ouvre une enquête suite aux révélations d'Ousmane Sonko",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-suite-aux-r%C3%A9v%C3%A9lations-d-ousmane-sonko",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798204630,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Sophie Adenot, Deb Haaland, Demi Vollering... Les dix femmes qui ont marqué l'année 2026",
