@@ -11,6 +11,8 @@
   "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/france/et-si-la-france-disait-non-a-son-tour-a-la-fatigue-democratique-par-eric-chol-F5DOOXR23ZFRXAWWOSJJG77ZG4/",
+  "https://www.lexpress.fr/monde/amerique/morris-p-fiorina-politologue-a-stanford-les-republicains-nont-plus-peur-de-donald-trump-HSA2TTGTLZHJRMPYOVROSAPS2Y/",
   "https://www.lexpress.fr/economie/un-patrimoine-considerable-des-ressources-qui-sepuisent-le-casse-tete-de-limmobilier-de-leglise-YR2A6PIN3NBZVHSYJOYRER7RVU/",
   "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-et-moscou-observent-un-fragile-cessez-le-feu-pour-noel-LERIEQXR5VDKBIPJIF3VAYA66Q/",
   "https://www.lexpress.fr/idees-et-debats/hunger-games-thelma-et-louise-wall-e-quand-lfi-vante-des-films-liberaux-pour-noel-WYBZ4YJ3X5EPFKRRRXYTQRCAVE/",
@@ -608,6 +610,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/france/et-si-la-france-disait-non-a-son-tour-a-la-fatigue-democratique-par-eric-chol-F5DOOXR23ZFRXAWWOSJJG77ZG4/",
+   "https://www.lexpress.fr/monde/amerique/morris-p-fiorina-politologue-a-stanford-les-republicains-nont-plus-peur-de-donald-trump-HSA2TTGTLZHJRMPYOVROSAPS2Y/",
    "https://www.lexpress.fr/economie/un-patrimoine-considerable-des-ressources-qui-sepuisent-le-casse-tete-de-limmobilier-de-leglise-YR2A6PIN3NBZVHSYJOYRER7RVU/",
    "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-et-moscou-observent-un-fragile-cessez-le-feu-pour-noel-LERIEQXR5VDKBIPJIF3VAYA66Q/",
    "https://www.lexpress.fr/idees-et-debats/hunger-games-thelma-et-louise-wall-e-quand-lfi-vante-des-films-liberaux-pour-noel-WYBZ4YJ3X5EPFKRRRXYTQRCAVE/",
@@ -880,21 +884,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 1,
+     "notes": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798184985,
+    "t": 1798187949,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798184987,
+   "derniere": 1798187951,
    "relais": {
-    "t": 1798184986,
+    "t": 1798187951,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
