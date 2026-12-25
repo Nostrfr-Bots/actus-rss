@@ -8,7 +8,8 @@
   "journalducoin": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "20minutes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "france24": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
-  "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
+  "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
+  "bvoltaire": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
   "https://www.lexpress.fr/monde/amerique/sirenes-dalerte-et-lance-roquettes-comment-cuba-se-prepare-a-une-intervention-militaire-americaine-JNA2I2K5BNHM5GZN4YN6OLXNOY/",
@@ -1191,10 +1192,15 @@
     }
    },
    "lancement": {
-    "t": 1798204695,
-    "cle_manquante": true,
+    "t": 1798207824,
+    "cle_manquante": false,
     "flux_erreur": [],
-    "nouveaux_flux": []
+    "nouveaux_flux": [
+     {
+      "url": "https://www.bvoltaire.fr/feed/",
+      "articles": 20
+     }
+    ]
    }
   },
   "ojim": {
@@ -1219,7 +1225,8 @@
   "journalducoin": "npub17x7cq2fgatk0vxk0f3j2m349w3zagr8u643z5ewuakeh80m56xlqdmnduq",
   "20minutes": "npub17tk4kkkrvrz9atjmzshk9mlljpdff8w2hha00q2s935qf0krq95q0k3juc",
   "france24": "npub17tk4kkkrvrz9atjmzshk9mlljpdff8w2hha00q2s935qf0krq95q0k3juc",
-  "latribune": "npub1g5apjf8nh7ahlm8frate29un6kvgnd9wdge7f6je783u3x3kcc8sz0rc7f"
+  "latribune": "npub1g5apjf8nh7ahlm8frate29un6kvgnd9wdge7f6je783u3x3kcc8sz0rc7f",
+  "bvoltaire": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "france24|https://www.france24.com/fr/info-en-continu/rss": [
   "5776bb0e-ff1b-11f1-8384-c95cf6f21c8a",
@@ -1284,5 +1291,27 @@
   "https://www.latribune.fr/article/idees/15707282727822/opinion-une-vision-pour-le-systeme-energetique-europeen-des-factures-moins-elevees-des-crises-moins-nombreuses-de-meilleures-connexions",
   "https://www.latribune.fr/article/idees/3773589154017114/opinion-pekin-orchestre-leurope-improvise-comment-les-industriels-europeens-peuvent-reprendre-la-main-sur-leurs-filieres-strategiques",
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
+ ],
+ "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=939932",
+  "https://www.bvoltaire.fr/?p=939519",
+  "https://www.bvoltaire.fr/?p=940198",
+  "https://www.bvoltaire.fr/?p=940213",
+  "https://www.bvoltaire.fr/?p=940298",
+  "https://www.bvoltaire.fr/?p=940288",
+  "https://www.bvoltaire.fr/?p=940353",
+  "https://www.bvoltaire.fr/?p=940129",
+  "https://www.bvoltaire.fr/?p=940311",
+  "https://www.bvoltaire.fr/?p=938788",
+  "https://www.bvoltaire.fr/?p=940142",
+  "https://www.bvoltaire.fr/?p=940271",
+  "https://www.bvoltaire.fr/?p=940201",
+  "https://www.bvoltaire.fr/?p=939895",
+  "https://www.bvoltaire.fr/?p=940062",
+  "https://www.bvoltaire.fr/?p=940031",
+  "https://www.bvoltaire.fr/?p=940019",
+  "https://www.bvoltaire.fr/?p=940059",
+  "https://www.bvoltaire.fr/?p=939898",
+  "https://www.bvoltaire.fr/?p=939964"
  ]
 }
