@@ -315,6 +315,46 @@
  ],
  "20minutes": [
   {
+   "t": 1798187915,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Cela nous oblige à nous interroger »… Regarder ou pas la série « Harry Potter » sur HBO, un dilemme pour les fans",
+   "lien": "https://www.20minutes.fr/arts-stars/television/4270245-20261225-oblige-interroger-regarder-serie-harry-potter-hbo-dilemme-fans",
+   "motif": "filtre",
+   "regle": "20minutes url: /arts-stars/"
+  },
+  {
+   "t": 1798187915,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN IMAGES PLK, Mylène Farmer, Jul, « GTA 6 »… Les 10 albums qui ont le mieux démarré en 2026",
+   "lien": "https://www.20minutes.fr/diaporama/diaporama-4270404-images-plk-mylene-farmer-jul-gta-6-10-albums-mieux-demarre-2026",
+   "motif": "filtre",
+   "regle": "url: /diaporama/"
+  },
+  {
+   "t": 1798187915,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Après l’Alsace, la Bretagne veut aussi son couple de Playmobil en costume traditionnel",
+   "lien": "https://www.20minutes.fr/arts-stars/insolite/4271607-20261225-apres-alsace-bretagne-veut-aussi-couple-playmobil-costume-traditionnel",
+   "motif": "filtre",
+   "regle": "20minutes url: /arts-stars/"
+  },
+  {
+   "t": 1798187915,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Un sujet peu traité sur scène »… Dans son spectacle, Mehdi Djaadi aborde l’infertilité avec humour",
+   "lien": "https://www.20minutes.fr/arts-stars/culture/4270262-20261217-sujet-peu-traite-scene-spectacle-mehdi-djaadi-aborde-infertilite-humour",
+   "motif": "filtre",
+   "regle": "url: /culture/"
+  },
+  {
+   "t": 1798187915,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Au Japon, pas de dinde ni de saumon pour fêter Noël… mais du poulet frit de KFC",
+   "lien": "https://www.20minutes.fr/tempo/4270413-20261225-japon-dinde-ni-saumon-feter-noel-poulet-frit-kfc",
+   "motif": "filtre",
+   "regle": "20minutes url: /tempo/"
+  },
+  {
    "t": 1798158267,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Boxe : Cédric Doumbé met K.-O. l’influenceur Jake Paul avec un violent crochet du droit",
