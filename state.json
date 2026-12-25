@@ -445,6 +445,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
    "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
    "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
    "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
@@ -741,6 +742,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "33f5c94a-0083-11f2-bd11-afb3d19abfcc",
   "a95c558a-00a3-11f2-be74-7dcb9a7a45b3",
   "1f1aa196-009f-11f2-9092-dfc9932277db",
   "f692571c-008c-11f2-bba6-6f77139ca3ca",
@@ -1105,25 +1107,23 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 9,
+     "notes": 10,
      "exclus": 33,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798233497,
+    "t": 1798235690,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798231437,
+   "derniere": 1798235691,
    "relais": {
-    "t": 1798231436,
+    "t": 1798235691,
     "total": 4,
-    "echec": [
-     "wss://relay.noeudlibre.fr"
-    ]
+    "echec": []
    }
   },
   "test": {
