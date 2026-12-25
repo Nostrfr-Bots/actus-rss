@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798215049,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798215049,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798212536,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
