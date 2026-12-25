@@ -60,3 +60,4 @@ france24 url: -en-images
 france24 url: -rétrospective-
 france24 url: -quiz-
 bvoltaire url: /cinema-
+bvoltaire url: /calendrier-de-lavent-
