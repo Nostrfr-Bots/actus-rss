@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498498
+  1498499
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -11,6 +11,8 @@
   "latribune": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/politique-economique/face-aux-cyberattaques-le-decryptage-de-leconomiste-nathalie-janson-notre-societe-digitale-est-plus-MD265YEAPZHY7FX52TZL7YGXMI/",
+  "https://www.lexpress.fr/monde/afrique/tarik-oualalou-architecte-du-futur-stade-hassan-ii-au-maroc-il-y-a-un-enthousiasme-de-lavenir-EEHPND2MJBC3LMYQ672XHGEARU/",
   "https://www.lexpress.fr/france/et-si-la-france-disait-non-a-son-tour-a-la-fatigue-democratique-par-eric-chol-F5DOOXR23ZFRXAWWOSJJG77ZG4/",
   "https://www.lexpress.fr/monde/amerique/morris-p-fiorina-politologue-a-stanford-les-republicains-nont-plus-peur-de-donald-trump-HSA2TTGTLZHJRMPYOVROSAPS2Y/",
   "https://www.lexpress.fr/economie/un-patrimoine-considerable-des-ressources-qui-sepuisent-le-casse-tete-de-limmobilier-de-leglise-YR2A6PIN3NBZVHSYJOYRER7RVU/",
@@ -625,6 +627,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/economie/politique-economique/face-aux-cyberattaques-le-decryptage-de-leconomiste-nathalie-janson-notre-societe-digitale-est-plus-MD265YEAPZHY7FX52TZL7YGXMI/",
+   "https://www.lexpress.fr/monde/afrique/tarik-oualalou-architecte-du-futur-stade-hassan-ii-au-maroc-il-y-a-un-enthousiasme-de-lavenir-EEHPND2MJBC3LMYQ672XHGEARU/",
    "https://www.lexpress.fr/france/et-si-la-france-disait-non-a-son-tour-a-la-fatigue-democratique-par-eric-chol-F5DOOXR23ZFRXAWWOSJJG77ZG4/",
    "https://www.lexpress.fr/monde/amerique/morris-p-fiorina-politologue-a-stanford-les-republicains-nont-plus-peur-de-donald-trump-HSA2TTGTLZHJRMPYOVROSAPS2Y/",
    "https://www.lexpress.fr/economie/un-patrimoine-considerable-des-ressources-qui-sepuisent-le-casse-tete-de-limmobilier-de-leglise-YR2A6PIN3NBZVHSYJOYRER7RVU/",
@@ -919,21 +923,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 3,
+     "notes": 5,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798196541,
+    "t": 1798198802,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798187951,
+   "derniere": 1798198804,
    "relais": {
-    "t": 1798187951,
+    "t": 1798198804,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
