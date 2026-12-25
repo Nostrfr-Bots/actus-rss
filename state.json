@@ -438,6 +438,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
+   "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
    "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
    "https://www.france24.com/fr/asie-pacifique/20261225-bangladesh-sous-tension-avant-retour-samedi-ex-premi%C3%A8re-ministre-sheikh-hasina-condamn%C3%A9e-mort-contumace",
    "https://www.france24.com/fr/afrique/20261225-ebola-vaincu-au-kenya-accord-entre-le-fmi-et-dakar-la-monusco-prolong%C3%A9e-d-un-an-l-hebdo-afrique",
@@ -717,6 +719,11 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "3990dccc-0066-11f2-a500-e3b7e94e50b6",
+  "c1742200-ff7d-11f1-b897-93b3dea1ddf1",
+  "8bdf3b38-006e-11f2-8930-d7fd25f5fe61",
+  "2653e0e2-006f-11f2-ad91-054569b47581",
+  "a1ba77be-006f-11f2-ab98-7531b2e8bae9",
   "898b3684-0064-11f2-9d73-9f3fb25a1bd0",
   "31af1420-0065-11f2-b32f-590144c62cb5",
   "c2915304-0065-11f2-be98-b5cd8fa8b1b3",
@@ -1070,21 +1077,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 6,
-     "exclus": 24,
+     "notes": 8,
+     "exclus": 27,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798207732,
+    "t": 1798210236,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798193790,
+   "derniere": 1798210237,
    "relais": {
-    "t": 1798193791,
+    "t": 1798210238,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
