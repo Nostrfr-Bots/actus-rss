@@ -711,6 +711,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/entreprises-finance/energie-environnement/80088081586785/la-guerre-en-iran-a-coute-680-milliards-de-dollars-supplementaires-aux-importateurs-denergie",
    "https://www.latribune.fr/article/economie/agroconso/1087316036993/argent-recu-a-noel-faut-il-declarer-les-cadeaux-de-ses-proches-aux-impots",
    "https://www.latribune.fr/article/tech/43967736626677/data-centers-orange-signe-avec-morrison-pour-accelerer-ses-investissements",
    "https://www.latribune.fr/article/economie/32591935228135/aop-la-nouvelle-loi-agricole-de-donald-trump-inquiete-les-producteurs-francais",
@@ -1188,21 +1189,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 6,
+     "notes": 7,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798215116,
+    "t": 1798217461,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798212584,
+   "derniere": 1798217462,
    "relais": {
-    "t": 1798212583,
+    "t": 1798217462,
     "total": 4,
     "echec": []
    }
@@ -1286,6 +1287,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/entreprises-finance/energie-environnement/80088081586785/la-guerre-en-iran-a-coute-680-milliards-de-dollars-supplementaires-aux-importateurs-denergie",
   "https://www.latribune.fr/article/economie/agroconso/1087316036993/argent-recu-a-noel-faut-il-declarer-les-cadeaux-de-ses-proches-aux-impots",
   "https://www.latribune.fr/article/tech/43967736626677/data-centers-orange-signe-avec-morrison-pour-accelerer-ses-investissements",
   "https://www.latribune.fr/article/economie/32591935228135/aop-la-nouvelle-loi-agricole-de-donald-trump-inquiete-les-producteurs-francais",
