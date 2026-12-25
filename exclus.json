@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798233498,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
+   "lien": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+   "motif": "filtre",
+   "regle": "url: /sports/"
+  },
+  {
    "t": 1798231436,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
