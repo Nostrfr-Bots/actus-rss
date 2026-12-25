@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498499
+  1498500
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -196,6 +196,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/4272096-20261225-comme-tenebres-resistent-pape-prie-gaza-ukraine-soudan-lors-benediction-noel?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4272095-20261225-ukraine-russie-accusent-mutuellement-avoir-enfreint-treve-noel?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/faits_divers/faits-divers-strasbourg/4272094-20261225-bas-rhin-homme-interpelle-matricide-presume?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/4272090-20261225-trump-contre-france-mille-fromages-face-aop-menacees-appel-surtaxer-produits-americains?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272093-20261225-reine-camilla-grippee-manque-messe-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272088-20261225-republique-democratique-congo-moins-115-morts-apres-pluies-diluviennes-kinshasa?at_medium=display&at_campaign=149",
@@ -511,6 +514,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/4272096-20261225-comme-tenebres-resistent-pape-prie-gaza-ukraine-soudan-lors-benediction-noel",
+   "https://www.20minutes.fr/monde/ukraine/4272095-20261225-ukraine-russie-accusent-mutuellement-avoir-enfreint-treve-noel",
+   "https://www.20minutes.fr/faits_divers/faits-divers-strasbourg/4272094-20261225-bas-rhin-homme-interpelle-matricide-presume",
    "https://www.20minutes.fr/economie/4272090-20261225-trump-contre-france-mille-fromages-face-aop-menacees-appel-surtaxer-produits-americains",
    "https://www.20minutes.fr/monde/4272093-20261225-reine-camilla-grippee-manque-messe-noel",
    "https://www.20minutes.fr/monde/4272088-20261225-republique-democratique-congo-moins-115-morts-apres-pluies-diluviennes-kinshasa",
@@ -1000,21 +1006,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 10,
+     "notes": 13,
      "exclus": 10,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798198771,
+    "t": 1798201043,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798198772,
+   "derniere": 1798201046,
    "relais": {
-    "t": 1798198773,
+    "t": 1798201046,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
