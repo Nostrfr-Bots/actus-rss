@@ -119,6 +119,15 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .head { display: flex; align-items: flex-start; gap: 10px; }
 .head + .notice { margin-top: 10px !important; }
 .av svg { width: 25px; height: 25px; }
+.reorder-bar { display: flex; justify-content: flex-end; margin: -6px 0 6px; }
+.card.compact { padding-bottom: 0; }
+.card.compact .head { margin-bottom: 0; border-bottom: none; border-radius: calc(var(--radius) - 1px); align-items: center; }
+.move { width: 40px; height: 40px; min-height: 0; padding: 0; border: none; background: none; color: var(--link);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.move svg { width: 26px; height: 26px; stroke-width: 2.4; }
+.move:disabled { color: var(--faint); opacity: .4; }
+.av img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.npub.pname { font-family: inherit; font-size: 14px; }
 .av { width: 42px; height: 42px; border-radius: 50%; background: #ffffff; border: none; color: var(--link);
   display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
 .grow { flex: 1; min-width: 0; }
@@ -242,6 +251,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 
     <!-- Comptes -->
     <div class="pane" id="tab-comptes">
+      <div class="reorder-bar"><button id="btn-reorder" type="button" class="link">Réorganiser</button></div>
       <div id="accounts"></div>
       <div id="empty" class="card muted hidden">Aucun compte pour l'instant. Commence par « Nouveau compte ».</div>
       <div id="invalid" class="card hidden"></div>
@@ -826,6 +836,7 @@ async function loadEtat() {
   const raw = (name) => gh(`/repos/${cfg.repo}/contents/${name}?ref=etat`, { headers: { "Accept": "application/vnd.github.raw+json" } }).catch(() => null);
   const [st, ex] = await Promise.all([raw("state.json"), raw("exclus.json")]);
   npubs = (st && st._npub) || {}; activity = (st && st._activite) || {};
+  loadProfiles();
   journal = ex && typeof ex === "object" ? ex : {};
   if (loaded) { renderAccounts(); renderActivity(); }
 }
@@ -923,11 +934,62 @@ function keyIcon(account) {
     ? svgIcon(KEY_PATHS, "key ok", "Clé configurée")
     : svgIcon(KEY_PATHS, "key bad", "Clé manquante");
 }
+// ---------- profils Nostr (nom et photo des comptes, lus sur les relais) ----------
+const PROFILE_RELAYS = ["wss://purplepag.es"]; // annuaire de profils, en plus des relais de relays.txt
+let profiles = {};          // npub -> {nom, photo}
+let profilesAsked = "";     // npub déjà demandées (évite de redemander à chaque affichage)
+function npubToHex(npub) {  // bech32 -> clé publique en hexadécimal
+  const CH = "qpzry9x8gf2tvdw0s3jn54khce6mua7l";
+  const data = [...npub.slice(npub.lastIndexOf("1") + 1, -6)].map((c) => CH.indexOf(c));
+  if (data.some((v) => v < 0)) return null;
+  let acc = 0, bits = 0; const out = [];
+  for (const v of data) { acc = (acc << 5) | v; bits += 5; if (bits >= 8) { bits -= 8; out.push((acc >> bits) & 255); } }
+  return out.length >= 32 ? out.slice(0, 32).map((b) => b.toString(16).padStart(2, "0")).join("") : null;
+}
+function loadProfiles() {
+  const list = Object.values(npubs).filter(Boolean);
+  const key = [...new Set(list)].sort().join(",");
+  if (!key || key === profilesAsked) return;
+  profilesAsked = key;
+  const byHex = {}; for (const n of list) { const h = npubToHex(n); if (h) byHex[h] = n; }
+  const authors = Object.keys(byHex); if (!authors.length) return;
+  const newest = {}; // clé -> date du profil retenu (le plus récent l'emporte)
+  const urls = [...new Set([...relays.filter((r) => r.on).map((r) => r.url), ...PROFILE_RELAYS])];
+  for (const url of urls) {
+    let ws; try { ws = new WebSocket(url); } catch (e) { continue; }
+    const stop = setTimeout(() => { try { ws.close(); } catch (e) {} }, 6000);
+    ws.onopen = () => ws.send(JSON.stringify(["REQ", "profils", { kinds: [0], authors, limit: authors.length * 2 }]));
+    ws.onmessage = (msg) => {
+      let m; try { m = JSON.parse(msg.data); } catch (e) { return; }
+      if (m[0] === "EOSE") { clearTimeout(stop); ws.close(); return; }
+      const ev = m[0] === "EVENT" && m[2];
+      if (!ev || ev.kind !== 0 || !byHex[ev.pubkey] || (newest[ev.pubkey] || 0) >= ev.created_at) return;
+      let c; try { c = JSON.parse(ev.content); } catch (e) { return; }
+      const nom = String(c.display_name || c.displayName || c.name || "").trim().slice(0, 60);
+      const photo = /^https:\/\/\S+$/.test(c.picture || "") ? c.picture : "";
+      newest[ev.pubkey] = ev.created_at;
+      profiles[byHex[ev.pubkey]] = { nom, photo };
+      renderAccounts();
+    };
+    ws.onerror = () => { clearTimeout(stop); };
+  }
+}
+function avatar(account) {
+  const p = profiles[npubs[account]];
+  const box = el("div", { class: "av" });
+  if (p && p.photo) {
+    const img = el("img", { src: p.photo, alt: "", referrerpolicy: "no-referrer", loading: "lazy" });
+    img.addEventListener("error", () => img.replaceWith(sectionIcon("compte"))); // photo introuvable : le robot
+    box.append(img);
+  } else box.append(sectionIcon("compte"));
+  return box;
+}
 function npubLine(account) {
   const npub = npubs[account];
-  if (!npub) return el("div", { class: "npub none" }, "Npub bientôt affichée ici");
-  const short = npub.slice(0, 12) + "…" + npub.slice(-6);
-  const b = el("button", { type: "button", class: "npub", title: "Copier la npub" }, short);
+  if (!npub) return el("div", { class: "npub none" }, "Compte Nostr associé bientôt affiché ici");
+  const p = profiles[npub];
+  const label = p && p.nom ? p.nom : npub.slice(0, 12) + "…" + npub.slice(-6);
+  const b = el("button", { type: "button", class: "npub" + (p && p.nom ? " pname" : ""), title: "Copier la npub" }, label);
   b.addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(npub); notify("npub de " + account + " copiée.", "ok"); }
     catch (e) { prompt("npub de " + account + " :", npub); }
@@ -935,17 +997,44 @@ function npubLine(account) {
   return b;
 }
 
+// Mode « Réorganiser » : cartes repliées avec flèches ↑ ↓ ; l'ordre est celui des lignes de feeds.txt
+let reorderMode = false;
+function moveAccount(acc, step) {
+  const order = accountsInOrder(), i = order.indexOf(acc), j = i + step;
+  if (j < 0 || j >= order.length) return;
+  [order[i], order[j]] = [order[j], order[i]];
+  feeds = order.flatMap((a) => feeds.filter((f) => f.account === a)); // les flux gardent leur ordre dans chaque compte
+  render();
+}
 function renderAccounts() {
   const list = $("accounts"); list.replaceChildren();
   const accounts = accountsInOrder();
   const saved = savedFeedLines();
   $("empty").classList.toggle("hidden", accounts.length > 0);
+  if (accounts.length < 2) reorderMode = false;
+  $("btn-reorder").parentElement.classList.toggle("hidden", accounts.length < 2);
+  $("btn-reorder").textContent = reorderMode ? "Terminé" : "Réorganiser";
+  $("btn-new-account").classList.toggle("hidden", reorderMode);
+
+  if (reorderMode) {
+    accounts.forEach((acc, k) => {
+      const n = feeds.filter((f) => f.account === acc).length;
+      const arrow = (paths, step, label, off) => el("button", { type: "button", class: "move", "aria-label": label + " " + acc,
+        ...(off ? { disabled: "" } : {}), onclick: () => moveAccount(acc, step) }, svgIcon(paths));
+      list.append(el("div", { class: "card compact" }, el("div", { class: "head" },
+        avatar(acc),
+        el("div", { class: "grow" }, el("div", { class: "name" }, acc), el("div", { class: "muted small" }, n > 1 ? n + " flux" : "1 flux")),
+        arrow(["M6 15l6-6 6 6"], -1, "Monter", k === 0),
+        arrow(["M6 9l6 6 6-6"], 1, "Descendre", k === accounts.length - 1))));
+    });
+    return;
+  }
 
   for (const acc of accounts) {
     const items = feeds.map((f, i) => ({ f, i })).filter((x) => x.f.account === acc);
     const card = el("div", { class: "card" });
     card.append(el("div", { class: "head" },
-      el("div", { class: "av" }, sectionIcon("compte")),
+      avatar(acc),
       el("div", { class: "grow" }, el("div", { class: "name" }, acc,
           inclusionOn.includes(acc) ? el("span", { class: "badge ok", style: "margin-left:6px" }, "inclusion") : null),
         el("div", { class: "meta" }, el("span", { class: "mono" }, secretNameFor(acc)), keyIcon(acc)),
@@ -1478,6 +1567,7 @@ $("btn-forget").addEventListener("click", () => {
   notify("Jeton supprimé de ce navigateur.", "ok");
 });
 $("btn-new-account").addEventListener("click", () => openForm({ mode: "account-new" }));
+$("btn-reorder").addEventListener("click", () => { reorderMode = !reorderMode; renderAccounts(); });
 $("btn-new-relay").addEventListener("click", () => openForm({ mode: "relay-new" }));
 $("btn-run-analyse").addEventListener("click", () => launch("analyse"));
 $("btn-run-apercu").addEventListener("click", () => launch("apercu"));
