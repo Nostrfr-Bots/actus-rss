@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498465
+  1498468
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -191,6 +191,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4272075-20261225-etats-unis-neige-vent-pluies-torrentielles-noel-infernal-americains?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sport/boxe/4272063-20261225-boxe-cedric-doumbe-met-k-o-influenceur-jake-paul-violent-crochet-droit?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272062-20261224-cyberattaque-service-paiement-ligne-contraventions-suspendu?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272060-20261224-cuba-trump-decidera-prochaines-semaines-eventuelle-intervention-militaire?at_medium=display&at_campaign=149",
@@ -481,6 +482,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4272075-20261225-etats-unis-neige-vent-pluies-torrentielles-noel-infernal-americains",
    "https://www.20minutes.fr/societe/4272062-20261224-cyberattaque-service-paiement-ligne-contraventions-suspendu",
    "https://www.20minutes.fr/monde/etats-unis/4272060-20261224-cuba-trump-decidera-prochaines-semaines-eventuelle-intervention-militaire",
    "https://www.20minutes.fr/economie/4272058-20261224-paris-direction-annonce-fermeture-definitive-bhv-27-decembre-soir",
@@ -928,21 +930,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798158266,
+    "t": 1798162327,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798151130,
+   "derniere": 1798162328,
    "relais": {
-    "t": 1798151130,
+    "t": 1798162328,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
