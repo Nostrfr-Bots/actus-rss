@@ -418,6 +418,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261225-ebola-vaincu-au-kenya-accord-entre-le-fmi-et-dakar-la-monusco-prolong%C3%A9e-d-un-an-l-hebdo-afrique",
    "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire",
    "https://www.france24.com/fr/europe/20261225-le-pape-prie-pour-la-paix-de-no%C3%ABl-avant-sa-b%C3%A9n%C3%A9diction",
    "https://www.france24.com/fr/europe/20261225-en-images-inde-mexique-russie-f%C3%AAtes-p%C3%A8res-no%C3%ABl-travers-monde",
@@ -675,6 +676,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "db345ed0-ffa0-11f1-917c-51f74f915283",
   "c4e02af2-0035-11f2-8c2d-1bd828a1f376",
   "d2a3852e-000f-11f2-8b23-9f2decece026",
   "d270e680-002a-11f2-b548-7127bf02b23d",
@@ -1002,21 +1004,21 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 3,
+     "notes": 4,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798187930,
+    "t": 1798190790,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798187931,
+   "derniere": 1798190792,
    "relais": {
-    "t": 1798187931,
+    "t": 1798190791,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
