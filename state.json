@@ -697,6 +697,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/economie/32591935228135/aop-la-nouvelle-loi-agricole-de-donald-trump-inquiete-les-producteurs-francais",
    "https://www.latribune.fr/article/economie/international/69052606583284/japon-un-budget-record-de-875-milliards-d-euros-porte-par-le-rearmement",
    "https://www.latribune.fr/article/tech/17598717735668/cyberattaque-le-ministere-de-linterieur-suspend-un-systeme-informatique",
    "https://www.latribune.fr/article/tech/10247559890997/semi-conducteurs-donald-trump-va-signer-un-texte-renforcant-les-restrictions-contre-la-chine",
@@ -1152,23 +1153,25 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 3,
+     "notes": 4,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798201111,
+    "t": 1798204674,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798198838,
+   "derniere": 1798204680,
    "relais": {
-    "t": 1798198837,
+    "t": 1798204675,
     "total": 4,
-    "echec": []
+    "echec": [
+     "wss://relay.nostrmap.net"
+    ]
    }
   },
   "bvoltaire": {
@@ -1240,6 +1243,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/economie/32591935228135/aop-la-nouvelle-loi-agricole-de-donald-trump-inquiete-les-producteurs-francais",
   "https://www.latribune.fr/article/economie/international/69052606583284/japon-un-budget-record-de-875-milliards-d-euros-porte-par-le-rearmement",
   "https://www.latribune.fr/article/tech/17598717735668/cyberattaque-le-ministere-de-linterieur-suspend-un-systeme-informatique",
   "https://www.latribune.fr/article/tech/10247559890997/semi-conducteurs-donald-trump-va-signer-un-texte-renforcant-les-restrictions-contre-la-chine",
