@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498526
+  1498527
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -202,6 +202,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/ukraine/4272117-20261225-finlande-pays-soupconne-avion-militaire-russe-avoir-viole-espace-aerien-soir-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272114-20261225-bebes-defenestres-pantin-suspect-nie-faits-presente-juge-instruction-samedi?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4272109-20261225-guerre-ukraine-treve-noel-touche-fin-missile-russe-retrouve-finlande?at_medium=display&at_campaign=149",
@@ -530,6 +531,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/ukraine/4272117-20261225-finlande-pays-soupconne-avion-militaire-russe-avoir-viole-espace-aerien-soir-noel",
    "https://www.20minutes.fr/faits_divers/4272114-20261225-bebes-defenestres-pantin-suspect-nie-faits-presente-juge-instruction-samedi",
    "https://www.20minutes.fr/monde/ukraine/4272109-20261225-guerre-ukraine-treve-noel-touche-fin-missile-russe-retrouve-finlande",
    "https://www.20minutes.fr/faits_divers/4272100-20261225-val-marne-mort-blesse-balle-pleine-rue-villejuif",
@@ -1062,25 +1064,23 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 19,
+     "notes": 20,
      "exclus": 11,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798231419,
+    "t": 1798233481,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798231421,
+   "derniere": 1798233483,
    "relais": {
-    "t": 1798231420,
+    "t": 1798233482,
     "total": 4,
-    "echec": [
-     "wss://relay.noeudlibre.fr"
-    ]
+    "echec": []
    }
   },
   "france24": {
