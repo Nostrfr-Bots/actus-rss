@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798221749,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Victor Wembanyama de retour à New York pour les Christmas Games",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798215049,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
