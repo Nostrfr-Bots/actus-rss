@@ -772,5 +772,15 @@
    "motif": "filtre",
    "regle": "url: /livres/"
   }
+ ],
+ "bvoltaire": [
+  {
+   "t": 1798210331,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[CHANTER NOËL] « Entre le boeuf et l’âne gris », le plus vieux chant de la Nativité",
+   "lien": "https://www.bvoltaire.fr/chanter-noel-entre-le-boeuf-et-lane-gris-le-plus-vieux-chant-de-la-nativite/",
+   "motif": "filtre",
+   "regle": "bvoltaire url: /chanter-noel-"
+  }
  ]
 }
