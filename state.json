@@ -1310,18 +1310,19 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-26": {
+     "notes": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798237791,
+    "t": 1798239921,
     "cle_manquante": false,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://contrepoints.org/feed/",
-      "articles": 10
-     }
-    ]
+    "nouveaux_flux": []
    }
   }
  },
