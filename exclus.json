@@ -1,6 +1,46 @@
 {
  "france24": [
   {
+   "t": 1798196528,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798196528,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798196528,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798196528,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Premier League : l'étrange Noël de Manchester United, entre crise et festivités",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
+   "t": 1798196528,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "\"La peur\" ne doit pas déterminer notre avenir : célébrations de Noël à Bethléem",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-peur-ne-doit-pas-d%C3%A9terminer-notre-avenir-c%C3%A9l%C3%A9brations-de-no%C3%ABl-%C3%A0-bethl%C3%A9em",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798193789,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Les Ukrainiens profitent des 48 heures de trêve pour célébrer Noël avec leurs proches",
