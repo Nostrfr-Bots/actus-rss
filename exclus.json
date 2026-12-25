@@ -307,6 +307,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798158267,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Boxe : Cédric Doumbé met K.-O. l’influenceur Jake Paul avec un violent crochet du droit",
+   "lien": "https://www.20minutes.fr/sport/boxe/4272063-20261225-boxe-cedric-doumbe-met-k-o-influenceur-jake-paul-violent-crochet-droit",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
    "t": 1798131359,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Ce thriller psychologique est le roman le plus lu par les Français en 2026 (sur liseuse tout du moins)",
