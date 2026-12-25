@@ -406,6 +406,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261225-en-images-inde-mexique-russie-f%C3%AAtes-p%C3%A8res-no%C3%ABl-travers-monde",
    "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
    "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
    "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
@@ -653,6 +654,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "b74249a6-fee7-11f1-85de-970a8eadb8d4",
   "e2e100be-ffde-11f1-8f87-e9576dc8e9e8",
   "bf83caee-ffd3-11f1-bec0-2745fa049e9f",
   "15485840-ffd0-11f1-bd69-b1f3c270e222",
@@ -974,23 +976,25 @@
      "max": 0
     },
     "2026-12-25": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798174605,
+    "t": 1798177793,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798144010,
+   "derniere": 1798177795,
    "relais": {
-    "t": 1798144010,
+    "t": 1798177794,
     "total": 4,
-    "echec": []
+    "echec": [
+     "wss://relay.noeudlibre.fr"
+    ]
    }
   },
   "test": {
