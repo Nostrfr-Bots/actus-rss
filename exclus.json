@@ -1037,6 +1037,14 @@
  ],
  "latribune": [
   {
+   "t": 1798312592,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "« Je suis comme n’importe quel gamin de 20 ans » : Paul Seixas, l’espoir du cyclisme français, déjà parmi les sportifs les plus marquants de l’année",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/79863639879072/je-suis-comme-n-importe-quel-gamin-de-20-ans-paul-seixas-l-espoir-du-cyclisme-francais-deja-parmi-les-sportifs-les-plus-marquants-de-l-annee",
+   "motif": "filtre",
+   "regle": "url: /sports/"
+  },
+  {
    "t": 1798310083,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "BAROMÈTRE EXCLUSIF. Céline Dion caracole en tête des artistes les plus marquants de l'année 2026",
