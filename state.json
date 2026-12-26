@@ -797,6 +797,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/198958102225514/finlande-la-russie-soupconnee-d-une-nouvelle-violation-de-l-espace-aerien",
    "https://www.latribune.fr/article/la-tribune-dimanche/politique/78742393511101/barometre-2026-hugo-clement-et-jean-marc-jancovici-plebiscites-la-crise-climatique-au-coeur-des-preoccupations-des-francais",
    "https://www.latribune.fr/article/la-tribune-dimanche/politique/22459177617849/barometre-exclusif-leon-marchand-celine-dion-christine-lagarde-qui-sont-les-personnalites-qui-ont-marque-lannee-2026",
    "https://www.latribune.fr/article/la-tribune-dimanche/societe/5166113415079/vu-que-c-est-une-ia-debridee-elle-va-tester-tous-les-types-d-attaque-pour-arriver-a-ses-fins-un-noel-historique-sous-le-feu-des-cyberattaques",
@@ -1368,21 +1369,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 7,
+     "notes": 8,
      "exclus": 8,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798320162,
+    "t": 1798322142,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798312593,
+   "derniere": 1798322143,
    "relais": {
-    "t": 1798312593,
+    "t": 1798322143,
     "total": 4,
     "echec": []
    }
@@ -1524,6 +1525,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/198958102225514/finlande-la-russie-soupconnee-d-une-nouvelle-violation-de-l-espace-aerien",
   "https://www.latribune.fr/article/la-tribune-dimanche/sports/45926209017076/barometre-exclusif-leon-marchand-seul-au-monde-chez-les-sportifs-les-plus-marquants-de-2026-les-femmes-toujours-dans-l-ombre",
   "https://www.latribune.fr/article/la-tribune-dimanche/politique/78742393511101/barometre-2026-hugo-clement-et-jean-marc-jancovici-plebiscites-la-crise-climatique-au-coeur-des-preoccupations-des-francais",
   "https://www.latribune.fr/article/la-tribune-dimanche/sports/79863639879072/je-suis-comme-n-importe-quel-gamin-de-20-ans-paul-seixas-l-espoir-du-cyclisme-francais-deja-parmi-les-sportifs-les-plus-marquants-de-l-annee",
