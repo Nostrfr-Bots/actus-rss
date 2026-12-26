@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798283528,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798281620,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Noël à la plage sous le soleil dans le sud de la France",
