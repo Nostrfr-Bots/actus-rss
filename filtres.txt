@@ -95,3 +95,4 @@ ojim titre: vous avez sauvé l’Ojim
 ojim titre: suivez-nous
 bvoltaire categorie: Musique
 bvoltaire url: /animaux-
+france24 url: -retro
