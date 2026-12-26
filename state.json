@@ -15,6 +15,7 @@
   "lincorrect": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/politique/je-ne-me-resigne-pas-a-un-duel-melenchon-le-pen-le-pari-de-pascal-canfin-pour-unir-les-progressistes-SWXLSVNU7FBEZDKUPAIL7W4SAA/",
   "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-la-treve-de-noel-vole-en-eclats-kiev-et-moscou-saccusent-reciproquement-davoir-GG2A2DLXQZDRLN6UDVDNRQ3MCM/",
   "https://www.lexpress.fr/idees-et-debats/rima-hassan-et-adele-haenel-censurees-ce-que-les-libraires-independants-ne-vous-disent-pas-par-omar-YEWMAKIQERGLLBRH5CAJW35EBE/",
   "https://www.lexpress.fr/economie/entreprises/on-commence-a-voir-des-ventes-forcees-les-bureaux-de-la-defense-cherchent-un-nouveau-souffle-7526EKPLQFGFZGH3C4N5DPS4VM/",
@@ -690,6 +691,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/politique/je-ne-me-resigne-pas-a-un-duel-melenchon-le-pen-le-pari-de-pascal-canfin-pour-unir-les-progressistes-SWXLSVNU7FBEZDKUPAIL7W4SAA/",
    "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-la-treve-de-noel-vole-en-eclats-kiev-et-moscou-saccusent-reciproquement-davoir-GG2A2DLXQZDRLN6UDVDNRQ3MCM/",
    "https://www.lexpress.fr/idees-et-debats/rima-hassan-et-adele-haenel-censurees-ce-que-les-libraires-independants-ne-vous-disent-pas-par-omar-YEWMAKIQERGLLBRH5CAJW35EBE/",
    "https://www.lexpress.fr/economie/entreprises/on-commence-a-voir-des-ventes-forcees-les-bureaux-de-la-defense-cherchent-un-nouveau-souffle-7526EKPLQFGFZGH3C4N5DPS4VM/",
@@ -1064,21 +1066,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 5,
+     "notes": 6,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798281639,
+    "t": 1798283543,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798281641,
+   "derniere": 1798283545,
    "relais": {
-    "t": 1798281640,
+    "t": 1798283544,
     "total": 4,
     "echec": []
    }
