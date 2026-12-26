@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498586
+  1498588
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -215,6 +215,11 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4271666-20261226-presidentielle-2027-secu-100-existe-vraiment-alsace-moselle?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4272157-20261226-guerre-ukraine-fin-treve-noel-kiev-frappee-chauffage-zelensky-appelle-desescalade?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/4272154-20261226-liban-apres-treve-noel-hezbollah-bloque-nouveau-aeroport-beyrouth?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/4272153-20261226-irak-groupe-pro-iranien-menace-ambassade-americaine-bagdad-teheran-appelle-retenue?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/4272155-20261226-el-nino-glissement-terrain-mortel-equateur-ville-evacuee-paraguay?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272151-20261226-bebes-defenestres-pantin-suspect-mis-examen-meurtre-tentatives-meurtre?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/justice/4272147-20261226-soupconne-avoir-commandite-assassinats-seine-saint-denis-rappeur-maes-interpelle-maroc?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272144-20261226-vendee-gabonais-sous-oqtf-conteste-assignation-residence-car-pointage-deux-heures-marche?at_medium=display&at_campaign=149",
@@ -569,6 +574,11 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4271666-20261226-presidentielle-2027-secu-100-existe-vraiment-alsace-moselle",
+   "https://www.20minutes.fr/monde/ukraine/4272157-20261226-guerre-ukraine-fin-treve-noel-kiev-frappee-chauffage-zelensky-appelle-desescalade",
+   "https://www.20minutes.fr/monde/4272154-20261226-liban-apres-treve-noel-hezbollah-bloque-nouveau-aeroport-beyrouth",
+   "https://www.20minutes.fr/monde/4272153-20261226-irak-groupe-pro-iranien-menace-ambassade-americaine-bagdad-teheran-appelle-retenue",
+   "https://www.20minutes.fr/monde/4272155-20261226-el-nino-glissement-terrain-mortel-equateur-ville-evacuee-paraguay",
    "https://www.20minutes.fr/faits_divers/4272151-20261226-bebes-defenestres-pantin-suspect-mis-examen-meurtre-tentatives-meurtre",
    "https://www.20minutes.fr/justice/4272147-20261226-soupconne-avoir-commandite-assassinats-seine-saint-denis-rappeur-maes-interpelle-maroc",
    "https://www.20minutes.fr/faits_divers/4272144-20261226-vendee-gabonais-sous-oqtf-conteste-assignation-residence-car-pointage-deux-heures-marche",
@@ -1196,21 +1206,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 13,
+     "notes": 18,
      "exclus": 5,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798304220,
+    "t": 1798306083,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798296842,
+   "derniere": 1798306085,
    "relais": {
-    "t": 1798296843,
+    "t": 1798306088,
     "total": 4,
     "echec": []
    }
