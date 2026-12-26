@@ -37,6 +37,7 @@ url: diaporama-
 url: notre-selection
 
 # Pour un compte seulement
+lincorrect inclusion: oui
 france24 titre: 🔴
 20minutes url: -direct-
 lexpress url: /styles/
