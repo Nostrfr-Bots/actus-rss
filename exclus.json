@@ -1,6 +1,54 @@
 {
  "france24": [
   {
+   "t": 1798298442,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Équateur : au moins 17 morts dans des glissements de terrain",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-%C3%A9quateur-au-moins-17-morts-dans-des-glissements-de-terrain",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798298442,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798298442,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-kiev-frapp%C3%A9e-par-des-missiles-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve-de-no%C3%ABl",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798298442,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Israël: la justice saisie par Liberman contre Benyamin Netanyahu",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-liberman-accuse-netanyahu-d-avoir-envisag%C3%A9-de-frapper-%C3%A0-nouveau-l-iran",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798298442,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Le Hezbollah toujours mobilisé au Liban : axes routiers bloqués et affrontements",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-le-hezbollah-toujours-mobilis%C3%A9-au-liban-axes-routiers-bloqu%C3%A9s-et-affrontements",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798298442,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Tchad: 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-dans-des-combats-avec-boko-haram-selon-l-arm%C3%A9e",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798283528,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
