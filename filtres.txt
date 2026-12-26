@@ -76,3 +76,7 @@ lincorrect seulement categorie: Tribunes
 lincorrect categorie: Abonné
 lincorrect categorie: Culture
 lincorrect categorie: Art de vivre
+lincorrect seulement categorie: Enquête
+lincorrect seulement categorie: Société
+lincorrect seulement categorie: Entretien
+lincorrect seulement categorie: Idées
