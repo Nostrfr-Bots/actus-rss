@@ -1260,13 +1260,13 @@
     },
     "2026-12-26": {
      "notes": 0,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798275653,
+    "t": 1798277519,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
@@ -1409,6 +1409,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://air-cosmos.latribune.fr/article/espace/31240122299552/base-lunaire-la-nasa-etend-ses-partenariats-industriels",
   "https://www.latribune.fr/article/entreprises-finance/energie-environnement/80088081586785/la-guerre-en-iran-a-coute-680-milliards-de-dollars-supplementaires-aux-importateurs-denergie",
   "https://www.latribune.fr/article/economie/agroconso/1087316036993/argent-recu-a-noel-faut-il-declarer-les-cadeaux-de-ses-proches-aux-impots",
   "https://www.latribune.fr/article/tech/43967736626677/data-centers-orange-signe-avec-morrison-pour-accelerer-ses-investissements",

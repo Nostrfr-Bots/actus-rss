@@ -869,6 +869,14 @@
  ],
  "latribune": [
   {
+   "t": 1798277519,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "Base lunaire : la Nasa étend ses partenariats industriels",
+   "lien": "https://air-cosmos.latribune.fr/article/espace/31240122299552/base-lunaire-la-nasa-etend-ses-partenariats-industriels",
+   "motif": "filtre",
+   "regle": "latribune url: air-cosmos.latribune.fr/"
+  },
+  {
    "t": 1798190840,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "En image : l’A400M en pleine opération « Grand Froid »",
