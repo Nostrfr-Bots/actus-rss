@@ -1039,6 +1039,14 @@
  ],
  "bvoltaire": [
   {
+   "t": 1798300565,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[VOTRE AVIS] Approuvez-vous le changement des dates de la présidentielle ?",
+   "lien": "https://www.bvoltaire.fr/votre-avis-approuvez-vous-le-changement-des-dates-de-la-presidentielle/",
+   "motif": "filtre",
+   "regle": "bvoltaire url: /votre-avis-"
+  },
+  {
    "t": 1798290060,
    "flux": "https://www.bvoltaire.fr/feed/",
    "titre": "[CHANTER NOËL] Minuit, chrétiens : la « Marseillaise religieuse » !",
