@@ -808,6 +808,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/linvite-le-lepenisme-est-une-synthese-des-nationalismes-francais/",
    "https://www.bvoltaire.fr/vive-la-france-au-puy-du-fou-la-nativite-au-coeur-de-la-feerie-de-noel/",
    "https://www.bvoltaire.fr/la-chambre-des-lords-bientot-abolie-une-premiere-depuis-le-dictateur-cromwell/",
    "https://www.bvoltaire.fr/il-y-a-dix-ans-michele-morgan-sen-allait-ses-beaux-yeux-avec-elle/",
@@ -1381,21 +1382,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 10,
+     "notes": 11,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798304302,
+    "t": 1798306180,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798298507,
+   "derniere": 1798306181,
    "relais": {
-    "t": 1798298506,
+    "t": 1798306181,
     "total": 4,
     "echec": []
    }
@@ -1554,6 +1555,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940524",
   "https://www.bvoltaire.fr/?p=940283",
   "https://www.bvoltaire.fr/?p=939940",
   "https://www.bvoltaire.fr/?p=939659",
