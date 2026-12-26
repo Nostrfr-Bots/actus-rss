@@ -96,3 +96,7 @@ ojim titre: suivez-nous
 bvoltaire categorie: Musique
 bvoltaire url: /animaux-
 france24 url: -retro
+latribune url: -les-plus-marquants-de-lannee-
+latribune url: -les-plus-marquants-de-l-annee
+latribune url: -personnalites-qui-ont-marque-lannee-
+latribune url: -personnalites-qui-ont-marque-l-annee
