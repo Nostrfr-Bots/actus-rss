@@ -15,6 +15,7 @@
   "lincorrect": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/asie/puces-electroniques-donald-trump-fait-volte-face-et-accepte-de-durcir-les-restrictions-contre-la-SS447BNL3BD4VNUWQCOJ2ZOZ4I/",
   "https://www.lexpress.fr/politique/edouard-philippe-le-candidat-qui-ne-veut-pas-seduire-il-ne-sait-pas-porter-de-masque-THWCSQ2HPFC7PC7M3UHSGDKGSQ/",
   "https://www.lexpress.fr/monde/proche-moyen-orient/guerre-en-iran-comment-2027-va-rebattre-les-cartes-de-la-presence-americaine-au-moyen-orient-JGI4HFZ7LBAZBFCLNEKIGO25AI/",
   "https://www.lexpress.fr/politique/je-ne-me-resigne-pas-a-un-duel-melenchon-le-pen-le-pari-de-pascal-canfin-pour-unir-les-progressistes-SWXLSVNU7FBEZDKUPAIL7W4SAA/",
@@ -707,6 +708,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/asie/puces-electroniques-donald-trump-fait-volte-face-et-accepte-de-durcir-les-restrictions-contre-la-SS447BNL3BD4VNUWQCOJ2ZOZ4I/",
    "https://www.lexpress.fr/politique/edouard-philippe-le-candidat-qui-ne-veut-pas-seduire-il-ne-sait-pas-porter-de-masque-THWCSQ2HPFC7PC7M3UHSGDKGSQ/",
    "https://www.lexpress.fr/monde/proche-moyen-orient/guerre-en-iran-comment-2027-va-rebattre-les-cartes-de-la-presence-americaine-au-moyen-orient-JGI4HFZ7LBAZBFCLNEKIGO25AI/",
    "https://www.lexpress.fr/politique/je-ne-me-resigne-pas-a-un-duel-melenchon-le-pen-le-pari-de-pascal-canfin-pour-unir-les-progressistes-SWXLSVNU7FBEZDKUPAIL7W4SAA/",
@@ -1101,21 +1103,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 8,
+     "notes": 9,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798302159,
+    "t": 1798304251,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798298457,
+   "derniere": 1798304253,
    "relais": {
-    "t": 1798298456,
+    "t": 1798304252,
     "total": 4,
     "echec": []
    }
