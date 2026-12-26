@@ -37,6 +37,11 @@ url: diaporama-
 url: notre-selection
 url: /contenu-sponsorise/
 url: /contenus-sponsorises/
+url: /people/
+url: /lifestyle/
+url: /gastronomie/
+url: /horoscope/
+url: /recettes/
 
 # Pour un compte seulement
 lincorrect inclusion: oui
@@ -102,8 +107,3 @@ latribune url: -les-plus-marquants-de-lannee-
 latribune url: -les-plus-marquants-de-l-annee
 latribune url: -personnalites-qui-ont-marque-lannee-
 latribune url: -personnalites-qui-ont-marque-l-annee
-20minutes url: /people/
-20minutes url: /lifestyle/
-20minutes url: /gastronomie/
-20minutes url: /recettes/
-20minutes url: /horoscope/
