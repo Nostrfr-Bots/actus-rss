@@ -75,3 +75,4 @@ bvoltaire url: /vos-commentaires-
 lincorrect categorie: Culture
 lincorrect categorie: Portrait
 lincorrect categorie: Art de vivre
+lincorrect seulement categorie: Tribunes
