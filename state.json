@@ -769,6 +769,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/le-budget-lecornu-prevoit-bien-une-mesure-anti-familles-acharnement/",
    "https://www.bvoltaire.fr/bhv-paris-cest-fini-fermeture-definitive-le-27-decembre/",
    "https://www.bvoltaire.fr/le-croc-dixene-clint-eastwood-tire-sa-reverence-a-96-ans/",
    "https://www.bvoltaire.fr/breve-tchad-attaque-meurtriere-des-islamistes-de-boko-haram/",
@@ -1314,21 +1315,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 3,
+     "notes": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798277563,
+    "t": 1798279692,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798277565,
+   "derniere": 1798279694,
    "relais": {
-    "t": 1798277564,
+    "t": 1798279693,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
@@ -1483,6 +1484,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940497",
   "https://www.bvoltaire.fr/?p=939663",
   "https://www.bvoltaire.fr/?p=940264",
   "https://www.bvoltaire.fr/?p=940491",
