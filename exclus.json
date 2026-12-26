@@ -1037,6 +1037,14 @@
  ],
  "latribune": [
   {
+   "t": 1798314767,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "BAROMÈTRE EXCLUSIF. Léon Marchand seul au monde chez les sportifs les plus marquants de 2026, les femmes toujours dans l’ombre",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/45926209017076/barometre-exclusif-leon-marchand-seul-au-monde-chez-les-sportifs-les-plus-marquants-de-2026-les-femmes-toujours-dans-l-ombre",
+   "motif": "filtre",
+   "regle": "url: /sports/"
+  },
+  {
    "t": 1798312592,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "« Je suis comme n’importe quel gamin de 20 ans » : Paul Seixas, l’espoir du cyclisme français, déjà parmi les sportifs les plus marquants de l’année",
