@@ -786,6 +786,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/la-chambre-des-lords-bientot-abolie-une-premiere-depuis-le-dictateur-cromwell/",
    "https://www.bvoltaire.fr/il-y-a-dix-ans-michele-morgan-sen-allait-ses-beaux-yeux-avec-elle/",
    "https://www.bvoltaire.fr/au-nigeria-les-chretiens-continuent-de-porter-leur-croix/",
    "https://www.bvoltaire.fr/strictement-personnel-lapocalypse-cest-pour-apres-les-fetes/",
@@ -1347,25 +1348,23 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 8,
+     "notes": 9,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798292534,
+    "t": 1798294587,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798292536,
+   "derniere": 1798294589,
    "relais": {
-    "t": 1798292535,
+    "t": 1798294588,
     "total": 4,
-    "echec": [
-     "wss://relay.noeudlibre.fr"
-    ]
+    "echec": []
    }
   },
   "ojim": {
@@ -1519,6 +1518,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=939659",
   "https://www.bvoltaire.fr/?p=939910",
   "https://www.bvoltaire.fr/?p=938766",
   "https://www.bvoltaire.fr/?p=940458",
