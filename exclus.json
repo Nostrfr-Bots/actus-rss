@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798275601,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "🔴 Ukraine en direct : Kiev ciblée par des missiles balistiques russes après la fin de la trêve de Noël",
+   "lien": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl",
+   "motif": "filtre",
+   "regle": "france24 titre: 🔴"
+  },
+  {
+   "t": 1798275601,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Santé mentale noire : briser les tabous",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier-au-micro/20261226-sant%C3%A9-mentale-noire-briser-les-tabous",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798265894,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Ukraine en direct : Kiev ciblée par des frappes russes peu après la fin de la trêve de Noël",

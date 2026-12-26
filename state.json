@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498562
+  1498563
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -457,6 +457,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261226-des-glissements-de-terrain-caus%C3%A9s-par-el-nino-font-17-morts-en-equateur",
+   "https://www.france24.com/fr/am%C3%A9riques/20261226-tas-bismillah-slopaganda-mots-annee-2026-retro",
    "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram",
    "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
    "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
@@ -762,6 +764,10 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "2b34b0ba-0109-11f2-b84b-bf48d96cb3b8",
+  "c7a0e7e6-f7ce-11f1-9f42-1b4e39bb984a",
+  "bb894f30-fae8-11f1-8025-d719f9f5aa31",
+  "c8465822-0104-11f2-bbc1-773e0cae8ce5",
   "592f2c08-00fe-11f2-b920-5763cee6a5df",
   "9a52994c-00f2-11f2-b015-7be288cb2dd5",
   "33f5c94a-0083-11f2-bd11-afb3d19abfcc",
@@ -1150,21 +1156,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 1,
-     "exclus": 1,
+     "notes": 3,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798272882,
+    "t": 1798275601,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798272884,
+   "derniere": 1798275603,
    "relais": {
-    "t": 1798272883,
+    "t": 1798275603,
     "total": 4,
     "echec": []
    }
