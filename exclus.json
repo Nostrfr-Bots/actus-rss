@@ -933,6 +933,14 @@
  ],
  "latribune": [
   {
+   "t": 1798281656,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "Le tiramisu aux litchis. La recette d’Anne Etorre",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/gastronomie-sorties/18957655839447/le-tiramisu-aux-litchis-la-recette-d-anne-etorre",
+   "motif": "filtre",
+   "regle": "latribune url: /culture-lifestyle/"
+  },
+  {
    "t": 1798277519,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "Base lunaire : la Nasa étend ses partenariats industriels",
