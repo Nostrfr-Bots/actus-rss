@@ -1037,6 +1037,14 @@
  ],
  "latribune": [
   {
+   "t": 1798327668,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "Pour que les Français s’aiment encore. L'édito de Bruno Jeudy",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/7240162018738/pour-que-les-francais-s-aiment-encore-ledito-de-bruno-jeudy",
+   "motif": "filtre",
+   "regle": "latribune url: /opinions/"
+  },
+  {
    "t": 1798314767,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "BAROMÈTRE EXCLUSIF. Léon Marchand seul au monde chez les sportifs les plus marquants de 2026, les femmes toujours dans l’ombre",

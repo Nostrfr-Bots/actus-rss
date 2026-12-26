@@ -1409,13 +1409,13 @@
     },
     "2026-12-27": {
      "notes": 1,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798326020,
+    "t": 1798327668,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
@@ -1588,6 +1588,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/la-tribune-dimanche/opinions/7240162018738/pour-que-les-francais-s-aiment-encore-ledito-de-bruno-jeudy",
   "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/70089699743695/letat-d-israel-se-dirige-vers-une-guerre-civile-sanglante-la-strategie-du-chaos-de-netanyahou",
   "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/198958102225514/finlande-la-russie-soupconnee-d-une-nouvelle-violation-de-l-espace-aerien",
   "https://www.latribune.fr/article/la-tribune-dimanche/sports/45926209017076/barometre-exclusif-leon-marchand-seul-au-monde-chez-les-sportifs-les-plus-marquants-de-2026-les-femmes-toujours-dans-l-ombre",
