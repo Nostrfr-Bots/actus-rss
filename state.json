@@ -469,6 +469,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/asie-pacifique/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
    "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
    "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo",
    "https://www.france24.com/fr/am%C3%A9riques/20261226-des-glissements-de-terrain-caus%C3%A9s-par-el-nino-font-17-morts-en-equateur",
@@ -802,6 +803,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "1d38ca7a-010c-11f2-b4a2-8569cdff6a1b",
   "b5b03284-011b-11f2-8e19-77288ec1e2d0",
   "2e710fbc-0118-11f2-87b3-1f2dea6f67fc",
   "3003a020-010d-11f2-91cd-fdc919d19a9e",
@@ -1212,21 +1214,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 5,
+     "notes": 6,
      "exclus": 13,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798287258,
+    "t": 1798289990,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798283529,
+   "derniere": 1798289991,
    "relais": {
-    "t": 1798283529,
+    "t": 1798289991,
     "total": 4,
     "echec": []
    }
