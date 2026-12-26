@@ -82,3 +82,5 @@ lincorrect seulement categorie: Entretien
 lincorrect seulement categorie: Idées
 lincorrect seulement categorie: Edito
 lincorrect seulement categorie: Monde
+contrepoints categorie: Evènements
+contrepoints titre: Un colloque
