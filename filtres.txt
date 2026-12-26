@@ -15,8 +15,13 @@ url: /émission/
 url: /émissions/
 url: /diaporama/
 url: /diaporamas/
+url: diaporama-
+url: la-chronique-
 url: /sport/
 url: /sports/
+url: /culture/
+url: /art/
+url: /arts/
 url: /cinema/
 url: /film/
 url: /films/
@@ -26,47 +31,70 @@ url: /musique/
 url: /musiques/
 url: /livre/
 url: /livres/
+url: /people/
 url: /jeu/
 url: /jeux/
-url: /art/
-url: /arts/
-url: /culture/
-url: /partenaire/
-url: /partenaires/
-url: diaporama-
-url: notre-selection
-url: /contenu-sponsorise/
-url: /contenus-sponsorises/
-url: /people/
 url: /lifestyle/
 url: /gastronomie/
-url: /horoscope/
 url: /recettes/
+url: /horoscope/
+url: /partenaire/
+url: /partenaires/
+url: /contenu-sponsorise/
+url: /contenus-sponsorises/
+url: /guide-achat/
+url: notre-selection
 
 # Pour un compte seulement
-lincorrect inclusion: oui
-france24 titre: 🔴
 20minutes url: -direct-
-lexpress url: /styles/
 20minutes url: -toute-info-2-minutes-
-france24 url: -en-direct-
-20minutes url: /tempo/
+20minutes url: -toute-info-deux-minutes-
+20minutes url: /tv/
 20minutes url: /arts-stars/
-20minutes url: /animaux/
 20minutes url: /gaming/
-20minutes url: /guide-achat/
+20minutes url: /tempo/
+20minutes url: /animaux/
+20minutes url: /langue_francaise/
+20minutes url: /horoscope-
+20minutes url: /numerologie-quotidienne/
 20minutes url: /services/
-france24 url: /contenus-sponsorisés/
-latribune url: /culture-lifestyle/
-latribune url: /l-instant-selection/
-latribune url: air-cosmos.latribune.fr/
-latribune url: /la-tribune-dimanche/opinions/
-latribune url: /article/idees/
-latribune url: /article/afrique/
-france24 url: -hebdo-afrique
+20minutes url: -calendrier-avent-
+
+france24 categorie: Sports
+france24 titre: 🔴
+france24 url: -en-direct-
 france24 url: -en-images
-france24 url: -rétrospective-
 france24 url: -quiz-
+france24 url: -hebdo-afrique
+france24 url: -récap-hebdo
+france24 url: -rétrospective-
+france24 url: -mots-annee-
+
+lexpress titre: son parcours, son programme
+lexpress titre: patrimoine : comment
+lexpress url: /idees-et-debats/
+lexpress url: -decryptage-
+lexpress url: -nos-lecteurs-reagissent-
+lexpress url: -par-eric-chol-
+lexpress url: /styles/
+lexpress url: /guide-shopping/
+
+latribune url: /opinions/
+latribune url: /idees/
+latribune url: /think-tank/tribunes/
+latribune url: -edito-
+latribune url: /article/afrique/
+latribune url: air-cosmos.latribune.fr/
+latribune url: /culture-lifestyle/
+latribune url: /culture-et-tendances/
+latribune url: /l-instant-selection/
+latribune url: /un-ete-avec-society/
+latribune url: -les-plus-marquants-de-lannee-
+latribune url: -les-plus-marquants-de-l-annee
+latribune url: -personnalites-qui-ont-marque-lannee-
+latribune url: -personnalites-qui-ont-marque-l-annee
+
+bvoltaire categorie: Musique
 bvoltaire url: /cinema-
 bvoltaire url: /calendrier-de-lavent-
 bvoltaire url: /donnez-votre-avis-
@@ -77,20 +105,24 @@ bvoltaire url: /expo-
 bvoltaire url: /romans-dete-
 bvoltaire url: /le-genie-francais-
 bvoltaire url: /chanter-noel-
-france24 url: -récap-hebdo
 bvoltaire url: /vos-commentaires-
+bvoltaire url: /animaux-
+
+lincorrect inclusion: oui
 lincorrect seulement categorie: Tribunes
-lincorrect categorie: Abonné
-lincorrect categorie: Culture
-lincorrect categorie: Art de vivre
 lincorrect seulement categorie: Enquête
 lincorrect seulement categorie: Société
 lincorrect seulement categorie: Entretien
 lincorrect seulement categorie: Idées
 lincorrect seulement categorie: Edito
 lincorrect seulement categorie: Monde
+lincorrect categorie: Abonné
+lincorrect categorie: Culture
+lincorrect categorie: Art de vivre
+
 contrepoints categorie: Evènements
 contrepoints titre: Un colloque
+
 ojim titre: appel aux dons
 ojim titre: besoin de vos dons
 ojim titre: sans dons
@@ -100,10 +132,3 @@ ojim titre: si vous aimez l’Ojim
 ojim titre: nous avons besoin de vous
 ojim titre: vous avez sauvé l’Ojim
 ojim titre: suivez-nous
-bvoltaire categorie: Musique
-bvoltaire url: /animaux-
-france24 url: -retro
-latribune url: -les-plus-marquants-de-lannee-
-latribune url: -les-plus-marquants-de-l-annee
-latribune url: -personnalites-qui-ont-marque-lannee-
-latribune url: -personnalites-qui-ont-marque-l-annee
