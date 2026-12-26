@@ -675,6 +675,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798287243,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« La Chronique des Bridgerton » : Netflix dévoile la date de sortie de la saison 5 et réserve une bonne surprise",
+   "lien": "https://www.20minutes.fr/arts-stars/serie/4272142-20261226-chronique-bridgerton-netflix-devoile-date-sortie-saison-5-reserve-bonne-surprise",
+   "motif": "filtre",
+   "regle": "url: /serie/"
+  },
+  {
    "t": 1798279602,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Vous aimez « Orgueil et Préjugés » ? Sur Arte, « North and South » est la série romantique parfaite pour les fêtes",
