@@ -15,6 +15,7 @@
   "lincorrect": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/idees-et-debats/rima-hassan-et-adele-haenel-censurees-ce-que-les-libraires-independants-ne-vous-disent-pas-par-omar-YEWMAKIQERGLLBRH5CAJW35EBE/",
   "https://www.lexpress.fr/economie/entreprises/on-commence-a-voir-des-ventes-forcees-les-bureaux-de-la-defense-cherchent-un-nouveau-souffle-7526EKPLQFGFZGH3C4N5DPS4VM/",
   "https://www.lexpress.fr/monde/amerique/les-americains-vivent-de-plus-en-plus-longtemps-mais-vous-ne-le-savez-pas-B2E5G5JU5VADBGJ5VOQDXKMQNE/",
   "https://www.lexpress.fr/culture/livre/lincomparable-delisabeth-badinter-isabelle-de-bourbon-parme-la-princesse-qui-defiait-les-hommes-en-NPHLQNMJZVFSDHVEL76FDJYYGY/",
@@ -687,6 +688,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/idees-et-debats/rima-hassan-et-adele-haenel-censurees-ce-que-les-libraires-independants-ne-vous-disent-pas-par-omar-YEWMAKIQERGLLBRH5CAJW35EBE/",
    "https://www.lexpress.fr/economie/entreprises/on-commence-a-voir-des-ventes-forcees-les-bureaux-de-la-defense-cherchent-un-nouveau-souffle-7526EKPLQFGFZGH3C4N5DPS4VM/",
    "https://www.lexpress.fr/monde/amerique/les-americains-vivent-de-plus-en-plus-longtemps-mais-vous-ne-le-savez-pas-B2E5G5JU5VADBGJ5VOQDXKMQNE/",
    "https://www.lexpress.fr/monde/europe/ils-nont-plus-dame-dans-les-yeux-en-russie-la-bombe-a-retardement-des-revenants-de-la-guerre-en-ITAX6G3BNRFXZOGLVAIQGRVQSM/",
@@ -1046,21 +1048,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 3,
+     "notes": 4,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798277503,
+    "t": 1798279637,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798272902,
+   "derniere": 1798279639,
    "relais": {
-    "t": 1798272902,
+    "t": 1798279638,
     "total": 4,
     "echec": []
    }
