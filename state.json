@@ -15,6 +15,7 @@
   "lincorrect": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/europe/ils-nont-plus-dame-dans-les-yeux-en-russie-la-bombe-a-retardement-des-revenants-de-la-guerre-en-ITAX6G3BNRFXZOGLVAIQGRVQSM/",
   "https://www.lexpress.fr/politique/presidentielle-2027-ce-que-disaient-les-sondages-a-noel-il-y-a-cinq-ans-6QEHILG5BZAX5NQFHPZN33K5KU/",
   "https://www.lexpress.fr/sciences-sante/sciences/2026-lannee-ou-lia-a-bouleverse-les-mathematiques-trois-medailles-fields-partagent-leur-vertige-ZZKJINJINJD7DM4EPFAVNXOEXQ/",
   "https://www.lexpress.fr/monde/europe/la-finlande-convoque-lambassadeur-de-la-russie-apres-la-violation-de-son-espace-aerien-JR5JVKAPVZF73HSLFRWTTRVWKM/",
@@ -660,6 +661,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/europe/ils-nont-plus-dame-dans-les-yeux-en-russie-la-bombe-a-retardement-des-revenants-de-la-guerre-en-ITAX6G3BNRFXZOGLVAIQGRVQSM/",
    "https://www.lexpress.fr/politique/presidentielle-2027-ce-que-disaient-les-sondages-a-noel-il-y-a-cinq-ans-6QEHILG5BZAX5NQFHPZN33K5KU/",
    "https://www.lexpress.fr/sciences-sante/sciences/2026-lannee-ou-lia-a-bouleverse-les-mathematiques-trois-medailles-fields-partagent-leur-vertige-ZZKJINJINJD7DM4EPFAVNXOEXQ/",
    "https://www.lexpress.fr/monde/europe/la-finlande-convoque-lambassadeur-de-la-russie-apres-la-violation-de-son-espace-aerien-JR5JVKAPVZF73HSLFRWTTRVWKM/",
@@ -999,26 +1001,23 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798265909,
+    "t": 1798269959,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798217419,
+   "derniere": 1798269967,
    "relais": {
-    "t": 1798217414,
+    "t": 1798269960,
     "total": 4,
-    "echec": [
-     "wss://relay.nostrmap.net",
-     "wss://relay.noeudlibre.fr"
-    ]
+    "echec": []
    }
   },
   "journalducoin": {
