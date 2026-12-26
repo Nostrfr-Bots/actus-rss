@@ -1,6 +1,62 @@
 {
  "france24": [
   {
+   "t": 1798281620,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Noël à la plage sous le soleil dans le sud de la France",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798281620,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Neige, vent et inondations continuent de perturber le Noël des Américains",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-neige-vent-et-inondations-continuent-de-perturber-le-no%C3%ABl-des-am%C3%A9ricains",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798281620,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Pérou : le bilan de la coulée de boue s'alourdit à 73 morts après El Niño",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-73-morts-apr%C3%A8s-el-ni%C3%B1o",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798281620,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Guerre en Ukraine : \"La trêve n’a pas survécu aux deux jours convenus\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-la-tr%C3%AAve-n-a-pas-surv%C3%A9cu-aux-deux-jours-convenus",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798281620,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Le Paraguay frappé par des intempéries meurtrières liées à El Niño",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-le-paraguay-frapp%C3%A9-par-des-intemp%C3%A9ries-meurtri%C3%A8res-li%C3%A9es-%C3%A0-el-ni%C3%B1o",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798281620,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "NBA : la revanche de Victor Wembanyama",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261226-nba-revanche-victor-wembanyama-spurs-knicks-lebron-james-tennis-cedric-doumbe",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
+   "t": 1798281620,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Serbie : Radomir Saicic, le professeur de 65 ans, fait figure de grand favori",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798277489,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "La Finlande suspecte une nouvelle violation russe de son espace aérien",
