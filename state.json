@@ -781,6 +781,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/au-nigeria-les-chretiens-continuent-de-porter-leur-croix/",
    "https://www.bvoltaire.fr/strictement-personnel-lapocalypse-cest-pour-apres-les-fetes/",
    "https://www.bvoltaire.fr/miracle-de-noel-france-culture-decouvre-la-traite-arabo-musulmane/",
    "https://www.bvoltaire.fr/le-budget-lecornu-prevoit-bien-une-mesure-anti-familles-acharnement/",
@@ -1339,21 +1340,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 6,
+     "notes": 7,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798285434,
+    "t": 1798287327,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798285436,
+   "derniere": 1798287329,
    "relais": {
-    "t": 1798285435,
+    "t": 1798287328,
     "total": 4,
     "echec": [
      "wss://relay.noeudlibre.fr"
@@ -1511,6 +1512,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940458",
   "https://www.bvoltaire.fr/?p=940427",
   "https://www.bvoltaire.fr/?p=940304",
   "https://www.bvoltaire.fr/?p=940497",
