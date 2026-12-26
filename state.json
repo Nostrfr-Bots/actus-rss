@@ -196,6 +196,7 @@
   "https://www.lexpress.fr/styles/plaisirs/vin-alcool/en-espagne-lalliance-ambitieuse-des-rothschild-et-de-vega-sicilia-RAGY4SDOKVFZRG7P6EELQKPES4/"
  ],
  "journalducoin|https://journalducoin.com/feed/": [
+  "https://journalducoin.com/?p=832455",
   "https://journalducoin.com/?p=832416",
   "https://journalducoin.com/?p=832397",
   "https://journalducoin.com/?p=832373",
@@ -762,6 +763,9 @@
    "https://www.bvoltaire.fr/mieux-vaut-en-rire-les-10-perles-de-2026/",
    "https://www.bvoltaire.fr/cote-droit-blocage-de-ou-va-ma-france-la-verite-provoquerait-a-la-haine/",
    "https://www.bvoltaire.fr/25-decembre-1811-le-cadeau-de-napoleon-aux-armees-de-lempire-et-daujourdhui/"
+  ],
+  "journalducoin": [
+   "https://journalducoin.com/actualites/coinbase-bug-depots-vol-tresorerie-fonds-clients/"
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
@@ -1073,17 +1077,23 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798275671,
+    "t": 1798277543,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
+   },
+   "derniere": 1798277545,
+   "relais": {
+    "t": 1798277544,
+    "total": 4,
+    "echec": []
    }
   },
   "20minutes": {
