@@ -779,6 +779,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/entreprises-finance/industrie/11049595713138/alerte-securite-sur-lalpine-a390-renault-ordonne-larret-immediat-de-plus-de-1-100-vehicules-en-france",
    "https://www.latribune.fr/article/banques-finance/11470788538226/apres-leuphorie-de-2026-les-banques-daffaires-redoutent-les-effets-de-la-presidentielle",
    "https://www.latribune.fr/article/economie/international/17335852205672/les-etats-unis-mettent-la-pression-sur-cuba-un-navire-de-guerre-americain-repere-au-large-de-lile",
    "https://www.latribune.fr/article/economie/agroconso/1594993236598414/revendre-ses-cadeaux-de-noel-une-necessite-pour-retrouver-du-pouvoir-dachat",
@@ -1341,21 +1342,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 3,
+     "notes": 4,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798302183,
+    "t": 1798304269,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798298474,
+   "derniere": 1798304270,
    "relais": {
-    "t": 1798298474,
+    "t": 1798304270,
     "total": 4,
     "echec": []
    }
@@ -1497,6 +1498,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/entreprises-finance/industrie/11049595713138/alerte-securite-sur-lalpine-a390-renault-ordonne-larret-immediat-de-plus-de-1-100-vehicules-en-france",
   "https://www.latribune.fr/article/banques-finance/11470788538226/apres-leuphorie-de-2026-les-banques-daffaires-redoutent-les-effets-de-la-presidentielle",
   "https://www.latribune.fr/article/economie/international/17335852205672/les-etats-unis-mettent-la-pression-sur-cuba-un-navire-de-guerre-americain-repere-au-large-de-lile",
   "https://www.latribune.fr/article/economie/agroconso/1594993236598414/revendre-ses-cadeaux-de-noel-une-necessite-pour-retrouver-du-pouvoir-dachat",
