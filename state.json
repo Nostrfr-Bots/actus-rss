@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498564
+  1498566
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -209,6 +209,11 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4271362-20261226-demographie-logements-transports-commun-bouchons-toulouse-prete-etre-3e-ville-france?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4272136-20261226-guerre-ukraine-fin-treve-noel-missiles-russes-abattent-kiev?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/high-tech/4271413-20261226-romo-p2-dji-trouve-aspirateur-laveur-ideal-faire-grand-menage-pendant-fetes-apres?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/4272137-20261226-tchad-attaque-boko-haram-fait-56-morts-145-blesses-rangs-armee?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/serie/4271827-20261226-aimez-orgueil-prejuges-arte-north-and-south-serie-romantique-parfaite-fetes?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272112-20261225-eure-enfant-six-ans-mere-grievement-blesses-apres-avoir-heurtes-deux-trains?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/royaume-uni/4272107-20261225-royaume-uni-roi-charles-iii-appelle-laisser-ia-eclipser-humanite?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271529-20261226-preuve-exemple-pourquoi-ca-bonne-idee?at_medium=display&at_campaign=149",
@@ -548,6 +553,10 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4271362-20261226-demographie-logements-transports-commun-bouchons-toulouse-prete-etre-3e-ville-france",
+   "https://www.20minutes.fr/monde/ukraine/4272136-20261226-guerre-ukraine-fin-treve-noel-missiles-russes-abattent-kiev",
+   "https://www.20minutes.fr/high-tech/4271413-20261226-romo-p2-dji-trouve-aspirateur-laveur-ideal-faire-grand-menage-pendant-fetes-apres",
+   "https://www.20minutes.fr/monde/4272137-20261226-tchad-attaque-boko-haram-fait-56-morts-145-blesses-rangs-armee",
    "https://www.20minutes.fr/faits_divers/4272112-20261225-eure-enfant-six-ans-mere-grievement-blesses-apres-avoir-heurtes-deux-trains",
    "https://www.20minutes.fr/monde/royaume-uni/4272107-20261225-royaume-uni-roi-charles-iii-appelle-laisser-ia-eclipser-humanite",
    "https://www.20minutes.fr/societe/4271529-20261226-preuve-exemple-pourquoi-ca-bonne-idee",
@@ -1127,21 +1136,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 3,
-     "exclus": 3,
+     "notes": 7,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798277473,
+    "t": 1798279602,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798275585,
+   "derniere": 1798279604,
    "relais": {
-    "t": 1798275585,
+    "t": 1798279606,
     "total": 4,
     "echec": []
    }

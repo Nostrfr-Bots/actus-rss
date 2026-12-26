@@ -611,6 +611,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798279602,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Vous aimez « Orgueil et Préjugés » ? Sur Arte, « North and South » est la série romantique parfaite pour les fêtes",
+   "lien": "https://www.20minutes.fr/arts-stars/serie/4271827-20261226-aimez-orgueil-prejuges-arte-north-and-south-serie-romantique-parfaite-fetes",
+   "motif": "filtre",
+   "regle": "url: /serie/"
+  },
+  {
    "t": 1798275583,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Pourquoi « l’âge biologique » calculé par la nouvelle app « Santé » d’Apple peut faire peur ?",
