@@ -579,6 +579,30 @@
  ],
  "20minutes": [
   {
+   "t": 1798275583,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Pourquoi « l’âge biologique » calculé par la nouvelle app « Santé » d’Apple peut faire peur ?",
+   "lien": "https://www.20minutes.fr/tempo/bien-etre/4271471-20261226-pourquoi-age-biologique-calcule-nouvelle-app-sante-apple-peut-faire-peur",
+   "motif": "filtre",
+   "regle": "20minutes url: /tempo/"
+  },
+  {
+   "t": 1798275583,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Noël en Ukraine : Pourquoi on accroche des toiles d’araignée dans le sapin",
+   "lien": "https://www.20minutes.fr/tempo/4267657-20261226-noel-ukraine-pourquoi-accroche-toiles-araignee-sapin",
+   "motif": "filtre",
+   "regle": "20minutes url: /tempo/"
+  },
+  {
+   "t": 1798275583,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN IMAGES. « Widow’s Bay », « The Pitt » ou « Off Campus » ? La meilleure série de l’année 2026 est…",
+   "lien": "https://www.20minutes.fr/diaporama/diaporama-4269446-images-widow-bay-the-pitt-off-campus-meilleure-serie-annee-2026",
+   "motif": "filtre",
+   "regle": "url: /diaporama/"
+  },
+  {
    "t": 1798224362,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à Saint-Ouen",

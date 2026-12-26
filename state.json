@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498560
+  1498562
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -208,6 +208,12 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/faits_divers/4272112-20261225-eure-enfant-six-ans-mere-grievement-blesses-apres-avoir-heurtes-deux-trains?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/royaume-uni/4272107-20261225-royaume-uni-roi-charles-iii-appelle-laisser-ia-eclipser-humanite?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4271529-20261226-preuve-exemple-pourquoi-ca-bonne-idee?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/diaporama/diaporama-4269446-images-widow-bay-the-pitt-off-campus-meilleure-serie-annee-2026?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/tempo/4267657-20261226-noel-ukraine-pourquoi-accroche-toiles-araignee-sapin?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/tempo/bien-etre/4271471-20261226-pourquoi-age-biologique-calcule-nouvelle-app-sante-apple-peut-faire-peur?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4272117-20261225-finlande-pays-soupconne-avion-militaire-russe-avoir-viole-espace-aerien-soir-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272114-20261225-bebes-defenestres-pantin-suspect-nie-faits-presente-juge-instruction-samedi?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen?at_medium=display&at_campaign=149",
@@ -539,6 +545,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/faits_divers/4272112-20261225-eure-enfant-six-ans-mere-grievement-blesses-apres-avoir-heurtes-deux-trains",
+   "https://www.20minutes.fr/monde/royaume-uni/4272107-20261225-royaume-uni-roi-charles-iii-appelle-laisser-ia-eclipser-humanite",
+   "https://www.20minutes.fr/societe/4271529-20261226-preuve-exemple-pourquoi-ca-bonne-idee",
    "https://www.20minutes.fr/monde/ukraine/4272117-20261225-finlande-pays-soupconne-avion-militaire-russe-avoir-viole-espace-aerien-soir-noel",
    "https://www.20minutes.fr/faits_divers/4272114-20261225-bebes-defenestres-pantin-suspect-nie-faits-presente-juge-instruction-samedi",
    "https://www.20minutes.fr/monde/ukraine/4272109-20261225-guerre-ukraine-treve-noel-touche-fin-missile-russe-retrouve-finlande",
@@ -1095,21 +1104,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 0,
-     "exclus": 0,
+     "notes": 3,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798272866,
+    "t": 1798275582,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798233483,
+   "derniere": 1798275585,
    "relais": {
-    "t": 1798233482,
+    "t": 1798275585,
     "total": 4,
     "echec": []
    }
