@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798265894,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Ukraine en direct : Kiev ciblée par des frappes russes peu après la fin de la trêve de Noël",
+   "lien": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl",
+   "motif": "filtre",
+   "regle": "france24 url: -en-direct-"
+  },
+  {
    "t": 1798233498,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
