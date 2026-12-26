@@ -991,6 +991,14 @@
  ],
  "bvoltaire": [
   {
+   "t": 1798290060,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[CHANTER NOËL] Minuit, chrétiens : la « Marseillaise religieuse » !",
+   "lien": "https://www.bvoltaire.fr/chanter-noel-minuit-chretiens-la-marseillaise-religieuse/",
+   "motif": "filtre",
+   "regle": "bvoltaire url: /chanter-noel-"
+  },
+  {
    "t": 1798210331,
    "flux": "https://www.bvoltaire.fr/feed/",
    "titre": "[CHANTER NOËL] « Entre le boeuf et l’âne gris », le plus vieux chant de la Nativité",
