@@ -1029,6 +1029,14 @@
  ],
  "latribune": [
   {
+   "t": 1798306145,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "Roxane Piana dans « Le Meilleur Pâtissier », « Le Conte de deux cités »... Notre sélection écrans de la semaine",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/1018220123235614/roxane-piana-dans-le-meilleur-patissier-le-conte-de-deux-cites-notre-selection-ecrans-de-la-semaine",
+   "motif": "filtre",
+   "regle": "url: notre-selection"
+  },
+  {
    "t": 1798281656,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "Le tiramisu aux litchis. La recette d’Anne Etorre",
