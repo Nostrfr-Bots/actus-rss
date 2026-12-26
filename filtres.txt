@@ -72,3 +72,4 @@ bvoltaire url: /chanter-noel-
 france24 url: -récap-hebdo
 bvoltaire url: /vos-commentaires-
 lincorrect categorie: Culture
+lincorrect categorie: Portrait
