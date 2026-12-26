@@ -856,5 +856,15 @@
    "motif": "filtre",
    "regle": "url: /livre/"
   }
+ ],
+ "lincorrect": [
+  {
+   "t": 1798273008,
+   "flux": "https://lincorrect.org/feed/",
+   "titre": "« Crystal Lake » de Brad Kane : un coup de couteau dans l’eau",
+   "lien": "https://lincorrect.org/crystal-lake-brad-kane-critique/",
+   "motif": "selection",
+   "regle": "hors sélection"
+  }
  ]
 }
