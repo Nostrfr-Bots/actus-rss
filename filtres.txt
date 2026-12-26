@@ -81,3 +81,4 @@ lincorrect seulement categorie: Société
 lincorrect seulement categorie: Entretien
 lincorrect seulement categorie: Idées
 lincorrect seulement categorie: Edito
+lincorrect seulement categorie: Monde
