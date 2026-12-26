@@ -1,6 +1,30 @@
 {
  "france24": [
   {
+   "t": 1798302134,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Tchad : 56 militaires tués et 145 blessés dans des combats avec Boko Haram",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798302134,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Tchad : Déby promet de poursuivre les opérations contre Boko Haram",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798302134,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Serbie : une présidentielle sous le choc des explosions meurtrières",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798298442,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Équateur : au moins 17 morts dans des glissements de terrain",
