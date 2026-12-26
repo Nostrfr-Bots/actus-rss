@@ -94,19 +94,43 @@ latribune url: -les-plus-marquants-de-l-annee
 latribune url: -personnalites-qui-ont-marque-lannee-
 latribune url: -personnalites-qui-ont-marque-l-annee
 
+bvoltaire ignorer url: la-chronique-
+bvoltaire categorie: Videos
+bvoltaire categorie: Audio
+bvoltaire categorie: L'invité
+bvoltaire categorie: Nos Actions
+bvoltaire categorie: Cinéma
+bvoltaire categorie: Théâtre
+bvoltaire categorie: Livres
 bvoltaire categorie: Musique
+bvoltaire categorie: Sport
+bvoltaire categorie: People
+bvoltaire categorie: Gastronomie et terroir
+bvoltaire categorie: Vive la France
+bvoltaire titre: [CINÉMA]
+bvoltaire titre: [PEOPLE]
+bvoltaire url: /mieux-vaut-en-rire-
+bvoltaire url: /bienvenue-chez-les-woke-
+bvoltaire url: /micro-boulevard-
+bvoltaire url: /micro-trottoir-
+bvoltaire url: /le-croc-dixene-
+bvoltaire url: /lete-dixene-
 bvoltaire url: /cinema-
+bvoltaire url: /theatre-
+bvoltaire url: /livre-
+bvoltaire url: /livres-de-nos-maisons-
+bvoltaire url: /expo-
+bvoltaire url: /exposition-
+bvoltaire url: /le-genie-francais-
+bvoltaire url: /animaux-
+bvoltaire url: /romans-dete-
+bvoltaire url: /sortir-cet-ete-
 bvoltaire url: /calendrier-de-lavent-
+bvoltaire url: /conte-de-noel-
+bvoltaire url: /chanter-noel-
 bvoltaire url: /donnez-votre-avis-
 bvoltaire url: /votre-avis-
-bvoltaire url: /livre-
-bvoltaire url: /theatre-
-bvoltaire url: /expo-
-bvoltaire url: /romans-dete-
-bvoltaire url: /le-genie-francais-
-bvoltaire url: /chanter-noel-
 bvoltaire url: /vos-commentaires-
-bvoltaire url: /animaux-
 
 lincorrect inclusion: oui
 lincorrect seulement categorie: Tribunes
