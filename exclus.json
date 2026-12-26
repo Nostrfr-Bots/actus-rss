@@ -846,5 +846,15 @@
    "motif": "filtre",
    "regle": "bvoltaire url: /chanter-noel-"
   }
+ ],
+ "lexpress": [
+  {
+   "t": 1798272900,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "\"L'Incomparable\", d'Elisabeth Badinter : Isabelle de Bourbon-Parme, la princesse qui défiait les hommes en 1760",
+   "lien": "https://www.lexpress.fr/culture/livre/lincomparable-delisabeth-badinter-isabelle-de-bourbon-parme-la-princesse-qui-defiait-les-hommes-en-NPHLQNMJZVFSDHVEL76FDJYYGY/",
+   "motif": "filtre",
+   "regle": "url: /livre/"
+  }
  ]
 }

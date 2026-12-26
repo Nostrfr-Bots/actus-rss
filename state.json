@@ -15,6 +15,9 @@
   "lincorrect": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/entreprises/on-commence-a-voir-des-ventes-forcees-les-bureaux-de-la-defense-cherchent-un-nouveau-souffle-7526EKPLQFGFZGH3C4N5DPS4VM/",
+  "https://www.lexpress.fr/monde/amerique/les-americains-vivent-de-plus-en-plus-longtemps-mais-vous-ne-le-savez-pas-B2E5G5JU5VADBGJ5VOQDXKMQNE/",
+  "https://www.lexpress.fr/culture/livre/lincomparable-delisabeth-badinter-isabelle-de-bourbon-parme-la-princesse-qui-defiait-les-hommes-en-NPHLQNMJZVFSDHVEL76FDJYYGY/",
   "https://www.lexpress.fr/monde/europe/ils-nont-plus-dame-dans-les-yeux-en-russie-la-bombe-a-retardement-des-revenants-de-la-guerre-en-ITAX6G3BNRFXZOGLVAIQGRVQSM/",
   "https://www.lexpress.fr/politique/presidentielle-2027-ce-que-disaient-les-sondages-a-noel-il-y-a-cinq-ans-6QEHILG5BZAX5NQFHPZN33K5KU/",
   "https://www.lexpress.fr/sciences-sante/sciences/2026-lannee-ou-lia-a-bouleverse-les-mathematiques-trois-medailles-fields-partagent-leur-vertige-ZZKJINJINJD7DM4EPFAVNXOEXQ/",
@@ -662,6 +665,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/economie/entreprises/on-commence-a-voir-des-ventes-forcees-les-bureaux-de-la-defense-cherchent-un-nouveau-souffle-7526EKPLQFGFZGH3C4N5DPS4VM/",
+   "https://www.lexpress.fr/monde/amerique/les-americains-vivent-de-plus-en-plus-longtemps-mais-vous-ne-le-savez-pas-B2E5G5JU5VADBGJ5VOQDXKMQNE/",
    "https://www.lexpress.fr/monde/europe/ils-nont-plus-dame-dans-les-yeux-en-russie-la-bombe-a-retardement-des-revenants-de-la-guerre-en-ITAX6G3BNRFXZOGLVAIQGRVQSM/",
    "https://www.lexpress.fr/politique/presidentielle-2027-ce-que-disaient-les-sondages-a-noel-il-y-a-cinq-ans-6QEHILG5BZAX5NQFHPZN33K5KU/",
    "https://www.lexpress.fr/sciences-sante/sciences/2026-lannee-ou-lia-a-bouleverse-les-mathematiques-trois-medailles-fields-partagent-leur-vertige-ZZKJINJINJD7DM4EPFAVNXOEXQ/",
@@ -1004,21 +1009,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 1,
-     "exclus": 0,
+     "notes": 3,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798269959,
+    "t": 1798272900,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798269967,
+   "derniere": 1798272902,
    "relais": {
-    "t": 1798269960,
+    "t": 1798272902,
     "total": 4,
     "echec": []
    }
