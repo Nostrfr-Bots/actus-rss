@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798306101,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Danemark : le hygge, l'art de vivre au cœur du bonheur scandinave",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-danemark-le-hygge-un-art-de-vivre-et-un-sentiment-de-confort",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798302134,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Tchad : 56 militaires tués et 145 blessés dans des combats avec Boko Haram",
