@@ -1037,6 +1037,22 @@
  ],
  "latribune": [
   {
+   "t": 1798310083,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "BAROMÈTRE EXCLUSIF. Céline Dion caracole en tête des artistes les plus marquants de l'année 2026",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/86491045776793/barometre-exclusif-celine-dion-caracole-en-tete-des-artistes-les-plus-marquants-de-lannee-2026",
+   "motif": "filtre",
+   "regle": "latribune url: /culture-lifestyle/"
+  },
+  {
+   "t": 1798310083,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "« L’Italie m’offrait un monde plus expressif » : Louis Garrel à l’heure italienne dans le nouveau film de Nanni Moretti",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/81829545681742/l-italie-m-offrait-un-monde-plus-expressif-louis-garrel-a-l-heure-italienne-dans-le-nouveau-film-de-nanni-moretti",
+   "motif": "filtre",
+   "regle": "latribune url: /culture-lifestyle/"
+  },
+  {
    "t": 1798307921,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "OPINION. « Nous souhaitons la victoire de Dominique de Villepin », par 120 personnalités politiques et de la société civile",
