@@ -448,6 +448,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram",
    "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
    "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
    "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
@@ -747,6 +748,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "592f2c08-00fe-11f2-b920-5763cee6a5df",
   "9a52994c-00f2-11f2-b015-7be288cb2dd5",
   "33f5c94a-0083-11f2-bd11-afb3d19abfcc",
   "a95c558a-00a3-11f2-be74-7dcb9a7a45b3",
@@ -1134,21 +1136,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798269922,
+    "t": 1798272882,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798235691,
+   "derniere": 1798272884,
    "relais": {
-    "t": 1798235691,
+    "t": 1798272883,
     "total": 4,
     "echec": []
    }
