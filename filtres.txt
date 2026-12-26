@@ -72,8 +72,7 @@ bvoltaire url: /le-genie-francais-
 bvoltaire url: /chanter-noel-
 france24 url: -récap-hebdo
 bvoltaire url: /vos-commentaires-
-lincorrect categorie: Culture
-lincorrect categorie: Portrait
-lincorrect categorie: Art de vivre
 lincorrect seulement categorie: Tribunes
 lincorrect categorie: Abonné
+lincorrect categorie: Culture
+lincorrect categorie: Art de vivre
