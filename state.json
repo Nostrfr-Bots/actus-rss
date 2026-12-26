@@ -765,6 +765,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "69af3df6-0109-11f2-8c92-e1ef0e5a020f",
+  "2fee9e08-010a-11f2-8cda-df0e4aebee0b",
   "2b34b0ba-0109-11f2-b84b-bf48d96cb3b8",
   "c7a0e7e6-f7ce-11f1-9f42-1b4e39bb984a",
   "bb894f30-fae8-11f1-8025-d719f9f5aa31",
@@ -1158,13 +1160,13 @@
     },
     "2026-12-26": {
      "notes": 3,
-     "exclus": 3,
+     "exclus": 5,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798275601,
+    "t": 1798277488,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []

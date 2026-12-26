@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798277489,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "La Finlande suspecte une nouvelle violation russe de son espace aérien",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-a%C3%A9rien",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798277489,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Guerre en Ukraine : reprise des bombardements russes dès la fin de la trêve",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-reprise-des-bombardements-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798275601,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "🔴 Ukraine en direct : Kiev ciblée par des missiles balistiques russes après la fin de la trêve de Noël",
