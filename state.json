@@ -484,6 +484,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/moyen-orient/20261226-au-liban-le-hezbollah-bloque-l-a%C3%A9roport-de-beyrouth-en-pleine-affluence-des-f%C3%AAtes",
    "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
    "https://www.france24.com/fr/asie-pacifique/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
    "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
@@ -843,6 +844,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "eceac4ec-0140-11f2-9a6e-6b07c8c7fd37",
   "7f90b6f0-0167-11f2-8083-35cc3066f2a9",
   "d509b4e0-f88b-11f1-9b33-534fa486fcfb",
   "ba71165e-0147-11f2-9ce0-5b6550526cc5",
@@ -1266,21 +1268,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 7,
+     "notes": 8,
      "exclus": 24,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798316192,
+    "t": 1798318480,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798316194,
+   "derniere": 1798318481,
    "relais": {
-    "t": 1798316193,
+    "t": 1798318481,
     "total": 4,
     "echec": []
    }
