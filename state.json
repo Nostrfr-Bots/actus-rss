@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498575
+  1498577
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -212,6 +212,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/justice/4272148-20261226-reunion-enseignante-retrouvee-morte-piscine-ex-compagnon-ecroue-apres-plus-mois-fuite?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/israel/4265388-20261226-israel-energie-intense-emane-memoriel-festival-nova-hissent-sourires-figes-victimes?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272140-20261226-meurthe-moselle-battue-organisee-retrouver-joy-adolescente-15-ans-portee-disparue-depuis-48h?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/serie/4272142-20261226-chronique-bridgerton-netflix-devoile-date-sortie-saison-5-reserve-bonne-surprise?at_medium=display&at_campaign=149",
@@ -562,6 +563,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/justice/4272148-20261226-reunion-enseignante-retrouvee-morte-piscine-ex-compagnon-ecroue-apres-plus-mois-fuite",
    "https://www.20minutes.fr/monde/israel/4265388-20261226-israel-energie-intense-emane-memoriel-festival-nova-hissent-sourires-figes-victimes",
    "https://www.20minutes.fr/faits_divers/4272140-20261226-meurthe-moselle-battue-organisee-retrouver-joy-adolescente-15-ans-portee-disparue-depuis-48h",
    "https://www.20minutes.fr/societe/4271362-20261226-demographie-logements-transports-commun-bouchons-toulouse-prete-etre-3e-ville-france",
@@ -1168,21 +1170,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 9,
+     "notes": 10,
      "exclus": 5,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798289971,
+    "t": 1798292439,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798287244,
+   "derniere": 1798292442,
    "relais": {
-    "t": 1798287244,
+    "t": 1798292440,
     "total": 4,
     "echec": []
    }
