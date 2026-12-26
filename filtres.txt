@@ -102,7 +102,6 @@ latribune url: -les-plus-marquants-de-lannee-
 latribune url: -les-plus-marquants-de-l-annee
 latribune url: -personnalites-qui-ont-marque-lannee-
 latribune url: -personnalites-qui-ont-marque-l-annee
-latribune url: /barometre-
 20minutes url: /people/
 20minutes url: /lifestyle/
 20minutes url: /gastronomie/
