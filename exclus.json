@@ -1029,6 +1029,14 @@
  ],
  "latribune": [
   {
+   "t": 1798307921,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "OPINION. « Nous souhaitons la victoire de Dominique de Villepin », par 120 personnalités politiques et de la société civile",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/49271353137571/opinion-nous-souhaitons-la-victoire-de-dominique-de-villepin-par-120-personnalites-politiques-et-de-la-societe-civile",
+   "motif": "filtre",
+   "regle": "latribune url: /la-tribune-dimanche/opinions/"
+  },
+  {
    "t": 1798306145,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "Roxane Piana dans « Le Meilleur Pâtissier », « Le Conte de deux cités »... Notre sélection écrans de la semaine",

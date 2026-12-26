@@ -789,6 +789,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/la-tribune-dimanche/societe/5166113415079/vu-que-c-est-une-ia-debridee-elle-va-tester-tous-les-types-d-attaque-pour-arriver-a-ses-fins-un-noel-historique-sous-le-feu-des-cyberattaques",
    "https://www.latribune.fr/article/entreprises-finance/industrie/11049595713138/alerte-securite-sur-lalpine-a390-renault-ordonne-larret-immediat-de-plus-de-1-100-vehicules-en-france",
    "https://www.latribune.fr/article/banques-finance/11470788538226/apres-leuphorie-de-2026-les-banques-daffaires-redoutent-les-effets-de-la-presidentielle",
    "https://www.latribune.fr/article/economie/international/17335852205672/les-etats-unis-mettent-la-pression-sur-cuba-un-navire-de-guerre-americain-repere-au-large-de-lile",
@@ -1354,21 +1355,21 @@
      "max": 0
     },
     "2026-12-26": {
-     "notes": 4,
-     "exclus": 3,
+     "notes": 5,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798306145,
+    "t": 1798307921,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798304270,
+   "derniere": 1798307922,
    "relais": {
-    "t": 1798304270,
+    "t": 1798307922,
     "total": 4,
     "echec": []
    }
@@ -1510,6 +1511,8 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/la-tribune-dimanche/societe/5166113415079/vu-que-c-est-une-ia-debridee-elle-va-tester-tous-les-types-d-attaque-pour-arriver-a-ses-fins-un-noel-historique-sous-le-feu-des-cyberattaques",
+  "https://www.latribune.fr/article/la-tribune-dimanche/opinions/49271353137571/opinion-nous-souhaitons-la-victoire-de-dominique-de-villepin-par-120-personnalites-politiques-et-de-la-societe-civile",
   "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/1018220123235614/roxane-piana-dans-le-meilleur-patissier-le-conte-de-deux-cites-notre-selection-ecrans-de-la-semaine",
   "https://www.latribune.fr/article/entreprises-finance/industrie/11049595713138/alerte-securite-sur-lalpine-a390-renault-ordonne-larret-immediat-de-plus-de-1-100-vehicules-en-france",
   "https://www.latribune.fr/article/banques-finance/11470788538226/apres-leuphorie-de-2026-les-banques-daffaires-redoutent-les-effets-de-la-presidentielle",
