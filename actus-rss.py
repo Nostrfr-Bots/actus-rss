@@ -328,7 +328,7 @@ def save_journal(new_entries):
 
 
 # ------------------------------------------------------------ activité (affichée par la page d'administration)
-JOURS_ACTIVITE = 7
+JOURS_ACTIVITE = 400  # environ 13 mois : de quoi tracer 8 semaines et 12 mois dans la page
 
 
 def today_paris():
@@ -345,7 +345,7 @@ def activity_for(state, account, day):
     act = state.setdefault("_activite", {}).setdefault(account, {})
     jours = act.setdefault("jours", {})
     jours.setdefault(day, {"notes": 0, "exclus": 0, "doublons": 0, "max": 0})
-    for old in sorted(jours)[:-JOURS_ACTIVITE]:  # on ne garde que les 7 derniers jours
+    for old in sorted(jours)[:-JOURS_ACTIVITE]:  # on ne garde que les JOURS_ACTIVITE derniers jours
         del jours[old]
     return act
 

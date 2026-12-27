@@ -79,6 +79,16 @@ select { -webkit-appearance: none; appearance: none; padding-right: 40px;
 .bars .b i { display: block; width: 100%; min-height: 2px; background: #5a5a55; border-radius: 4px 4px 0 0; }
 .bars .b.today i { background: #ffffff; }
 .bars .b .n { font-size: 11px; color: var(--text); }
+.bars .b { cursor: pointer; min-width: 0; }
+.bars .b.sel i { outline: 2px solid var(--link); outline-offset: 1px; }
+.bars.many { gap: 3px; } .bars.many .b, .bars.many .b .n { font-size: 10px; }
+.aseg { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--bg); border-radius: 9px; padding: 2px; margin: 10px 0 2px; }
+.aseg button { min-height: 0; border: none; background: none; color: var(--muted); font-size: 13px; padding: 6px 0; border-radius: 7px; }
+.aseg button.on { background: var(--line); color: #fff; font-weight: 600; }
+.ainfo { margin-top: 8px; background: var(--head); border-radius: 9px; padding: 8px 10px; font-size: 14px; }
+.ainfo .m { color: var(--muted); font-size: 13px; }
+.agr { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; padding: 5px 0; border-top: 1px solid var(--line); }
+.agr span:last-child { color: var(--muted); font-size: 13px; white-space: nowrap; }
 .alert { font-size: 13px; padding: 7px 10px; border-radius: 8px; margin-top: 5px; overflow-wrap: anywhere; }
 .alert.r { background: var(--danger-bg); color: var(--danger); } .alert.o { background: var(--warn-bg); color: var(--warn); }
 .okline { font-size: 13px; color: var(--ok); }
@@ -131,8 +141,8 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 /* Ligne « Publié sur » : tout s'aligne sur la première ligne quand le nom passe sur plusieurs lignes */
 .pubrow { display: flex; align-items: flex-start; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 26px; }
 .pubrow > span, .pubrow > b { flex-shrink: 0; } .pubrow > b { flex-shrink: 1; min-width: 0; overflow-wrap: anywhere; }
-.pubrow .mini { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: var(--link); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
-.pubrow .mini svg { width: 17px; height: 17px; } .pubrow .mini img { width: 100%; height: 100%; object-fit: cover; }
+.mini { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: var(--link); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
+.mini svg { width: 17px; height: 17px; } .mini img { width: 100%; height: 100%; object-fit: cover; }
 .pubrow .key { margin-left: auto; margin-top: 3.5px; flex-shrink: 0; }
 .pubrow .badge { line-height: normal; margin-top: 3px; }
 .gchips { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 0 2px; }
@@ -316,7 +326,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
       </div>
 
       <div class="card">
-        <div class="sh"><div class="si" data-icon="relais"></div><div><div class="st">Relais</div><div class="sd">Communs à tous les groupes, déclarés dans le profil des comptes Nostr</div></div></div>
+        <div class="sh"><div class="si" data-icon="relais"></div><div><div class="st">Relais</div><div class="sd">Pour tous les comptes Nostr</div></div></div>
         <div id="relays-notice"></div>
         <div id="relays"></div>
         <button id="btn-new-relay" type="button" class="link add">+ Ajouter un relais</button>
@@ -344,8 +354,12 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
         <a id="runs-link" class="small more" target="_blank" rel="noopener">Tous les lancements sur GitHub ›</a>
       </div>
       <div class="card">
-        <div class="sh"><div class="si" data-icon="groupe"></div><div><div class="st">Activité des groupes</div><div class="sd">Aujourd'hui et 7 derniers jours</div></div></div>
+        <div class="sh"><div class="si" data-icon="groupe"></div><div><div class="st">Activité des groupes de flux</div><div class="sd">Par jour, semaine et mois</div></div></div>
         <div id="activity"><div class="muted small loading">Chargement…</div></div>
+      </div>
+      <div class="card">
+        <div class="sh"><div class="si" data-icon="compte"></div><div><div class="st">Activité des comptes Nostr</div><div class="sd">Total de leurs groupes de flux</div></div></div>
+        <div id="nostr-activity"><div class="muted small loading">Chargement…</div></div>
       </div>
     </div>
   </section>
@@ -1090,7 +1104,7 @@ function loadProfiles() {
       const photo = /^https:\/\/\S+$/.test(c.picture || "") ? c.picture : "";
       newest[ev.pubkey] = ev.created_at;
       profiles[byHex[ev.pubkey]] = { nom, photo };
-      renderAccounts(); renderNostr();
+      renderAccounts(); renderNostr(); renderNostrActivity();
     };
     ws.onerror = () => { clearTimeout(stop); };
   }
@@ -1336,11 +1350,12 @@ function activityStatus(acc, a) {
   return "g";
 }
 function renderActivity() {
+  renderNostrActivity();
   const box = $("activity"); if (!box) return;
   box.replaceChildren();
   if (activity === null) { box.append(el("div", { class: "muted small loading" }, "Chargement…")); return; }
   const accounts = accountsInOrder();
-  if (!accounts.length) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Aucun groupe.")); return; }
+  if (!accounts.length) { box.append(el("div", { class: "muted small loading" }, "Aucun groupe.")); return; }
   const today = parisDay(new Date());
   for (const acc of accounts) {
     const a = activity[acc] || null;
@@ -1373,16 +1388,7 @@ function activityDetail(acc, a, today) {
     return det;
   }
   if (!lanc) { det.append(el("div", { class: "muted small", style: "padding-top:8px" }, "L'activité s'affichera après la prochaine publication de ce groupe.")); return det; }
-  // Notes par jour (7 derniers jours, aujourd'hui à droite)
-  const days = [];
-  for (let i = 6; i >= 0; i--) { const d = new Date(Date.now() - i * 864e5); days.push({ key: parisDay(d), d }); }
-  const counts = days.map((x) => ((a.jours || {})[x.key] || {}).notes || 0);
-  const top = Math.max(1, ...counts);
-  det.append(el("div", { class: "alab" }, "Notes par jour"),
-    el("div", { class: "bars" }, ...days.map((x, i) => el("div", { class: "b" + (x.key === today ? " today" : "") },
-      el("span", { class: "n" }, counts[i] ? String(counts[i]) : ""),
-      el("i", { style: "height:" + Math.round(counts[i] / top * 60) + "px" }),
-      x.d.toLocaleDateString("fr-FR", { weekday: "short", timeZone: "Europe/Paris" }).replace(".", "")))));
+  det.append(...activityChart("g:" + acc, a.jours || {}, today));
   // Tri du jour
   const day = (a.jours || {})[today] || { exclus: 0, doublons: 0, max: 0 };
   det.append(el("div", { class: "alab" }, "Tri du jour"), el("div", { class: "chips" },
@@ -1401,6 +1407,155 @@ function activityDetail(acc, a, today) {
       + a.relais.echec.join(", ") + " (" + (a.relais.total - a.relais.echec.length) + "/" + a.relais.total + " relais OK)")); }
   if (!problems) det.append(el("div", { class: "okline" }, "✓ Tous les flux et relais ont fonctionné"));
   det.append(journalSection(acc));
+  return det;
+}
+// ------------------------------------------------------------ graphiques 7 jours / semaines / mois
+// Les jours sont les dates AAAA-MM-JJ de Paris écrites par actus-rss ; le calcul se fait en UTC
+// sur ces dates (pas d'heure, donc pas d'effet du changement d'heure).
+const DAY_MS = 864e5;
+const chartView = {}; // clé du graphique -> { mode: "j" | "s" | "m", sel: index de la barre touchée }
+function dayTime(key) { const [y, m, d] = key.split("-").map(Number); return Date.UTC(y, m - 1, d); }
+function dayKey(t) { return new Date(t).toISOString().slice(0, 10); }
+function mondayOf(t) { return t - ((new Date(t).getUTCDay() + 6) % 7) * DAY_MS; }
+function isoWeek(t) { // numéro de semaine ISO (la semaine 1 contient le 4 janvier)
+  const mon = mondayOf(t), y = new Date(mon + 3 * DAY_MS).getUTCFullYear();
+  return 1 + Math.round((mon - mondayOf(Date.UTC(y, 0, 4))) / (7 * DAY_MS));
+}
+const fmtDay = (t, opts) => new Date(t).toLocaleDateString("fr-FR", { timeZone: "UTC", ...opts });
+// Périodes affichées : 7 jours, 8 semaines (lundi → dimanche) ou 12 mois, la période en cours à droite
+function chartPeriods(mode, today) {
+  const now = dayTime(today), out = [];
+  if (mode === "j") for (let i = 6; i >= 0; i--) {
+    const t = now - i * DAY_MS;
+    out.push({ start: t, len: 1, label: fmtDay(t, { weekday: "short" }).replace(".", ""),
+      title: i ? fmtDay(t, { weekday: "long", day: "numeric", month: "short" }) : "aujourd'hui" });
+  }
+  if (mode === "s") for (let i = 7; i >= 0; i--) {
+    const t = mondayOf(now) - i * 7 * DAY_MS;
+    out.push({ start: t, len: 7, label: "S" + isoWeek(t), title: "semaine du " + fmtDay(t, { day: "numeric", month: "short", year: "numeric" }) });
+  }
+  if (mode === "m") { const d = new Date(now); for (let i = 11; i >= 0; i--) {
+    const t = Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - i, 1), end = Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - i + 1, 1);
+    out.push({ start: t, len: Math.round((end - t) / DAY_MS), label: fmtDay(t, { month: "short" }).replace(".", ""),
+      title: fmtDay(t, { month: "long", year: "numeric" }) });
+  } }
+  const last = out[out.length - 1]; last.cur = true;
+  last.elapsed = Math.round((now - last.start) / DAY_MS) + 1; // jours déjà écoulés dans la période en cours
+  return out;
+}
+// Notes d'une période et nombre de jours enregistrés par actus-rss
+function periodTotals(jours, p) {
+  let notes = 0, recorded = 0;
+  const days = p.cur ? p.elapsed : p.len;
+  for (let i = 0; i < days; i++) { const j = jours[dayKey(p.start + i * DAY_MS)]; if (j) { recorded++; notes += j.notes || 0; } }
+  return { notes, recorded };
+}
+const avg = (n, d) => (n / d).toLocaleString("fr-FR", { maximumFractionDigits: 1 });
+function activityChart(key, jours, today) {
+  const view = chartView[key] || (chartView[key] = { mode: "j", sel: null });
+  const periods = chartPeriods(view.mode, today), totals = periods.map((p) => periodTotals(jours, p));
+  const sel = view.sel === null || view.sel >= periods.length ? periods.length - 1 : view.sel;
+  const top = Math.max(1, ...totals.map((x) => x.notes));
+  const seg = el("div", { class: "aseg", role: "tablist" }, ...[["j", "7 jours"], ["s", "Semaines"], ["m", "Mois"]].map(([m, l]) =>
+    el("button", { type: "button", class: view.mode === m ? "on" : "", "aria-pressed": String(view.mode === m),
+      onclick: () => { view.mode = m; view.sel = null; renderActivity(); } }, l)));
+  const bars = el("div", { class: "bars" + (periods.length > 8 ? " many" : "") }, ...periods.map((p, i) =>
+    el("div", { class: "b" + (p.cur ? " today" : "") + (i === sel ? " sel" : ""), role: "button", "aria-label": p.title,
+      onclick: () => { view.sel = i; renderActivity(); } },
+      el("span", { class: "n" }, totals[i].notes ? String(totals[i].notes) : ""),
+      el("i", { style: "height:" + Math.round(totals[i].notes / top * 60) + "px" }), p.label)));
+  // Détail de la barre touchée (par défaut : la période en cours)
+  const p = periods[sel], t = totals[sel], info = el("div", { class: "ainfo" });
+  if (view.mode === "j") {
+    const week = totals.reduce((acc, x) => ({ notes: acc.notes + x.notes, recorded: acc.recorded + x.recorded }), { notes: 0, recorded: 0 });
+    info.append(el("b", {}, p.title), " : " + plural(t.notes, "note", "notes"),
+      week.recorded ? el("div", { class: "m" }, "moyenne sur 7 jours : " + avg(week.notes, week.recorded) + " par jour"
+        + (week.recorded < 7 ? " (sur " + plural(week.recorded, "jour enregistré", "jours enregistrés") + ")" : "")) : null);
+  } else if (!t.recorded) {
+    info.append(el("b", {}, p.title), el("div", { class: "m" }, "pas encore d'historique"));
+  } else {
+    const full = p.cur ? p.elapsed : p.len;
+    const note = t.recorded < full ? " (sur " + plural(t.recorded, "jour enregistré", "jours enregistrés") + ")"
+      : p.cur && p.elapsed < p.len ? (p.elapsed > 1 ? " (sur les " + p.elapsed + " jours écoulés)" : " (sur 1 jour écoulé)") : "";
+    info.append(el("b", {}, p.title + (p.cur ? " (en cours)" : "")), " : " + plural(t.notes, "note", "notes"),
+      el("div", { class: "m" }, "moyenne " + avg(t.notes, t.recorded) + " par jour" + note));
+  }
+  return [seg, el("div", { class: "alab" }, "Notes publiées"), bars, info];
+}
+
+// ------------------------------------------------------------ activité des comptes Nostr (total de leurs groupes)
+const openNostrActivity = new Set();
+const STATUS_RANK = { "": 0, g: 1, o: 2, r: 3 };
+function nostrActivity(account) {
+  const groups = groupsOf(account), jours = {};
+  let derniere = 0, lanc = false, status = "";
+  for (const g of groups) {
+    const a = activity[g]; const st = activityStatus(g, a);
+    if (STATUS_RANK[st] > STATUS_RANK[status]) status = st;
+    if (!a) continue;
+    if (a.lancement) lanc = true;
+    if (a.derniere > derniere) derniere = a.derniere;
+    for (const [d, c] of Object.entries(a.jours || {})) {
+      const t = jours[d] || (jours[d] = { notes: 0 });
+      t.notes += c.notes || 0;
+    }
+  }
+  const keyOff = secretNames !== null && !secretNames.has(secretNameFor(account));
+  if (keyOff && groups.length) status = "r";
+  return { groups, jours, derniere, lanc, status, keyOff };
+}
+function renderNostrActivity() {
+  const box = $("nostr-activity"); if (!box) return;
+  box.replaceChildren();
+  if (activity === null) { box.append(el("div", { class: "muted small loading" }, "Chargement…")); return; }
+  if (!nostrAccounts.length) { box.append(el("div", { class: "muted small loading" }, "Aucun compte Nostr.")); return; }
+  const today = parisDay(new Date());
+  for (const account of nostrAccounts) {
+    const n = nostrActivity(account);
+    const notesToday = (n.jours[today] || {}).notes || 0;
+    let sub;
+    if (!n.groups.length) sub = "aucun groupe de flux publié";
+    else if (n.keyOff) sub = "clé manquante · rien publié";
+    else if (!n.lanc) sub = "pas encore d'activité enregistrée";
+    else sub = (n.derniere ? "dernière note " + fmtTime(new Date(n.derniere * 1000).toISOString()) : "aucune note")
+      + " · " + plural(notesToday, "note", "notes") + " aujourd'hui";
+    const open = openNostrActivity.has(account);
+    box.append(clickable(el("div", { class: "item" },
+      el("span", { class: "sdot " + (n.groups.length ? n.status : "") }), avatar(account, "mini"),
+      el("div", { class: "grow" }, el("div", { class: "line", style: "font-weight:600" }, profileName(account) || account), el("div", { class: "muted small" }, sub)),
+      chevron(open)), () => { open ? openNostrActivity.delete(account) : openNostrActivity.add(account); renderNostrActivity(); }));
+    if (open) box.append(nostrActivityDetail(account, n, today));
+  }
+}
+function nostrActivityDetail(account, n, today) {
+  const det = el("div", { class: "adet" });
+  if (!n.groups.length) {
+    det.append(el("div", { class: "alert o" }, "Aucun groupe de flux ne publie sur ce compte. Choisis-le dans le formulaire d'un groupe (le crayon)."));
+    return det;
+  }
+  if (n.keyOff) {
+    det.append(el("div", { class: "alert r" }, "Crée le secret " + secretNameFor(account) + " pour que ce compte publie."));
+    return det;
+  }
+  if (n.lanc) det.append(...activityChart("n:" + account, n.jours, today));
+  det.append(el("div", { class: "alab" }, "Groupes de flux publiés sur ce compte"));
+  for (const g of n.groups) {
+    const a = activity[g], c = ((a && a.jours) || {})[today] || {};
+    det.append(el("div", { class: "agr" }, el("span", {}, g), el("span", {}, a && a.lancement
+      ? (a.derniere ? fmtTime(new Date(a.derniere * 1000).toISOString()) + " · " : "") + (c.notes || 0) + " aujourd'hui"
+      : "pas encore d'activité")));
+  }
+  // Problèmes de ses groupes, chacun préfixé du nom du groupe
+  const alerts = [];
+  for (const g of n.groups) {
+    const a = activity[g], lanc = a && a.lancement; if (!lanc) continue;
+    const short = (u) => u.replace(/^https?:\/\/(www\.)?/, "");
+    for (const f of lanc.flux_erreur || []) alerts.push(["r", g + " : flux en erreur " + short(f.url) + " (" + f.raison + ")"]);
+    for (const f of lanc.nouveaux_flux || []) alerts.push(["o", g + " : nouveau flux " + short(f.url) + ", " + plural(f.articles, "article mémorisé", "articles mémorisés") + " sans être publiés"]);
+    if (a.relais && a.relais.echec.length) alerts.push(["o", g + " : relais en échec au dernier envoi (" + a.relais.echec.join(", ") + ")"]);
+  }
+  if (alerts.length) { det.append(el("div", { class: "alab" }, "Problèmes"), ...alerts.map(([c, t]) => el("div", { class: "alert " + c }, t))); }
+  else if (n.lanc) det.append(el("div", { class: "okline" }, "✓ Aucun problème"));
   return det;
 }
 // Journal des articles écartés d'un compte (7 jours), filtrable par motif

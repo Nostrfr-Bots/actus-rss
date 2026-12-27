@@ -153,8 +153,9 @@ L'onglet Nostr de la page indique le secret à créer et affiche une clé verte 
 - Le journal de chaque lancement (onglet Actions) affiche le `npub` du compte Nostr de chaque groupe
   et les relais qui ont accepté les notes.
 - La page d'administration affiche la `npub` de chaque compte Nostr (onglet Nostr) et l'activité de chaque groupe (onglet Suivi) :
-  notes des 7 derniers jours, articles exclus, doublons, flux ou relais en erreur.
-  actus-rss note ces informations dans `state.json` à chaque publication.
+  notes publiées par jour (7 derniers jours), par semaine (8 semaines) et par mois (12 mois), articles exclus,
+  doublons, flux ou relais en erreur. La même activité est additionnée pour chaque compte Nostr.
+  actus-rss note ces informations dans `state.json` à chaque publication et garde les compteurs de chaque jour pendant 400 jours.
 - Le détail de chaque groupe (onglet Suivi) liste aussi les articles écartés des 7 derniers jours,
   avec la règle en cause : toucher un titre ouvre l'article, « Voir la règle » mène au filtre.
   Ce journal (`exclus.json`) est limité à 300 entrées par groupe ; une erreur d'écriture n'empêche
