@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798381791,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Solstice à Stonehenge, Super Lune hivernale et arrivée du père Noël : la semaine en images",
+   "lien": "https://www.france24.com/fr/europe/20261227-solstice-stonehenge-super-lune-hivernale-arriv%C3%A9e-p%C3%A8re-no%C3%ABl-la-semaine-en-images",
+   "motif": "filtre",
+   "regle": "france24 url: -en-images"
+  },
+  {
    "t": 1798379999,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Présidentielles en Serbie : \"une nouvelle étape de la transition démocratique\"",
