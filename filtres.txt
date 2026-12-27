@@ -132,17 +132,26 @@ bvoltaire url: /donnez-votre-avis-
 bvoltaire url: /votre-avis-
 bvoltaire url: /vos-commentaires-
 
+lincorrect ignorer url: la-chronique-
 lincorrect inclusion: oui
 lincorrect seulement categorie: Tribunes
 lincorrect seulement categorie: Enquête
 lincorrect seulement categorie: Société
+lincorrect seulement categorie: Politique
 lincorrect seulement categorie: Entretien
 lincorrect seulement categorie: Idées
 lincorrect seulement categorie: Edito
 lincorrect seulement categorie: Monde
+lincorrect seulement categorie: Reportage
 lincorrect categorie: Abonné
+lincorrect categorie: Vidéo
+lincorrect categorie: Podcast
 lincorrect categorie: Culture
 lincorrect categorie: Art de vivre
+lincorrect url: prix-essai-de-lincorrect
+lincorrect url: prix-litteraire-de-lincorrect
+lincorrect url: -recensions-religieuses-de-lete
+lincorrect url: /bronzer-reac-
 
 contrepoints categorie: Evènements
 contrepoints titre: Un colloque
