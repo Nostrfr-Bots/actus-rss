@@ -71,6 +71,8 @@ select { -webkit-appearance: none; appearance: none; padding-right: 40px;
 .notice.warn { background: var(--warn-bg); color: var(--warn); }
 .hidden { display: none !important; }
 .sdot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; background: var(--faint); }
+.mini.top { align-self: flex-start; margin-top: calc((1.35em - 26px) / 2); } /* avatar centré sur le nom */
+.sdot.top { align-self: flex-start; margin-top: calc((1.35em - 12px) / 2); } /* centré sur la 1re ligne (nom du groupe) */
 .sdot.g { background: var(--ok); } .sdot.o { background: var(--warn-dot); } .sdot.r { background: var(--danger); }
 .item .chev.rot { transform: rotate(90deg); }
 .chev { transition: transform .15s; }
@@ -1418,6 +1420,14 @@ function activityStatus(acc, a) {
   if ((a.relais && a.relais.echec.length) || (a.lancement.nouveaux_flux || []).length) return "o";
   return "g";
 }
+// « Dernière publication à 17:30 » (aujourd'hui) ou « le 26/12 à 17:30 » (un autre jour)
+function lastPublication(t) {
+  if (!t) return "Aucune publication";
+  const d = new Date(t * 1000), now = new Date();
+  const hm = d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+  if (d.toDateString() === now.toDateString()) return "Dernière publication à " + hm;
+  return "Dernière publication le " + d.toLocaleDateString("fr-FR", { day: "2-digit", month: "2-digit" }) + " à " + hm;
+}
 function renderActivity() {
   renderNostrActivity();
   const box = $("activity"); if (!box) return;
@@ -1434,13 +1444,13 @@ function renderActivity() {
     if (!nostrOf(acc)) sub = "non publié · aucun compte Nostr";
     else if (keyMissing(acc, a)) sub = "clé manquante · groupe ignoré";
     else if (!a || !a.lancement) sub = "pas encore d'activité enregistrée";
-    else sub = (a.derniere ? "dernière note " + fmtTime(new Date(a.derniere * 1000).toISOString()) : "aucune note")
-      + " · " + plural(day.notes, "note", "notes") + " aujourd'hui";
+    else sub = [el("div", {}, plural(day.notes, "publication", "publications") + " aujourd'hui"),
+      el("div", {}, lastPublication(a.derniere))]; // deux lignes, sans séparateur
     const open = openActivity.has(acc);
     const chev = chevron(open);
     box.append(clickable(el("div", { class: "item" },
-      el("span", { class: "sdot " + st }),
-      el("div", { class: "grow" }, el("div", { class: "line", style: "font-weight:600" }, acc), el("div", { class: "muted small" }, sub)),
+      el("span", { class: "sdot top " + st }),
+      el("div", { class: "grow" }, el("div", { class: "line", style: "font-weight:600" }, acc), el("div", { class: "muted small" }, ...[sub].flat())),
       chev), () => { open ? openActivity.delete(acc) : openActivity.add(acc); renderActivity(); }));
     if (open) box.append(activityDetail(acc, a, today));
   }
@@ -1586,12 +1596,12 @@ function renderNostrActivity() {
     if (!n.groups.length) sub = "aucun groupe de flux publié";
     else if (n.keyOff) sub = "clé manquante · rien publié";
     else if (!n.lanc) sub = "pas encore d'activité enregistrée";
-    else sub = (n.derniere ? "dernière note " + fmtTime(new Date(n.derniere * 1000).toISOString()) : "aucune note")
-      + " · " + plural(notesToday, "note", "notes") + " aujourd'hui";
+    else sub = [el("div", {}, plural(notesToday, "publication", "publications") + " aujourd'hui"),
+      el("div", {}, lastPublication(n.derniere))]; // deux lignes, comme pour les groupes de flux
     const open = openNostrActivity.has(account);
     box.append(clickable(el("div", { class: "item" },
-      el("span", { class: "sdot " + (n.groups.length ? n.status : "") }), avatar(account, "mini"),
-      el("div", { class: "grow" }, el("div", { class: "line", style: "font-weight:600" }, profileName(account) || account), el("div", { class: "muted small" }, sub)),
+      el("span", { class: "sdot top " + (n.groups.length ? n.status : "") }), avatar(account, "mini top"),
+      el("div", { class: "grow" }, el("div", { class: "line", style: "font-weight:600" }, profileName(account) || account), el("div", { class: "muted small" }, ...[sub].flat())),
       chevron(open)), () => { open ? openNostrActivity.delete(account) : openNostrActivity.add(account); renderNostrActivity(); }));
     if (open) box.append(nostrActivityDetail(account, n, today));
   }
