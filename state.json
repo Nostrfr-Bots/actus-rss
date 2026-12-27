@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997279
+  2997282
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -218,6 +218,10 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272196-20261227-goldman-indetronable-leon-marchand-pen-force-top-50-2026-personnalites-preferees-francais?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/culture/musique/4272194-20261227-cameroun-concert-tiakola-vire-drame-moins-neufs-morts-bousculade?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/people/4269936-20261227-couples-acteurs-maries-loin-cameras-2026?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/diaporama/diaporama-4271854-images-palmares-palmares-10-villes-ideales-francais?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272190-20261227-navire-guerre-preparent-etats-unis-pres-cuba?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/4272192-20261227-paris-clap-fin-dimanche-mythique-grand-magasin-bhv?at_medium=display&at_campaign=149",
@@ -602,6 +606,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272196-20261227-goldman-indetronable-leon-marchand-pen-force-top-50-2026-personnalites-preferees-francais",
    "https://www.20minutes.fr/monde/etats-unis/4272190-20261227-navire-guerre-preparent-etats-unis-pres-cuba",
    "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe",
    "https://www.20minutes.fr/economie/4272192-20261227-paris-clap-fin-dimanche-mythique-grand-magasin-bhv",
@@ -1305,21 +1310,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 9,
-     "exclus": 3,
+     "notes": 10,
+     "exclus": 6,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798367515,
+    "t": 1798369488,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798365637,
+   "derniere": 1798369490,
    "relais": {
-    "t": 1798365639,
+    "t": 1798369489,
     "total": 4,
     "echec": []
    }
