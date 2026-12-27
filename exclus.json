@@ -1077,6 +1077,22 @@
  ],
  "latribune": [
   {
+   "t": 1798365687,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "Football : Remontada, espionnage, ingérences… Les histoires folles qui ont marqué l'année 2026",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/57545910140739/football-remontada-espionnage-ingerences-les-histoires-folles-qui-ont-marque-lannee-2026",
+   "motif": "filtre",
+   "regle": "url: /sports/"
+  },
+  {
+   "t": 1798365687,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "OPINION. « BHV : Chronique d’une mort annoncée », par Ariel Weil, maire de Paris centre",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/17549825036417/opinion-bhv-chronique-d-une-mort-annoncee-par-ariel-wei-maire-de-paris-centre",
+   "motif": "filtre",
+   "regle": "latribune url: /opinions/"
+  },
+  {
    "t": 1798359123,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "Cuba sí, Cuba no ? La chronique de François Clemenceau",
