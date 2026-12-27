@@ -1473,6 +1473,14 @@
  ],
  "lexpress": [
   {
+   "t": 1798391663,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "\"La Russie est plus puissante que son économie ne le laisse penser\" : l'analyse d'Ernest Liu, chercheur à Princeton",
+   "lien": "https://www.lexpress.fr/idees-et-debats/la-russie-est-plus-puissante-que-son-economie-ne-le-laisse-penser-lanalyse-dernest-liu-chercheur-a-RW32DQ7AE5HDVMA3RFIABM3FL4/",
+   "motif": "filtre",
+   "regle": "lexpress url: /idees-et-debats/"
+  },
+  {
    "t": 1798272900,
    "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
    "titre": "\"L'Incomparable\", d'Elisabeth Badinter : Isabelle de Bourbon-Parme, la princesse qui défiait les hommes en 1760",
