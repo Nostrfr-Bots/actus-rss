@@ -4,10 +4,6 @@
 #   renommage, reprise  -> consignes pour actus-rss, retirées une fois appliquées
 
 compte journalducoin
-compte bvoltaire
-compte ojim
-compte contrepoints
-compte lincorrect
 compte actusfr
 compte ledroitard
 compte tests
@@ -17,7 +13,7 @@ groupe france24 -> actusfr
 groupe lexpress -> actusfr
 groupe latribune -> actusfr
 groupe journalducoin -> journalducoin
-groupe bvoltaire -> bvoltaire
-groupe ojim -> ojim
-groupe contrepoints -> contrepoints
-groupe lincorrect -> lincorrect
+groupe bvoltaire -> ledroitard
+groupe ojim -> ledroitard
+groupe contrepoints -> ledroitard
+groupe lincorrect -> ledroitard
