@@ -812,6 +812,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/la-tribune-dimanche/politique/1640794543541814/presidentielle-2027-quels-sont-les-grands-evenements-qui-vont-rythmer-la-campagne",
    "https://www.latribune.fr/article/la-tribune-dimanche/planete/36285780290502/presidentielle-en-serbie-le-nouveau-pouvoir-sous-pression-entre-moscou-et-l-ue-apres-l-explosion-de-baric",
    "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/70089699743695/letat-d-israel-se-dirige-vers-une-guerre-civile-sanglante-la-strategie-du-chaos-de-netanyahou",
    "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/198958102225514/finlande-la-russie-soupconnee-d-une-nouvelle-violation-de-l-espace-aerien",
@@ -1419,21 +1420,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 2,
-     "exclus": 1,
+     "notes": 3,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798356307,
+    "t": 1798359122,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798356309,
+   "derniere": 1798359124,
    "relais": {
-    "t": 1798356308,
+    "t": 1798359123,
     "total": 4,
     "echec": []
    }
@@ -1599,6 +1600,8 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/la-tribune-dimanche/politique/1640794543541814/presidentielle-2027-quels-sont-les-grands-evenements-qui-vont-rythmer-la-campagne",
+  "https://www.latribune.fr/article/la-tribune-dimanche/opinions/54204438669585/cuba-si-cuba-no-la-chronique-de-francois-clemenceau",
   "https://www.latribune.fr/article/la-tribune-dimanche/planete/36285780290502/presidentielle-en-serbie-le-nouveau-pouvoir-sous-pression-entre-moscou-et-l-ue-apres-l-explosion-de-baric",
   "https://www.latribune.fr/article/la-tribune-dimanche/opinions/7240162018738/pour-que-les-francais-s-aiment-encore-ledito-de-bruno-jeudy",
   "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/70089699743695/letat-d-israel-se-dirige-vers-une-guerre-civile-sanglante-la-strategie-du-chaos-de-netanyahou",

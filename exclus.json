@@ -1045,6 +1045,14 @@
  ],
  "latribune": [
   {
+   "t": 1798359123,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "Cuba sí, Cuba no ? La chronique de François Clemenceau",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/54204438669585/cuba-si-cuba-no-la-chronique-de-francois-clemenceau",
+   "motif": "filtre",
+   "regle": "url: la-chronique-"
+  },
+  {
    "t": 1798327668,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "Pour que les Français s’aiment encore. L'édito de Bruno Jeudy",
