@@ -12,7 +12,8 @@
   "bvoltaire": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "ojim": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "contrepoints": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
-  "lincorrect": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
+  "lincorrect": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
+  "tvlibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
   "https://www.lexpress.fr/idees-et-debats/la-russie-est-plus-puissante-que-son-economie-ne-le-laisse-penser-lanalyse-dernest-liu-chercheur-a-RW32DQ7AE5HDVMA3RFIABM3FL4/",
@@ -1710,6 +1711,27 @@
     "flux_erreur": [],
     "nouveaux_flux": []
    }
+  },
+  "tvlibertes": {
+   "jours": {
+    "2026-12-27": {
+     "notes": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798407462,
+    "cle_manquante": false,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://tvl.fr/linfo-continue/feed",
+      "articles": 20
+     }
+    ]
+   }
   }
  },
  "_npub": {
@@ -1721,7 +1743,8 @@
   "bvoltaire": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
   "ojim": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
   "contrepoints": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
-  "lincorrect": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
+  "lincorrect": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
+  "tvlibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "france24|https://www.france24.com/fr/info-en-continu/rss": [
   "5776bb0e-ff1b-11f1-8384-c95cf6f21c8a",
@@ -1925,5 +1948,27 @@
   "https://lincorrect.org/?p=282903",
   "https://lincorrect.org/?p=282908",
   "https://lincorrect.org/?p=283449"
+ ],
+ "tvlibertes|https://tvl.fr/linfo-continue/feed": [
+  "https://tvl.fr/actus/pouvoir-d-achat-securite-sante-les-grandes-attentes-des-francais-pour-2027-selon-un-sondage",
+  "https://tvl.fr/actus/presidentielle-2027-david-lisnard-a-egalite-avec-marine-le-pen-au-second-tour",
+  "https://tvl.fr/actus/presidentielle-2027-marine-le-pen-domine-david-lisnard-talonne-jean-luc-melenchon-selon-un-sondage",
+  "https://tvl.fr/actus/presidentielle-2027-marine-le-pen-en-tete-david-lisnard-devance-edouard-philippe",
+  "https://tvl.fr/actus/macron-tombe-a-13-de-confiance-et-fait-pire-que-francois-hollande-a-la-fin-de-son-mandat",
+  "https://tvl.fr/actus/la-confiance-des-francais-envers-l-executif-continue-de-se-degrader-apres-les-emeutes-du-17-octobre",
+  "https://tvl.fr/actus/presidentielle-2027-le-pen-et-melenchon-au-second-tour-dans-tous-les-cas-de-figure-selon-un-sondage",
+  "https://tvl.fr/actus/54-des-francais-souhaitent-la-fin-de-la-mobilisation-lyceenne-et-etudiante-selon-un-sondage",
+  "https://tvl.fr/actus/83-des-francais-estiment-qu-emmanuel-macron-est-un-mauvais-president-selon-le-dernier-barometre-odoxa-realise-pour-public-senat-et-la-presse-regionale",
+  "https://tvl.fr/actus/blocus-des-lycees-82-des-francais-estiment-que-les-parents-sont-responsables-des-actes-de-leurs-enfants",
+  "https://tvl.fr/actus/quatre-jeunes-sur-cinq-en-france-estiment-que-les-responsables-politiques-preparent-mal-leur-avenir-selon-un-sondage",
+  "https://tvl.fr/actus/blocage-des-lycees-darmanin-veut-faire-payer-les-reparations-aux-parents-des-mineurs-qui-commettent-des-degradations",
+  "https://tvl.fr/actus/blocus-des-lycees-la-justice-saisie-contre-le-maire-de-saint-denis-bally-bagayoko-pour-provocation-a-commettre-un-delit",
+  "https://tvl.fr/actus/presidentielle-2027-marine-le-pen-et-jordan-bardella-toujours-en-tete-des-sondages",
+  "https://tvl.fr/actus/33-des-francais-ont-ete-a-decouvert-au-cours-des-douze-derniers-mois-selon-un-sondage",
+  "https://tvl.fr/actus/marine-le-pen-arrive-en-tete-des-personnalites-jugees-les-plus-aptes-a-repondre-aux-enjeux-lies-a-l-intelligence-artificielle-selon-un-sondage",
+  "https://tvl.fr/actus/elon-musk-qualifie-sandrine-rousseau-de-traitresse-de-la-france-sur-x",
+  "https://tvl.fr/actus/85-des-francais-favorables-a-l-emprisonnement-systematique-des-etrangers-sous-oqtf-auteurs-de-crimes-et-delits-selon-un-sondage",
+  "https://tvl.fr/actus/prix-des-carburants-des-pecheurs-bloquent-un-depot-petrolier-a-frontignan",
+  "https://tvl.fr/actus/83-des-francais-se-disent-favorables-a-des-peines-planchers-de-prison-pour-les-personnes-agressant-policiers-selon-un-sondage"
  ]
 }
