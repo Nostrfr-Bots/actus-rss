@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
-  10,
-  2997322
+  20,
+  1498662
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -226,6 +226,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/faits_divers/4272215-20261227-herault-fillette-meurt-apres-accident-manege-grande-motte?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4272214-20261227-guerre-ukraine-frappes-meurtrieres-plein-jour-kiev-revendique-tir-missile-balistique-russie?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/cinema/4272211-20261227-orleans-apprete-battre-record-monde-apres-avoir-assiste-1-375-seances-cinema-2026?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272210-20261227-partie-marseille-plus-mois-marche-contre-racisme-doit-arriver-trappes-dimanche?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272209-20261227-apres-mort-jeune-homme-17-ans-chasse-enquete-ouverte?at_medium=display&at_campaign=149",
@@ -633,6 +636,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/faits_divers/4272215-20261227-herault-fillette-meurt-apres-accident-manege-grande-motte",
+   "https://www.20minutes.fr/monde/ukraine/4272214-20261227-guerre-ukraine-frappes-meurtrieres-plein-jour-kiev-revendique-tir-missile-balistique-russie",
+   "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie",
    "https://www.20minutes.fr/societe/4272210-20261227-partie-marseille-plus-mois-marche-contre-racisme-doit-arriver-trappes-dimanche",
    "https://www.20minutes.fr/faits_divers/4272209-20261227-apres-mort-jeune-homme-17-ans-chasse-enquete-ouverte",
    "https://www.20minutes.fr/economie/4272203-20261227-calendrier-banque-interets-annuels-epargne-2026",
@@ -1388,21 +1394,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 19,
+     "notes": 22,
      "exclus": 12,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798393394,
+    "t": 1798395183,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798385538,
+   "derniere": 1798395185,
    "relais": {
-    "t": 1798385539,
+    "t": 1798395186,
     "total": 4,
     "echec": []
    }
