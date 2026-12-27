@@ -1,25 +1,26 @@
 #!/usr/bin/env python3
 """actus-rss : publie sur Nostr les nouveaux articles de flux RSS/Atom.
 
-Plusieurs comptes Nostr, chacun avec un ou plusieurs flux.
+Des groupes de flux, chacun publié sur un compte Nostr (plusieurs groupes peuvent partager un compte).
 
 Utilisation :
-  python actus-rss.py            -> publie les nouveaux articles de chaque compte
+  python actus-rss.py            -> publie les nouveaux articles de chaque groupe
   python actus-rss.py --genkey   -> génère une nouvelle paire de clés (à faire sur ton ordi)
   python actus-rss.py --apercu   -> affiche les notes qui seraient publiées, sans rien envoyer
   python actus-rss.py --analyse  -> liste tous les articles des flux (adresse, type), pour choisir des filtres
-  python actus-rss.py --preparer -> indique au workflow s'il faut publier, et pour quels comptes
-  python actus-rss.py --compte X -> traite un seul compte (clé dans la variable NOSTR_NSEC)
+  python actus-rss.py --preparer -> indique au workflow s'il faut publier, et pour quels groupes
+  python actus-rss.py --compte X -> traite un seul groupe (clé de son compte Nostr dans NOSTR_NSEC)
 
 Fichiers :
-  feeds.txt   une ligne par flux : adresse-du-flux compte emoji #hashtags
-  relays.txt  relais de publication, communs à tous les comptes
+  feeds.txt     une ligne par flux : adresse-du-flux groupe emoji #hashtags
+  nostr.txt     comptes Nostr et compte de chaque groupe (facultatif)
+  relays.txt    relais de publication, communs à tous les groupes
   settings.txt  fréquence de publication
-  filtres.txt   articles à ne pas publier (règles url: / titre:)
-  state.json  articles déjà vus (créé et mis à jour automatiquement)
+  filtres.txt   règles d'exclusion et d'inclusion des articles
+  state.json    articles déjà vus (créé et mis à jour automatiquement)
 
-Clés : le compte « rfi » lit sa clé dans le secret GitHub NOSTR_NSEC_RFI,
-le compte « monde » dans NOSTR_NSEC_MONDE, etc.
+Clés : le compte Nostr « rfi » lit sa clé dans le secret GitHub NOSTR_NSEC_RFI.
+Sans nostr.txt, chaque groupe publie sur le compte Nostr de même nom.
 """
 import asyncio
 import hashlib
@@ -45,6 +46,7 @@ SETTINGS_FILE = BASE / "settings.txt"
 RELAYS_FILE = BASE / "relays.txt"
 FILTERS_FILE = BASE / "filtres.txt"
 STATE_FILE = BASE / "state.json"
+NOSTR_FILE = BASE / "nostr.txt"
 EXCLUS_FILE = BASE / "exclus.json"   # journal des articles écartés (affiché par la page d'administration)
 JOURNAL_JOURS = 7                    # durée de conservation du journal
 JOURNAL_MAX = 300                    # entrées gardées au plus par compte
@@ -285,6 +287,20 @@ def journal_entry(e, feed_url, motif, regle=""):
             "lien": clean_link((e.get("link") or "").strip()), "motif": motif, "regle": regle}
 
 
+def rename_journal(moved):
+    """Groupes renommés : leur journal suit le nouveau nom. Sans effet bloquant en cas d'erreur."""
+    if not moved or not EXCLUS_FILE.exists():
+        return
+    try:
+        journal = json.loads(EXCLUS_FILE.read_text(encoding="utf-8"))
+        for old, new in moved:
+            if old in journal:
+                journal[new] = (journal.get(new, []) + journal.pop(old))[:JOURNAL_MAX]
+        EXCLUS_FILE.write_text(json.dumps(journal, ensure_ascii=False, indent=1), encoding="utf-8")
+    except Exception as err:  # noqa: BLE001 - le journal est secondaire
+        print(color(f"journal des articles écartés non déplacé : {err}", YELLOW))
+
+
 def save_journal(new_entries):
     """Ajoute les entrées de ce lancement à exclus.json ({compte: [entrées, la plus récente d'abord]}).
     Une erreur ici ne doit jamais empêcher la publication : on prévient et on continue."""
@@ -402,6 +418,93 @@ def load_feeds():
 def secret_name_for(account):
     """monde -> NOSTR_NSEC_MONDE ; france-24 -> NOSTR_NSEC_FRANCE_24"""
     return "NOSTR_NSEC_" + "".join(c if c.isalnum() else "_" for c in account.upper())
+
+
+# ---------------------------------------------------------- comptes Nostr (nostr.txt)
+# compte NOM               un compte Nostr (clé dans le secret NOSTR_NSEC_NOM)
+# groupe G -> NOM          le groupe de flux G publie sur ce compte (« aucun » : ne publie pas)
+# renommage A -> B         consigne de la page : le groupe A s'appelle désormais B (mémoire déplacée)
+# reprise G ID             consigne de la page : G revient de « aucun » (articles présents mémorisés)
+NOSTR_LINE_RE = re.compile(
+    r"^(?:compte\s+(?P<compte>\S+)"
+    r"|groupe\s+(?P<groupe>\S+)\s*->\s*(?P<cible>\S+)"
+    r"|renommage\s+(?P<ancien>\S+)\s*->\s*(?P<nouveau>\S+)"
+    r"|reprise\s+(?P<repris>\S+)\s+(?P<id>\S+))$", re.IGNORECASE)
+
+
+def load_nostr():
+    """Lit nostr.txt (facultatif). Sans ce fichier, chaque groupe publie sur le compte de même nom."""
+    cfg = {"comptes": [], "groupes": {}, "renommages": [], "reprises": []}
+    if not NOSTR_FILE.exists():
+        return cfg
+    for num, line in enumerate(NOSTR_FILE.read_text(encoding="utf-8").splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        m = NOSTR_LINE_RE.match(line)
+        names = [v.lower() for k, v in (m.groupdict().items() if m else []) if v and k != "id"]
+        if not m or not all(ACCOUNT_RE.match(n) for n in names) or (m["compte"] and m["compte"].lower() == "aucun"):
+            sys.exit(f"nostr.txt ligne {num} : format attendu « compte NOM », « groupe G -> NOM » "
+                     f"(ou -> aucun), « renommage A -> B » ou « reprise G ID » :\n  {line}")
+        if m["compte"]:
+            cfg["comptes"].append(m["compte"].lower())
+        elif m["groupe"]:
+            cible = m["cible"].lower()
+            cfg["groupes"][m["groupe"].lower()] = None if cible == "aucun" else cible
+        elif m["ancien"]:
+            cfg["renommages"].append((m["ancien"].lower(), m["nouveau"].lower(), line))
+        else:
+            cfg["reprises"].append((m["repris"].lower(), line))
+    return cfg
+
+
+def nostr_for(group, cfg):
+    """Compte Nostr du groupe : celui de nostr.txt, sinon le compte de même nom ; None = ne publie pas."""
+    return cfg["groupes"].get(group, group)
+
+
+def apply_instructions(state, cfg, groups, present):
+    """Applique une seule fois les consignes de la page pour les groupes traités par ce lancement.
+    groups : groupes de ce lancement ; present : tous les groupes de feeds.txt.
+    Renvoie les renommages appliqués [(ancien, nouveau)], pour déplacer aussi le journal."""
+    done = list(state.get("_consignes_faites", []))
+    moved = []
+    for old, new, line in cfg["renommages"]:
+        # Garde-fous : l'ancien nom ne doit plus exister, le nouveau doit être un groupe de ce lancement
+        if new not in groups or old in present or line in done:
+            continue
+        for key in [k for k in list(state) if k.startswith(old + "|")]:
+            target = new + key[len(old):]
+            state[target] = list(dict.fromkeys(state.get(target, []) + state.pop(key)))[:KEEP_SEEN]
+        liens = state.get("_liens", {})
+        if old in liens:
+            liens[new] = list(dict.fromkeys(liens.get(new, []) + liens.pop(old)))[:KEEP_SEEN]
+        for section in ("_activite", "_relais_declares", "_npub"):
+            part = state.get(section, {})
+            if old in part:
+                value = part.pop(old)
+                if section == "_activite" and new in part:  # le nouveau nom a déjà tourné : on additionne les jours
+                    for day, counts in value.get("jours", {}).items():
+                        mine = part[new].setdefault("jours", {}).setdefault(day, {})
+                        for k, v in counts.items():
+                            mine[k] = mine.get(k, 0) + v
+                else:
+                    part.setdefault(new, value)
+        done.append(line)
+        moved.append((old, new))
+        print(color(f"[{new}] renommage appliqué : {old} -> {new} (mémoire conservée)", CYAN))
+    for group, line in cfg["reprises"]:
+        if group not in groups or line in done or nostr_for(group, cfg) is None:
+            continue
+        # Retour depuis « aucun » : la mémoire des flux est remise à zéro, donc les articles présents
+        # seront mémorisés sans être publiés (comme un nouveau flux) ; liens, activité et journal restent.
+        for key in [k for k in list(state) if k.startswith(group + "|")]:
+            del state[key]
+        done.append(line)
+        print(color(f"[{group}] retour de « aucun » : articles présents mémorisés sans publication", CYAN))
+    if done:  # rien n'est ajouté à la mémoire tant qu'aucune consigne n'a servi
+        state["_consignes_faites"] = done[-100:]
+    return moved
 
 
 # ---------------------------------------------------------- mise en forme
@@ -700,15 +803,21 @@ def main():
 
     settings = load_settings()
     state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {}
+    nostr = load_nostr()
 
     if "--preparer" in sys.argv:
-        # Première étape du workflow : faut-il publier, et pour quels comptes ?
+        # Première étape du workflow : faut-il publier, et pour quels groupes ?
         # Lancement automatique (--planifie) : seulement si le créneau est atteint.
+        # --tous (Analyser, Aperçu) : garde aussi les groupes sans compte Nostr (« aucun »).
         due = "--planifie" not in sys.argv or is_due(state, settings)
         print(f"Fréquence : toutes les {settings['frequence']} min. "
               + ("Publication." if due else "Pas encore l'heure : rien à faire."))
-        comptes = [{"compte": a, "secret": secret_name_for(a)} for a in load_feeds()]
-        print("Comptes :", ", ".join(c["compte"] for c in comptes) or "aucun")
+        comptes = []
+        for group in load_feeds():
+            account = nostr_for(group, nostr)
+            if account or "--tous" in sys.argv:
+                comptes.append({"compte": group, "secret": secret_name_for(account) if account else "AUCUN"})
+        print("Groupes :", ", ".join(c["compte"] for c in comptes) or "aucun")
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a") as out:
                 out.write(f"a_faire={'oui' if due and comptes else 'non'}\n")
@@ -718,6 +827,7 @@ def main():
     import feedparser  # installé par le workflow (après l'étape de préparation)
     preview = "--apercu" in sys.argv
     accounts = load_feeds()
+    all_groups = set(accounts)
     if "--compte" in sys.argv:
         # Le workflow traite un compte à la fois et ne lui donne que sa clé (NOSTR_NSEC).
         only = sys.argv[sys.argv.index("--compte") + 1]
@@ -742,15 +852,20 @@ def main():
     now = int(time.time())
     day = today_paris()
     journal = {}      # compte -> articles écartés pendant ce lancement (exclus.json)
+    if not preview:
+        rename_journal(apply_instructions(state, nostr, set(accounts), all_groups))
     for account, feeds in accounts.items():
         if preview:
             sk = 1  # clé factice : l'aperçu ne publie rien
             act = run = today = None
         else:
+            if nostr_for(account, nostr) is None:
+                print(color(f"[{account}] aucun compte Nostr : groupe non publié", GRAY))
+                continue
             act = activity_for(state, account, day)
             today = act["jours"][day]
             run = act["lancement"] = {"t": now, "cle_manquante": False, "flux_erreur": [], "nouveaux_flux": []}
-            secret_name = secret_name_for(account)
+            secret_name = secret_name_for(nostr_for(account, nostr))
             nsec = os.environ.get("NOSTR_NSEC") if "--compte" in sys.argv else os.environ.get(secret_name)
             if not nsec:
                 print(color(f"[{account}] secret {secret_name} manquant : compte ignoré", YELLOW))

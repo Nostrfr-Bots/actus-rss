@@ -99,9 +99,11 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 /* onglets */
 .tabs { display: flex; border-bottom: 1px solid var(--line); margin-bottom: 14px; position: sticky; top: 0;
   background: var(--bg); z-index: 5; }
-.tab { flex: 1; border: none; border-radius: 0; background: none; color: var(--muted); font-size: 17px;
+.tab { flex: 1; border: none; border-radius: 0; background: none; color: var(--muted); font-size: 15px;
   padding: 10px 2px; min-height: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .tab.on { color: var(--text); font-weight: 600; border-bottom-color: var(--text); }
+.tab { position: relative; white-space: nowrap; }
+.tab .dot { position: absolute; top: 7px; right: 1px; margin: 0; }
 .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--warn-dot);
   margin-left: 5px; vertical-align: 2px; }
 
@@ -119,6 +121,12 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .head { display: flex; align-items: flex-start; gap: 10px; }
 .head + .notice { margin-top: 10px !important; }
 .av svg { width: 25px; height: 25px; }
+.av.grp { border-radius: 12px; }
+.pubrow { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.pubrow .mini { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: var(--link); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
+.pubrow .mini svg { width: 17px; height: 17px; } .pubrow .mini img { width: 100%; height: 100%; object-fit: cover; }
+.pubrow .key { margin-left: auto; }
+.gchips { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 0 2px; }
 .reorder-bar { display: flex; justify-content: flex-end; margin: -6px 0 6px; }
 .card.compact { padding-bottom: 0; }
 .card.compact .head { margin-bottom: 0; border-bottom: none; border-radius: calc(var(--radius) - 1px); align-items: center; }
@@ -127,7 +135,6 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .move svg { width: 26px; height: 26px; stroke-width: 2.4; }
 .move:disabled { color: var(--faint); opacity: .4; }
 .av img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
-.npub.pname { font-family: inherit; font-size: 14px; }
 .av { width: 42px; height: 42px; border-radius: 50%; background: #ffffff; border: none; color: var(--link);
   display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
 .grow { flex: 1; min-width: 0; }
@@ -243,25 +250,33 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
     </div>
 
     <nav class="tabs" role="tablist">
-      <button type="button" class="tab" role="tab" data-tab="comptes">Comptes<span class="dot hidden" id="dot-comptes"></span></button>
+      <button type="button" class="tab" role="tab" data-tab="groupes">Groupes<span class="dot hidden" id="dot-groupes"></span></button>
       <button type="button" class="tab" role="tab" data-tab="filtres">Filtres<span class="dot hidden" id="dot-filtres"></span></button>
+      <button type="button" class="tab" role="tab" data-tab="nostr">Nostr<span class="dot hidden" id="dot-nostr"></span></button>
       <button type="button" class="tab" role="tab" data-tab="reglages">Réglages<span class="dot hidden" id="dot-reglages"></span></button>
       <button type="button" class="tab" role="tab" data-tab="suivi">Suivi</button>
     </nav>
 
-    <!-- Comptes -->
-    <div class="pane" id="tab-comptes">
+    <!-- Groupes de flux -->
+    <div class="pane" id="tab-groupes">
       <div class="reorder-bar"><button id="btn-reorder" type="button" class="link">Réorganiser</button></div>
       <div id="accounts"></div>
-      <div id="empty" class="card muted hidden">Aucun compte pour l'instant. Commence par « Nouveau compte ».</div>
+      <div id="empty" class="card muted hidden">Aucun groupe de flux pour l'instant. Commence par « Nouveau groupe ».</div>
       <div id="invalid" class="card hidden"></div>
-      <button id="btn-new-account" type="button" class="wide primary">+ Nouveau compte</button>
+      <button id="btn-new-account" type="button" class="wide primary">+ Nouveau groupe</button>
+    </div>
+
+    <!-- Comptes Nostr -->
+    <div class="pane" id="tab-nostr">
+      <div id="nostr-accounts"></div>
+      <button id="btn-new-nostr" type="button" class="wide primary">+ Nouveau compte Nostr</button>
+      <p class="muted small">Chaque compte Nostr lit sa clé nsec dans un secret GitHub (Settings → Secrets and variables → Actions). Plusieurs groupes de flux peuvent publier sur le même compte ; chacun garde ses filtres et sa mémoire.</p>
     </div>
 
     <!-- Filtres -->
     <div class="pane" id="tab-filtres">
       <div id="filters"></div>
-      <p class="muted small">Le texte est cherché dans l'URL, le titre ou les catégories de l'article. Majuscules et accents ne comptent pas. Les articles écartés sont mémorisés sans être publiés. Pour qu'un compte ne publie que certains articles, coche « Filtres d'inclusion » dans son formulaire (le crayon), ou ajoute-lui une règle d'inclusion.</p>
+      <p class="muted small">Le texte est cherché dans l'URL, le titre ou les catégories de l'article. Majuscules et accents ne comptent pas. Les articles écartés sont mémorisés sans être publiés. Pour qu'un groupe ne publie que certains articles, coche « Filtres d'inclusion » dans son formulaire (le crayon), ou ajoute-lui une règle d'inclusion.</p>
     </div>
 
     <!-- Réglages -->
@@ -278,12 +293,12 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
           <option value="120">Toutes les 2 heures</option>
           <option value="180">Toutes les 3 heures</option>
         </select>
-        <div class="muted small" style="margin-top:8px">Le nombre d'articles se règle pour chaque flux, dans l'onglet Comptes.</div>
+        <div class="muted small" style="margin-top:8px">Le nombre d'articles se règle pour chaque flux, dans l'onglet Groupes.</div>
         <div class="error" id="s-error"></div>
       </div>
 
       <div class="card">
-        <div class="sh"><div class="si" data-icon="relais"></div><div><div class="st">Relais</div><div class="sd">Communs à tous les comptes, déclarés dans leur profil</div></div></div>
+        <div class="sh"><div class="si" data-icon="relais"></div><div><div class="st">Relais</div><div class="sd">Communs à tous les groupes, déclarés dans le profil des comptes Nostr</div></div></div>
         <div id="relays-notice"></div>
         <div id="relays"></div>
         <button id="btn-new-relay" type="button" class="link add">+ Ajouter un relais</button>
@@ -311,7 +326,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
         <a id="runs-link" class="small" target="_blank" rel="noopener" style="color:var(--link);display:inline-block;margin-top:8px">Tous les lancements sur GitHub ›</a>
       </div>
       <div class="card">
-        <div class="sh"><div class="si" data-icon="compte"></div><div><div class="st">Activité des comptes</div><div class="sd">Aujourd'hui et 7 derniers jours</div></div></div>
+        <div class="sh"><div class="si" data-icon="groupe"></div><div><div class="st">Activité des groupes</div><div class="sd">Aujourd'hui et 7 derniers jours</div></div></div>
         <div id="activity"><div class="muted small" style="padding:10px 0">Chargement…</div></div>
       </div>
     </div>
@@ -326,21 +341,31 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
   </div>
 </div>
 
-<!-- Formulaire flux / compte / relais / filtre -->
+<!-- Formulaire flux / groupe / compte Nostr / relais / filtre -->
 <div class="overlay hidden" id="overlay">
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="form-title">
     <h2 id="form-title"></h2>
     <div id="form-account-wrap">
-      <label for="f-account" id="f-account-label">Compte</label>
-      <select id="f-account-sel" aria-label="Compte"></select>
+      <label for="f-account" id="f-account-label">Groupe</label>
+      <select id="f-account-sel" aria-label="Groupe"></select>
       <input id="f-account" placeholder="ex. monde" autocomplete="off" autocapitalize="none" spellcheck="false">
       <div class="muted small" id="f-secret-hint"></div>
+      <div id="f-gnostr-wrap">
+        <label for="f-gnostr">Compte Nostr</label>
+        <select id="f-gnostr"></select>
+        <div class="muted small">Plusieurs groupes peuvent publier sur le même compte Nostr. Les comptes se gèrent dans l'onglet Nostr.</div>
+      </div>
       <div id="f-acc-incl-wrap">
         <label style="display:flex;align-items:center;gap:8px;color:var(--text)">
           <input id="f-acc-incl" type="checkbox" style="width:auto"> Filtres d'inclusion
         </label>
         <div class="muted small">Publier seulement les articles qui correspondent à des règles choisies (onglet Filtres). Décochée : ces règles sont gardées en pause.</div>
       </div>
+    </div>
+    <div id="form-nostr-wrap">
+      <label for="f-nname">Nom du compte Nostr</label>
+      <input id="f-nname" placeholder="ex. france24" autocomplete="off" autocapitalize="none" spellcheck="false">
+      <div class="muted small" id="f-nhint"></div>
     </div>
     <div id="form-feed-wrap">
       <label for="f-url">Adresse du flux RSS</label>
@@ -404,6 +429,7 @@ const FEEDS_PATH = "feeds.txt";
 const RELAYS_PATH = "relays.txt";
 const SETTINGS_PATH = "settings.txt";
 const FILTERS_PATH = "filtres.txt";
+const NOSTR_PATH = "nostr.txt";
 const WORKFLOW_FILE = "actus-rss.yml";
 const ACCOUNT_RE = /^[a-z0-9][a-z0-9_-]{0,39}$/;
 const STORE_KEY = "actus-rss-admin";
@@ -432,7 +458,7 @@ let relaysHeader = [], relays = [], relaysOther = []; // relays : [{url, on}]
 let savedText = "";
 let secretNames = null; // Set des secrets existants, ou null si inconnu
 let editing = null;     // {mode: "feed-new"|"feed-edit"|"account-new"|"account-rename"|"relay-…"|"filter-…", index, account}
-let currentTab = "comptes";
+let currentTab = "groupes";
 let runs = null;        // derniers lancements du workflow (null = pas encore chargés)
 let npubs = {};         // compte -> npub, lu dans state.json (branche « etat »)
 let activity = null;    // compte -> activité, lue dans state.json (null = pas encore chargée)
@@ -471,11 +497,6 @@ function decodeB64(b64) {
   const bin = atob(b64.replace(/\n/g, ""));
   return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
 }
-function encodeB64(text) {
-  const bytes = new TextEncoder().encode(text);
-  let bin = ""; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
-  return btoa(bin);
-}
 // Rend une ligne cliquable (souris, doigt et clavier)
 function clickable(node, action) {
   node.setAttribute("role", "button"); node.setAttribute("tabindex", "0");
@@ -489,6 +510,7 @@ const SECTION_ICONS = {
   relais: ["M12 12v9", "M8.5 8.5a5 5 0 0 1 7 0", "M5.6 5.6a9 9 0 0 1 12.8 0", "M12 12m-1.5 0a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"],
   connexion: ["M7 11h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2z", "M8 11v-4a4 4 0 1 1 8 0v4", "M12 16m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"],
   lancements: ["M7 4v16l13-8z"],
+  groupe: ["M4 6h16", "M4 12h16", "M4 18h10"],
   tous: ["M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "M3.6 9h16.8", "M3.6 15h16.8", "M12 3a14 14 0 0 1 0 18", "M12 3a14 14 0 0 0 0 18"],
   compte: ["M8 8h8a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-5a3 3 0 0 1 3 -3z", "M12 5v3", "M12 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
            "M9 13h.01", "M15 13h.01", "M9.5 16.5h5", "M3 12v3", "M21 12v3"],
@@ -559,6 +581,10 @@ function serializeFeeds() {
   if (otherComments.length) out.push(...otherComments, "");
   if (invalidLines.length) out.push("# Lignes non comprises par la page d'administration :", ...invalidLines, "");
   return out.join("\n").replace(/\n+$/, "\n");
+}
+function savedGroupNames() {
+  return [...new Set(savedText.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#"))
+    .map(parseFeedLine).filter((f) => typeof f !== "string").map((f) => f.account))];
 }
 function savedFeedLines() {
   return savedText.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#"))
@@ -635,8 +661,8 @@ function renderSettingsInputs() {
 // ---------- filtres.txt <-> données (mêmes règles que actus-rss.py) ----------
 //   [compte] champ: texte          exclusion (sans compte : pour tous les flux)
 //   compte seulement champ: texte  inclusion (publier seulement si…)
-//   compte ignorer champ: texte    règle commune désactivée pour ce compte
-//   compte inclusion: oui          filtres d'inclusion activés pour ce compte
+//   groupe ignorer champ: texte    règle commune désactivée pour ce groupe
+//   groupe inclusion: oui          filtres d'inclusion activés pour ce groupe
 const RULE_RE = /^([^:]*?)\s*\b(url|titre|cat[eé]gories?)\s*:\s*(.+)$/i;
 const SWITCH_RE = /^([a-z0-9][a-z0-9_-]*)\s+inclusion\s*:\s*(oui|non)$/i;
 const RESERVED = ["seulement", "ignorer", "inclusion"]; // mots interdits comme nom de compte
@@ -704,6 +730,71 @@ function savedFilterLines() {
 function sameRule(a, b) { return a.champ === b.champ && norm(a.texte) === norm(b.texte); }
 function isIgnored(acc, common) { return filters.some((f) => f.compte === acc && f.type === "ignorer" && sameRule(f, common)); }
 
+// ---------- nostr.txt <-> données (mêmes règles que actus-rss.py) ----------
+//   compte NOM            un compte Nostr (clé dans le secret NOSTR_NSEC_NOM)
+//   groupe G -> NOM       le groupe G publie sur ce compte (« aucun » : ne publie pas)
+//   renommage A -> B      consigne : le groupe A s'appelle désormais B (actus-rss déplace sa mémoire)
+//   reprise G ID          consigne : G revient de « aucun » (articles présents mémorisés sans publication)
+const NOSTR_HEADER = [
+  "# actus-rss : comptes Nostr, et compte Nostr de chaque groupe de flux (géré par la page d'administration).",
+  "#   compte NOM          -> la clé de ce compte est dans le secret GitHub NOSTR_NSEC_NOM",
+  "#   groupe G -> NOM     -> le groupe G publie sur ce compte (-> aucun : le groupe ne publie pas)",
+  "#   renommage, reprise  -> consignes pour actus-rss, retirées une fois appliquées"];
+let nostrSha = null, nostrRepo = "", nostrSaved = "";
+let nostrAccounts = [];   // noms des comptes Nostr
+let groupNostr = {};      // groupe -> compte Nostr, ou null (« aucun »)
+let savedGroupNostr = {}; // la même chose, telle qu'enregistrée (pour détecter les retours de « aucun »)
+let savedNostrAccounts = []; // comptes Nostr tels qu'enregistrés (point orange de l'onglet)
+let instructions = [];    // consignes du fichier pas encore appliquées : {type, line, a, b}
+let renamedFrom = {};     // groupe renommé dans cette session -> nom enregistré
+let repriseIds = {};      // groupe -> identifiant de sa consigne de reprise (une par retour)
+let consignesFaites = []; // consignes déjà appliquées par actus-rss (state.json)
+function parseNostr(text, exists) {
+  nostrAccounts = []; groupNostr = {}; instructions = [];
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim(); if (!line || line.startsWith("#")) continue;
+    let m;
+    if ((m = line.match(/^compte\s+(\S+)$/i))) { const n = m[1].toLowerCase(); if (!nostrAccounts.includes(n)) nostrAccounts.push(n); }
+    else if ((m = line.match(/^groupe\s+(\S+)\s*->\s*(\S+)$/i))) groupNostr[m[1].toLowerCase()] = m[2].toLowerCase() === "aucun" ? null : m[2].toLowerCase();
+    else if ((m = line.match(/^renommage\s+(\S+)\s*->\s*(\S+)$/i))) instructions.push({ type: "renommage", line, a: m[1].toLowerCase(), b: m[2].toLowerCase() });
+    else if ((m = line.match(/^reprise\s+(\S+)\s+(\S+)$/i))) instructions.push({ type: "reprise", line, a: m[1].toLowerCase(), b: m[2] });
+  }
+  // Groupes absents du fichier (ou fichier absent) : compte Nostr de même nom, comme actus-rss
+  for (const g of accountsInOrder()) if (!(g in groupNostr)) groupNostr[g] = g;
+  for (const n of Object.values(groupNostr)) if (n && !nostrAccounts.includes(n)) nostrAccounts.push(n);
+  savedGroupNostr = { ...groupNostr }; savedNostrAccounts = [...nostrAccounts]; renamedFrom = {}; repriseIds = {};
+}
+function nostrOf(group) { return group in groupNostr ? groupNostr[group] : null; } // groupe nouveau : « aucun » tant qu'on n'a pas choisi
+function groupsOf(account) { return accountsInOrder().filter((g) => nostrOf(g) === account); }
+// Noms de groupe réservés par un renommage pas encore appliqué (pour ne pas recréer l'ancien nom)
+function pendingOldNames() {
+  return [...instructions.filter((x) => x.type === "renommage").map((x) => x.a), ...Object.values(renamedFrom)];
+}
+function serializeNostr(forSave) {
+  const out = [...NOSTR_HEADER, "", ...nostrAccounts.map((n) => "compte " + n), ""];
+  for (const g of accountsInOrder()) out.push("groupe " + g + " -> " + (nostrOf(g) || "aucun"));
+  const lines = [];
+  for (const x of instructions) {
+    if (forSave && consignesFaites.includes(x.line)) continue; // déjà appliquée par actus-rss : retirée
+    if (x.type === "reprise" && (!accountsInOrder().includes(x.a) || !nostrOf(x.a))) continue; // plus d'objet
+    lines.push(x.line);
+  }
+  for (const [now, old] of Object.entries(renamedFrom)) {
+    const l = "renommage " + old + " -> " + now; if (!lines.includes(l)) lines.push(l);
+  }
+  for (const g of accountsInOrder()) {
+    // Retour depuis « aucun » d'un groupe qui existait déjà : une consigne de reprise
+    const before = renamedFrom[g] || g;
+    if (savedGroupNostr[before] === null && nostrOf(g) && !instructions.some((x) => x.type === "reprise" && x.a === g)) {
+      repriseIds[g] = repriseIds[g] || new Date().toISOString().slice(0, 16);
+      lines.push("reprise " + g + " " + repriseIds[g]);
+    }
+  }
+  if (lines.length) out.push("", ...lines);
+  return out.join("\n") + "\n";
+}
+function nostrDirty() { return serializeNostr() !== nostrSaved; }
+
 // ---------- API GitHub ----------
 async function gh(path, opts) {
   const res = await fetch("https://api.github.com" + path, {
@@ -719,7 +810,7 @@ function explain(err) {
   if (err.status === 401) return "Jeton refusé : il est invalide ou expiré.";
   if (err.status === 403) return "Accès refusé : vérifie les permissions du jeton (Contents : Read and write).";
   if (err.status === 404) return "Dépôt ou fichier introuvable : vérifie le nom du dépôt et que le jeton y a accès.";
-  if (err.status === 409) return "Le fichier a changé sur GitHub entre-temps. Recharge la page pour récupérer la dernière version.";
+  if (err.status === 409 || err.status === 422) return "Les fichiers ont changé sur GitHub entre-temps. Recharge la page pour récupérer la dernière version (rien n'a été enregistré).";
   if (err.message === "Failed to fetch") return "Impossible de joindre GitHub : vérifie ta connexion.";
   return err.message;
 }
@@ -730,8 +821,8 @@ async function loadAll() {
   const file = (path) => gh(`/repos/${cfg.repo}/contents/${path}?ref=${encodeURIComponent(branch)}`);
   const optional = (p) => p.catch((e) => { if (e.status === 404) return null; throw e; }); // fichier absent : pas une erreur
   // Les fichiers sont lus en même temps : la page se charge plus vite.
-  const [ff, rf, fl, sf, sec] = await Promise.all([
-    optional(file(FEEDS_PATH)), file(RELAYS_PATH), optional(file(FILTERS_PATH)), file(SETTINGS_PATH),
+  const [ff, rf, fl, sf, nf, sec] = await Promise.all([
+    optional(file(FEEDS_PATH)), file(RELAYS_PATH), optional(file(FILTERS_PATH)), file(SETTINGS_PATH), optional(file(NOSTR_PATH)),
     gh(`/repos/${cfg.repo}/actions/secrets?per_page=100`).catch(() => null)]);
   fileSha = ff ? ff.sha : null; savedText = ff ? decodeB64(ff.content) : "";
   parseFeeds(savedText);
@@ -743,17 +834,31 @@ async function loadAll() {
   settingsSha = sf.sha; parseSettings(decodeB64(sf.content));
   settingsSaved = serializeSettings(); freqSaved = freq; tokenExpSaved = tokenExp;
   renderSettingsInputs();
+  nostrSha = nf ? nf.sha : null; nostrRepo = nf ? decodeB64(nf.content) : ""; // absent : créé au premier changement
+  parseNostr(nostrRepo); nostrSaved = serializeNostr();
   secretNames = sec ? new Set((sec.secrets || []).map((x) => x.name)) : null;
   loaded = true;
   loadRuns();
   loadEtat();
 }
 
-async function putFile(path, text, sha, message) {
-  const body = { message, content: encodeB64(text), branch };
-  if (sha) body.sha = sha;
-  const res = await gh(`/repos/${cfg.repo}/contents/${path}`, { method: "PUT", body: JSON.stringify(body) });
-  return res.content.sha;
+// Enregistre plusieurs fichiers en UN SEUL commit (actus-rss ne voit jamais un enregistrement à moitié fait).
+// known : version connue de chaque fichier ; si l'un a changé sur GitHub entre-temps, rien n'est écrit (409).
+async function commitFiles(changes, known, message) {
+  const repo = `/repos/${cfg.repo}/git`;
+  const head = (await gh(`${repo}/ref/heads/${encodeURIComponent(branch)}`)).object.sha;
+  const baseTree = (await gh(`${repo}/commits/${head}`)).tree.sha;
+  const current = (await gh(`${repo}/trees/${baseTree}`)).tree;
+  for (const path of Object.keys(changes)) {
+    const entry = current.find((e) => e.path === path);
+    if ((entry ? entry.sha : null) !== (known[path] || null)) { const err = new Error("conflit"); err.status = 409; throw err; }
+  }
+  const tree = await gh(`${repo}/trees`, { method: "POST", body: JSON.stringify({ base_tree: baseTree,
+    tree: Object.entries(changes).map(([path, content]) => ({ path, mode: "100644", type: "blob", content })) }) });
+  const commit = await gh(`${repo}/commits`, { method: "POST", body: JSON.stringify({ message, tree: tree.sha, parents: [head] }) });
+  await gh(`${repo}/refs/heads/${encodeURIComponent(branch)}`, { method: "PATCH", body: JSON.stringify({ sha: commit.sha }) });
+  const shas = {}; for (const e of tree.tree) shas[e.path] = e.sha;
+  return shas;
 }
 
 async function save() {
@@ -761,26 +866,21 @@ async function save() {
   if (settingsDirty() && settingsError()) { notify(settingsError(), "error"); return; }
   $("btn-save").disabled = true; $("btn-save").textContent = "Enregistrement…";
   try {
-    if (feedsDirty()) {
-      const text = serializeFeeds();
-      fileSha = await putFile(FEEDS_PATH, text, fileSha, "actus-rss (administration) : mise à jour des flux");
-      savedText = text;
-    }
-    if (relaysDirty()) {
-      const text = serializeRelays();
-      relaysSha = await putFile(RELAYS_PATH, text, relaysSha, "actus-rss (administration) : mise à jour des relais");
-      relaysSaved = text;
-    }
-    if (filtersDirty()) {
-      const text = serializeFilters();
-      filtersSha = await putFile(FILTERS_PATH, text, filtersSha, "actus-rss (administration) : mise à jour des filtres");
-      filtersSaved = text;
-    }
-    if (settingsDirty()) {
-      const text = serializeSettings();
-      settingsSha = await putFile(SETTINGS_PATH, text, settingsSha, "actus-rss (administration) : mise à jour des réglages");
-      settingsSaved = text; freqSaved = freq; tokenExpSaved = tokenExp;
-    }
+    const changes = {}, labels = [];
+    if (feedsDirty()) { changes[FEEDS_PATH] = serializeFeeds(); labels.push("flux"); }
+    if (relaysDirty()) { changes[RELAYS_PATH] = serializeRelays(); labels.push("relais"); }
+    if (filtersDirty()) { changes[FILTERS_PATH] = serializeFilters(); labels.push("filtres"); }
+    if (settingsDirty()) { changes[SETTINGS_PATH] = serializeSettings(); labels.push("réglages"); }
+    // nostr.txt : écrit s'il a changé, ou pour retirer des consignes déjà appliquées
+    const nostrOut = serializeNostr(true);
+    if (nostrDirty() || (nostrSha && nostrOut !== nostrRepo)) { changes[NOSTR_PATH] = nostrOut; labels.push("comptes Nostr"); }
+    const shas = await commitFiles(changes, { [FEEDS_PATH]: fileSha, [RELAYS_PATH]: relaysSha, [FILTERS_PATH]: filtersSha,
+      [SETTINGS_PATH]: settingsSha, [NOSTR_PATH]: nostrSha }, "actus-rss (administration) : mise à jour des " + labels.join(", "));
+    if (changes[FEEDS_PATH]) { fileSha = shas[FEEDS_PATH]; savedText = changes[FEEDS_PATH]; }
+    if (changes[RELAYS_PATH]) { relaysSha = shas[RELAYS_PATH]; relaysSaved = changes[RELAYS_PATH]; }
+    if (changes[FILTERS_PATH]) { filtersSha = shas[FILTERS_PATH]; filtersSaved = changes[FILTERS_PATH]; }
+    if (changes[SETTINGS_PATH]) { settingsSha = shas[SETTINGS_PATH]; settingsSaved = changes[SETTINGS_PATH]; freqSaved = freq; tokenExpSaved = tokenExp; }
+    if (changes[NOSTR_PATH]) { nostrSha = shas[NOSTR_PATH]; nostrRepo = changes[NOSTR_PATH]; parseNostr(nostrRepo); nostrSaved = serializeNostr(); }
     notify("Enregistré. Les changements s'appliqueront au prochain lancement d'actus-rss.", "ok");
   } catch (e) {
     notify(explain(e), "error");
@@ -811,7 +911,7 @@ function launchKindFor(run) {
   } catch (e) { return null; }
 }
 async function launch(kind) {
-  if (kind === "publier" && !confirm("Publier maintenant les nouveaux articles de tous les comptes ?")) return;
+  if (kind === "publier" && !confirm("Publier maintenant les nouveaux articles de tous les groupes ?")) return;
   if (isDirty() && !confirm("Des modifications ne sont pas enregistrées : le lancement utilisera la version enregistrée sur GitHub. Continuer ?")) return;
   const btns = ["btn-run-analyse", "btn-run-apercu", "btn-run-publier"].map($);
   btns.forEach((b) => (b.disabled = true));
@@ -836,9 +936,10 @@ async function loadEtat() {
   const raw = (name) => gh(`/repos/${cfg.repo}/contents/${name}?ref=etat`, { headers: { "Accept": "application/vnd.github.raw+json" } }).catch(() => null);
   const [st, ex] = await Promise.all([raw("state.json"), raw("exclus.json")]);
   npubs = (st && st._npub) || {}; activity = (st && st._activite) || {};
+  consignesFaites = (st && st._consignes_faites) || [];
   loadProfiles();
   journal = ex && typeof ex === "object" ? ex : {};
-  if (loaded) { renderAccounts(); renderActivity(); }
+  if (loaded) { renderAccounts(); renderNostr(); renderActivity(); }
 }
 async function loadRuns() {
   const path = `/repos/${cfg.repo}/actions/workflows/${WORKFLOW_FILE}/runs?per_page=5`;
@@ -892,13 +993,14 @@ function feedsDirty() { return serializeFeeds() !== savedText; }
 function relaysDirty() { return serializeRelays() !== relaysSaved; }
 function settingsDirty() { return serializeSettings() !== settingsSaved; }
 function filtersDirty() { return serializeFilters() !== filtersSaved; }
-function isDirty() { return loaded && (feedsDirty() || relaysDirty() || settingsDirty() || filtersDirty()); }
+function isDirty() { return loaded && (feedsDirty() || relaysDirty() || settingsDirty() || filtersDirty() || nostrDirty()); }
 function changeCount() {
   let n = 0;
   if (feedsDirty()) n += Math.max(1, diffCount(feeds.map(feedLine), savedFeedLines()));
   if (relaysDirty()) n += Math.max(1, diffCount(relays.map(relayLine), savedRelayLines()));
   if (filtersDirty()) n += Math.max(1, diffCount(currentFilterLines(), savedFilterLines()));
   if (settingsDirty()) n += 1;
+  if (nostrDirty() && !feedsDirty()) n += 1; // un renommage modifie déjà feeds.txt : compté une fois
   return n;
 }
 
@@ -910,7 +1012,8 @@ function updateSavebar() {
     const n = changeCount();
     $("savebar-text").replaceChildren(el("b", {}, n + (n > 1 ? " modifications" : " modification")), " non enregistrée" + (n > 1 ? "s" : ""));
   }
-  $("dot-comptes").classList.toggle("hidden", !feedsDirty());
+  $("dot-groupes").classList.toggle("hidden", !feedsDirty() && !Object.keys(groupNostr).some((g) => groupNostr[g] !== savedGroupNostr[g]));
+  $("dot-nostr").classList.toggle("hidden", nostrAccounts.join() === savedNostrAccounts.join());
   $("dot-filtres").classList.toggle("hidden", !filtersDirty());
   $("dot-reglages").classList.toggle("hidden", !(relaysDirty() || settingsDirty()));
   $("s-freq").style.backgroundColor = freq !== freqSaved ? "var(--warn-bg)" : "";
@@ -969,14 +1072,21 @@ function loadProfiles() {
       const photo = /^https:\/\/\S+$/.test(c.picture || "") ? c.picture : "";
       newest[ev.pubkey] = ev.created_at;
       profiles[byHex[ev.pubkey]] = { nom, photo };
-      renderAccounts();
+      renderAccounts(); renderNostr();
     };
     ws.onerror = () => { clearTimeout(stop); };
   }
 }
-function avatar(account) {
-  const p = profiles[npubs[account]];
-  const box = el("div", { class: "av" });
+// npub d'un compte Nostr : notée par actus-rss pour chaque groupe qui publie dessus
+function nostrNpub(account) {
+  for (const g of groupsOf(account)) if (npubs[g]) return npubs[g];
+  return npubs[account] || null;
+}
+const GROUP_PATHS = ["M4 6h16", "M4 12h16", "M4 18h10"];
+function groupIcon() { return el("div", { class: "av grp" }, svgIcon(GROUP_PATHS)); }
+function avatar(account, cls) {
+  const p = profiles[nostrNpub(account)];
+  const box = el("div", { class: cls || "av" });
   if (p && p.photo) {
     const img = el("img", { src: p.photo, alt: "", referrerpolicy: "no-referrer", loading: "lazy" });
     img.addEventListener("error", () => img.replaceWith(sectionIcon("compte"))); // photo introuvable : le robot
@@ -984,12 +1094,21 @@ function avatar(account) {
   } else box.append(sectionIcon("compte"));
   return box;
 }
+function profileName(account) { const p = profiles[nostrNpub(account)]; return p && p.nom ? p.nom : ""; }
+// Ligne « Publie sur … » d'un groupe : compte Nostr choisi (photo, nom, clé) ou « non publié »
+function pubRow(group) {
+  const account = nostrOf(group);
+  if (!account) return el("div", { class: "pubrow" }, el("span", { class: "badge neutral" }, "non publié"), el("span", { class: "muted" }, "Aucun compte Nostr"));
+  const nom = profileName(account);
+  return el("div", { class: "pubrow" }, avatar(account, "mini"),
+    el("span", {}, "Publie sur ", el("b", {}, nom || account), nom ? el("span", { class: "mono" }, " (" + account + ")") : null),
+    keyIcon(account));
+}
 function npubLine(account) {
-  const npub = npubs[account];
-  if (!npub) return el("div", { class: "npub none" }, "Compte Nostr associé bientôt affiché ici");
-  const p = profiles[npub];
-  const label = p && p.nom ? p.nom : npub.slice(0, 12) + "…" + npub.slice(-6);
-  const b = el("button", { type: "button", class: "npub" + (p && p.nom ? " pname" : ""), title: "Copier la npub" }, label);
+  const npub = nostrNpub(account);
+  if (!npub) return el("div", { class: "npub none" }, "npub affichée après la première publication");
+  // Le nom du profil est le titre de la carte : ici, la npub raccourcie (touchée : copiée en entier)
+  const b = el("button", { type: "button", class: "npub", title: "Copier la npub" }, npub.slice(0, 12) + "…" + npub.slice(-6));
   b.addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(npub); notify("npub de " + account + " copiée.", "ok"); }
     catch (e) { prompt("npub de " + account + " :", npub); }
@@ -1022,7 +1141,7 @@ function renderAccounts() {
       const arrow = (paths, step, label, off) => el("button", { type: "button", class: "move", "aria-label": label + " " + acc,
         ...(off ? { disabled: "" } : {}), onclick: () => moveAccount(acc, step) }, svgIcon(paths));
       list.append(el("div", { class: "card compact" }, el("div", { class: "head" },
-        avatar(acc),
+        groupIcon(),
         el("div", { class: "grow" }, el("div", { class: "name" }, acc), el("div", { class: "muted small" }, n > 1 ? n + " flux" : "1 flux")),
         arrow(["M6 15l6-6 6 6"], -1, "Monter", k === 0),
         arrow(["M6 9l6 6 6-6"], 1, "Descendre", k === accounts.length - 1))));
@@ -1034,18 +1153,12 @@ function renderAccounts() {
     const items = feeds.map((f, i) => ({ f, i })).filter((x) => x.f.account === acc);
     const card = el("div", { class: "card" });
     card.append(el("div", { class: "head" },
-      avatar(acc),
-      el("div", { class: "grow" }, el("div", { class: "name" }, acc,
-          inclusionOn.includes(acc) ? el("span", { class: "badge ok", style: "margin-left:6px" }, "inclusion") : null),
-        el("div", { class: "meta" }, el("span", { class: "mono" }, secretNameFor(acc)), keyIcon(acc)),
-        npubLine(acc)),
-      el("button", { type: "button", class: "edit", "aria-label": "Modifier le compte " + acc,
+      groupIcon(),
+      el("div", { class: "grow", style: "align-self:center" }, el("div", { class: "name" }, acc,
+          inclusionOn.includes(acc) ? el("span", { class: "badge ok", style: "margin-left:6px" }, "inclusion") : null)),
+      el("button", { type: "button", class: "edit", "aria-label": "Modifier le groupe " + acc,
         onclick: () => openForm({ mode: "account-rename", account: acc }) }, svgIcon(PEN_PATHS))));
-    if (secretNames !== null && !secretNames.has(secretNameFor(acc))) {
-      card.append(el("div", { class: "notice warn", style: "margin:10px 0 0" },
-        "Crée le secret ", el("span", { class: "mono" }, secretNameFor(acc)),
-        " (Settings → Secrets and variables → Actions) avec la clé nsec de ce compte, sinon il ne publiera pas."));
-    }
+    card.append(pubRow(acc));
     const box = el("div", { class: "feeds" });
     for (const { f, i } of items) {
       const tags = f.tags.split(/\s+/).filter(Boolean);
@@ -1069,16 +1182,37 @@ function renderAccounts() {
   inv.classList.toggle("hidden", invalidLines.length === 0);
   if (invalidLines.length) {
     inv.append(el("div", { class: "notice warn", style: "margin:0 0 8px" },
-      invalidLines.length + " ligne(s) de feeds.txt ne respectent pas le format « adresse compte emoji #hashtags ». Elles sont conservées en commentaire à l'enregistrement :"));
+      invalidLines.length + " ligne(s) de feeds.txt ne respectent pas le format « adresse groupe emoji #hashtags ». Elles sont conservées en commentaire à l'enregistrement :"));
     for (const l of invalidLines) inv.append(el("div", { class: "url muted small" }, l));
   }
+}
+
+function renderNostr() {
+  const box = $("nostr-accounts"); box.replaceChildren();
+  if (!nostrAccounts.length) box.append(el("div", { class: "card muted" }, "Aucun compte Nostr pour l'instant. Commence par « Nouveau compte Nostr »."));
+  nostrAccounts.forEach((account, i) => {
+    const nom = profileName(account), groups = groupsOf(account), secret = secretNameFor(account);
+    const card = el("div", { class: "card" }, el("div", { class: "head" },
+      avatar(account),
+      el("div", { class: "grow" }, el("div", { class: "name" }, nom || account),
+        el("div", { class: "meta" }, el("span", { class: "mono" }, (nom ? account + " · " : "") + secret), keyIcon(account)),
+        npubLine(account)),
+      el("button", { type: "button", class: "edit", "aria-label": "Modifier le compte Nostr " + account,
+        onclick: () => openForm({ mode: "nostr-edit", index: i }) }, svgIcon(PEN_PATHS))));
+    if (secretNames !== null && !secretNames.has(secret))
+      card.append(el("div", { class: "notice warn", style: "margin:10px 0 0" }, "Crée le secret ", el("span", { class: "mono" }, secret),
+        " dans GitHub avec la clé nsec de ce compte, sinon ses groupes ne publieront pas."));
+    card.append(el("div", { class: "muted small", style: "margin-top:10px" }, groups.length ? "Groupes qui publient sur ce compte" : "Aucun groupe ne publie sur ce compte."));
+    if (groups.length) card.append(el("div", { class: "gchips" }, ...groups.map((g) => el("span", { class: "badge neutral" }, g))));
+    box.append(card);
+  });
 }
 
 function renderFilters() {
   const box = $("filters"); box.replaceChildren();
   const saved = savedFilterLines();
   const commons = filters.filter((f) => !f.compte);
-  // Une carte « Tous les flux », puis une carte par compte (comptes des flux, puis comptes cités seulement dans les filtres)
+  // Une carte « Tous les flux », puis une carte par groupe (groupes des flux, puis groupes cités seulement dans les filtres)
   const groups = ["", ...accountsInOrder()];
   for (const a of [...filters.map((f) => f.compte), ...inclusionOn]) if (a && !groups.includes(a)) groups.push(a);
   const rule = (f, cls) => [FIELD_LABELS[f.champ], el("span", { class: "mono filtre " + (cls || "") }, f.texte)];
@@ -1088,24 +1222,24 @@ function renderFilters() {
   for (const g of groups) {
     const indexed = filters.map((f, i) => ({ f, i })).filter((x) => x.f.compte === g);
     const card = el("div", { class: "card", "data-group": g },
-      g ? sectionHead("compte", g, accountsInOrder().includes(g) ? "Filtres de ce compte" : "Compte absent de la liste des flux")
-        : sectionHead("tous", "Tous les flux", "S'appliquent à tous les comptes"));
+      g ? sectionHead("groupe", g, accountsInOrder().includes(g) ? "Filtres de ce groupe" : "Groupe absent de la liste des flux")
+        : sectionHead("tous", "Tous les flux", "S'appliquent à tous les groupes"));
     if (!g) {
       card.append(...(indexed.length ? rows(indexed) : [note("Aucun filtre commun.")]));
     } else {
       const incl = indexed.filter((x) => x.f.type === "seulement"), excl = indexed.filter((x) => x.f.type === "exclure");
       const on = inclusionOn.includes(g);
       if (on || incl.length) {
-        // Filtres d'inclusion : actifs (vert) ou en pause (gris, case décochée dans le compte)
+        // Filtres d'inclusion : actifs (vert) ou en pause (gris, case décochée dans le groupe)
         card.append(el("div", { class: "fgrp " + (on ? "in" : "paused") }, on ? "✓ Publier seulement si…" : "Publier seulement si… (en pause)"));
-        if (on && !incl.length) card.append(note("Aucune règle d'inclusion : le compte publie tous les articles non exclus.", "warn-text"));
-        else card.append(note(on ? "Au moins une de ces règles doit correspondre." : "La case « Filtres d'inclusion » du compte est décochée."));
+        if (on && !incl.length) card.append(note("Aucune règle d'inclusion : le groupe publie tous les articles non exclus.", "warn-text"));
+        else card.append(note(on ? "Au moins une de ces règles doit correspondre." : "La case « Filtres d'inclusion » du groupe est décochée."));
         card.append(...rows(incl, on ? "in" : "off"));
         card.append(el("div", { class: "fgrp out" }, "✕ Exclure si…"));
       }
-      card.append(...(excl.length ? rows(excl) : [note("Aucun filtre propre à ce compte.")]));
+      card.append(...(excl.length ? rows(excl) : [note("Aucun filtre propre à ce groupe.")]));
       if (commons.length) {
-        // Filtres communs : un interrupteur par règle pour l'appliquer ou non à ce compte
+        // Filtres communs : un interrupteur par règle pour l'appliquer ou non à ce groupe
         const active = commons.filter((c) => !isIgnored(g, c)).length;
         const det = el("details", { class: "common" },
           el("summary", {}, `Filtres communs (${active} actif${active > 1 ? "s" : ""} sur ${commons.length})`),
@@ -1118,7 +1252,7 @@ function renderFilters() {
             return el("div", { class: "item ro" + (offNow !== offSaved ? " changed" : "") },
               el("div", { class: "grow line" }, ...rule(c, offNow ? "off" : "")), sw);
           }),
-          note("Les règles communes se modifient dans « Tous les flux ». Ici, on choisit seulement si elles s'appliquent à ce compte."));
+          note("Les règles communes se modifient dans « Tous les flux ». Ici, on choisit seulement si elles s'appliquent à ce groupe."));
         if (openCommons.has(g)) det.open = true;
         det.addEventListener("toggle", () => { det.open ? openCommons.add(g) : openCommons.delete(g); });
         card.append(det);
@@ -1155,8 +1289,13 @@ function parisDay(d) { // AAAA-MM-JJ à l'heure de Paris, comme actus-rss
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 }
 function plural(n, one, many) { return n + " " + (n > 1 ? many : one); }
+function keyMissing(acc, a) {
+  const account = nostrOf(acc);
+  return account && ((secretNames !== null && !secretNames.has(secretNameFor(account))) || (a && a.lancement && a.lancement.cle_manquante));
+}
 function activityStatus(acc, a) {
-  const missingKey = (secretNames !== null && !secretNames.has(secretNameFor(acc))) || (a && a.lancement && a.lancement.cle_manquante);
+  if (!nostrOf(acc)) return "";
+  const missingKey = keyMissing(acc, a);
   if (missingKey) return "r";
   if (!a || !a.lancement) return "";
   if ((a.lancement.flux_erreur || []).length) return "r";
@@ -1168,15 +1307,15 @@ function renderActivity() {
   box.replaceChildren();
   if (activity === null) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Chargement…")); return; }
   const accounts = accountsInOrder();
-  if (!accounts.length) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Aucun compte.")); return; }
+  if (!accounts.length) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Aucun groupe.")); return; }
   const today = parisDay(new Date());
   for (const acc of accounts) {
     const a = activity[acc] || null;
     const st = activityStatus(acc, a);
     const day = (a && a.jours && a.jours[today]) || { notes: 0, exclus: 0, doublons: 0, max: 0 };
     let sub;
-    if (st === "r" && ((secretNames !== null && !secretNames.has(secretNameFor(acc))) || (a && a.lancement && a.lancement.cle_manquante)))
-      sub = "clé manquante · compte ignoré";
+    if (!nostrOf(acc)) sub = "non publié · aucun compte Nostr";
+    else if (keyMissing(acc, a)) sub = "clé manquante · groupe ignoré";
     else if (!a || !a.lancement) sub = "pas encore d'activité enregistrée";
     else sub = (a.derniere ? "dernière note " + fmtTime(new Date(a.derniere * 1000).toISOString()) : "aucune note")
       + " · " + plural(day.notes, "note", "notes") + " aujourd'hui";
@@ -1192,11 +1331,15 @@ function renderActivity() {
 function activityDetail(acc, a, today) {
   const det = el("div", { class: "adet" });
   const lanc = a && a.lancement;
-  if ((secretNames !== null && !secretNames.has(secretNameFor(acc))) || (lanc && lanc.cle_manquante)) {
-    det.append(el("div", { class: "alert r" }, "Crée le secret " + secretNameFor(acc) + " pour que ce compte publie."));
+  if (!nostrOf(acc)) {
+    det.append(el("div", { class: "muted small", style: "padding-top:8px" }, "Ce groupe n'est relié à aucun compte Nostr : il ne publie pas. Choisis un compte dans son formulaire (le crayon)."));
     return det;
   }
-  if (!lanc) { det.append(el("div", { class: "muted small", style: "padding-top:8px" }, "L'activité s'affichera après la prochaine publication de ce compte.")); return det; }
+  if (keyMissing(acc, a)) {
+    det.append(el("div", { class: "alert r" }, "Crée le secret " + secretNameFor(nostrOf(acc)) + " pour que le compte Nostr « " + nostrOf(acc) + " » publie."));
+    return det;
+  }
+  if (!lanc) { det.append(el("div", { class: "muted small", style: "padding-top:8px" }, "L'activité s'affichera après la prochaine publication de ce groupe.")); return det; }
   // Notes par jour (7 derniers jours, aujourd'hui à droite)
   const days = [];
   for (let i = 6; i >= 0; i--) { const d = new Date(Date.now() - i * 864e5); days.push({ key: parisDay(d), d }); }
@@ -1303,6 +1446,7 @@ function render() {
   $("repo-label").textContent = cfg.repo + " · " + freqLabel(freqSaved);
   $("conn-repo").textContent = cfg.repo;
   renderAccounts();
+  renderNostr();
   renderFilters();
   renderRelays();
   renderToken();
@@ -1311,7 +1455,8 @@ function render() {
 }
 
 function showTab(name) {
-  if (!["comptes", "filtres", "reglages", "suivi"].includes(name)) name = "comptes";
+  if (name === "comptes") name = "groupes"; // ancien nom de l'onglet (liens enregistrés)
+  if (!["groupes", "filtres", "nostr", "reglages", "suivi"].includes(name)) name = "groupes";
   currentTab = name;
   for (const t of document.querySelectorAll(".tab")) {
     const on = t.dataset.tab === name;
@@ -1336,13 +1481,25 @@ function openForm(state) {
   const isRelay = state.mode.startsWith("relay");
   const isFilter = state.mode.startsWith("filter");
   const isExp = state.mode === "token-exp";
+  const isNostr = state.mode.startsWith("nostr");
+  const isGroup = state.mode === "account-new" || isAccountOnly;
   const titles = { "token-exp": "Expiration du jeton", "feed-new": "Ajouter un flux à « " + (state.account || "") + " »", "feed-edit": "Modifier le flux",
-                   "account-new": "Nouveau compte", "account-rename": "Modifier le compte",
+                   "account-new": "Nouveau groupe", "account-rename": "Modifier le groupe",
+                   "nostr-new": "Nouveau compte Nostr", "nostr-edit": "Modifier le compte Nostr",
                    "relay-new": "Ajouter un relais", "relay-edit": "Modifier le relais",
                    "filter-new": "Ajouter un filtre", "filter-edit": "Modifier le filtre" };
   $("form-title").textContent = titles[state.mode];
-  $("form-feed-wrap").classList.toggle("hidden", isAccountOnly || isRelay || isFilter || isExp);
-  $("form-account-wrap").classList.toggle("hidden", state.mode === "feed-new" || isRelay || isFilter || isExp);
+  $("form-feed-wrap").classList.toggle("hidden", isAccountOnly || isRelay || isFilter || isExp || isNostr);
+  $("form-account-wrap").classList.toggle("hidden", state.mode === "feed-new" || isRelay || isFilter || isExp || isNostr);
+  $("form-nostr-wrap").classList.toggle("hidden", !isNostr);
+  $("f-nname").value = state.mode === "nostr-edit" ? nostrAccounts[state.index] : "";
+  // Groupe : liste des comptes Nostr, plus « Aucun »
+  $("f-gnostr-wrap").classList.toggle("hidden", !isGroup);
+  if (isGroup) {
+    $("f-gnostr").replaceChildren(...nostrAccounts.map((n) => el("option", { value: n }, profileName(n) ? profileName(n) + " (" + n + ")" : n)),
+      el("option", { value: "" }, "Aucun : ne rien publier"));
+    $("f-gnostr").value = isAccountOnly ? (nostrOf(state.account) || "") : "";
+  }
   $("form-exp-wrap").classList.toggle("hidden", !isExp);
   $("f-exp").value = tokenExp;
   $("form-relay-wrap").classList.toggle("hidden", !isRelay);
@@ -1352,7 +1509,7 @@ function openForm(state) {
     const sel = $("f-fcompte"); sel.replaceChildren(el("option", { value: "" }, "Tous les flux"));
     const accs = accountsInOrder();
     if (fl.compte && !accs.includes(fl.compte)) accs.push(fl.compte);
-    for (const a of accs) sel.append(el("option", { value: a }, "Compte " + a));
+    for (const a of accs) sel.append(el("option", { value: a }, "Groupe " + a));
     sel.value = fl.compte; $("f-fchamp").value = fl.champ; $("f-ftexte").value = fl.texte;
     $("f-fincl").checked = fl.type === "seulement";
     syncFilterForm();
@@ -1363,13 +1520,13 @@ function openForm(state) {
   $("f-relay").value = r ? r.url : "";
   $("f-relay-on").checked = r ? r.on : true;
   $("f-account").value = f ? f.account : (state.account || "");
-  // Modifier un flux : liste des comptes existants (+ « Nouveau compte… » qui fait apparaître le champ texte)
+  // Modifier un flux : liste des groupes existants (+ « Nouveau groupe… » qui fait apparaître le champ texte)
   const pick = state.mode === "feed-edit";
   const sel = $("f-account-sel");
   sel.classList.toggle("hidden", !pick);
   if (pick) {
     sel.replaceChildren(...accountsInOrder().map((a) => el("option", { value: a }, a)),
-      el("option", { value: "__nouveau__" }, "Nouveau compte…"));
+      el("option", { value: "__nouveau__" }, "Nouveau groupe…"));
     sel.value = f.account;
   }
   syncAccountField();
@@ -1378,21 +1535,21 @@ function openForm(state) {
   $("f-tags").value = f ? f.tags : "";
   $("f-max").value = f ? f.max : "";
   $("f-cat").checked = f ? f.cat : true;
-  $("btn-delete").classList.toggle("hidden", !(state.mode === "feed-edit" || isAccountOnly || state.mode === "relay-edit" || state.mode === "filter-edit" || (isExp && tokenExp)));
-  $("btn-delete").textContent = isAccountOnly ? "Supprimer le compte" : isExp ? "Effacer la date" : "Supprimer";
+  $("btn-delete").classList.toggle("hidden", !(state.mode === "feed-edit" || isAccountOnly || state.mode === "nostr-edit" || state.mode === "relay-edit" || state.mode === "filter-edit" || (isExp && tokenExp)));
+  $("btn-delete").textContent = isAccountOnly ? "Supprimer le groupe" : state.mode === "nostr-edit" ? "Supprimer le compte" : isExp ? "Effacer la date" : "Supprimer";
   $("form-error").textContent = "";
-  updateSecretHint();
+  updateSecretHint(); updateNostrHint();
   $("overlay").classList.remove("hidden");
-  setTimeout(() => (isExp ? $("f-exp") : isFilter ? $("f-ftexte") : isRelay ? $("f-relay") : (state.mode === "feed-new" || state.mode === "feed-edit") ? $("f-url") : $("f-account")).focus(), 50);
+  setTimeout(() => (isNostr ? $("f-nname") : isExp ? $("f-exp") : isFilter ? $("f-ftexte") : isRelay ? $("f-relay") : (state.mode === "feed-new" || state.mode === "feed-edit") ? $("f-url") : $("f-account")).focus(), 50);
 }
-// Formulaire d'un filtre : la case « Règle d'inclusion » n'existe que pour un compte
+// Formulaire d'un filtre : la case « Règle d'inclusion » n'existe que pour un groupe
 function syncFilterForm() {
   const forAccount = $("f-fcompte").value !== "";
   if (!forAccount) $("f-fincl").checked = false;
   $("f-fincl-wrap").classList.toggle("hidden", !forAccount);
   const where = { url: "l'URL", titre: "le titre", categorie: "les catégories" }[$("f-fchamp").value];
   $("f-fhelp").textContent = $("f-fincl").checked
-    ? "L'article est publié seulement si ce texte apparaît dans " + where + " (ou s'il correspond à une autre règle d'inclusion du compte)."
+    ? "L'article est publié seulement si ce texte apparaît dans " + where + " (ou s'il correspond à une autre règle d'inclusion du groupe)."
     : "Un article est exclu si ce texte apparaît dans " + where + ". Il est mémorisé sans être publié.";
 }
 function syncAccountField() {
@@ -1410,10 +1567,17 @@ function accountValue() {
 function closeForm() { $("overlay").classList.add("hidden"); editing = null; }
 function updateSecretHint() {
   const v = accountValue();
-  let hint = v ? "Secret GitHub de ce compte : " + secretNameFor(v) : "Lettres minuscules, chiffres, - ou _.";
+  let hint = "Lettres minuscules, chiffres, - ou _.";
   if (editing && editing.mode === "account-rename" && v && v !== editing.account)
-    hint += ". Après renommage, crée ce nouveau secret ; les articles déjà parus seront mémorisés sans être republiés.";
+    hint += " Le groupe garde ses filtres, sa mémoire et son activité : aucun article ne sera republié.";
   $("f-secret-hint").textContent = hint;
+}
+function updateNostrHint() {
+  const v = $("f-nname").value.trim().toLowerCase();
+  let hint = v ? "Secret GitHub de ce compte : " + secretNameFor(v) + " (avec la clé nsec du compte)." : "Lettres minuscules, chiffres, - ou _.";
+  if (editing && editing.mode === "nostr-edit" && v && v !== nostrAccounts[editing.index])
+    hint += " Renommer le compte change le nom de son secret : crée ce nouveau secret dans GitHub, avec la même clé nsec.";
+  $("f-nhint").textContent = hint;
 }
 
 function submitForm() {
@@ -1424,6 +1588,19 @@ function submitForm() {
   const max = $("f-max").value.trim();
   const tags = $("f-tags").value.trim().split(/\s+/).map((t) => t.replace(/^#/, "")).filter(Boolean).join(" ");
   const m = editing.mode;
+  if (m === "nostr-new" || m === "nostr-edit") {
+    const name = $("f-nname").value.trim().toLowerCase();
+    const old = m === "nostr-edit" ? nostrAccounts[editing.index] : null;
+    if (!ACCOUNT_RE.test(name)) return err("Nom invalide : lettres minuscules, chiffres, - ou _ (40 caractères max).");
+    if (name === "aucun") return err("« aucun » est réservé : choisis un autre nom.");
+    if (name !== old && nostrAccounts.includes(name)) return err("Ce compte Nostr existe déjà.");
+    if (old === null) nostrAccounts.push(name);
+    else {
+      nostrAccounts[editing.index] = name;
+      for (const g of Object.keys(groupNostr)) if (groupNostr[g] === old) groupNostr[g] = name; // ses groupes suivent
+    }
+    closeForm(); render(); return;
+  }
   if (m === "token-exp") {
     const v = $("f-exp").value;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) return err("Choisis une date.");
@@ -1446,7 +1623,7 @@ function submitForm() {
     if (m === "filter-edit") filters[editing.index] = item; else filters.push(item);
     let msg = "";
     if (item.type === "seulement" && !inclusionOn.includes(item.compte)) {
-      inclusionOn.push(item.compte); msg = "Filtres d'inclusion activés pour le compte " + item.compte + ".";
+      inclusionOn.push(item.compte); msg = "Filtres d'inclusion activés pour le groupe " + item.compte + ".";
     }
     closeForm(); render(); if (msg) notify(msg, "ok"); return;
   }
@@ -1462,30 +1639,44 @@ function submitForm() {
   }
 
   if (m !== "feed-new" && !ACCOUNT_RE.test(account))
-    return err("Nom de compte invalide : lettres minuscules, chiffres, - ou _ (40 caractères max).");
+    return err("Nom de groupe invalide : lettres minuscules, chiffres, - ou _ (40 caractères max).");
   if (m !== "feed-new" && RESERVED.includes(account)) return err("« " + account + " » est réservé aux filtres : choisis un autre nom.");
+  // Un nom qui attend encore un renommage ne peut pas être réutilisé (sa mémoire partirait au mauvais groupe)
+  const reserved = (name) => pendingOldNames().includes(name) && !(m === "account-rename" && renamedFrom[editing.account] === name);
+  if (m !== "feed-new" && account !== (editing.account || "") && reserved(account))
+    return err("« " + account + " » vient d'être renommé : ce nom sera libre après le prochain lancement d'actus-rss.");
   if (m === "account-rename") {
     const old = editing.account;
-    if (account !== old && accountsInOrder().includes(account)) return err("Ce compte existe déjà.");
-    // Le compte emporte ses flux, ses filtres et son réglage d'inclusion
+    if (account !== old && accountsInOrder().includes(account)) return err("Ce groupe existe déjà.");
+    // Le groupe emporte ses flux, ses filtres, son réglage d'inclusion et son compte Nostr ;
+    // sa mémoire suivra grâce à la consigne de renommage écrite dans nostr.txt
     for (const f of feeds) if (f.account === old) f.account = account;
     for (const f of filters) if (f.compte === old) f.compte = account;
     inclusionOn = inclusionOn.filter((a) => a !== old);
     if ($("f-acc-incl").checked) inclusionOn.push(account);
+    if (account !== old) {
+      const origin = renamedFrom[old] || (savedGroupNames().includes(old) ? old : null);
+      delete renamedFrom[old];
+      if (origin && origin !== account) renamedFrom[account] = origin;
+      delete groupNostr[old];
+    }
+    groupNostr[account] = $("f-gnostr").value || null;
     closeForm(); render(); return;
   }
   if (!/^https?:\/\/\S+$/.test(url)) return err("L'adresse du flux doit commencer par https:// (sans espace).");
   if (/\s/.test(emoji) || /[A-Za-z0-9#]/.test(emoji)) return err("Mets un seul emoji (ou laisse vide).");
   if (tags.split(/\s+/).some((t) => /[#]/.test(t))) return err("Hashtags invalides.");
   if (max && !/^[1-9]\d*$/.test(max)) return err("Articles maximum : un nombre à partir de 1, ou vide pour tous.");
-  if (m === "account-new" && accountsInOrder().includes(account)) return err("Ce compte existe déjà : ajoute le flux depuis sa carte.");
+  if (m === "account-new" && accountsInOrder().includes(account)) return err("Ce groupe existe déjà : ajoute le flux depuis sa carte.");
   const target = m === "feed-new" ? editing.account : account;
   const dup = feeds.findIndex((f, i) => f.account === target && f.url === url && !(m === "feed-edit" && i === editing.index));
-  if (dup !== -1) return err("Ce flux est déjà dans ce compte.");
+  if (dup !== -1) return err("Ce flux est déjà dans ce groupe.");
+  if (m === "account-new") groupNostr[target] = $("f-gnostr").value || null;
+  else if (!accountsInOrder().includes(target)) groupNostr[target] = null; // groupe créé en déplaçant un flux : « aucun »
 
   const item = { account: target, emoji, url, tags, max, cat: $("f-cat").checked };
   if (m === "feed-edit" && feeds[editing.index].account !== target) {
-    // Flux déplacé vers un autre compte : il passe en fin de liste, l'ordre des comptes ne bouge pas
+    // Flux déplacé vers un autre groupe : il passe en fin de liste, l'ordre des groupes ne bouge pas
     feeds.splice(editing.index, 1); feeds.push(item);
   } else if (m === "feed-edit") feeds[editing.index] = item;
   else feeds.push(item);
@@ -1493,16 +1684,24 @@ function submitForm() {
 }
 
 function deleteFromForm() {
+  if (editing.mode === "nostr-edit") {
+    const account = nostrAccounts[editing.index], groups = groupsOf(account);
+    if (!confirm(`Supprimer le compte Nostr « ${account} » ?` + (groups.length ? ` Ses groupes (${groups.join(", ")}) passeront sur « Aucun » et ne publieront plus.` : "")
+        + " (Le secret GitHub et le profil Nostr ne sont pas supprimés.)")) return;
+    nostrAccounts.splice(editing.index, 1);
+    for (const g of groups) groupNostr[g] = null;
+    closeForm(); render(); return;
+  }
   if (editing.mode === "token-exp") { tokenExp = ""; closeForm(); render(); return; }
   if (editing.mode === "filter-edit") {
     if (!confirm("Supprimer ce filtre ?")) return;
     const [gone] = filters.splice(editing.index, 1);
     // Règle commune supprimée : les lignes « ignorer » qui la visaient n'ont plus d'objet
     if (!gone.compte) filters = filters.filter((f) => !(f.type === "ignorer" && sameRule(f, gone)));
-    // Dernière règle d'inclusion d'un compte : proposer de désactiver aussi le réglage
+    // Dernière règle d'inclusion d'un groupe : proposer de désactiver aussi le réglage
     if (gone.type === "seulement" && inclusionOn.includes(gone.compte)
         && !filters.some((f) => f.compte === gone.compte && f.type === "seulement")
-        && confirm("C'était la dernière règle d'inclusion. Désactiver aussi les filtres d'inclusion pour le compte " + gone.compte + " ?"))
+        && confirm("C'était la dernière règle d'inclusion. Désactiver aussi les filtres d'inclusion pour le groupe " + gone.compte + " ?"))
       inclusionOn = inclusionOn.filter((a) => a !== gone.compte);
     closeForm(); render(); return;
   }
@@ -1514,10 +1713,12 @@ function deleteFromForm() {
   if (editing.mode === "account-rename") {
     const acc = editing.account;
     const n = feeds.filter((f) => f.account === acc).length;
-    if (!confirm(`Supprimer le compte « ${acc} » et ${n > 1 ? "ses " + n + " flux" : "son flux"} de la liste ? (La clé Nostr n'est pas supprimée.)`)) return;
+    if (!confirm(`Supprimer le groupe « ${acc} » et ${n > 1 ? "ses " + n + " flux" : "son flux"} ? (Le compte Nostr n'est pas supprimé.)`)) return;
     feeds = feeds.filter((f) => f.account !== acc);
+    delete groupNostr[acc]; delete renamedFrom[acc];
+    instructions = instructions.filter((x) => !(x.type === "renommage" && x.b === acc)); // consigne devenue sans objet
     const nf = filters.filter((f) => f.compte === acc).length;
-    if ((nf || inclusionOn.includes(acc)) && confirm(`Supprimer aussi ${nf > 1 ? "les " + nf + " filtres" : "le filtre"} du compte « ${acc} » ?`)) {
+    if ((nf || inclusionOn.includes(acc)) && confirm(`Supprimer aussi ${nf > 1 ? "les " + nf + " filtres" : "le filtre"} du groupe « ${acc} » ?`)) {
       filters = filters.filter((f) => f.compte !== acc);
       inclusionOn = inclusionOn.filter((a) => a !== acc);
     }
@@ -1567,6 +1768,8 @@ $("btn-forget").addEventListener("click", () => {
   notify("Jeton supprimé de ce navigateur.", "ok");
 });
 $("btn-new-account").addEventListener("click", () => openForm({ mode: "account-new" }));
+$("btn-new-nostr").addEventListener("click", () => openForm({ mode: "nostr-new" }));
+$("f-nname").addEventListener("input", updateNostrHint);
 $("btn-reorder").addEventListener("click", () => { reorderMode = !reorderMode; renderAccounts(); });
 $("btn-new-relay").addEventListener("click", () => openForm({ mode: "relay-new" }));
 $("btn-run-analyse").addEventListener("click", () => launch("analyse"));
@@ -1583,7 +1786,7 @@ $("overlay").addEventListener("click", (e) => { if (e.target === $("overlay")) c
 $("btn-save").addEventListener("click", save);
 $("s-freq").addEventListener("change", () => { freq = $("s-freq").value; updateSavebar(); });
 
-$("btn-discard").addEventListener("click", () => { if (confirm("Annuler toutes les modifications non enregistrées ?")) { parseFeeds(savedText); parseRelays(relaysSaved); parseFilters(filtersSaved); parseSettings(settingsSaved); renderSettingsInputs(); render(); } });
+$("btn-discard").addEventListener("click", () => { if (confirm("Annuler toutes les modifications non enregistrées ?")) { parseFeeds(savedText); parseRelays(relaysSaved); parseFilters(filtersSaved); parseSettings(settingsSaved); parseNostr(nostrRepo); renderSettingsInputs(); render(); } });
 window.addEventListener("beforeunload", (e) => { if (isDirty()) { e.preventDefault(); e.returnValue = ""; } });
 
 for (const n of document.querySelectorAll(".si[data-icon]")) n.append(sectionIcon(n.dataset.icon));

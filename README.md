@@ -3,15 +3,19 @@
 Bot Nostr d'actualités : publie automatiquement les nouveaux articles de flux RSS
 sur un ou plusieurs comptes Nostr, à la fréquence de ton choix (20 minutes par défaut), avec GitHub Actions.
 
+Les flux sont rangés en **groupes de flux** (chacun avec ses filtres et sa mémoire), et chaque groupe
+publie sur un **compte Nostr** choisi. Plusieurs groupes peuvent publier sur le même compte.
+
 ## Fichiers
 
 | Fichier | Rôle |
 |---|---|
-| `feeds.txt` | les flux et le compte associé à chacun |
-| `relays.txt` | les relais de publication, communs à tous les comptes |
+| `feeds.txt` | les flux et le groupe de chacun |
+| `nostr.txt` | les comptes Nostr, et le compte Nostr de chaque groupe (facultatif) |
+| `relays.txt` | les relais de publication, communs à tous les groupes |
 | `settings.txt` | la fréquence de publication |
-| `filtres.txt` | les articles à ne pas publier, ou à publier seulement (compte par compte) |
-| `index.html` | la page d'administration (comptes, flux, publication, relais, filtres) |
+| `filtres.txt` | les articles à ne pas publier, ou à publier seulement (groupe par groupe) |
+| `index.html` | la page d'administration (groupes, filtres, comptes Nostr, réglages, suivi) |
 | `actus-rss.py` | le programme d'actus-rss |
 | `requirements.txt` | les bibliothèques à installer |
 | `.github/workflows/actus-rss.yml` | le lancement automatique (toutes les 10 minutes, publication selon `settings.txt`) |
@@ -20,8 +24,8 @@ sur un ou plusieurs comptes Nostr, à la fréquence de ton choix (20 minutes par
 
 ## Format de feeds.txt
 
-Une ligne par flux : adresse du flux, compte, emoji, hashtags, `max=N`, `categories=non`.
-Seuls l'adresse et le compte sont obligatoires.
+Une ligne par flux : adresse du flux, groupe, emoji, hashtags, `max=N`, `categories=non`.
+Seuls l'adresse et le groupe sont obligatoires.
 
 ```
 https://fr.euronews.com/rss monde 🇪🇺 #Euronews #actualites
@@ -55,6 +59,25 @@ jeton_expire: 2027-03-20
 - `jeton_expire` (facultatif) : date d'expiration du jeton de la page d'administration.
   La page affiche les jours restants et prévient 14 jours avant. actus-rss ignore cette ligne.
 
+## Format de nostr.txt
+
+Géré par la page d'administration (onglet Nostr, et compte Nostr dans le formulaire de chaque groupe).
+
+```
+compte france24                 un compte Nostr : sa clé est dans le secret NOSTR_NSEC_FRANCE24
+groupe france24 -> france24     le groupe france24 publie sur ce compte
+groupe france24-afp -> france24 un second groupe sur le même compte
+groupe essai -> aucun           ce groupe ne publie pas (Analyser et Aperçu restent possibles)
+renommage sport -> rugby        consigne : actus-rss déplace la mémoire du groupe renommé
+reprise essai 2026-12-27T15:00  consigne : retour de « aucun », articles présents mémorisés sans publication
+```
+
+- Sans `nostr.txt`, ou pour un groupe qui n'y figure pas, le groupe publie sur le compte Nostr de même nom.
+- Les consignes sont écrites par la page, appliquées une seule fois par actus-rss, puis retirées par la page.
+- Renommer un groupe conserve sa mémoire, ses filtres, son activité et son journal : aucun article republié.
+- Renommer un compte Nostr change le nom de son secret : crée le nouveau secret avec la même clé nsec.
+- La page enregistre tous les fichiers modifiés en un seul commit.
+
 ## Format de filtres.txt
 
 Une règle par ligne. Le texte est cherché dans l'URL (`url`), le titre (`titre`) ou les
@@ -63,24 +86,24 @@ catégories (`categorie`) de l'article. Majuscules et accents ne comptent pas.
 **Exclusions** : un article qui correspond est mémorisé sans être publié.
 
 ```
-url: /vidéo/                    pour tous les comptes : l'URL contient « /vidéo/ »
-titre: 🔴                       pour tous les comptes : le titre contient « 🔴 »
-lexpress url: /styles/          seulement pour le compte lexpress
+url: /vidéo/                    pour tous les groupes : l'URL contient « /vidéo/ »
+titre: 🔴                       pour tous les groupes : le titre contient « 🔴 »
+lexpress url: /styles/          seulement pour le groupe lexpress
 ```
 
-**Inclusions** (facultatives, compte par compte) : le compte ne publie que les articles qui
+**Inclusions** (facultatives, groupe par groupe) : le groupe ne publie que les articles qui
 correspondent à au moins une de ses règles `seulement`, puis applique les exclusions.
 
 ```
-rugby inclusion: oui            active les règles « seulement » du compte rugby
+rugby inclusion: oui            active les règles « seulement » du groupe rugby
 rugby seulement titre: rugby
 rugby seulement categorie: Rugby
 rugby ignorer url: /sport/      la règle commune « url: /sport/ » ne s'applique pas à rugby
 ```
 
-- Sans la ligne `inclusion: oui`, les règles `seulement` du compte sont en pause.
-- Avec `inclusion: oui` mais aucune règle `seulement`, le compte publie normalement.
-- `seulement`, `ignorer` et `inclusion` ne peuvent pas servir de nom de compte.
+- Sans la ligne `inclusion: oui`, les règles `seulement` du groupe sont en pause.
+- Avec `inclusion: oui` mais aucune règle `seulement`, le groupe publie normalement.
+- `seulement`, `ignorer` et `inclusion` ne peuvent pas servir de nom de groupe.
 
 Sans fichier `filtres.txt`, tous les articles sont publiés. Pour vérifier des règles sans rien
 publier : bouton **Analyser** de la page (ou Run workflow → « Analyse des flux ») ; les articles
@@ -105,39 +128,40 @@ sont marqués SÉLECTIONNÉ ou EXCLU, avec la règle en cause.
 
 Bouton **Aperçu** de la page d'administration, ou Actions → « actus-rss » → Run workflow →
 coche « Aperçu seulement ».
-Le journal de chaque compte (étape « Publier ») affiche les 2 dernières notes de chaque flux,
+Le journal de chaque groupe (étape « Publier ») affiche les 2 dernières notes de chaque flux,
 sans rien publier.
 
-## Activer un compte
+## Activer un compte Nostr
 
 Settings → Secrets and variables → Actions → New repository secret :
-nom `NOSTR_NSEC_` + nom du compte en majuscules (`monde` → `NOSTR_NSEC_MONDE`),
+nom `NOSTR_NSEC_` + nom du compte Nostr en majuscules (`monde` → `NOSTR_NSEC_MONDE`),
 valeur = la clé `nsec1…` du compte. Utilise une clé dédiée à actus-rss, jamais ta clé personnelle.
+L'onglet Nostr de la page indique le secret à créer et affiche une clé verte quand il existe.
 
 ## Bon à savoir
 
-- Un compte sans clé est ignoré, sans erreur.
-- Nouveau flux, flux déplacé ou compte renommé : le premier lancement mémorise les articles
-  déjà parus sans les publier. Pas de rafale, pas de doublon.
+- Un groupe dont le compte Nostr n'a pas de clé est ignoré, sans erreur.
+- Nouveau flux ou flux déplacé dans un autre groupe : le premier lancement mémorise les articles
+  déjà parus sans les publier. Pas de rafale, pas de doublon. Un groupe renommé garde sa mémoire.
 - Le workflow se lance toutes les 10 minutes et publie seulement quand la fréquence choisie est atteinte ;
   les autres lancements s'arrêtent en quelques secondes. « Run workflow » publie tout de suite.
-- Chaque compte est traité à son tour, dans sa propre étape, qui ne reçoit que la clé de ce compte
-  (`NOSTR_NSEC_…`). L'onglet Actions affiche une étape par compte.
+- Chaque groupe est traité à son tour, dans sa propre étape, qui ne reçoit que la clé de son compte
+  Nostr (`NOSTR_NSEC_…`). L'onglet Actions affiche une étape par groupe.
 - Si aucun relais n'accepte une note, elle est retentée au lancement suivant.
-- Chaque compte déclare automatiquement les relais de `relays.txt` dans son profil,
+- Chaque groupe déclare automatiquement les relais de `relays.txt` dans le profil de son compte Nostr,
   et les redéclare quand tu modifies la liste.
-- Le journal de chaque lancement (onglet Actions) affiche le `npub` de chaque compte
+- Le journal de chaque lancement (onglet Actions) affiche le `npub` du compte Nostr de chaque groupe
   et les relais qui ont accepté les notes.
-- La page d'administration affiche la `npub` de chaque compte et son activité (onglet Suivi) :
+- La page d'administration affiche la `npub` de chaque compte Nostr (onglet Nostr) et l'activité de chaque groupe (onglet Suivi) :
   notes des 7 derniers jours, articles exclus, doublons, flux ou relais en erreur.
   actus-rss note ces informations dans `state.json` à chaque publication.
-- Le détail de chaque compte (onglet Suivi) liste aussi les articles écartés des 7 derniers jours,
+- Le détail de chaque groupe (onglet Suivi) liste aussi les articles écartés des 7 derniers jours,
   avec la règle en cause : toucher un titre ouvre l'article, « Voir la règle » mène au filtre.
-  Ce journal (`exclus.json`) est limité à 300 entrées par compte ; une erreur d'écriture n'empêche
+  Ce journal (`exclus.json`) est limité à 300 entrées par groupe ; une erreur d'écriture n'empêche
   jamais la publication.
 - actus-rss se présente aux sites des flux sous le nom « actus-rss ».
 - Les paramètres de suivi publicitaire (`utm_…`, `at_…`, `xtor`…) sont retirés des liens publiés.
-- Un lien déjà publié sur un compte n'y est pas republié, même sous un autre titre ou depuis un autre flux.
+- Un lien déjà publié par un groupe n'est pas republié par ce groupe, même sous un autre titre ou depuis un autre flux.
 - Si un site refuse la lecture d'un flux, actus-rss réessaie aussitôt en se présentant autrement ; en cas d'échec,
   les articles seront publiés au lancement suivant.
 - Le réglage avancé (nombre maximum de hashtags tirés des catégories) est en haut de `actus-rss.py`.
