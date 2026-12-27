@@ -885,6 +885,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/immobilier-au-1erjanvier-votre-maison-aura-un-meilleur-dpe-ou-pas/",
    "https://www.bvoltaire.fr/referendum-contre-richard-ferrand-un-front-anti-censure/",
    "https://www.bvoltaire.fr/harry-potter-franceinfo-sen-prend-a-lencombrante-j-k-rowling/",
    "https://www.bvoltaire.fr/serbie-une-election-presidentielle-sous-tension-internationale/",
@@ -1523,21 +1524,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 5,
+     "notes": 6,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798369589,
+    "t": 1798372014,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798367633,
+   "derniere": 1798372017,
    "relais": {
-    "t": 1798367632,
+    "t": 1798372015,
     "total": 4,
     "echec": []
    }
@@ -1734,6 +1735,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940623",
   "https://www.bvoltaire.fr/?p=940106",
   "https://www.bvoltaire.fr/?p=940554",
   "https://www.bvoltaire.fr/?p=940180",
