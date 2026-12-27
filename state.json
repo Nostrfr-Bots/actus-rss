@@ -15,6 +15,7 @@
   "lincorrect": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/europe/defense-elargissement-commerce-ces-grandes-decisions-qui-ont-marque-leurope-en-2026-MOHI4RAQK5B3LGYI5Z3PGOTDZU/",
   "https://www.lexpress.fr/economie/politique-economique/ryad-mezzour-ministre-marocain-de-lindustrie-quand-leurope-eternue-notre-economie-senrhume-PIB3KGBKAJAQBLES2H36L56EPI/",
   "https://www.lexpress.fr/monde/proche-moyen-orient/liban-israel-tue-un-haut-responsable-militaire-du-hezbollah-et-intensifie-ses-frappes-4A7XGA2OZRC27G2HI5RN4W6WD4/",
   "https://www.lexpress.fr/sciences-sante/sciences/et-si-lhistoire-de-lunivers-etait-a-reecrire-ces-nouvelles-decouvertes-qui-changent-tout-WDCQW3EQQJEZXLKETC6JT4P26E/",
@@ -791,6 +792,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/europe/defense-elargissement-commerce-ces-grandes-decisions-qui-ont-marque-leurope-en-2026-MOHI4RAQK5B3LGYI5Z3PGOTDZU/",
    "https://www.lexpress.fr/economie/politique-economique/ryad-mezzour-ministre-marocain-de-lindustrie-quand-leurope-eternue-notre-economie-senrhume-PIB3KGBKAJAQBLES2H36L56EPI/",
    "https://www.lexpress.fr/monde/proche-moyen-orient/liban-israel-tue-un-haut-responsable-militaire-du-hezbollah-et-intensifie-ses-frappes-4A7XGA2OZRC27G2HI5RN4W6WD4/",
    "https://www.lexpress.fr/sciences-sante/sciences/et-si-lhistoire-de-lunivers-etait-a-reecrire-ces-nouvelles-decouvertes-qui-changent-tout-WDCQW3EQQJEZXLKETC6JT4P26E/",
@@ -1253,21 +1255,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 5,
+     "notes": 6,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798381808,
+    "t": 1798383749,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798369524,
+   "derniere": 1798383752,
    "relais": {
-    "t": 1798369524,
+    "t": 1798383750,
     "total": 4,
     "echec": []
    }
