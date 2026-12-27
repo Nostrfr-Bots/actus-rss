@@ -153,8 +153,13 @@ lincorrect url: prix-litteraire-de-lincorrect
 lincorrect url: -recensions-religieuses-de-lete
 lincorrect url: /bronzer-reac-
 
+contrepoints ignorer url: la-chronique-
 contrepoints categorie: Evènements
+contrepoints categorie: Annonces de la rédaction
 contrepoints titre: Un colloque
+contrepoints titre: Colloque — Partie
+contrepoints url: -inscrire-a-notre-colloque-
+contrepoints url: /iref-contrepoints-continue-a-oeuvrer-
 
 ojim titre: appel aux dons
 ojim titre: besoin de vos dons
