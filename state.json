@@ -890,6 +890,7 @@
    "https://journalducoin.com/actualites/coinbase-bug-depots-vol-tresorerie-fonds-clients/"
   ],
   "ojim": [
+   "https://www.ojim.fr/portraits/regis-le-sommier/",
    "https://www.ojim.fr/une-belle-surprise-pour-noel/",
    "https://www.ojim.fr/ou-va-ma-france-la-justice-ordonne-le-blocage-dun-site-de-visualisation-de-donnees-sur-limmigration-et-linsecurite/"
   ]
@@ -1523,25 +1524,23 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798363513,
+    "t": 1798365748,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798279715,
+   "derniere": 1798365750,
    "relais": {
-    "t": 1798279714,
+    "t": 1798365749,
     "total": 4,
-    "echec": [
-     "wss://relay.noeudlibre.fr"
-    ]
+    "echec": []
    }
   },
   "contrepoints": {
@@ -1744,6 +1743,7 @@
   "https://www.bvoltaire.fr/?p=939964"
  ],
  "ojim|https://www.ojim.fr/feed/": [
+  "https://www.ojim.fr/?page_id=58801",
   "https://www.ojim.fr/?p=98585",
   "https://www.ojim.fr/?p=98580",
   "https://www.ojim.fr/?page_id=88363",
