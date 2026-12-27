@@ -771,6 +771,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798365636,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Halo » et « Warcraft » : Xbox et Skydance misent sur le jeu vidéo pour conquérir le cinéma et les séries",
+   "lien": "https://www.20minutes.fr/gaming/jeux_video/4271617-20261227-halo-warcraft-xbox-skydance-misent-jeu-video-conquerir-cinema-series",
+   "motif": "filtre",
+   "regle": "20minutes url: /gaming/"
+  },
+  {
    "t": 1798361461,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Jeux vidéo : 2026, l’année des records… et de quelques casseroles",

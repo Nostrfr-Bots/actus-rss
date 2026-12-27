@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997272
+  2997276
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -218,6 +218,11 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4272190-20261227-navire-guerre-preparent-etats-unis-pres-cuba?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/4272192-20261227-paris-clap-fin-dimanche-mythique-grand-magasin-bhv?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/israel/4272193-20261227-milliers-manifestants-tel-aviv-contre-gouvernement-violents-heurts-police?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/gaming/jeux_video/4271617-20261227-halo-warcraft-xbox-skydance-misent-jeu-video-conquerir-cinema-series?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4271851-20261227-serbie-apres-avoir-fait-tomber-vucic-etudiants-passent-rafler-presidence-ca-change?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271664-20261227-vive-joyeuse-apaisante-pourquoi-aqua-splash-couleur-verrez-toute-annee-2027?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271422-20261227-lille-philippe-katerine-poil-guise-feve-galettes-rois?at_medium=display&at_campaign=149",
@@ -596,6 +601,10 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4272190-20261227-navire-guerre-preparent-etats-unis-pres-cuba",
+   "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe",
+   "https://www.20minutes.fr/economie/4272192-20261227-paris-clap-fin-dimanche-mythique-grand-magasin-bhv",
+   "https://www.20minutes.fr/monde/israel/4272193-20261227-milliers-manifestants-tel-aviv-contre-gouvernement-violents-heurts-police",
    "https://www.20minutes.fr/monde/4271851-20261227-serbie-apres-avoir-fait-tomber-vucic-etudiants-passent-rafler-presidence-ca-change",
    "https://www.20minutes.fr/societe/4271664-20261227-vive-joyeuse-apaisante-pourquoi-aqua-splash-couleur-verrez-toute-annee-2027",
    "https://www.20minutes.fr/societe/4271422-20261227-lille-philippe-katerine-poil-guise-feve-galettes-rois",
@@ -1283,21 +1292,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 5,
-     "exclus": 2,
+     "notes": 9,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798363397,
+    "t": 1798365635,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798361463,
+   "derniere": 1798365637,
    "relais": {
-    "t": 1798361466,
+    "t": 1798365639,
     "total": 4,
     "echec": []
    }
