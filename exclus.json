@@ -1383,6 +1383,14 @@
  ],
  "bvoltaire": [
   {
+   "t": 1798383826,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[VOS COMMENTAIRES] « Ma fierté ultime, c’est d’être français ! »",
+   "lien": "https://www.bvoltaire.fr/vos-commentaires-ma-fierte-ultime-cest-detre-francais/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: Nos Actions"
+  },
+  {
    "t": 1798380077,
    "flux": "https://www.bvoltaire.fr/feed/",
    "titre": "[LE GÉNIE FRANÇAIS] Belmondo : Magnifique au cinéma comme dans la vie",
