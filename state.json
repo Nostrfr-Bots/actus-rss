@@ -507,6 +507,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
    "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
    "https://www.france24.com/fr/france/20261227-dix-bonnes-nouvelles-nous-ont-apport%C3%A9-joie-en-2026-retro",
    "https://www.france24.com/fr/am%C3%A9riques/20261227-les-%C3%A9tats-unis-d%C3%A9ploient-des-avions-pr%C3%A8s-de-cuba-accentuant-la-menace-d-une-intervention-militaire",
@@ -903,6 +904,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "708400be-01de-11f2-8b61-1f459d1eba33",
   "f6c1aafe-01d5-11f2-8e1e-addca565b47b",
   "50ca7aec-01d8-11f2-9e1a-d7160c069b96",
   "4445fcd2-01d9-11f2-92c8-63f2bb034706",
@@ -1362,21 +1364,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 4,
+     "notes": 5,
      "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798367550,
+    "t": 1798369503,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798365655,
+   "derniere": 1798369504,
    "relais": {
-    "t": 1798365654,
+    "t": 1798369504,
     "total": 4,
     "echec": []
    }
