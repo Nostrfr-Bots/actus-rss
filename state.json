@@ -503,6 +503,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
    "https://www.france24.com/fr/france/20261227-dix-bonnes-nouvelles-nous-ont-apport%C3%A9-joie-en-2026-retro",
    "https://www.france24.com/fr/am%C3%A9riques/20261227-les-%C3%A9tats-unis-d%C3%A9ploient-des-avions-pr%C3%A8s-de-cuba-accentuant-la-menace-d-une-intervention-militaire",
    "https://www.france24.com/fr/info-en-continu/20261226-serbie-les-%C3%A9tudiants-favoris-d-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
@@ -892,6 +893,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "61ea92bc-01d8-11f2-994e-3f9e2bce4ed1",
+  "a1c247e0-01d8-11f2-adc1-ad2465514cb8",
   "4d792992-f4a9-11f1-b68e-8b3b67b6b718",
   "d3e3663a-01a3-11f2-b383-05ee8f8baca2",
   "f01429e8-0126-11f2-a427-e1fccd5a168a",
@@ -1344,21 +1347,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 3,
-     "exclus": 1,
+     "notes": 4,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798363416,
+    "t": 1798365653,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798361491,
+   "derniere": 1798365655,
    "relais": {
-    "t": 1798361491,
+    "t": 1798365654,
     "total": 4,
     "echec": []
    }
