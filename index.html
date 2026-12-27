@@ -104,6 +104,8 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .tab.on { color: var(--text); font-weight: 600; border-bottom-color: var(--text); }
 .tab { position: relative; white-space: nowrap; }
 .tab .dot { position: absolute; top: 7px; right: 1px; margin: 0; }
+.tab { line-height: 1.2; padding: 8px 1px; font-size: 14px; } /* noms sur deux lignes : la largeur des onglets ne change pas */
+@media (max-width: 380px) { .tab { font-size: 13px; } }
 .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--warn-dot);
   margin-left: 5px; vertical-align: 2px; }
 
@@ -254,11 +256,11 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
     </div>
 
     <nav class="tabs" role="tablist">
-      <button type="button" class="tab" role="tab" data-tab="groupes">Groupes<span class="dot hidden" id="dot-groupes"></span></button>
-      <button type="button" class="tab" role="tab" data-tab="filtres">Filtres<span class="dot hidden" id="dot-filtres"></span></button>
-      <button type="button" class="tab" role="tab" data-tab="nostr">Nostr<span class="dot hidden" id="dot-nostr"></span></button>
-      <button type="button" class="tab" role="tab" data-tab="reglages">Réglages<span class="dot hidden" id="dot-reglages"></span></button>
-      <button type="button" class="tab" role="tab" data-tab="suivi">Suivi</button>
+      <button type="button" class="tab" role="tab" data-tab="groupes">Groupes<br>de flux<span class="dot hidden" id="dot-groupes"></span></button>
+      <button type="button" class="tab" role="tab" data-tab="filtres">Filtres<br>des flux<span class="dot hidden" id="dot-filtres"></span></button>
+      <button type="button" class="tab" role="tab" data-tab="nostr">Comptes<br>Nostr<span class="dot hidden" id="dot-nostr"></span></button>
+      <button type="button" class="tab" role="tab" data-tab="reglages">Réglages<br>généraux<span class="dot hidden" id="dot-reglages"></span></button>
+      <button type="button" class="tab" role="tab" data-tab="suivi">Suivi des<br>lancements</button>
     </nav>
 
     <!-- Groupes de flux -->
@@ -1217,7 +1219,7 @@ function renderFilters() {
   const box = $("filters"); box.replaceChildren();
   const saved = savedFilterLines();
   const commons = filters.filter((f) => !f.compte);
-  // Une carte « Tous les flux », puis une carte par groupe (groupes des flux, puis groupes cités seulement dans les filtres)
+  // Une carte « Filtres communs », puis une carte par groupe (groupes des flux, puis groupes cités seulement dans les filtres)
   const groups = ["", ...accountsInOrder()];
   for (const a of [...filters.map((f) => f.compte), ...inclusionOn]) if (a && !groups.includes(a)) groups.push(a);
   const rule = (f, cls) => [FIELD_LABELS[f.champ], el("span", { class: "mono filtre " + (cls || "") }, f.texte)];
@@ -1227,8 +1229,8 @@ function renderFilters() {
   for (const g of groups) {
     const indexed = filters.map((f, i) => ({ f, i })).filter((x) => x.f.compte === g);
     const card = el("div", { class: "card", "data-group": g },
-      g ? sectionHead("groupe", g, accountsInOrder().includes(g) ? "Filtres de ce groupe" : "Groupe absent de la liste des flux")
-        : sectionHead("tous", "Tous les flux", "S'appliquent à tous les groupes"));
+      g ? sectionHead("groupe", g, accountsInOrder().includes(g) ? "Filtres du groupe de flux" : "Groupe absent de la liste des flux")
+        : sectionHead("tous", "Filtres communs", "Pour tous les groupes de flux"));
     if (!g) {
       card.append(...(indexed.length ? rows(indexed) : [note("Aucun filtre commun.")]));
     } else {
@@ -1257,7 +1259,7 @@ function renderFilters() {
             return el("div", { class: "item ro" + (offNow !== offSaved ? " changed" : "") },
               el("div", { class: "grow line" }, ...rule(c, offNow ? "off" : "")), sw);
           }),
-          note("Les règles communes se modifient dans « Tous les flux ». Ici, on choisit seulement si elles s'appliquent à ce groupe."));
+          note("Les règles communes se modifient dans la carte « Filtres communs ». Ici, on choisit seulement si elles s'appliquent à ce groupe."));
         if (openCommons.has(g)) det.open = true;
         det.addEventListener("toggle", () => { det.open ? openCommons.add(g) : openCommons.delete(g); });
         card.append(det);
@@ -1511,7 +1513,7 @@ function openForm(state) {
   $("form-filter-wrap").classList.toggle("hidden", !isFilter);
   if (isFilter) {
     const fl = state.mode === "filter-edit" ? filters[state.index] : { compte: state.compte || "", type: "exclure", champ: "url", texte: "" };
-    const sel = $("f-fcompte"); sel.replaceChildren(el("option", { value: "" }, "Tous les flux"));
+    const sel = $("f-fcompte"); sel.replaceChildren(el("option", { value: "" }, "Filtres communs (tous les groupes)"));
     const accs = accountsInOrder();
     if (fl.compte && !accs.includes(fl.compte)) accs.push(fl.compte);
     for (const a of accs) sel.append(el("option", { value: a }, "Groupe " + a));
