@@ -25,7 +25,10 @@ body { margin: 0; background: var(--bg); color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.45; }
 main { max-width: 680px; margin: 0 auto; padding: 16px 14px 130px; }
 header { margin-bottom: 14px; }
-.top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+/* sous le titre : dépôt à gauche ; dernier lancement et fréquence alignés à droite */
+.hrow { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 2px 8px; margin-top: 4px; }
+.hrow .sub, .hright .sub { margin-top: 0; }
+.hright { display: flex; flex-direction: column; align-items: flex-end; margin-left: auto; text-align: right; }
 h1 { font-size: 30px; font-weight: 700; margin: 0; letter-spacing: -.01em; }
 h2 { font-size: 17px; font-weight: 600; margin: 0; }
 .status { font-size: 13px; color: var(--muted); white-space: nowrap; }
@@ -108,15 +111,16 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .kv.changed { background: var(--warn-bg); border-radius: 10px; margin: 2px -8px; padding-left: 8px; padding-right: 8px; border-bottom-color: transparent; }
 
 /* boutons de lancement */
+.launch-title { margin: 0 0 6px; }
 .launch { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
 .launch button { padding: 10px 4px; }
 
 /* onglets */
-.tabs { display: flex; border-bottom: 1px solid var(--line); margin-bottom: 14px; position: sticky; top: 0;
-  background: var(--bg); z-index: 5; }
+.tabs { display: flex; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 14px; position: sticky; top: 0;
+  background: var(--card); z-index: 5; } /* même fond que les boutons */
 .tab { flex: 1; border: none; border-radius: 0; background: none; color: var(--muted); font-size: 15px;
   padding: 10px 2px; min-height: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; }
-.tab.on { color: var(--text); font-weight: 600; border-bottom-color: var(--text); }
+.tab.on { color: #161615; font-weight: 600; background: #ffffff; } /* onglet choisi : fond blanc, comme le bouton principal */
 .tab { position: relative; white-space: nowrap; }
 .tab .dot { position: absolute; top: 7px; right: 1px; margin: 0; }
 .tab { line-height: 1.2; padding: 8px 1px; font-size: 14px; } /* noms sur deux lignes : la largeur des onglets ne change pas */
@@ -128,6 +132,8 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .sh, .head { margin: -14px -14px 4px; padding: 12px 14px; background: var(--head); border-bottom: 1px solid var(--line);
   border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0; }
 .sh { display: flex; align-items: center; gap: 10px; }
+.fcard .sh { cursor: pointer; } .fcard .sh .chev { margin-left: auto; } .fcard .sh .chev.rot { transform: rotate(90deg); }
+.fcard.folded { padding-bottom: 0; overflow: hidden; } .fcard.folded .sh { margin-bottom: 0; border-bottom: none; }
 .si svg { width: 21px; height: 21px; }
 .si { width: 34px; height: 34px; border-radius: 10px; background: #ffffff; color: var(--link); display: flex;
   align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; }
@@ -145,7 +151,8 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .mini svg { width: 17px; height: 17px; } .mini img { width: 100%; height: 100%; object-fit: cover; }
 .pubrow .key { margin-left: auto; margin-top: 3.5px; flex-shrink: 0; }
 .pubrow .badge { line-height: normal; margin-top: 3px; }
-.gchips { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 0 2px; }
+.gchips { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 0 2px; } /* un badge par ligne */
+.gbadge { font-size: 15px; padding: 5px 12px; border-radius: 999px; color: #fff; background: var(--line); border: 1px solid #55554f; }
 .topbtns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
 .topbtns.one { grid-template-columns: 1fr; }
 .card.compact { padding-bottom: 0; }
@@ -233,11 +240,11 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 <body>
 <main>
   <header>
-    <div class="top">
-      <h1>actus-rss</h1>
-      <span class="status" id="run-status"></span>
+    <h1>Administration</h1>
+    <div class="hrow">
+      <span class="sub" id="repo-label"></span>
+      <div class="hright"><span class="status" id="run-status"></span><span class="sub" id="freq-label"></span></div>
     </div>
-    <div class="sub" id="repo-label"></div>
   </header>
 
   <div id="token-banner"></div>
@@ -269,6 +276,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 
   <!-- Gestion -->
   <section id="view-main" class="hidden">
+    <div class="alab launch-title">Lancement manuel du workflow</div>
     <div class="launch">
       <button type="button" id="btn-run-analyse" class="primary">🔍 Analyser</button>
       <button type="button" id="btn-run-apercu">👁 Aperçu</button>
@@ -296,8 +304,11 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 
     <!-- Comptes Nostr -->
     <div class="pane" id="tab-nostr">
-      <button id="btn-new-nostr" type="button" class="wide primary intro">+ Nouveau compte Nostr</button>
       <p class="muted small intro">Chaque compte Nostr lit sa clé nsec dans un secret GitHub (Settings → Secrets and variables → Actions). Plusieurs groupes de flux peuvent publier sur le même compte ; chacun garde ses filtres et sa mémoire.</p>
+      <div class="topbtns">
+        <button id="btn-new-nostr" type="button" class="primary">+ Nouveau compte Nostr</button>
+        <button id="btn-reorder-nostr" type="button">Réorganiser</button>
+      </div>
       <div id="nostr-accounts"></div>
     </div>
 
@@ -1233,8 +1244,38 @@ function renderAccounts() {
   }
 }
 
+// Mode « Réorganiser » des comptes Nostr : l'ordre est celui des lignes « compte » de nostr.txt
+// (utilisé par la page seulement : actus-rss ne dépend pas de cet ordre)
+let nostrReorderMode = false;
+function moveNostr(i, step) {
+  const j = i + step;
+  if (j < 0 || j >= nostrAccounts.length) return;
+  [nostrAccounts[i], nostrAccounts[j]] = [nostrAccounts[j], nostrAccounts[i]];
+  render();
+}
 function renderNostr() {
   const box = $("nostr-accounts"); box.replaceChildren();
+  const many = nostrAccounts.length > 1;
+  if (!many) nostrReorderMode = false;
+  $("btn-reorder-nostr").classList.toggle("hidden", !many);
+  $("btn-reorder-nostr").textContent = nostrReorderMode ? "Terminé" : "Réorganiser";
+  $("btn-reorder-nostr").classList.toggle("primary", nostrReorderMode);
+  $("btn-new-nostr").classList.toggle("hidden", nostrReorderMode);
+  $("btn-reorder-nostr").parentElement.classList.toggle("one", nostrReorderMode || !many);
+  if (nostrReorderMode) {
+    nostrAccounts.forEach((account, k) => {
+      const n = groupsOf(account).length;
+      const arrow = (paths, step, label, off) => el("button", { type: "button", class: "move", "aria-label": label + " " + account,
+        ...(off ? { disabled: "" } : {}), onclick: () => moveNostr(k, step) }, svgIcon(paths));
+      box.append(el("div", { class: "card compact" }, el("div", { class: "head" },
+        avatar(account, "mini"),
+        el("div", { class: "grow" }, el("div", { class: "name" }, profileName(account) || account),
+          el("div", { class: "muted small" }, n ? plural(n, "groupe de flux", "groupes de flux") : "aucun groupe de flux")),
+        arrow(["M6 15l6-6 6 6"], -1, "Monter", k === 0),
+        arrow(["M6 9l6 6 6-6"], 1, "Descendre", k === nostrAccounts.length - 1))));
+    });
+    return;
+  }
   if (!nostrAccounts.length) box.append(el("div", { class: "card muted" }, "Aucun compte Nostr pour l'instant. Commence par « Nouveau compte Nostr »."));
   nostrAccounts.forEach((account, i) => {
     const nom = profileName(account), groups = groupsOf(account), secret = secretNameFor(account);
@@ -1249,7 +1290,7 @@ function renderNostr() {
       card.append(el("div", { class: "notice warn", style: "margin:10px 0 0" }, "Crée le secret ", el("span", { class: "mono" }, secret),
         " dans GitHub avec la clé nsec de ce compte, sinon ses groupes ne publieront pas."));
     card.append(el("div", { class: "muted small", style: "margin-top:10px" }, groups.length ? "Groupes de flux publiés sur ce compte" : "Aucun groupe ne publie sur ce compte."));
-    if (groups.length) card.append(el("div", { class: "gchips" }, ...groups.map((g) => el("span", { class: "badge neutral" }, g))));
+    if (groups.length) card.append(el("div", { class: "gchips" }, ...groups.map((g) => el("span", { class: "gbadge" }, g))));
     box.append(card);
   });
 }
@@ -1267,9 +1308,13 @@ function renderFilters() {
   const note = (text, cls) => el("div", { class: "muted small " + (cls || ""), style: "padding:6px 0" }, text);
   for (const g of groups) {
     const indexed = filters.map((f, i) => ({ f, i })).filter((x) => x.f.compte === g);
-    const card = el("div", { class: "card", "data-group": g },
-      g ? sectionHead("groupe", g, accountsInOrder().includes(g) ? "Filtres propres à ce groupe de flux" : "Groupe absent de la liste des flux")
-        : sectionHead("tous", "Filtres communs", "Pour tous les groupes de flux"));
+    const isOpen = openFilterCards.has(g);
+    const head = g ? sectionHead("groupe", g, accountsInOrder().includes(g) ? "Filtres propres à ce groupe de flux" : "Groupe absent de la liste des flux")
+      : sectionHead("tous", "Filtres communs", "Pour tous les groupes de flux");
+    head.append(chevron(isOpen)); head.setAttribute("aria-expanded", String(isOpen));
+    clickable(head, () => { isOpen ? openFilterCards.delete(g) : openFilterCards.add(g); renderFilters(); });
+    const card = el("div", { class: "card fcard" + (isOpen ? "" : " folded"), "data-group": g }, head);
+    if (!isOpen) { box.append(card); continue; } // repliée : la barre de titre seule
     if (!g) {
       card.append(el("div", { class: "fgrp out" }, "✕ Exclure si…"));
       card.append(...(indexed.length ? rows(indexed) : [note("Aucun filtre commun.")]));
@@ -1311,6 +1356,9 @@ function renderFilters() {
   }
 }
 const openCommons = new Set(); // cartes dont le dépliant des filtres communs est ouvert
+// Cartes de filtres ouvertes ("" = Filtres communs). Toutes repliées à l'arrivée sur l'onglet ;
+// une carte touchée par un ajout, une modification ou une suppression s'ouvre (ou reste ouverte).
+const openFilterCards = new Set();
 function toggleCommon(acc, common) {
   const i = filters.findIndex((f) => f.compte === acc && f.type === "ignorer" && sameRule(f, common));
   if (i === -1) filters.push({ compte: acc, type: "ignorer", champ: common.champ, texte: common.texte });
@@ -1631,7 +1679,8 @@ function renderToken() {
 }
 
 function render() {
-  $("repo-label").textContent = cfg.repo + " · " + freqLabel(freqSaved);
+  $("repo-label").textContent = cfg.repo;
+  const fl = freqLabel(freqSaved); $("freq-label").textContent = fl.charAt(0).toUpperCase() + fl.slice(1);
   $("conn-repo").textContent = cfg.repo;
   renderAccounts();
   renderNostr();
@@ -1645,6 +1694,8 @@ function render() {
 function showTab(name) {
   if (name === "comptes") name = "groupes"; // ancien nom de l'onglet (liens enregistrés)
   if (!["groupes", "filtres", "nostr", "reglages", "suivi"].includes(name)) name = "groupes";
+  // Quitter l'onglet Filtres replie ses cartes (une carte modifiée depuis un autre onglet s'ouvrira à l'arrivée)
+  if (currentTab === "filtres" && name !== "filtres") { openFilterCards.clear(); openCommons.clear(); renderFilters(); }
   currentTab = name;
   for (const t of document.querySelectorAll(".tab")) {
     const on = t.dataset.tab === name;
@@ -1809,6 +1860,7 @@ function submitForm() {
       if (item.compte) filters = filters.filter((f) => !(f.type === "ignorer" && sameRule(f, item)));
     }
     if (m === "filter-edit") filters[editing.index] = item; else filters.push(item);
+    openFilterCards.add(item.compte); if (before) openFilterCards.add(before.compte);
     let msg = "";
     if (item.type === "seulement" && !inclusionOn.includes(item.compte)) {
       inclusionOn.push(item.compte); msg = "Filtres d'inclusion activés pour le groupe " + item.compte + ".";
@@ -1840,8 +1892,10 @@ function submitForm() {
     // sa mémoire suivra grâce à la consigne de renommage écrite dans nostr.txt
     for (const f of feeds) if (f.account === old) f.account = account;
     for (const f of filters) if (f.compte === old) f.compte = account;
+    const inclBefore = inclusionOn.includes(old);
     inclusionOn = inclusionOn.filter((a) => a !== old);
     if ($("f-acc-incl").checked) inclusionOn.push(account);
+    if (openFilterCards.delete(old) || inclBefore !== $("f-acc-incl").checked) openFilterCards.add(account);
     if (account !== old) {
       const origin = renamedFrom[old] || (savedGroupNames().includes(old) ? old : null);
       delete renamedFrom[old];
@@ -1884,6 +1938,7 @@ function deleteFromForm() {
   if (editing.mode === "filter-edit") {
     if (!confirm("Supprimer ce filtre ?")) return;
     const [gone] = filters.splice(editing.index, 1);
+    openFilterCards.add(gone.compte);
     // Règle commune supprimée : les lignes « ignorer » qui la visaient n'ont plus d'objet
     if (!gone.compte) filters = filters.filter((f) => !(f.type === "ignorer" && sameRule(f, gone)));
     // Dernière règle d'inclusion d'un groupe : proposer de désactiver aussi le réglage
@@ -1959,6 +2014,7 @@ $("btn-new-account").addEventListener("click", () => openForm({ mode: "account-n
 $("btn-new-nostr").addEventListener("click", () => openForm({ mode: "nostr-new" }));
 $("f-nname").addEventListener("input", updateNostrHint);
 $("btn-reorder").addEventListener("click", () => { reorderMode = !reorderMode; renderAccounts(); });
+$("btn-reorder-nostr").addEventListener("click", () => { nostrReorderMode = !nostrReorderMode; renderNostr(); });
 $("btn-new-relay").addEventListener("click", () => openForm({ mode: "relay-new" }));
 $("btn-run-analyse").addEventListener("click", () => launch("analyse"));
 $("btn-run-apercu").addEventListener("click", () => launch("apercu"));
@@ -1982,7 +2038,7 @@ loadCfg();
 currentTab = (location.hash || "").replace("#", "") || "comptes";
 showTab(currentTab);
 if (cfg.repo && cfg.token) {
-  showView("main"); $("repo-label").textContent = cfg.repo + " · chargement…";
+  showView("main"); $("repo-label").textContent = cfg.repo; $("freq-label").textContent = "Chargement…";
   loadAll().then(render).catch((e) => { openSettings(); $("connect-error").textContent = explain(e); });
 } else {
   openSettings();
