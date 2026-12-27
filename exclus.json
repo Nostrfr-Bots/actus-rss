@@ -771,6 +771,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798361461,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Jeux vidéo : 2026, l’année des records… et de quelques casseroles",
+   "lien": "https://www.20minutes.fr/gaming/jeux_video/4270674-20261227-jeux-video-2026-annee-records-quelques-casseroles",
+   "motif": "filtre",
+   "regle": "20minutes url: /gaming/"
+  },
+  {
+   "t": 1798361461,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Les vingt films qui vont donner envie d’aller au cinéma en 2027",
+   "lien": "https://www.20minutes.fr/arts-stars/cinema/4271448-20261227-vingt-films-vont-donner-envie-aller-cinema-2027",
+   "motif": "filtre",
+   "regle": "url: /cinema/"
+  },
+  {
    "t": 1798287243,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« La Chronique des Bridgerton » : Netflix dévoile la date de sortie de la saison 5 et réserve une bonne surprise",

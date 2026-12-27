@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997265
+  2997269
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -218,6 +218,13 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/4271851-20261227-serbie-apres-avoir-fait-tomber-vucic-etudiants-passent-rafler-presidence-ca-change?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4271664-20261227-vive-joyeuse-apaisante-pourquoi-aqua-splash-couleur-verrez-toute-annee-2027?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4271422-20261227-lille-philippe-katerine-poil-guise-feve-galettes-rois?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/politique/4271848-20261227-presidentielle-2027-candidat-pourrait-jeter-eponge-premier?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/high-tech/4271732-20261227-jeux-video-films-series-lunettes-ray-neo-gt-veulent-enterrer-casques-vr?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/cinema/4271448-20261227-vingt-films-vont-donner-envie-aller-cinema-2027?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/gaming/jeux_video/4270674-20261227-jeux-video-2026-annee-records-quelques-casseroles?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272166-20261226-ravitailleurs-deployes-floride-navire-guerre-carburant-saisi-mer-tension-monte-autour-cuba?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272168-20261226-liban-armee-israelienne-affirme-avoir-frappe-haut-responsable-militaire-hezbollah?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272167-20261226-suisse-annonce-accord-trouve-prochaines-presidences-osce?at_medium=display&at_campaign=149",
@@ -587,6 +594,11 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/4271851-20261227-serbie-apres-avoir-fait-tomber-vucic-etudiants-passent-rafler-presidence-ca-change",
+   "https://www.20minutes.fr/societe/4271664-20261227-vive-joyeuse-apaisante-pourquoi-aqua-splash-couleur-verrez-toute-annee-2027",
+   "https://www.20minutes.fr/societe/4271422-20261227-lille-philippe-katerine-poil-guise-feve-galettes-rois",
+   "https://www.20minutes.fr/politique/4271848-20261227-presidentielle-2027-candidat-pourrait-jeter-eponge-premier",
+   "https://www.20minutes.fr/high-tech/4271732-20261227-jeux-video-films-series-lunettes-ray-neo-gt-veulent-enterrer-casques-vr",
    "https://www.20minutes.fr/monde/4272166-20261226-ravitailleurs-deployes-floride-navire-guerre-carburant-saisi-mer-tension-monte-autour-cuba",
    "https://www.20minutes.fr/monde/4272168-20261226-liban-armee-israelienne-affirme-avoir-frappe-haut-responsable-militaire-hezbollah",
    "https://www.20minutes.fr/monde/4272167-20261226-suisse-annonce-accord-trouve-prochaines-presidences-osce",
@@ -1262,21 +1274,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 0,
-     "exclus": 0,
+     "notes": 5,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798359066,
+    "t": 1798361461,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798324114,
+   "derniere": 1798361463,
    "relais": {
-    "t": 1798324116,
+    "t": 1798361466,
     "total": 4,
     "echec": []
    }
