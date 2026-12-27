@@ -833,6 +833,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/breve-liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne/",
    "https://www.bvoltaire.fr/linvite-le-lepenisme-est-une-synthese-des-nationalismes-francais/",
    "https://www.bvoltaire.fr/vive-la-france-au-puy-du-fou-la-nativite-au-coeur-de-la-feerie-de-noel/",
    "https://www.bvoltaire.fr/la-chambre-des-lords-bientot-abolie-une-premiere-depuis-le-dictateur-cromwell/",
@@ -1448,21 +1449,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798352429,
+    "t": 1798356338,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798306181,
+   "derniere": 1798356340,
    "relais": {
-    "t": 1798306181,
+    "t": 1798356339,
     "total": 4,
     "echec": []
    }
@@ -1651,6 +1652,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940647",
   "https://www.bvoltaire.fr/?p=940524",
   "https://www.bvoltaire.fr/?p=940283",
   "https://www.bvoltaire.fr/?p=939940",
