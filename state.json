@@ -954,6 +954,11 @@
    "https://www.ojim.fr/portraits/regis-le-sommier/",
    "https://www.ojim.fr/une-belle-surprise-pour-noel/",
    "https://www.ojim.fr/ou-va-ma-france-la-justice-ordonne-le-blocage-dun-site-de-visualisation-de-donnees-sur-limmigration-et-linsecurite/"
+  ],
+  "contrepoints": [
+   "https://contrepoints.org/lart-et-la-liberte-se-forgent-reciproquement/",
+   "https://contrepoints.org/lycees-bloques-pour-lunsa-le-scandale-cest-de-sanctionner-les-casseurs/",
+   "https://contrepoints.org/sante-les-pays-bas-montrent-que-la-concurrence-fait-mieux-que-le-monopole/"
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
@@ -1640,17 +1645,23 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 0,
+     "notes": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798385654,
+    "t": 1798387652,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
+   },
+   "derniere": 1798387655,
+   "relais": {
+    "t": 1798387655,
+    "total": 4,
+    "echec": []
    }
   },
   "lincorrect": {
@@ -1859,6 +1870,9 @@
   "https://www.ojim.fr/?p=98500"
  ],
  "contrepoints|https://contrepoints.org/feed/": [
+  "https://contrepoints.org/?p=52455",
+  "https://contrepoints.org/?p=52463",
+  "https://contrepoints.org/?p=52458",
   "https://contrepoints.org/?p=52434",
   "https://contrepoints.org/?p=52439",
   "https://contrepoints.org/?p=52444",
