@@ -826,6 +826,8 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/economie/agroconso/29292937039653/un-immense-gachis-le-bhv-ferme-definitivement-ses-portes-au-terme-de-170-dexistence",
+   "https://www.latribune.fr/article/la-tribune-dimanche/societe/68998259711619/la-culpabilite-prend-beaucoup-de-place-la-lente-reconstruction-de-victoria-et-albane-un-an-apres-l-incendie-meurtrier-de-crans-montana",
    "https://www.latribune.fr/article/la-tribune-dimanche/politique/83968958488074/david-lisnard-de-la-mairie-de-cannes-a-la-course-a-l-elysee",
    "https://www.latribune.fr/article/la-tribune-dimanche/societe/30242865902123/mbappe-theodora-et-lena-situations-chez-les-insoumis-lagarde-chez-lr-a-chaque-electorat-ses-figures-de-l-annee-2026",
    "https://www.latribune.fr/article/la-tribune-dimanche/politique/1640794543541814/presidentielle-2027-quels-sont-les-grands-evenements-qui-vont-rythmer-la-campagne",
@@ -1438,21 +1440,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 5,
+     "notes": 7,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798361535,
+    "t": 1798363450,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798361537,
+   "derniere": 1798363452,
    "relais": {
-    "t": 1798361537,
+    "t": 1798363452,
     "total": 4,
     "echec": []
    }
@@ -1618,6 +1620,8 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/economie/agroconso/29292937039653/un-immense-gachis-le-bhv-ferme-definitivement-ses-portes-au-terme-de-170-dexistence",
+  "https://www.latribune.fr/article/la-tribune-dimanche/societe/68998259711619/la-culpabilite-prend-beaucoup-de-place-la-lente-reconstruction-de-victoria-et-albane-un-an-apres-l-incendie-meurtrier-de-crans-montana",
   "https://www.latribune.fr/article/la-tribune-dimanche/politique/83968958488074/david-lisnard-de-la-mairie-de-cannes-a-la-course-a-l-elysee",
   "https://www.latribune.fr/article/la-tribune-dimanche/societe/30242865902123/mbappe-theodora-et-lena-situations-chez-les-insoumis-lagarde-chez-lr-a-chaque-electorat-ses-figures-de-l-annee-2026",
   "https://www.latribune.fr/article/la-tribune-dimanche/politique/1640794543541814/presidentielle-2027-quels-sont-les-grands-evenements-qui-vont-rythmer-la-campagne",
