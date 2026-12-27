@@ -3,10 +3,6 @@
 #   groupe G -> NOM     -> le groupe G publie sur ce compte (-> aucun : le groupe ne publie pas)
 #   renommage, reprise  -> consignes pour actus-rss, retirées une fois appliquées
 
-compte 20minutes
-compte france24
-compte lexpress
-compte latribune
 compte journalducoin
 compte bvoltaire
 compte ojim
