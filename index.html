@@ -152,6 +152,7 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
   background: none; color: var(--link); display: flex; align-items: center; justify-content: center; align-self: flex-start; }
 .edit svg { width: 24px; height: 24px; }
 .head.mid { align-items: center; } .head.mid .edit { margin-top: 0; align-self: center; }
+.head.mid .name { line-height: 1.2; } /* mêmes proportions que les barres de titre des cartes Filtres */
 .feeds { margin-top: 0; }
 .item { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); cursor: pointer; }
 .item:last-child { border-bottom: none; }
@@ -1158,7 +1159,8 @@ function renderAccounts() {
     card.append(el("div", { class: "head mid" },
       groupIcon(),
       el("div", { class: "grow", style: "align-self:center" }, el("div", { class: "name" }, acc,
-          inclusionOn.includes(acc) ? el("span", { class: "badge ok", style: "margin-left:6px" }, "inclusion") : null)),
+          inclusionOn.includes(acc) ? el("span", { class: "badge ok", style: "margin-left:6px" }, "inclusion") : null),
+        el("div", { class: "sd" }, "Groupe de flux")),
       el("button", { type: "button", class: "edit", "aria-label": "Modifier le groupe " + acc,
         onclick: () => openForm({ mode: "account-rename", account: acc }) }, svgIcon(PEN_PATHS))));
     card.append(pubRow(acc));
