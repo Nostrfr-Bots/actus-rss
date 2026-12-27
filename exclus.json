@@ -907,6 +907,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798387529,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Orléans : Il s’apprête à battre le record du monde après avoir assisté à 1.375 séances de cinéma en 2026",
+   "lien": "https://www.20minutes.fr/arts-stars/cinema/4272211-20261227-orleans-apprete-battre-record-monde-apres-avoir-assiste-1-375-seances-cinema-2026",
+   "motif": "filtre",
+   "regle": "url: /cinema/"
+  },
+  {
    "t": 1798383712,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Ces stars de la musique se sont séparées cette année",
