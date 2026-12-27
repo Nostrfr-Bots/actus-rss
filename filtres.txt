@@ -197,3 +197,7 @@ ojim url: /inquietude-pour-lojim-
 latribune url: -figures-de-l-annee-
 latribune url: -figures-de-lannee-
 france24 url: -2026-retro
+france24 url: -2027-retro
+france24 url: -2028-retro
+france24 url: -2029-retro
+france24 url: -2030-retro
