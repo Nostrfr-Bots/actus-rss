@@ -869,6 +869,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/economie/21132617559697/shein-rachat-par-les-galeries-lafayette-redressement-judiciaire-quelles-sont-les-grandes-dates-qui-ont-marque-lhistoire-du-bhv",
    "https://www.latribune.fr/article/economie/international/17593525427957/le-liban-denonce-une-dangereuse-escalade-apres-une-serie-de-frappes-israeliennes-ayant-entraine-la-mort-du-chef-militaire-du-hezbollah",
    "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/84099533990853/pour-stimuler-son-economie-la-coree-du-nord-mise-sur-les-sports-dhiver",
    "https://www.latribune.fr/article/economie/finances-publiques/5085304224048/colombie-le-president-abelardo-de-la-espriella-veut-couper-dans-les-depenses-de-l-etat",
@@ -1519,21 +1520,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 11,
+     "notes": 12,
      "exclus": 5,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798381826,
+    "t": 1798383767,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798377377,
+   "derniere": 1798383769,
    "relais": {
-    "t": 1798377376,
+    "t": 1798383768,
     "total": 4,
     "echec": []
    }
@@ -1697,6 +1698,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/economie/21132617559697/shein-rachat-par-les-galeries-lafayette-redressement-judiciaire-quelles-sont-les-grandes-dates-qui-ont-marque-lhistoire-du-bhv",
   "https://www.latribune.fr/article/economie/international/17593525427957/le-liban-denonce-une-dangereuse-escalade-apres-une-serie-de-frappes-israeliennes-ayant-entraine-la-mort-du-chef-militaire-du-hezbollah",
   "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/84099533990853/pour-stimuler-son-economie-la-coree-du-nord-mise-sur-les-sports-dhiver",
   "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/gastronomie-sorties/91220883738761/augustin-marchand-caviste-cuire-la-truffe-blanche-est-une-heresie",
