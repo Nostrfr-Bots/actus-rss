@@ -15,6 +15,9 @@
   "lincorrect": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/proche-moyen-orient/la-reconnaissance-de-letat-palestinien-cest-une-faute-lourde-david-lisnard-et-israel-un-pari-a-BPIN5ZRXCFCY5HCL75NXM3GWL4/",
+  "https://www.lexpress.fr/monde/europe/en-serbie-une-election-presidentielle-pour-tourner-la-page-aleksandar-vucic-ANRB6BVZ6ZEDLMIMPPJQ7MAQYY/",
+  "https://www.lexpress.fr/monde/proche-moyen-orient/israel-la-contestation-pro-netanyahou-fait-ressurgir-le-spectre-de-la-guerre-civile-FXBKEKFAFVEFLAYMAMFGCUR6OY/",
   "https://www.lexpress.fr/economie/amancio-ortega-comment-le-fondateur-de-zara-est-devenu-le-plus-grand-investisseur-immobilier-au-VUD346OOHFAULPNJEJD4GZYHWQ/",
   "https://www.lexpress.fr/monde/europe/defense-elargissement-commerce-ces-grandes-decisions-qui-ont-marque-leurope-en-2026-MOHI4RAQK5B3LGYI5Z3PGOTDZU/",
   "https://www.lexpress.fr/economie/politique-economique/ryad-mezzour-ministre-marocain-de-lindustrie-quand-leurope-eternue-notre-economie-senrhume-PIB3KGBKAJAQBLES2H36L56EPI/",
@@ -799,6 +802,9 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/proche-moyen-orient/la-reconnaissance-de-letat-palestinien-cest-une-faute-lourde-david-lisnard-et-israel-un-pari-a-BPIN5ZRXCFCY5HCL75NXM3GWL4/",
+   "https://www.lexpress.fr/monde/europe/en-serbie-une-election-presidentielle-pour-tourner-la-page-aleksandar-vucic-ANRB6BVZ6ZEDLMIMPPJQ7MAQYY/",
+   "https://www.lexpress.fr/monde/proche-moyen-orient/israel-la-contestation-pro-netanyahou-fait-ressurgir-le-spectre-de-la-guerre-civile-FXBKEKFAFVEFLAYMAMFGCUR6OY/",
    "https://www.lexpress.fr/economie/amancio-ortega-comment-le-fondateur-de-zara-est-devenu-le-plus-grand-investisseur-immobilier-au-VUD346OOHFAULPNJEJD4GZYHWQ/",
    "https://www.lexpress.fr/monde/europe/defense-elargissement-commerce-ces-grandes-decisions-qui-ont-marque-leurope-en-2026-MOHI4RAQK5B3LGYI5Z3PGOTDZU/",
    "https://www.lexpress.fr/economie/politique-economique/ryad-mezzour-ministre-marocain-de-lindustrie-quand-leurope-eternue-notre-economie-senrhume-PIB3KGBKAJAQBLES2H36L56EPI/",
@@ -1268,21 +1274,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 7,
+     "notes": 10,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798385570,
+    "t": 1798387569,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798385572,
+   "derniere": 1798387572,
    "relais": {
-    "t": 1798385571,
+    "t": 1798387572,
     "total": 4,
     "echec": []
    }
