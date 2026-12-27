@@ -46,6 +46,11 @@ label { display: block; font-size: 14px; color: var(--muted); margin: 12px 0 4px
 input, select { width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border-radius: 10px;
   border: 1px solid var(--line); background: var(--bg); color: var(--text); }
 input[type=checkbox] { accent-color: var(--link); width: 20px !important; height: 20px; }
+label.check { display: flex; align-items: center; gap: 8px; color: var(--text); }
+.intro { margin: 0 0 12px; }   /* bouton ou texte en haut d'un onglet */
+.loading { padding: 10px 0; }
+a.more { color: var(--link); display: inline-block; margin-top: 8px; }
+.mt14 { margin-top: 14px; }
 /* Listes déroulantes : chevrons en bleu système (à la place de ceux du navigateur) */
 select { -webkit-appearance: none; appearance: none; padding-right: 40px;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230A84FF' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 9l4-4 4 4M8 15l4 4 4-4'/%3E%3C/svg%3E");
@@ -146,6 +151,8 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .name { font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
 .meta { display: flex; align-items: center; gap: 6px; margin-top: 2px; color: var(--muted); min-width: 0; }
 .meta .mono { overflow-wrap: anywhere; }
+.meta .key { margin-left: auto; margin-right: -39.5px; } /* sous le crayon, comme la clé de « Publié sur » */
+.meta .secret { color: var(--link); background: none; border: none; padding: 0; min-height: 0; text-align: left; cursor: pointer; }
 .key { width: 19px; height: 19px; flex-shrink: 0; }
 .key.ok { color: var(--ok); } .key.bad { color: var(--danger); } .key.unknown { color: var(--faint); }
 .npub { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--link);
@@ -239,7 +246,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
       <button id="btn-back" type="button" class="hidden">Retour</button>
       <button id="btn-connect" type="button" class="primary">Se connecter</button>
     </div>
-    <details style="margin-top:14px">
+    <details class="mt14">
       <summary class="muted">Comment créer le jeton ?</summary>
       <ol class="help">
         <li>Sur GitHub : photo de profil → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
@@ -279,14 +286,14 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 
     <!-- Comptes Nostr -->
     <div class="pane" id="tab-nostr">
+      <button id="btn-new-nostr" type="button" class="wide primary intro">+ Nouveau compte Nostr</button>
+      <p class="muted small intro">Chaque compte Nostr lit sa clé nsec dans un secret GitHub (Settings → Secrets and variables → Actions). Plusieurs groupes de flux peuvent publier sur le même compte ; chacun garde ses filtres et sa mémoire.</p>
       <div id="nostr-accounts"></div>
-      <button id="btn-new-nostr" type="button" class="wide primary">+ Nouveau compte Nostr</button>
-      <p class="muted small">Chaque compte Nostr lit sa clé nsec dans un secret GitHub (Settings → Secrets and variables → Actions). Plusieurs groupes de flux peuvent publier sur le même compte ; chacun garde ses filtres et sa mémoire.</p>
     </div>
 
     <!-- Filtres -->
     <div class="pane" id="tab-filtres">
-      <p class="muted small" style="margin:0 0 12px">Le texte est cherché dans l'URL, le titre ou les catégories de l'article. Majuscules et accents ne comptent pas. Les articles écartés sont mémorisés sans être publiés. Pour qu'un groupe ne publie que certains articles, coche « Filtres d'inclusion » dans son formulaire (le crayon), ou ajoute-lui une règle d'inclusion.</p>
+      <p class="muted small intro">Le texte est cherché dans l'URL, le titre ou les catégories de l'article. Majuscules et accents ne comptent pas. Les articles écartés sont mémorisés sans être publiés. Pour qu'un groupe ne publie que certains articles, coche « Filtres d'inclusion » dans son formulaire (le crayon), ou ajoute-lui une règle d'inclusion.</p>
       <div id="filters"></div>
     </div>
 
@@ -333,12 +340,12 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
       <div class="card">
         <div class="sh"><div class="si" data-icon="lancements"></div><div class="grow"><div class="st">Derniers lancements</div><div class="sd">Lancements automatiques et manuels</div></div>
           <button type="button" class="icon" id="btn-refresh" aria-label="Actualiser">↻</button></div>
-        <div id="runs"><div class="muted small" style="padding:10px 0">Chargement…</div></div>
-        <a id="runs-link" class="small" target="_blank" rel="noopener" style="color:var(--link);display:inline-block;margin-top:8px">Tous les lancements sur GitHub ›</a>
+        <div id="runs"><div class="muted small loading">Chargement…</div></div>
+        <a id="runs-link" class="small more" target="_blank" rel="noopener">Tous les lancements sur GitHub ›</a>
       </div>
       <div class="card">
         <div class="sh"><div class="si" data-icon="groupe"></div><div><div class="st">Activité des groupes</div><div class="sd">Aujourd'hui et 7 derniers jours</div></div></div>
-        <div id="activity"><div class="muted small" style="padding:10px 0">Chargement…</div></div>
+        <div id="activity"><div class="muted small loading">Chargement…</div></div>
       </div>
     </div>
   </section>
@@ -357,7 +364,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="form-title">
     <h2 id="form-title"></h2>
     <div id="form-account-wrap">
-      <label for="f-account" id="f-account-label">Groupe</label>
+      <label for="f-account">Groupe</label>
       <select id="f-account-sel" aria-label="Groupe"></select>
       <input id="f-account" placeholder="ex. monde" autocomplete="off" autocapitalize="none" spellcheck="false">
       <div class="muted small" id="f-secret-hint"></div>
@@ -367,8 +374,8 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
         <div class="muted small">Plusieurs groupes peuvent publier sur le même compte Nostr. Les comptes se gèrent dans l'onglet Nostr.</div>
       </div>
       <div id="f-acc-incl-wrap">
-        <label style="display:flex;align-items:center;gap:8px;color:var(--text)">
-          <input id="f-acc-incl" type="checkbox" style="width:auto"> Filtres d'inclusion
+        <label class="check">
+          <input id="f-acc-incl" type="checkbox"> Filtres d'inclusion
         </label>
         <div class="muted small">Publier seulement les articles qui correspondent à des règles choisies (onglet Filtres). Décochée : ces règles sont gardées en pause.</div>
       </div>
@@ -388,16 +395,16 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
       <label for="f-max">Articles maximum par publication (facultatif)</label>
       <input id="f-max" type="number" min="1" step="1" inputmode="numeric" placeholder="Tous" style="width:140px">
       <div class="muted small">Vide = tous les nouveaux articles. Au-delà, seuls les plus récents sont publiés.</div>
-      <label style="display:flex;align-items:center;gap:8px;color:var(--text)">
-        <input id="f-cat" type="checkbox" style="width:auto"> Ajouter les hashtags des catégories de l'article
+      <label class="check">
+        <input id="f-cat" type="checkbox"> Ajouter les hashtags des catégories de l'article
       </label>
       <div class="muted small">Étiquettes fournies par le média (rubrique, ville…), 3 au maximum.</div>
     </div>
     <div id="form-relay-wrap">
       <label for="f-relay">Adresse du relais</label>
       <input id="f-relay" type="url" placeholder="wss://…" autocomplete="off" autocapitalize="none" spellcheck="false">
-      <label style="display:flex;align-items:center;gap:8px;color:var(--text)">
-        <input id="f-relay-on" type="checkbox" style="width:auto"> Actif
+      <label class="check">
+        <input id="f-relay-on" type="checkbox"> Actif
       </label>
       <div class="muted small">Un relais inactif reste dans la liste mais n'est plus utilisé.</div>
     </div>
@@ -405,8 +412,8 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
       <label for="f-fcompte">S'applique à</label>
       <select id="f-fcompte"></select>
       <div id="f-fincl-wrap">
-        <label style="display:flex;align-items:center;gap:8px;color:var(--text)">
-          <input id="f-fincl" type="checkbox" style="width:auto"> Règle d'inclusion (publier seulement si…)
+        <label class="check">
+          <input id="f-fincl" type="checkbox"> Règle d'inclusion (publier seulement si…)
         </label>
       </div>
       <label for="f-fchamp">Chercher dans</label>
@@ -987,7 +994,7 @@ function renderRuns() {
   else if (done.conclusion === "success") { st.textContent = "● dernier lancement " + fmtTime(done.created_at); st.className = "status ok"; }
   else { st.textContent = "● dernier lancement en échec"; st.className = "status bad"; }
   const box = $("runs"); box.replaceChildren();
-  if (runs === null) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Chargement…")); return; }
+  if (runs === null) { box.append(el("div", { class: "muted small loading" }, "Chargement…")); return; }
   if (!runs.length) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Aucun lancement trouvé.")); return; }
   for (const r of runs) {
     box.append(clickable(el("div", { class: "item" },
@@ -1127,6 +1134,16 @@ function npubLine(account) {
   return b;
 }
 
+// Nom du secret GitHub : touché, il est copié (à coller dans Settings → Secrets and variables → Actions)
+function secretButton(account, secret) {
+  const b = el("button", { type: "button", class: "mono secret", title: "Copier le nom du secret" }, secret);
+  b.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(secret); notify("Nom du secret " + secret + " copié.", "ok"); }
+    catch (e) { prompt("Nom du secret de " + account + " :", secret); }
+  });
+  return b;
+}
+
 // Mode « Réorganiser » : cartes repliées avec flèches ↑ ↓ ; l'ordre est celui des lignes de feeds.txt
 let reorderMode = false;
 function moveAccount(acc, step) {
@@ -1210,14 +1227,14 @@ function renderNostr() {
     const card = el("div", { class: "card" }, el("div", { class: "head" },
       avatar(account),
       el("div", { class: "grow" }, el("div", { class: "name" }, nom || account),
-        el("div", { class: "meta" }, el("span", { class: "mono" }, (nom ? account + " · " : "") + secret), keyIcon(account)),
+        el("div", { class: "meta" }, secretButton(account, secret), keyIcon(account)),
         npubLine(account)),
       el("button", { type: "button", class: "edit", "aria-label": "Modifier le compte Nostr " + account,
         onclick: () => openForm({ mode: "nostr-edit", index: i }) }, svgIcon(PEN_PATHS))));
     if (secretNames !== null && !secretNames.has(secret))
       card.append(el("div", { class: "notice warn", style: "margin:10px 0 0" }, "Crée le secret ", el("span", { class: "mono" }, secret),
         " dans GitHub avec la clé nsec de ce compte, sinon ses groupes ne publieront pas."));
-    card.append(el("div", { class: "muted small", style: "margin-top:10px" }, groups.length ? "Groupes qui publient sur ce compte" : "Aucun groupe ne publie sur ce compte."));
+    card.append(el("div", { class: "muted small", style: "margin-top:10px" }, groups.length ? "Groupes de flux publiés sur ce compte" : "Aucun groupe ne publie sur ce compte."));
     if (groups.length) card.append(el("div", { class: "gchips" }, ...groups.map((g) => el("span", { class: "badge neutral" }, g))));
     box.append(card);
   });
@@ -1237,7 +1254,7 @@ function renderFilters() {
   for (const g of groups) {
     const indexed = filters.map((f, i) => ({ f, i })).filter((x) => x.f.compte === g);
     const card = el("div", { class: "card", "data-group": g },
-      g ? sectionHead("groupe", g, accountsInOrder().includes(g) ? "Filtres du groupe de flux" : "Groupe absent de la liste des flux")
+      g ? sectionHead("groupe", g, accountsInOrder().includes(g) ? "Filtres propres à ce groupe de flux" : "Groupe absent de la liste des flux")
         : sectionHead("tous", "Filtres communs", "Pour tous les groupes de flux"));
     if (!g) {
       card.append(el("div", { class: "fgrp out" }, "✕ Exclure si…"));
@@ -1321,7 +1338,7 @@ function activityStatus(acc, a) {
 function renderActivity() {
   const box = $("activity"); if (!box) return;
   box.replaceChildren();
-  if (activity === null) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Chargement…")); return; }
+  if (activity === null) { box.append(el("div", { class: "muted small loading" }, "Chargement…")); return; }
   const accounts = accountsInOrder();
   if (!accounts.length) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Aucun groupe.")); return; }
   const today = parisDay(new Date());
