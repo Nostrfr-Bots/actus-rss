@@ -121,7 +121,7 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .head { display: flex; align-items: flex-start; gap: 10px; }
 .head + .notice { margin-top: 10px !important; }
 .av svg { width: 25px; height: 25px; }
-/* Ligne « Publication sur » : tout s'aligne sur la première ligne quand le nom passe sur plusieurs lignes */
+/* Ligne « Publié sur » : tout s'aligne sur la première ligne quand le nom passe sur plusieurs lignes */
 .pubrow { display: flex; align-items: flex-start; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 26px; }
 .pubrow > span, .pubrow > b { flex-shrink: 0; } .pubrow > b { flex-shrink: 1; min-width: 0; overflow-wrap: anywhere; }
 .pubrow .mini { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: var(--link); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
@@ -1099,13 +1099,13 @@ function avatar(account, cls) {
   return box;
 }
 function profileName(account) { const p = profiles[nostrNpub(account)]; return p && p.nom ? p.nom : ""; }
-// Ligne « Publication sur … » d'un groupe : compte Nostr choisi (photo, nom, clé) ou « non publié »
+// Ligne « Publié sur … » d'un groupe : compte Nostr choisi (photo, nom, clé) ou « non publié »
 function pubRow(group) {
   const account = nostrOf(group);
   if (!account) return el("div", { class: "pubrow" }, el("span", { class: "badge neutral" }, "non publié"), el("span", { class: "muted" }, "Aucun compte Nostr associé"));
   // Profil trouvé sur Nostr : avatar et nom du profil ; sinon, le nom du compte dans l'appli
   const nom = profileName(account);
-  return el("div", { class: "pubrow" }, el("span", {}, "Publication sur"),
+  return el("div", { class: "pubrow" }, el("span", {}, "Publié sur"),
     nom ? avatar(account, "mini") : null, el("b", {}, nom || account), keyIcon(account));
 }
 function npubLine(account) {
