@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498664
+  1498666
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -226,6 +226,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/politique/4272217-20261227-presidentielle-2027-melenchon-contre-trump-riner-tente-relancer-campagne?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272215-20261227-herault-fillette-meurt-apres-accident-manege-grande-motte?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4272214-20261227-guerre-ukraine-frappes-meurtrieres-plein-jour-kiev-revendique-tir-missile-balistique-russie?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie?at_medium=display&at_campaign=149",
@@ -636,6 +637,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/politique/4272217-20261227-presidentielle-2027-melenchon-contre-trump-riner-tente-relancer-campagne",
    "https://www.20minutes.fr/faits_divers/4272215-20261227-herault-fillette-meurt-apres-accident-manege-grande-motte",
    "https://www.20minutes.fr/monde/ukraine/4272214-20261227-guerre-ukraine-frappes-meurtrieres-plein-jour-kiev-revendique-tir-missile-balistique-russie",
    "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie",
@@ -1396,21 +1398,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 22,
+     "notes": 23,
      "exclus": 12,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798397667,
+    "t": 1798399686,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798395185,
+   "derniere": 1798399687,
    "relais": {
-    "t": 1798395186,
+    "t": 1798399687,
     "total": 4,
     "echec": []
    }
