@@ -891,6 +891,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798383712,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Ces stars de la musique se sont séparées cette année",
+   "lien": "https://www.20minutes.fr/arts-stars/people/4269942-20261227-stars-musique-separees-annee",
+   "motif": "filtre",
+   "regle": "url: /people/"
+  },
+  {
+   "t": 1798383712,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Arnold Schwarzenegger dévoile son plus beau souvenir de Noël lorsqu’il était enfant en Autriche",
+   "lien": "https://www.20minutes.fr/arts-stars/people/4269955-20261227-arnold-schwarzenegger-devoile-plus-beau-souvenir-noel-lorsqu-enfant-autriche",
+   "motif": "filtre",
+   "regle": "url: /people/"
+  },
+  {
    "t": 1798379972,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Amanda Seyfried raconte comment le scénario de « You Can See Everything » a été gardé secret",

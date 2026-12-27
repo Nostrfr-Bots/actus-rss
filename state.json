@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997303
+  2997306
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -220,6 +220,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/arts-stars/people/4269955-20261227-arnold-schwarzenegger-devoile-plus-beau-souvenir-noel-lorsqu-enfant-autriche?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/people/4269942-20261227-stars-musique-separees-annee?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/4272203-20261227-calendrier-banque-interets-annuels-epargne-2026?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4272206-20261227-presidentielle-2027-120-personnalites-dont-29-maires-publient-tribune-soutien-dominique-villepin?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/sciences/4272208-20261227-deux-astronautes-iss-reprennent-chantier-reparation-espace?at_medium=display&at_campaign=149",
@@ -1356,13 +1358,13 @@
     },
     "2026-12-27": {
      "notes": 17,
-     "exclus": 9,
+     "exclus": 11,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798381774,
+    "t": 1798383712,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
