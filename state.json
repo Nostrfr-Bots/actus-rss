@@ -514,6 +514,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
    "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
    "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
    "https://www.france24.com/fr/france/20261227-dix-bonnes-nouvelles-nous-ont-apport%C3%A9-joie-en-2026-retro",
@@ -920,6 +921,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "29d73a1a-01e7-11f2-a028-5b8c9cd56dbf",
   "8b3bad54-01d8-11f2-bbed-396f332133e9",
   "91df4d22-01bb-11f2-9e52-f7006749fb88",
   "644190ac-01d7-11f2-8c6f-015c09d8cf2d",
@@ -1387,21 +1389,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 5,
+     "notes": 6,
      "exclus": 14,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798374034,
+    "t": 1798377342,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798369504,
+   "derniere": 1798377344,
    "relais": {
-    "t": 1798369504,
+    "t": 1798377343,
     "total": 4,
     "echec": []
    }
