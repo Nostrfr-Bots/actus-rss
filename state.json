@@ -519,6 +519,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
    "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
    "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
    "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
@@ -932,6 +933,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "30423f30-01ec-11f2-92fc-2b12f8addf5b",
+  "09d15992-01f8-11f2-bb97-23b9796715c5",
   "29d73a1a-01e7-11f2-a028-5b8c9cd56dbf",
   "8b3bad54-01d8-11f2-bbed-396f332133e9",
   "91df4d22-01bb-11f2-9e52-f7006749fb88",
@@ -1402,21 +1405,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 6,
-     "exclus": 14,
+     "notes": 7,
+     "exclus": 15,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798377342,
+    "t": 1798379998,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798377344,
+   "derniere": 1798380003,
    "relais": {
-    "t": 1798377343,
+    "t": 1798379999,
     "total": 4,
     "echec": []
    }

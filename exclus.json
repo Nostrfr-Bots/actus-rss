@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798379999,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Présidentielles en Serbie : \"une nouvelle étape de la transition démocratique\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-une-nouvelle-%C3%A9tape-de-la-transition-d%C3%A9mocratique",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798371946,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Découvrez le festival de sculptures sur glace et de neige de Harbin",
