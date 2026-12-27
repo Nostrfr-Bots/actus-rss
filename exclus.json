@@ -1301,6 +1301,14 @@
  ],
  "latribune": [
   {
+   "t": 1798395249,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "Sur Mars, le rover Curiosity bat tous les records",
+   "lien": "https://air-cosmos.latribune.fr/article/espace/55873400889753/sur-mars-le-rover-curiosity-bat-tous-les-records",
+   "motif": "filtre",
+   "regle": "latribune url: air-cosmos.latribune.fr/"
+  },
+  {
    "t": 1798374067,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "Augustin Marchand, caviste : « Cuire la truffe blanche est une hérésie »",
