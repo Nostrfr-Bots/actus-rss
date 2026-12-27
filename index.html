@@ -131,7 +131,8 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .pubrow .key { margin-left: auto; margin-top: 3.5px; flex-shrink: 0; }
 .pubrow .badge { line-height: normal; margin-top: 3px; }
 .gchips { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 0 2px; }
-.reorder-bar { display: flex; justify-content: flex-end; margin: -6px 0 6px; }
+.topbtns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+.topbtns.one { grid-template-columns: 1fr; }
 .card.compact { padding-bottom: 0; }
 .card.compact .head { margin-bottom: 0; border-bottom: none; border-radius: calc(var(--radius) - 1px); align-items: center; }
 .move { width: 40px; height: 40px; min-height: 0; padding: 0; border: none; background: none; color: var(--link);
@@ -154,7 +155,9 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
   background: none; color: var(--link); display: flex; align-items: center; justify-content: center; align-self: flex-start; }
 .edit svg { width: 24px; height: 24px; }
 .head.mid { align-items: center; } .head.mid .edit { margin-top: 0; align-self: center; }
-.head.mid .name { line-height: 1.2; } /* mêmes proportions que les barres de titre des cartes Filtres */
+.head.mid .name { line-height: 1.2; }
+.head.mid { flex-wrap: wrap; }
+.head.mid .pubrow { flex-basis: 100%; border-bottom: none; padding: 2px 0 0; } /* mêmes proportions que les barres de titre des cartes Filtres */
 .feeds { margin-top: 0; }
 .item { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); cursor: pointer; }
 .item:last-child { border-bottom: none; }
@@ -265,11 +268,13 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 
     <!-- Groupes de flux -->
     <div class="pane" id="tab-groupes">
-      <div class="reorder-bar"><button id="btn-reorder" type="button" class="link">Réorganiser</button></div>
+      <div class="topbtns">
+        <button id="btn-new-account" type="button" class="primary">+ Nouveau groupe</button>
+        <button id="btn-reorder" type="button">Réorganiser</button>
+      </div>
       <div id="accounts"></div>
       <div id="empty" class="card muted hidden">Aucun groupe de flux pour l'instant. Commence par « Nouveau groupe ».</div>
       <div id="invalid" class="card hidden"></div>
-      <button id="btn-new-account" type="button" class="wide primary">+ Nouveau groupe</button>
     </div>
 
     <!-- Comptes Nostr -->
@@ -281,8 +286,8 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 
     <!-- Filtres -->
     <div class="pane" id="tab-filtres">
+      <p class="muted small" style="margin:0 0 12px">Le texte est cherché dans l'URL, le titre ou les catégories de l'article. Majuscules et accents ne comptent pas. Les articles écartés sont mémorisés sans être publiés. Pour qu'un groupe ne publie que certains articles, coche « Filtres d'inclusion » dans son formulaire (le crayon), ou ajoute-lui une règle d'inclusion.</p>
       <div id="filters"></div>
-      <p class="muted small">Le texte est cherché dans l'URL, le titre ou les catégories de l'article. Majuscules et accents ne comptent pas. Les articles écartés sont mémorisés sans être publiés. Pour qu'un groupe ne publie que certains articles, coche « Filtres d'inclusion » dans son formulaire (le crayon), ou ajoute-lui une règle d'inclusion.</p>
     </div>
 
     <!-- Réglages -->
@@ -1137,9 +1142,12 @@ function renderAccounts() {
   const saved = savedFeedLines();
   $("empty").classList.toggle("hidden", accounts.length > 0);
   if (accounts.length < 2) reorderMode = false;
-  $("btn-reorder").parentElement.classList.toggle("hidden", accounts.length < 2);
+  // Boutons du haut : côte à côte ; un seul (pleine largeur) pendant la réorganisation ou avec un seul groupe
+  $("btn-reorder").classList.toggle("hidden", accounts.length < 2);
   $("btn-reorder").textContent = reorderMode ? "Terminé" : "Réorganiser";
+  $("btn-reorder").classList.toggle("primary", reorderMode);
   $("btn-new-account").classList.toggle("hidden", reorderMode);
+  $("btn-reorder").parentElement.classList.toggle("one", reorderMode || accounts.length < 2);
 
   if (reorderMode) {
     accounts.forEach((acc, k) => {
@@ -1164,8 +1172,8 @@ function renderAccounts() {
           inclusionOn.includes(acc) ? el("span", { class: "badge ok", style: "margin-left:6px" }, "inclusion") : null),
         el("div", { class: "sd" }, "Groupe de flux")),
       el("button", { type: "button", class: "edit", "aria-label": "Modifier le groupe " + acc,
-        onclick: () => openForm({ mode: "account-rename", account: acc }) }, svgIcon(PEN_PATHS))));
-    card.append(pubRow(acc));
+        onclick: () => openForm({ mode: "account-rename", account: acc }) }, svgIcon(PEN_PATHS)),
+      pubRow(acc)));  // « Publié sur … » dans la barre de titre, sous le nom du groupe
     const box = el("div", { class: "feeds" });
     for (const { f, i } of items) {
       const tags = f.tags.split(/\s+/).filter(Boolean);
@@ -1232,6 +1240,7 @@ function renderFilters() {
       g ? sectionHead("groupe", g, accountsInOrder().includes(g) ? "Filtres du groupe de flux" : "Groupe absent de la liste des flux")
         : sectionHead("tous", "Filtres communs", "Pour tous les groupes de flux"));
     if (!g) {
+      card.append(el("div", { class: "fgrp out" }, "✕ Exclure si…"));
       card.append(...(indexed.length ? rows(indexed) : [note("Aucun filtre commun.")]));
     } else {
       const incl = indexed.filter((x) => x.f.type === "seulement"), excl = indexed.filter((x) => x.f.type === "exclure");
@@ -1242,8 +1251,8 @@ function renderFilters() {
         if (on && !incl.length) card.append(note("Aucune règle d'inclusion : le groupe publie tous les articles non exclus.", "warn-text"));
         else card.append(note(on ? "Au moins une de ces règles doit correspondre." : "La case « Filtres d'inclusion » du groupe est décochée."));
         card.append(...rows(incl, on ? "in" : "off"));
-        card.append(el("div", { class: "fgrp out" }, "✕ Exclure si…"));
       }
+      card.append(el("div", { class: "fgrp out" }, "✕ Exclure si…")); // toujours affichée, avec ou sans inclusion
       card.append(...(excl.length ? rows(excl) : [note("Aucun filtre propre à ce groupe.")]));
       if (commons.length) {
         // Filtres communs : un interrupteur par règle pour l'appliquer ou non à ce groupe
