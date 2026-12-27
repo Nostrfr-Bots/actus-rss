@@ -161,12 +161,43 @@ contrepoints titre: Colloque — Partie
 contrepoints url: -inscrire-a-notre-colloque-
 contrepoints url: /iref-contrepoints-continue-a-oeuvrer-
 
-ojim titre: appel aux dons
+ojim ignorer url: la-chronique-
+ojim categorie: Feuilleton de l'été
 ojim titre: besoin de vos dons
 ojim titre: sans dons
 ojim titre: sans vous, l’Ojim
 ojim titre: si vous la financez
 ojim titre: si vous aimez l’Ojim
-ojim titre: nous avons besoin de vous
+ojim titre: besoin de vous
 ojim titre: vous avez sauvé l’Ojim
 ojim titre: suivez-nous
+ojim titre: aidez l’Ojim
+ojim titre: l’Ojim disparaît
+ojim titre: il nous manque
+ojim titre: nos donateurs
+ojim titre: campagne de dons
+ojim titre: Joyeux Noël
+ojim titre: [Rediffusion]
+ojim titre: – Rediffusion
+ojim url: appel-aux-dons-
+ojim url: -et-appel-aux-dons
+ojim url: lojim-a-besoin-
+ojim url: -aider-lojim
+ojim url: soutenez-lojim
+ojim url: -financer-lojim-
+ojim url: -atteindre-notre-objectif
+ojim url: /il-manque-
+ojim url: /plus-que-48-heures-il-manque-
+ojim url: budget-de-lojim
+ojim url: /notre-campagne-de-rentree-
+ojim url: /sans-vous-
+ojim url: -don-defiscalise-
+ojim url: /lojim-lance-
+ojim url: -message-video-de-claude-chollet
+ojim url: voeux-de-lojim
+ojim url: noel-de-lojim
+ojim url: /une-belle-surprise-pour-noel
+ojim url: /lete-de-lojim-
+ojim url: /vive-les-vacances
+ojim url: /sos-observatoire-du-journalisme
+ojim url: /inquietude-pour-lojim-
