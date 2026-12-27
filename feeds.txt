@@ -30,3 +30,5 @@ https://www.ojim.fr/feed/ ojim categories=non
 https://contrepoints.org/feed/ contrepoints categories=non
 
 https://lincorrect.org/feed/ lincorrect categories=non
+
+https://tvl.fr/linfo-continue/feed tvlibertes categories=non
