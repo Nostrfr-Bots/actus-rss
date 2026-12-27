@@ -1309,14 +1309,9 @@
     }
    },
    "lancement": {
-    "t": 1798332363,
+    "t": 1798332930,
     "cle_manquante": false,
-    "flux_erreur": [
-     {
-      "url": "https://www.france24.com/fr/rss",
-      "raison": "réponse HTTP 403, erreur : <unknown>:10:2: mismatched tag"
-     }
-    ],
+    "flux_erreur": [],
     "nouveaux_flux": []
    },
    "derniere": 1798318481,
