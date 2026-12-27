@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798352366,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En direct : un haut responsable du Hezbollah tué par une frappe israélienne au sud de Beyrouth",
+   "lien": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
+   "motif": "filtre",
+   "regle": "france24 url: -en-direct-"
+  },
+  {
    "t": 1798310050,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "La chanson de Noël la plus vendue au monde est... \"White Christmas\" !",
