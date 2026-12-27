@@ -196,3 +196,4 @@ ojim url: /sos-observatoire-du-journalisme
 ojim url: /inquietude-pour-lojim-
 latribune url: -figures-de-l-annee-
 latribune url: -figures-de-lannee-
+france24 url: -2026-retro
