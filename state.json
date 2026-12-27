@@ -488,6 +488,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/info-en-continu/20261226-serbie-les-%C3%A9tudiants-favoris-d-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
    "https://www.france24.com/fr/moyen-orient/20261226-au-liban-le-hezbollah-bloque-l-a%C3%A9roport-de-beyrouth-en-pleine-affluence-des-f%C3%AAtes",
    "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
    "https://www.france24.com/fr/asie-pacifique/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
@@ -854,6 +855,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "f01429e8-0126-11f2-a427-e1fccd5a168a",
   "2d84baa0-01bc-11f2-9069-670881fe6806",
   "eceac4ec-0140-11f2-9a6e-6b07c8c7fd37",
   "7f90b6f0-0167-11f2-8083-35cc3066f2a9",
@@ -1303,21 +1305,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798352366,
+    "t": 1798356277,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798318481,
+   "derniere": 1798356278,
    "relais": {
-    "t": 1798318481,
+    "t": 1798356278,
     "total": 4,
     "echec": []
    }
