@@ -536,6 +536,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
    "https://www.france24.com/fr/info-en-continu/20261227-la-maison-du-g%C3%A9n%C3%A9ral-de-gaulle-%C3%A0-colombey-class%C3%A9e-monument-historique",
    "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
    "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
@@ -977,6 +978,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "6ce0c7e2-0235-11f2-91ec-5bef9e88bc01",
+  "dc9c49f8-0235-11f2-9543-3bf88fe76e79",
   "42852166-0224-11f2-8d14-d7381bb913b5",
   "fd7f6a7c-020f-11f2-8196-e539e14f0c39",
   "20155bc0-f575-11f1-9e7e-5fbe39a571b0",
@@ -1455,21 +1458,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 8,
+     "notes": 9,
      "exclus": 22,
-     "doublons": 0,
+     "doublons": 1,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798403436,
+    "t": 1798405427,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798387552,
+   "derniere": 1798405429,
    "relais": {
-    "t": 1798387551,
+    "t": 1798405428,
     "total": 4,
     "echec": []
    }

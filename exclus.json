@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798405427,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Présidentielle en Serbie : la Liste étudiante revendique la victoire de son candidat Radomir Saicic",
+   "lien": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+   "motif": "doublon",
+   "regle": ""
+  },
+  {
    "t": 1798401625,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "On passe à table avec Frédéric Anton",
