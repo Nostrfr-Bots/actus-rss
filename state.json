@@ -856,6 +856,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/made-in-europe-le-grand-renoncement-industriel-europeen/",
    "https://www.bvoltaire.fr/breve-liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne/",
    "https://www.bvoltaire.fr/linvite-le-lepenisme-est-une-synthese-des-nationalismes-francais/",
    "https://www.bvoltaire.fr/vive-la-france-au-puy-du-fou-la-nativite-au-coeur-de-la-feerie-de-noel/",
@@ -1474,21 +1475,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 1,
+     "notes": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798361570,
+    "t": 1798363498,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798356340,
+   "derniere": 1798363499,
    "relais": {
-    "t": 1798356339,
+    "t": 1798363499,
     "total": 4,
     "echec": []
    }
@@ -1683,6 +1684,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940270",
   "https://www.bvoltaire.fr/?p=940647",
   "https://www.bvoltaire.fr/?p=940524",
   "https://www.bvoltaire.fr/?p=940283",
