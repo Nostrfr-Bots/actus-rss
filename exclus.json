@@ -1359,6 +1359,14 @@
  ],
  "bvoltaire": [
   {
+   "t": 1798380077,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[LE GÉNIE FRANÇAIS] Belmondo : Magnifique au cinéma comme dans la vie",
+   "lien": "https://www.bvoltaire.fr/le-genie-francais-belmondo-magnifique-au-cinema-comme-dans-la-vie/",
+   "motif": "filtre",
+   "regle": "bvoltaire url: /le-genie-francais-"
+  },
+  {
    "t": 1798300565,
    "flux": "https://www.bvoltaire.fr/feed/",
    "titre": "[VOTRE AVIS] Approuvez-vous le changement des dates de la présidentielle ?",
