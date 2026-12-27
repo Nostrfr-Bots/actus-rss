@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798401625,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "On passe à table avec Frédéric Anton",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-on-passe-%C3%A0-table-avec-fr%C3%A9d%C3%A9ric-anton",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798391649,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "\"Die Hard\" est-il un film de Noël ?",
