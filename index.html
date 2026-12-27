@@ -112,15 +112,16 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 
 /* boutons de lancement */
 .launch-title { margin: 0 0 6px; }
-.launch { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
-.launch button { padding: 10px 4px; }
+.launch { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 22px; } /* espace au-dessus des onglets */
+.launch button { padding: 10px 4px; display: flex; align-items: center; justify-content: center; gap: 7px; }
+.launch .bi { width: 19px; height: 19px; flex-shrink: 0; }
 
 /* onglets */
 .tabs { display: flex; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 14px; position: sticky; top: 0;
   background: var(--card); z-index: 5; } /* même fond que les boutons */
 .tab { flex: 1; border: none; border-radius: 0; background: none; color: var(--muted); font-size: 15px;
   padding: 10px 2px; min-height: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; }
-.tab.on { color: #161615; font-weight: 600; background: #ffffff; } /* onglet choisi : fond blanc, comme le bouton principal */
+.tab.on { color: #ffffff; font-weight: 600; background: var(--link); } /* onglet choisi : fond bleu système */
 .tab { position: relative; white-space: nowrap; }
 .tab .dot { position: absolute; top: 7px; right: 1px; margin: 0; }
 .tab { line-height: 1.2; padding: 8px 1px; font-size: 14px; } /* noms sur deux lignes : la largeur des onglets ne change pas */
@@ -187,6 +188,14 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .item:last-child { border-bottom: none; }
 .item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
 .item.changed { background: var(--warn-bg); border-radius: 10px; padding-left: 8px; padding-right: 8px; margin: 2px -8px; border-bottom-color: transparent; }
+.ricon { width: 26px; flex-shrink: 0; display: flex; justify-content: center; }
+.ricon svg { width: 22px; height: 22px; stroke-width: 2.2; }
+.ricon.ok { color: var(--ok); } .ricon.bad { color: var(--danger); } .ricon.off { color: var(--muted); }
+.ricon.spin { color: var(--text); }
+.ricon.spin path:first-of-type { opacity: .25; }
+.ricon.spin svg { animation: spin .9s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .ricon.spin svg { animation-duration: 2.5s; } }
 .em { width: 26px; flex-shrink: 0; text-align: center; font-size: 19px; align-self: flex-start; line-height: 1.3; }
 .url { font-size: 14px; overflow-wrap: anywhere; }
 .url .badge { margin-left: 4px; }
@@ -278,21 +287,22 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
   <section id="view-main" class="hidden">
     <div class="alab launch-title">Lancement manuel du workflow</div>
     <div class="launch">
-      <button type="button" id="btn-run-analyse" class="primary">🔍 Analyser</button>
-      <button type="button" id="btn-run-apercu">👁 Aperçu</button>
-      <button type="button" id="btn-run-publier">📤 Publier</button>
+      <button type="button" id="btn-run-analyse" class="primary"><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/><path d="M21 21l-6 -6"/></svg>Analyser</button>
+      <button type="button" id="btn-run-apercu"><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"/><path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6"/></svg>Aperçu</button>
+      <button type="button" id="btn-run-publier"><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14l11 -11"/><path d="M21 3l-6.5 18a.55 .55 0 0 1 -1 0l-3.5 -7l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5"/></svg>Publier</button>
     </div>
 
     <nav class="tabs" role="tablist">
       <button type="button" class="tab" role="tab" data-tab="groupes">Groupes<br>de flux<span class="dot hidden" id="dot-groupes"></span></button>
       <button type="button" class="tab" role="tab" data-tab="filtres">Filtres<br>des flux<span class="dot hidden" id="dot-filtres"></span></button>
       <button type="button" class="tab" role="tab" data-tab="nostr">Comptes<br>Nostr<span class="dot hidden" id="dot-nostr"></span></button>
-      <button type="button" class="tab" role="tab" data-tab="reglages">Réglages<br>généraux<span class="dot hidden" id="dot-reglages"></span></button>
-      <button type="button" class="tab" role="tab" data-tab="suivi">Suivi des<br>lancements</button>
+      <button type="button" class="tab" role="tab" data-tab="reglages">Réglages<span class="dot hidden" id="dot-reglages"></span></button>
+      <button type="button" class="tab" role="tab" data-tab="suivi">Suivi</button>
     </nav>
 
     <!-- Groupes de flux -->
     <div class="pane" id="tab-groupes">
+      <p class="muted small intro">Un groupe de flux rassemble des flux RSS qui publient sur le même compte Nostr. Chaque groupe a ses propres filtres et sa propre mémoire : un article déjà publié ou écarté n'est jamais republié.</p>
       <div class="topbtns">
         <button id="btn-new-account" type="button" class="primary">+ Nouveau groupe</button>
         <button id="btn-reorder" type="button">Réorganiser</button>
@@ -306,7 +316,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
     <div class="pane" id="tab-nostr">
       <p class="muted small intro">Chaque compte Nostr lit sa clé nsec dans un secret GitHub (Settings → Secrets and variables → Actions). Plusieurs groupes de flux peuvent publier sur le même compte ; chacun garde ses filtres et sa mémoire.</p>
       <div class="topbtns">
-        <button id="btn-new-nostr" type="button" class="primary">+ Nouveau compte Nostr</button>
+        <button id="btn-new-nostr" type="button" class="primary">+ Nouveau compte</button>
         <button id="btn-reorder-nostr" type="button">Réorganiser</button>
       </div>
       <div id="nostr-accounts"></div>
@@ -332,7 +342,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
           <option value="120">Toutes les 2 heures</option>
           <option value="180">Toutes les 3 heures</option>
         </select>
-        <div class="muted small" style="margin-top:8px">Le nombre d'articles se règle pour chaque flux, dans l'onglet Groupes.</div>
+        <div class="muted small" style="margin-top:8px">Le nombre maximum d'articles se règle pour chaque flux, dans l'onglet Groupes de flux.</div>
         <div class="error" id="s-error"></div>
       </div>
 
@@ -341,6 +351,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
         <div id="relays-notice"></div>
         <div id="relays"></div>
         <button id="btn-new-relay" type="button" class="link add">+ Ajouter un relais</button>
+        <div class="muted small" style="margin-top:8px">Chaque note est envoyée à tous les relais actifs. Leur liste est aussi déclarée dans le profil de chaque compte Nostr, pour que les clients sachent où trouver ses notes. Un relais inactif reste dans la liste sans être utilisé : pratique pour le mettre de côté sans le supprimer.</div>
       </div>
 
       <div class="card">
@@ -1002,9 +1013,19 @@ function fmtTime(iso) {
   if (d.toDateString() === now.toDateString()) return hm;
   return d.toLocaleDateString("fr-FR", { day: "2-digit", month: "2-digit" }) + " " + hm;
 }
+// État d'un lancement : SVG (réussi, échec, annulé) ou spinner pendant qu'il tourne
+const CIRCLE = "M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0";
 function runIcon(r) {
-  if (r.status !== "completed") return "⏳";
-  return { success: "✅", failure: "❌", cancelled: "⚪", skipped: "⚪", timed_out: "❌" }[r.conclusion] || "⚪";
+  if (r.status !== "completed") {
+    const sp = svgIcon([CIRCLE, "M21 12a9 9 0 0 0 -9 -9"], "", "en cours");
+    return el("div", { class: "ricon spin" }, sp);
+  }
+  const [cls, paths, title] = {
+    success: ["ok", ["M9 12l2 2l4 -4"], "réussi"],
+    failure: ["bad", ["M10 10l4 4m0 -4l-4 4"], "en échec"],
+    timed_out: ["bad", ["M10 10l4 4m0 -4l-4 4"], "délai dépassé"],
+  }[r.conclusion] || ["off", ["M9 12h6"], r.conclusion === "skipped" ? "ignoré" : "annulé"];
+  return el("div", { class: "ricon " + cls }, svgIcon([CIRCLE, ...paths], "", title));
 }
 function runLabel(r) {
   if (r.event === "schedule") return "Lancement automatique";
@@ -1023,7 +1044,7 @@ function renderRuns() {
   if (!runs.length) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Aucun lancement trouvé.")); return; }
   for (const r of runs) {
     box.append(clickable(el("div", { class: "item" },
-      el("div", { class: "em" }, runIcon(r)),
+      runIcon(r),
       el("div", { class: "grow" }, el("div", { class: "line" }, runLabel(r)),
         r.status !== "completed" ? el("div", { class: "muted small" }, "en cours") : null),
       el("span", { class: "muted small" }, fmtTime(r.created_at)),
@@ -1276,7 +1297,7 @@ function renderNostr() {
     });
     return;
   }
-  if (!nostrAccounts.length) box.append(el("div", { class: "card muted" }, "Aucun compte Nostr pour l'instant. Commence par « Nouveau compte Nostr »."));
+  if (!nostrAccounts.length) box.append(el("div", { class: "card muted" }, "Aucun compte Nostr pour l'instant. Commence par « Nouveau compte »."));
   nostrAccounts.forEach((account, i) => {
     const nom = profileName(account), groups = groupsOf(account), secret = secretNameFor(account);
     const card = el("div", { class: "card" }, el("div", { class: "head" },
@@ -1635,6 +1656,10 @@ function journalSection(acc) {
 // « Voir la règle » : onglet Filtres, carte concernée, règle mise en évidence
 function showRule(acc, x) {
   showTab("filtres");
+  // La carte concernée est ouverte d'abord (les cartes de filtres sont repliées par défaut)
+  const f0 = x.motif === "selection" ? null : parseRule(x.regle || "");
+  const card = x.motif === "selection" ? acc : f0 && f0.compte;
+  if (card !== null && card !== undefined && !openFilterCards.has(card)) { openFilterCards.add(card); renderFilters(); }
   let target = null;
   if (x.motif === "selection") {
     target = document.querySelector(`#filters .card[data-group="${CSS.escape(acc)}"] .fgrp.in`);
