@@ -1,0 +1,27 @@
+# actus-rss : comptes Nostr, et compte Nostr de chaque groupe de flux (géré par la page d'administration).
+#   compte NOM          -> la clé de ce compte est dans le secret GitHub NOSTR_NSEC_NOM
+#   groupe G -> NOM     -> le groupe G publie sur ce compte (-> aucun : le groupe ne publie pas)
+#   renommage, reprise  -> consignes pour actus-rss, retirées une fois appliquées
+
+compte 20minutes
+compte france24
+compte lexpress
+compte latribune
+compte journalducoin
+compte bvoltaire
+compte ojim
+compte contrepoints
+compte lincorrect
+compte actusfr
+compte ledroitard
+compte comptetest
+
+groupe 20minutes -> 20minutes
+groupe france24 -> france24
+groupe lexpress -> lexpress
+groupe latribune -> latribune
+groupe journalducoin -> journalducoin
+groupe bvoltaire -> bvoltaire
+groupe ojim -> ojim
+groupe contrepoints -> contrepoints
+groupe lincorrect -> lincorrect
