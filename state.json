@@ -537,6 +537,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
    "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
    "https://www.france24.com/fr/info-en-continu/20261227-la-maison-du-g%C3%A9n%C3%A9ral-de-gaulle-%C3%A0-colombey-class%C3%A9e-monument-historique",
    "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
@@ -980,6 +981,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "caa04ec4-0231-11f2-82c9-7342ab7189f1",
   "6ce0c7e2-0235-11f2-91ec-5bef9e88bc01",
   "dc9c49f8-0235-11f2-9543-3bf88fe76e79",
   "42852166-0224-11f2-8d14-d7381bb913b5",
@@ -1460,21 +1462,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 9,
+     "notes": 10,
      "exclus": 22,
      "doublons": 1,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798405427,
+    "t": 1798407297,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798405429,
+   "derniere": 1798407299,
    "relais": {
-    "t": 1798405428,
+    "t": 1798407298,
     "total": 4,
     "echec": []
    }
