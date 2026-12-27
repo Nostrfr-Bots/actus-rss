@@ -121,11 +121,13 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .head { display: flex; align-items: flex-start; gap: 10px; }
 .head + .notice { margin-top: 10px !important; }
 .av svg { width: 25px; height: 25px; }
-.av.grp { border-radius: 12px; }
-.pubrow { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+/* Ligne « Publication sur » : tout s'aligne sur la première ligne quand le nom passe sur plusieurs lignes */
+.pubrow { display: flex; align-items: flex-start; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 26px; }
+.pubrow > span, .pubrow > b { flex-shrink: 0; } .pubrow > b { flex-shrink: 1; min-width: 0; overflow-wrap: anywhere; }
 .pubrow .mini { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: var(--link); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
 .pubrow .mini svg { width: 17px; height: 17px; } .pubrow .mini img { width: 100%; height: 100%; object-fit: cover; }
-.pubrow .key { margin-left: auto; }
+.pubrow .key { margin-left: auto; margin-top: 3.5px; flex-shrink: 0; }
+.pubrow .badge { line-height: normal; margin-top: 3px; }
 .gchips { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 0 2px; }
 .reorder-bar { display: flex; justify-content: flex-end; margin: -6px 0 6px; }
 .card.compact { padding-bottom: 0; }
@@ -149,6 +151,7 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .edit { width: 40px; height: 40px; min-height: 0; padding: 0; margin-top: -8px; margin-right: -8px; border-radius: 50%; border: none; flex-shrink: 0;
   background: none; color: var(--link); display: flex; align-items: center; justify-content: center; align-self: flex-start; }
 .edit svg { width: 24px; height: 24px; }
+.head.mid { align-items: center; } .head.mid .edit { margin-top: 0; align-self: center; }
 .feeds { margin-top: 0; }
 .item { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); cursor: pointer; }
 .item:last-child { border-bottom: none; }
@@ -1083,7 +1086,7 @@ function nostrNpub(account) {
   return npubs[account] || null;
 }
 const GROUP_PATHS = ["M4 6h16", "M4 12h16", "M4 18h10"];
-function groupIcon() { return el("div", { class: "av grp" }, svgIcon(GROUP_PATHS)); }
+function groupIcon() { return el("div", { class: "si" }, svgIcon(GROUP_PATHS)); } // même icône que les barres de titre des autres onglets
 function avatar(account, cls) {
   const p = profiles[nostrNpub(account)];
   const box = el("div", { class: cls || "av" });
@@ -1095,14 +1098,14 @@ function avatar(account, cls) {
   return box;
 }
 function profileName(account) { const p = profiles[nostrNpub(account)]; return p && p.nom ? p.nom : ""; }
-// Ligne « Publie sur … » d'un groupe : compte Nostr choisi (photo, nom, clé) ou « non publié »
+// Ligne « Publication sur … » d'un groupe : compte Nostr choisi (photo, nom, clé) ou « non publié »
 function pubRow(group) {
   const account = nostrOf(group);
-  if (!account) return el("div", { class: "pubrow" }, el("span", { class: "badge neutral" }, "non publié"), el("span", { class: "muted" }, "Aucun compte Nostr"));
+  if (!account) return el("div", { class: "pubrow" }, el("span", { class: "badge neutral" }, "non publié"), el("span", { class: "muted" }, "Aucun compte Nostr associé"));
+  // Profil trouvé sur Nostr : avatar et nom du profil ; sinon, le nom du compte dans l'appli
   const nom = profileName(account);
-  return el("div", { class: "pubrow" }, avatar(account, "mini"),
-    el("span", {}, "Publie sur ", el("b", {}, nom || account), nom ? el("span", { class: "mono" }, " (" + account + ")") : null),
-    keyIcon(account));
+  return el("div", { class: "pubrow" }, el("span", {}, "Publication sur"),
+    nom ? avatar(account, "mini") : null, el("b", {}, nom || account), keyIcon(account));
 }
 function npubLine(account) {
   const npub = nostrNpub(account);
@@ -1152,7 +1155,7 @@ function renderAccounts() {
   for (const acc of accounts) {
     const items = feeds.map((f, i) => ({ f, i })).filter((x) => x.f.account === acc);
     const card = el("div", { class: "card" });
-    card.append(el("div", { class: "head" },
+    card.append(el("div", { class: "head mid" },
       groupIcon(),
       el("div", { class: "grow", style: "align-self:center" }, el("div", { class: "name" }, acc,
           inclusionOn.includes(acc) ? el("span", { class: "badge ok", style: "margin-left:6px" }, "inclusion") : null)),
