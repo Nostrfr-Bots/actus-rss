@@ -14,7 +14,7 @@ compte contrepoints
 compte lincorrect
 compte actusfr
 compte ledroitard
-compte comptetest
+compte tests
 
 groupe 20minutes -> 20minutes
 groupe france24 -> france24
