@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997290
+  2997295
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -220,6 +220,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/arts-stars/culture/4272202-20261227-lieu-memoire-emblematique-maison-general-gaulle-desormais-classee-monument-historique?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272199-20261227-liban-frappes-israeliennes-hezbollah-annonce-mort-chef-militaire-passe?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4272201-20261227-reveillon-nouvel-an-sebastien-lecornu-guyane-aupres-militaires-engages-contre-orpaillage-illegal?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272200-20261227-meurthe-moselle-apres-disparition-joy-15-ans-canal-vide-pere-croit-fugue?at_medium=display&at_campaign=149",
@@ -1335,13 +1336,13 @@
     },
     "2026-12-27": {
      "notes": 13,
-     "exclus": 7,
+     "exclus": 8,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798374017,
+    "t": 1798377327,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []

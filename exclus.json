@@ -875,6 +875,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798377328,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Haute-Marne : « Un lieu de mémoire emblématique… » La maison du général de Gaulle est désormais un monument historique",
+   "lien": "https://www.20minutes.fr/arts-stars/culture/4272202-20261227-lieu-memoire-emblematique-maison-general-gaulle-desormais-classee-monument-historique",
+   "motif": "filtre",
+   "regle": "url: /culture/"
+  },
+  {
    "t": 1798371924,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Loin de la magie de Hollywood, ces acteurs se sont séparés cette année",
