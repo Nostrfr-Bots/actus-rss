@@ -836,6 +836,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/economie/agroconso/41583817041517/de-la-brie-de-meaux-au-jambon-de-la-foret-noire-pourquoi-les-aop-europeennes-sont-visees-par-une-loi-americaine",
    "https://www.latribune.fr/article/economie/agroconso/29292937039653/un-immense-gachis-le-bhv-ferme-definitivement-ses-portes-au-terme-de-170-dexistence",
    "https://www.latribune.fr/article/la-tribune-dimanche/societe/68998259711619/la-culpabilite-prend-beaucoup-de-place-la-lente-reconstruction-de-victoria-et-albane-un-an-apres-l-incendie-meurtrier-de-crans-montana",
    "https://www.latribune.fr/article/la-tribune-dimanche/politique/83968958488074/david-lisnard-de-la-mairie-de-cannes-a-la-course-a-l-elysee",
@@ -1461,21 +1462,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 7,
+     "notes": 8,
      "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798365687,
+    "t": 1798367603,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798363452,
+   "derniere": 1798367605,
    "relais": {
-    "t": 1798363452,
+    "t": 1798367604,
     "total": 4,
     "echec": []
    }
@@ -1639,6 +1640,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/economie/agroconso/41583817041517/de-la-brie-de-meaux-au-jambon-de-la-foret-noire-pourquoi-les-aop-europeennes-sont-visees-par-une-loi-americaine",
   "https://www.latribune.fr/article/la-tribune-dimanche/opinions/17549825036417/opinion-bhv-chronique-d-une-mort-annoncee-par-ariel-wei-maire-de-paris-centre",
   "https://www.latribune.fr/article/la-tribune-dimanche/sports/57545910140739/football-remontada-espionnage-ingerences-les-histoires-folles-qui-ont-marque-lannee-2026",
   "https://www.latribune.fr/article/economie/agroconso/29292937039653/un-immense-gachis-le-bhv-ferme-definitivement-ses-portes-au-terme-de-170-dexistence",
