@@ -48,7 +48,7 @@ jobs:
           fi
 
       - id: prep
-        run: python actus-rss.py --preparer ${{ github.event_name == 'schedule' && '--planifie' || '' }}
+        run: python actus-rss.py --preparer ${{ github.event_name == 'schedule' && '--planifie' || '' }} ${{ (inputs.analyse || inputs.apercu) && '--tous' || '' }}
 
   # 2. Un passage par compte, l'un après l'autre. Chaque compte ne reçoit que sa propre clé.
   publier:
