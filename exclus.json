@@ -819,6 +819,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798371924,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Loin de la magie de Hollywood, ces acteurs se sont séparés cette année",
+   "lien": "https://www.20minutes.fr/arts-stars/people/4269929-20261227-loin-magie-hollywood-acteurs-separes-annee",
+   "motif": "filtre",
+   "regle": "url: /people/"
+  },
+  {
    "t": 1798369489,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "En images - Le « palmarès des palmarès » des 10 villes idéales des Français",
