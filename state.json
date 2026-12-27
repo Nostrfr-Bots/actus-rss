@@ -826,6 +826,8 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/la-tribune-dimanche/politique/83968958488074/david-lisnard-de-la-mairie-de-cannes-a-la-course-a-l-elysee",
+   "https://www.latribune.fr/article/la-tribune-dimanche/societe/30242865902123/mbappe-theodora-et-lena-situations-chez-les-insoumis-lagarde-chez-lr-a-chaque-electorat-ses-figures-de-l-annee-2026",
    "https://www.latribune.fr/article/la-tribune-dimanche/politique/1640794543541814/presidentielle-2027-quels-sont-les-grands-evenements-qui-vont-rythmer-la-campagne",
    "https://www.latribune.fr/article/la-tribune-dimanche/planete/36285780290502/presidentielle-en-serbie-le-nouveau-pouvoir-sous-pression-entre-moscou-et-l-ue-apres-l-explosion-de-baric",
    "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/70089699743695/letat-d-israel-se-dirige-vers-une-guerre-civile-sanglante-la-strategie-du-chaos-de-netanyahou",
@@ -1436,21 +1438,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 3,
+     "notes": 5,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798359122,
+    "t": 1798361535,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798359124,
+   "derniere": 1798361537,
    "relais": {
-    "t": 1798359123,
+    "t": 1798361537,
     "total": 4,
     "echec": []
    }
@@ -1616,6 +1618,8 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/la-tribune-dimanche/politique/83968958488074/david-lisnard-de-la-mairie-de-cannes-a-la-course-a-l-elysee",
+  "https://www.latribune.fr/article/la-tribune-dimanche/societe/30242865902123/mbappe-theodora-et-lena-situations-chez-les-insoumis-lagarde-chez-lr-a-chaque-electorat-ses-figures-de-l-annee-2026",
   "https://www.latribune.fr/article/la-tribune-dimanche/politique/1640794543541814/presidentielle-2027-quels-sont-les-grands-evenements-qui-vont-rythmer-la-campagne",
   "https://www.latribune.fr/article/la-tribune-dimanche/opinions/54204438669585/cuba-si-cuba-no-la-chronique-de-francois-clemenceau",
   "https://www.latribune.fr/article/la-tribune-dimanche/planete/36285780290502/presidentielle-en-serbie-le-nouveau-pouvoir-sous-pression-entre-moscou-et-l-ue-apres-l-explosion-de-baric",
