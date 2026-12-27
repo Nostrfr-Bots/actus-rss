@@ -962,6 +962,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "fd7f6a7c-020f-11f2-8196-e539e14f0c39",
+  "20155bc0-f575-11f1-9e7e-5fbe39a571b0",
   "32c116f2-01e5-11f2-a31f-83456c405021",
   "7f0ef058-020b-11f2-9f01-9f01af310ef1",
   "56d711ce-0206-11f2-ac1a-815213e1ce43",
@@ -1438,20 +1440,15 @@
     },
     "2026-12-27": {
      "notes": 8,
-     "exclus": 19,
+     "exclus": 21,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798389789,
+    "t": 1798391649,
     "cle_manquante": false,
-    "flux_erreur": [
-     {
-      "url": "https://www.france24.com/fr/rss",
-      "raison": "réponse HTTP 403, erreur : <unknown>:10:2: mismatched tag"
-     }
-    ],
+    "flux_erreur": [],
     "nouveaux_flux": []
    },
    "derniere": 1798387552,

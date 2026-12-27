@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798391649,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "\"Die Hard\" est-il un film de Noël ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-die-hard-film-de-no%C3%ABl-ou-pas-cin%C3%A9ma-bruce-willis-culture-prime",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798391649,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En Serbie, faible participation à la présidentielle après les explosions",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-en-serbie-faible-participation-%C3%A0-la-pr%C3%A9sidentielle-apr%C3%A8s-les-explosions",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798387550,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "🔴 Cameroun : au moins 21 morts dans une bousculade avant un concert du rappeur Tiakola",
