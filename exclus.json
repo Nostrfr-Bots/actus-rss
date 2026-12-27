@@ -875,6 +875,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798379972,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Amanda Seyfried raconte comment le scénario de « You Can See Everything » a été gardé secret",
+   "lien": "https://www.20minutes.fr/arts-stars/people/4269418-20261227-amanda-seyfried-raconte-comment-scenario-you-can-see-everything-garde-secret",
+   "motif": "filtre",
+   "regle": "url: /people/"
+  },
+  {
    "t": 1798377328,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Haute-Marne : « Un lieu de mémoire emblématique… » La maison du général de Gaulle est désormais un monument historique",
