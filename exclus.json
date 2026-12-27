@@ -1,6 +1,62 @@
 {
  "france24": [
   {
+   "t": 1798371946,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Découvrez le festival de sculptures sur glace et de neige de Harbin",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-d%C3%A9couvrez-le-festival-de-sculptures-sur-glace-et-de-neige-de-harbin",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798371946,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cameroun : au moins neuf morts dans une bousculade avant un concert",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798371946,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Mobilisation antigouvernementale à Tel-Aviv : 31 policiers blessés",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-mobilisation-antigouvernementale-%C3%A0-tel-aviv-31-policiers-bless%C3%A9s",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798371946,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : un navire de guerre américain repéré au large de l'île",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798371946,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "À Mossoul, Français et Irakiens s'entraident pour faire revivre le patrimoine",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-%C3%A0-mossoul-fran%C3%A7ais-et-irakiens-s-entraident-pour-faire-revivre-le-patrimoine",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798371946,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Premier League : pour le retour du Boxing Day, City met la pression sur Arsenal",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261227-premier-league-pour-le-retour-du-boxing-day-city-met-la-pression-sur-arsenal",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
+   "t": 1798371946,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Guerre en Ukraine : le pont de Crimée, ou enjeu stratégique de la guerre",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-guerre-en-ukraine-le-pont-de-crim%C3%A9e-ou-enjeu-strat%C3%A9gique-de-la-guerre",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798367551,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Election présidentielle en Serbie après l'explosion près de Belgrade",
