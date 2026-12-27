@@ -1,6 +1,46 @@
 {
  "france24": [
   {
+   "t": 1798367551,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Election présidentielle en Serbie après l'explosion près de Belgrade",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798367551,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Présidentielles en Serbie : 6.4 millions de serbes appelés aux urnes",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-6-4-millions-de-serbes-appel%C3%A9s-aux-urnes",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798367551,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Israël frappe un village de l'est du Liban après un ordre d'évacuation",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798367551,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Le Hezbollah annonce la levée du blocage de l'aéroport de Beyrouth",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-hezbollah-annonce-la-lev%C3%A9e-du-blocage-de-l-a%C3%A9roport-de-beyrouth",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798367551,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Israël : manifestations contre le gouvernement, violents heurts avec la police",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798365654,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Le traditionnel bain de Noël glacé à Prague, pour les plus courageux",
