@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798409539,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Tiakola annule sa tournée africaine après la mort de 21 personnes avant son concert",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798405427,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Présidentielle en Serbie : la Liste étudiante revendique la victoire de son candidat Radomir Saicic",

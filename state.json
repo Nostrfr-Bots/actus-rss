@@ -538,6 +538,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/moyen-orient/20261227-au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apr%C3%A8s-la-mort-de-son-commandant",
    "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
    "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
    "https://www.france24.com/fr/info-en-continu/20261227-la-maison-du-g%C3%A9n%C3%A9ral-de-gaulle-%C3%A0-colombey-class%C3%A9e-monument-historique",
@@ -982,6 +983,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "73ed551e-01e0-11f2-85d8-c50d88b654a1",
+  "8f615310-023d-11f2-b6ff-7bcc68df204a",
   "caa04ec4-0231-11f2-82c9-7342ab7189f1",
   "6ce0c7e2-0235-11f2-91ec-5bef9e88bc01",
   "dc9c49f8-0235-11f2-9543-3bf88fe76e79",
@@ -1463,21 +1466,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 10,
-     "exclus": 22,
+     "notes": 11,
+     "exclus": 23,
      "doublons": 1,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798407297,
+    "t": 1798409539,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798407299,
+   "derniere": 1798409540,
    "relais": {
-    "t": 1798407298,
+    "t": 1798409540,
     "total": 4,
     "echec": []
    }
