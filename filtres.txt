@@ -46,6 +46,7 @@ url: /guide-achat/
 url: notre-selection
 
 # Pour un compte seulement
+lincorrect inclusion: oui
 20minutes url: -direct-
 20minutes url: -toute-info-2-minutes-
 20minutes url: -toute-info-deux-minutes-
@@ -59,7 +60,6 @@ url: notre-selection
 20minutes url: /numerologie-quotidienne/
 20minutes url: /services/
 20minutes url: -calendrier-avent-
-
 france24 categorie: Sports
 france24 titre: 🔴
 france24 url: -en-direct-
@@ -69,7 +69,6 @@ france24 url: -hebdo-afrique
 france24 url: -récap-hebdo
 france24 url: -rétrospective-
 france24 url: -mots-annee-
-
 lexpress titre: son parcours, son programme
 lexpress titre: patrimoine : comment
 lexpress url: /idees-et-debats/
@@ -78,7 +77,6 @@ lexpress url: -nos-lecteurs-reagissent-
 lexpress url: -par-eric-chol-
 lexpress url: /styles/
 lexpress url: /guide-shopping/
-
 latribune url: /opinions/
 latribune url: /idees/
 latribune url: /think-tank/tribunes/
@@ -93,7 +91,6 @@ latribune url: -les-plus-marquants-de-lannee-
 latribune url: -les-plus-marquants-de-l-annee
 latribune url: -personnalites-qui-ont-marque-lannee-
 latribune url: -personnalites-qui-ont-marque-l-annee
-
 bvoltaire ignorer url: la-chronique-
 bvoltaire categorie: Videos
 bvoltaire categorie: Audio
@@ -131,9 +128,7 @@ bvoltaire url: /chanter-noel-
 bvoltaire url: /donnez-votre-avis-
 bvoltaire url: /votre-avis-
 bvoltaire url: /vos-commentaires-
-
 lincorrect ignorer url: la-chronique-
-lincorrect inclusion: oui
 lincorrect seulement categorie: Tribunes
 lincorrect seulement categorie: Enquête
 lincorrect seulement categorie: Société
@@ -152,7 +147,6 @@ lincorrect url: prix-essai-de-lincorrect
 lincorrect url: prix-litteraire-de-lincorrect
 lincorrect url: -recensions-religieuses-de-lete
 lincorrect url: /bronzer-reac-
-
 contrepoints ignorer url: la-chronique-
 contrepoints categorie: Evènements
 contrepoints categorie: Annonces de la rédaction
@@ -160,7 +154,6 @@ contrepoints titre: Un colloque
 contrepoints titre: Colloque — Partie
 contrepoints url: -inscrire-a-notre-colloque-
 contrepoints url: /iref-contrepoints-continue-a-oeuvrer-
-
 ojim ignorer url: la-chronique-
 ojim categorie: Feuilleton de l'été
 ojim titre: besoin de vos dons
@@ -201,3 +194,5 @@ ojim url: /lete-de-lojim-
 ojim url: /vive-les-vacances
 ojim url: /sos-observatoire-du-journalisme
 ojim url: /inquietude-pour-lojim-
+latribune url: -figures-de-l-annee-
+latribune url: -figures-de-lannee-
