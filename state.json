@@ -526,6 +526,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/info-en-continu/20261227-la-maison-du-g%C3%A9n%C3%A9ral-de-gaulle-%C3%A0-colombey-class%C3%A9e-monument-historique",
    "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
    "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
    "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
@@ -948,6 +949,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "32c116f2-01e5-11f2-a31f-83456c405021",
+  "7f0ef058-020b-11f2-9f01-9f01af310ef1",
   "56d711ce-0206-11f2-ac1a-815213e1ce43",
   "9928f7ec-0209-11f2-bbe9-8baa7dd6fc58",
   "e0a47bec-0113-11f2-86ef-31df3c0014c5",
@@ -1421,21 +1424,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 7,
-     "exclus": 18,
+     "notes": 8,
+     "exclus": 19,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798385555,
+    "t": 1798387550,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798380003,
+   "derniere": 1798387552,
    "relais": {
-    "t": 1798379999,
+    "t": 1798387551,
     "total": 4,
     "echec": []
    }

@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798387550,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "🔴 Cameroun : au moins 21 morts dans une bousculade avant un concert du rappeur Tiakola",
+   "lien": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
+   "motif": "filtre",
+   "regle": "france24 titre: 🔴"
+  },
+  {
    "t": 1798385555,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "France : une marche Marseille-Trappes de 800km en hommage à Pengo Bossio Wangi",
