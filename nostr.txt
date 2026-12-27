@@ -3,9 +3,9 @@
 #   groupe G -> NOM     -> le groupe G publie sur ce compte (-> aucun : le groupe ne publie pas)
 #   renommage, reprise  -> consignes pour actus-rss, retirées une fois appliquées
 
-compte journalducoin
 compte actusfr
 compte ledroitard
+compte journalducoin
 compte tests
 
 groupe 20minutes -> actusfr
