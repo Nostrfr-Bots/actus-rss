@@ -919,6 +919,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/profs-en-france-pour-tes-etrennes-mon-cheri-un-brevet-rate-avec-panache/",
    "https://www.bvoltaire.fr/le-sarcophage-du-premier-antiquaire-de-lhistoire-enfin-retrouve/",
    "https://www.bvoltaire.fr/colombey-la-maison-du-general-de-gaulle-classee-monument-historique/",
    "https://www.bvoltaire.fr/breve-la-seyne-sur-mer-83-une-statue-de-la-vierge-degradee-devant-une-eglise/",
@@ -1571,21 +1572,21 @@
      "max": 0
     },
     "2026-12-27": {
-     "notes": 11,
+     "notes": 12,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798385615,
+    "t": 1798387615,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798381898,
+   "derniere": 1798387617,
    "relais": {
-    "t": 1798381899,
+    "t": 1798387616,
     "total": 4,
     "echec": []
    }
@@ -1787,6 +1788,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=939642",
   "https://www.bvoltaire.fr/?p=940693",
   "https://www.bvoltaire.fr/?p=940536",
   "https://www.bvoltaire.fr/?p=940706",
