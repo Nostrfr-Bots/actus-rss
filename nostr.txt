@@ -16,10 +16,10 @@ compte actusfr
 compte ledroitard
 compte tests
 
-groupe 20minutes -> 20minutes
-groupe france24 -> france24
-groupe lexpress -> lexpress
-groupe latribune -> latribune
+groupe 20minutes -> actusfr
+groupe france24 -> actusfr
+groupe lexpress -> actusfr
+groupe latribune -> actusfr
 groupe journalducoin -> journalducoin
 groupe bvoltaire -> bvoltaire
 groupe ojim -> ojim
