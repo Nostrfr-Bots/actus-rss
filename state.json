@@ -588,6 +588,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines",
+   "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-apr%C3%A8s-frappes-%C3%A9tats-uniennes-cuba-guerre-fausses-images-ligne",
    "https://www.france24.com/fr/asie-pacifique/20261228-trafic-de-puces-nvidia-l-entreprise-megaspeed-inculp%C3%A9e-d-infractions-financi%C3%A8res-%C3%A0-singapour",
    "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv",
@@ -1108,6 +1110,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "705363c0-02fe-11f2-af55-c548eea8b36d",
+  "ac0341e0-02ec-11f2-b3f2-c5c0d5142bb7",
   "6a1abc2e-02f9-11f2-8a40-276f7f1b4986",
   "a9b1cac6-02e0-11f2-b648-1751bbbc5c48",
   "a21c3dfe-02e1-11f2-b43a-19ccf6deeb25",
@@ -1674,21 +1678,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 16,
+     "notes": 18,
      "exclus": 43,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798492625,
+    "t": 1798495050,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798492628,
+   "derniere": 1798495053,
    "relais": {
-    "t": 1798492627,
+    "t": 1798495052,
     "total": 4,
     "echec": []
    }
