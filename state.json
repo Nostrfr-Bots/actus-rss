@@ -577,6 +577,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-myst%C3%A9rieux-drones-cubains-%C3%A9voqu%C3%A9s-washington-bombarder-la-havane",
    "https://www.france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-mat%C3%A9riel-militaire-v%C3%A9tuste-population-exsangue-que-peut-cuba-face-puissance-am%C3%A9ricaine",
@@ -1076,6 +1077,9 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "f06d569a-02dd-11f2-a6a6-87f2a388e44e",
+  "a59de6c0-02dd-11f2-8cd3-fb9bc19f284b",
+  "875d8612-02dc-11f2-8160-73ba730baea2",
   "3513db68-02cd-11f2-8c61-4dbf35cab9f7",
   "c9304fb4-02d9-11f2-a039-c7fb12c8b20c",
   "2f077b70-02d8-11f2-b6e2-d758fd7b4c4e",
@@ -1635,21 +1639,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 13,
-     "exclus": 39,
+     "notes": 14,
+     "exclus": 41,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798477036,
+    "t": 1798479787,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798477037,
+   "derniere": 1798479788,
    "relais": {
-    "t": 1798477038,
+    "t": 1798479788,
     "total": 4,
     "echec": []
    }
