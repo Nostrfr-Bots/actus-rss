@@ -569,6 +569,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261228-myst%C3%A9rieux-drones-cubains-%C3%A9voqu%C3%A9s-washington-bombarder-la-havane",
+   "https://www.france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-mat%C3%A9riel-militaire-v%C3%A9tuste-population-exsangue-que-peut-cuba-face-puissance-am%C3%A9ricaine",
    "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-cuba-et-les-%C3%A9tats-unis-de-la-r%C3%A9volution-de-1959-%C3%A0-l-embargo-une-histoire-de-tensions",
@@ -1060,6 +1062,11 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "3513db68-02cd-11f2-8c61-4dbf35cab9f7",
+  "c9304fb4-02d9-11f2-a039-c7fb12c8b20c",
+  "2f077b70-02d8-11f2-b6e2-d758fd7b4c4e",
+  "61945c14-02d5-11f2-844a-dbe6cd2f1a3f",
+  "d90ffb4a-02da-11f2-bad7-0d31c7d1c856",
   "38c4599e-02d3-11f2-bcc5-419fef2eeb02",
   "fa72e5f0-02cf-11f2-8ec3-a9d8228bdb7c",
   "14e5f06a-02d2-11f2-903b-279101fa3fb0",
@@ -1614,21 +1621,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 11,
-     "exclus": 36,
+     "notes": 13,
+     "exclus": 39,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798474159,
+    "t": 1798477036,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798471024,
+   "derniere": 1798477037,
    "relais": {
-    "t": 1798471023,
+    "t": 1798477038,
     "total": 4,
     "echec": []
    }

@@ -1,6 +1,30 @@
 {
  "france24": [
   {
+   "t": 1798477036,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : \"toutes les options restent sur la table\" dit Donald Trump après les frappes",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-toutes-les-options-restent-sur-la-table-dit-donald-trump-apr%C3%A8s-les-frappes",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798477036,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "REPLAY - Conférence de presse à Mar-A-Lago après les frappes américaines sur l'île de Cuba",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-replay-conf%C3%A9rence-de-presse-%C3%A0-mar-a-lago-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-l-%C3%AEle-de-cuba",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798477036,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Tchad : une attaque de Boko Haram fait 56 morts parmi les militaires",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-tchad-une-attaque-de-boko-haram-fait-56-morts-parmi-les-militaires",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798474160,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "REPLAY - Prise de parole de Donald Trump après les frappes américaines sur Cuba",
