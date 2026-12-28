@@ -1,6 +1,30 @@
 {
  "france24": [
   {
+   "t": 1798444776,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "🔴 Cuba en direct : Trump annonce \"une frappe de précision\" dans le port de La Havane",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-en-direct-trump-annonce-avoir-lanc%C3%A9-frappe-pr%C3%A9cision-la-havane-cuba",
+   "motif": "filtre",
+   "regle": "france24 titre: 🔴"
+  },
+  {
+   "t": 1798444776,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En direct : Trump annonce avoir lancé une \"frappe de précision\" sur La Havane à Cuba",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-en-direct-trump-annonce-avoir-lanc%C3%A9-frappe-pr%C3%A9cision-la-havane-cuba",
+   "motif": "filtre",
+   "regle": "france24 url: -en-direct-"
+  },
+  {
+   "t": 1798444776,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Arsenal concède un nouveau match nul et voit son avance en Premier League fondre",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261228-arsenal-conc%C3%A8de-un-nouveau-match-nul-et-voit-son-avance-en-premier-league-fondre",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798432071,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "En direct : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
