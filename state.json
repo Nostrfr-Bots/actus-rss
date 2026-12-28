@@ -960,6 +960,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/economie/finances-publiques/35600906374548/bercy-mise-sur-des-idees-de-letranger-pour-desamorcer-la-bombe-budgetaire-en-2027",
    "https://www.latribune.fr/article/tech/intelligence-artificielle/7313176356630/ia-victime-dune-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-lincident",
    "https://www.latribune.fr/article/banques-finance/industrie-financiere/39040710046949/cuba-les-marches-mondiaux-ne-repercutent-pas-le-risque-geopolitique-pour-linstant",
    "https://www.latribune.fr/article/economie/international/13545708391767/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-la-gauche-francaise-condamne-lintervention",
@@ -1714,21 +1715,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 3,
+     "notes": 4,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798468151,
+    "t": 1798471073,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798457381,
+   "derniere": 1798471075,
    "relais": {
-    "t": 1798457381,
+    "t": 1798471074,
     "total": 4,
     "echec": []
    }
@@ -1945,6 +1946,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/economie/finances-publiques/35600906374548/bercy-mise-sur-des-idees-de-letranger-pour-desamorcer-la-bombe-budgetaire-en-2027",
   "https://air-cosmos.latribune.fr/article/defense/armees-operations/2680931595576/les-etats-unis-lancent-une-attaque-aerienne-avec-ses-f-35-sur-des-installations-militaires-a-cuba",
   "https://www.latribune.fr/article/tech/intelligence-artificielle/7313176356630/ia-victime-dune-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-lincident",
   "https://www.latribune.fr/article/banques-finance/industrie-financiere/39040710046949/cuba-les-marches-mondiaux-ne-repercutent-pas-le-risque-geopolitique-pour-linstant",
