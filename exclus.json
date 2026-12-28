@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798497371,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "La présidente du Mexique sort de sa position de \"non ingérence\" et appelle au dialogue",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-la-pr%C3%A9sidente-du-mexique-sort-de-sa-position-de-non-ing%C3%A9rence-et-appelle-au-dialogue",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798482278,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Guinée : les familles réticentes à confier leurs manuscrits au musée",
