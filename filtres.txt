@@ -205,3 +205,25 @@ france24 url: -2030-retro
 lexpress url: /en-direct-
 tvlibertes ignorer url: la-chronique-
 tvlibertes seulement url: tvl.fr/actus/
+tvlibertes seulement url: /alerte-generale-
+tvlibertes seulement url: bistro-libertes
+tvlibertes seulement url: /chocs-du-monde-
+tvlibertes seulement url: /contre-enquetes-
+tvlibertes seulement url: /derriere-le-decor-
+tvlibertes seulement url: i-media-
+tvlibertes seulement url: /le-samedi-politique-
+tvlibertes seulement url: /les-affranchis-
+tvlibertes seulement url: /les-conversations-
+tvlibertes seulement url: /conversations-inedites-
+tvlibertes seulement url: coleres-de-collard
+tvlibertes seulement url: /mes-libertes-politiques-
+tvlibertes seulement url: politique-eco
+tvlibertes seulement url: -a-clash-
+tvlibertes seulement url: /le-plus-d-elements-
+tvlibertes seulement url: /cette-annee-la-
+tvlibertes seulement url: /zoom-pierre-jovanovic-
+tvlibertes titre: [Rediffusion]
+tvlibertes titre: (Rediffusion)
+tvlibertes url: /soutenez-tv-libertes
+tvlibertes url: zoom-dete-
+tvlibertes url: -vous-souhaite-un-joyeux-noel
