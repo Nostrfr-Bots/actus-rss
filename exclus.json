@@ -1219,6 +1219,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798474140,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Money Drop » fait son grand retour avec Olivier Minne aux commandes et quelques nouveautés",
+   "lien": "https://www.20minutes.fr/arts-stars/television/4271184-20261228-money-drop-fait-grand-retour-olivier-minne-commandes-quelques-nouveautes",
+   "motif": "filtre",
+   "regle": "20minutes url: /arts-stars/"
+  },
+  {
+   "t": 1798474140,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Netflix : Le polyamour vous fait rêver ? Le documentaire sur Nick Cannon va vous questionner",
+   "lien": "https://www.20minutes.fr/arts-stars/serie/4272387-20261228-netflix-polyamour-fait-rever-documentaire-nick-cannon-va-questionner",
+   "motif": "filtre",
+   "regle": "url: /serie/"
+  },
+  {
    "t": 1798464717,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Slip de bain, squishy, sandwich à la pomme… Ces tendances dont on a (vraiment) hâte de se débarrasser en 2027",

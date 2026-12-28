@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997451
+  2997456
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -236,6 +236,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4272408-20261228-attaque-contre-cuba-position-clef-revanche-historique-minerais-rares-cherche-vraiment-washington?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/serie/4272387-20261228-netflix-polyamour-fait-rever-documentaire-nick-cannon-va-questionner?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/television/4271184-20261228-money-drop-fait-grand-retour-olivier-minne-commandes-quelques-nouveautes?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272415-20261228-attaque-contre-cuba-crains-plus-escalade-redoute-brayan-cubain-installe-france?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272427-20261228-attaque-contre-cuba-macron-deplore-violation-droit-international-appelle-trump-retenue?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/allemagne/4272393-20261228-allemagne-moins-mort-dizaine-disparus-apres-effondrement-immeuble?at_medium=display&at_campaign=149",
@@ -682,6 +685,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4272408-20261228-attaque-contre-cuba-position-clef-revanche-historique-minerais-rares-cherche-vraiment-washington",
    "https://www.20minutes.fr/monde/etats-unis/4272415-20261228-attaque-contre-cuba-crains-plus-escalade-redoute-brayan-cubain-installe-france",
    "https://www.20minutes.fr/monde/etats-unis/4272427-20261228-attaque-contre-cuba-macron-deplore-violation-droit-international-appelle-trump-retenue",
    "https://www.20minutes.fr/monde/allemagne/4272393-20261228-allemagne-moins-mort-dizaine-disparus-apres-effondrement-immeuble",
@@ -1546,21 +1550,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 13,
-     "exclus": 5,
+     "notes": 14,
+     "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798471005,
+    "t": 1798474139,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798468096,
+   "derniere": 1798474143,
    "relais": {
-    "t": 1798468097,
+    "t": 1798474140,
     "total": 4,
     "echec": []
    }
@@ -1918,34 +1922,6 @@
   "lincorrect": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
   "tvlibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
- "france24|https://www.france24.com/fr/info-en-continu/rss": [
-  "5776bb0e-ff1b-11f1-8384-c95cf6f21c8a",
-  "4c0e26e2-ff1d-11f1-a6f8-8f2d1b0ed62f",
-  "63125754-ff19-11f1-8101-59fb72cab8d5",
-  "45211876-ff18-11f1-833e-6b03de7e55d2",
-  "7acdef6a-ff15-11f1-b9b7-43d819226eaa",
-  "c3b207ea-ff18-11f1-9588-b9b45272e3f9",
-  "e79a233c-ff08-11f1-8e72-691dda56b2ff",
-  "f85180de-ff13-11f1-9c1a-a93cb1a736e8",
-  "0145a78a-fefe-11f1-a013-c18a4c8a5984",
-  "f77342fa-fefb-11f1-8174-a9a482112604",
-  "1ccf2554-ff02-11f1-a286-23b89c2d2c4a",
-  "7fa4d806-fefb-11f1-901f-e5edf8d60561",
-  "621db11e-fefa-11f1-8f10-73278cd3d6b2",
-  "42b0fa08-fef9-11f1-9961-ddc6199768f7",
-  "dd67e7f8-fef6-11f1-bad0-55056fa136ce",
-  "beeff7e8-fef6-11f1-8966-d1f348f1c531",
-  "0ff49c0c-fee8-11f1-bfcf-df0c75a3224a",
-  "1cb6c3e2-fef3-11f1-9cc0-b15c5514b6ad",
-  "46dc20dc-fef2-11f1-a893-1111647d98f4",
-  "1bb83518-fedd-11f1-844c-f5ca8fe8beb8",
-  "e2637138-fef0-11f1-bd54-6719580f8a80",
-  "295e41ac-fee8-11f1-8749-23fb60af0e65",
-  "9fe6a174-feee-11f1-a0cd-6d18219a2034",
-  "f99c775e-feec-11f1-a55f-bf383e9b2e54",
-  "e04562b6-fee7-11f1-bacd-970a8eadb8d4",
-  "29986b8c-feea-11f1-83c2-4d1a12f24aad"
- ],
  "latribune|https://www.latribune.fr/rss/homepage": [
   "https://www.latribune.fr/article/economie/finances-publiques/35600906374548/bercy-mise-sur-des-idees-de-letranger-pour-desamorcer-la-bombe-budgetaire-en-2027",
   "https://air-cosmos.latribune.fr/article/defense/armees-operations/2680931595576/les-etats-unis-lancent-une-attaque-aerienne-avec-ses-f-35-sur-des-installations-militaires-a-cuba",
