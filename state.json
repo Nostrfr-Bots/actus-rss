@@ -16,6 +16,7 @@
   "tvlibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/sciences-sante/sciences/lavenir-de-lunivers-sera-tres-froid-tres-sombre-les-eclairages-du-celebre-astrophysicien-joe-silk-35CSH6MHQFC77COPYPSA6U7D2Q/",
   "https://www.lexpress.fr/monde/amerique/le-mysterieux-bunker-du-patron-dopenai-sam-altman-revelateur-des-angoisses-de-la-silicon-valley-CNUVB5ROHVBHDBCKAW6ZSKTTCA/",
   "https://www.lexpress.fr/monde/amerique/cuba-derriere-miguel-diaz-canel-les-veritables-detenteurs-du-pouvoir-AKWZ3IUXEBGEHGH4KCPW2KST7E/",
   "https://www.lexpress.fr/monde/europe/radomir-saicic-le-professeur-de-chimie-propulse-a-la-tete-de-la-serbie-URDD2ZLJW5FBRC77UU57RBYXLE/",
@@ -894,6 +895,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/sciences-sante/sciences/lavenir-de-lunivers-sera-tres-froid-tres-sombre-les-eclairages-du-celebre-astrophysicien-joe-silk-35CSH6MHQFC77COPYPSA6U7D2Q/",
    "https://www.lexpress.fr/monde/amerique/le-mysterieux-bunker-du-patron-dopenai-sam-altman-revelateur-des-angoisses-de-la-silicon-valley-CNUVB5ROHVBHDBCKAW6ZSKTTCA/",
    "https://www.lexpress.fr/monde/amerique/cuba-derriere-miguel-diaz-canel-les-veritables-detenteurs-du-pouvoir-AKWZ3IUXEBGEHGH4KCPW2KST7E/",
    "https://www.lexpress.fr/monde/europe/radomir-saicic-le-professeur-de-chimie-propulse-a-la-tete-de-la-serbie-URDD2ZLJW5FBRC77UU57RBYXLE/",
@@ -1465,21 +1467,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 8,
+     "notes": 9,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798477054,
+    "t": 1798479807,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798477056,
+   "derniere": 1798479809,
    "relais": {
-    "t": 1798477055,
+    "t": 1798479808,
     "total": 4,
     "echec": []
    }
