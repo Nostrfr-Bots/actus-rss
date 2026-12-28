@@ -260,3 +260,10 @@ causeur url: /ballon-d-or-
 causeur ignorer url: la-chronique-
 causeur url: /mort-de-l-acteur-
 institutdeslibertes ignorer url: la-chronique-
+institutdeslibertes url: /annonce-dun-nouveau-livre
+institutdeslibertes url: /les-livres-
+institutdeslibertes url: /remerciements
+institutdeslibertes url: mes-voeux-
+institutdeslibertes url: /cinq-evenements-de-20
+institutdeslibertes url: /bilan-20
+institutdeslibertes url: /quoi-de-neuf-a-linstitut-des-libertes
