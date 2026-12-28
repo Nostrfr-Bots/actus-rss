@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997483
+  2997484
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -1092,6 +1092,10 @@
    "https://www.ojim.fr/ou-va-ma-france-la-justice-ordonne-le-blocage-dun-site-de-visualisation-de-donnees-sur-limmigration-et-linsecurite/"
   ],
   "contrepoints": [
+   "https://contrepoints.org/le-poison-de-letatisme-quand-une-nation-desapprend-la-liberte/",
+   "https://contrepoints.org/la-meilleure-economie-de-lannee-2026-nest-pas-la-france/",
+   "https://contrepoints.org/lhumanite-les-aides-publiques-sont-suspectes-pour-les-entreprises-vitales-pour-la-presse-communiste/",
+   "https://contrepoints.org/neutralite-technologique-le-grand-malentendu-de-la-politique-automobile-europeenne/",
    "https://contrepoints.org/lart-et-la-liberte-se-forgent-reciproquement/",
    "https://contrepoints.org/lycees-bloques-pour-lunsa-le-scandale-cest-de-sanctionner-les-casseurs/",
    "https://contrepoints.org/sante-les-pays-bas-montrent-que-la-concurrence-fait-mieux-que-le-monopole/"
@@ -1894,21 +1898,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 0,
+     "notes": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798488177,
+    "t": 1798490416,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798387655,
+   "derniere": 1798490418,
    "relais": {
-    "t": 1798387655,
+    "t": 1798490420,
     "total": 4,
     "echec": []
    }
@@ -2159,6 +2163,10 @@
   "https://www.ojim.fr/?p=98500"
  ],
  "contrepoints|https://contrepoints.org/feed/": [
+  "https://contrepoints.org/?p=52473",
+  "https://contrepoints.org/?p=52477",
+  "https://contrepoints.org/?p=52475",
+  "https://contrepoints.org/?p=52360",
   "https://contrepoints.org/?p=52455",
   "https://contrepoints.org/?p=52463",
   "https://contrepoints.org/?p=52458",
