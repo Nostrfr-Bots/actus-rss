@@ -932,6 +932,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/economie/international/13545708391767/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-la-gauche-francaise-condamne-lintervention",
    "https://www.latribune.fr/article/tech/55728553242889/affaire-nvidia-ce-quil-faut-savoir-sur-megaspeed-la-societe-qui-va-etre-inculpee-a-singapour",
    "https://www.latribune.fr/article/climat/transitions-ecologiques/18377131503159/coulee-de-boue-au-perou-chaleur-extreme-en-bolivie-inondations-au-paraguay-une-partie-de-l-amerique-latine-victime-des-ravages-del-nino",
    "https://www.latribune.fr/article/economie/21132617559697/shein-rachat-par-les-galeries-lafayette-redressement-judiciaire-quelles-sont-les-grandes-dates-qui-ont-marque-lhistoire-du-bhv",
@@ -1649,21 +1650,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798448260,
+    "t": 1798451716,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798395250,
+   "derniere": 1798451718,
    "relais": {
-    "t": 1798395250,
+    "t": 1798451717,
     "total": 4,
     "echec": []
    }
@@ -1880,6 +1881,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/economie/international/13545708391767/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-la-gauche-francaise-condamne-lintervention",
   "https://www.latribune.fr/article/tech/55728553242889/affaire-nvidia-ce-quil-faut-savoir-sur-megaspeed-la-societe-qui-va-etre-inculpee-a-singapour",
   "https://air-cosmos.latribune.fr/article/espace/55873400889753/sur-mars-le-rover-curiosity-bat-tous-les-records",
   "https://www.latribune.fr/article/climat/transitions-ecologiques/18377131503159/coulee-de-boue-au-perou-chaleur-extreme-en-bolivie-inondations-au-paraguay-une-partie-de-l-amerique-latine-victime-des-ravages-del-nino",
