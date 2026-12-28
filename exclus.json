@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798500221,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "USA / Cuba : le retour d'un bras de fer historique",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798497371,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "La présidente du Mexique sort de sa position de \"non ingérence\" et appelle au dialogue",
