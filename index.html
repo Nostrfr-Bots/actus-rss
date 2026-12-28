@@ -28,6 +28,9 @@ header { margin-bottom: 14px; }
 /* sous le titre : dépôt à gauche ; dernier lancement et fréquence alignés à droite */
 .hrow { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 2px 8px; margin-top: 4px; }
 .hrow .sub, .hright .sub { margin-top: 0; }
+#repo-label { color: #fff; font-weight: 600; } /* nom du dépôt : blanc, en gras */
+#freq-label { display: inline-flex; align-items: center; gap: 5px; }
+#freq-label svg { width: 15px; height: 15px; flex-shrink: 0; }
 .hright { display: flex; flex-direction: column; align-items: flex-end; margin-left: auto; text-align: right; }
 h1 { font-size: 30px; font-weight: 700; margin: 0; letter-spacing: -.01em; }
 h2 { font-size: 17px; font-weight: 600; margin: 0; }
@@ -114,7 +117,7 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .kv.changed { background: var(--warn-bg); border-radius: 10px; margin: 2px -8px; padding-left: 8px; padding-right: 8px; border-bottom-color: transparent; }
 
 /* boutons de lancement */
-.launch-title { margin: 0 0 6px; }
+.launch-title { margin: 0 0 6px; padding-top: 14px; border-top: 1px solid var(--line); } /* séparé de l'en-tête */
 .launch { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 22px; } /* espace au-dessus des onglets */
 .launch button { padding: 10px 4px; display: flex; align-items: center; justify-content: center; gap: 7px; }
 .launch .bi { width: 19px; height: 19px; flex-shrink: 0; }
@@ -138,8 +141,8 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .sh { display: flex; align-items: center; gap: 10px; }
 .fcard .sh { cursor: pointer; } .fcard .sh .chev { margin-left: auto; } .fcard .sh .chev.rot { transform: rotate(90deg); }
 .fcard.folded { padding-bottom: 0; overflow: hidden; } .fcard.folded .sh { margin-bottom: 0; border-bottom: none; }
-.si svg { width: 21px; height: 21px; }
-.si { width: 34px; height: 34px; border-radius: 10px; background: #ffffff; color: var(--link); display: flex;
+.si svg { width: 26px; height: 26px; }
+.si { width: 34px; height: 34px; border-radius: 10px; background: none; color: var(--muted); display: flex; /* icônes de section : gris clair, sans fond */
   align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; }
 .st { font-size: 17px; font-weight: 600; line-height: 1.2; }
 .sd { font-size: 13px; color: var(--muted); }
@@ -149,7 +152,7 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .head + .notice { margin-top: 10px !important; }
 .av svg { width: 25px; height: 25px; }
 /* Ligne « Publié sur » : tout s'aligne sur la première ligne quand le nom passe sur plusieurs lignes */
-.mini { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: var(--link); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
+.mini { width: 26px; height: 26px; border-radius: 50%; background: #55554f; color: var(--accent); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
 .mini svg { width: 17px; height: 17px; } .mini img { width: 100%; height: 100%; object-fit: cover; }
 .gchips { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 0 2px; } /* un badge par ligne */
 .krow { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; color: var(--muted); }
@@ -171,7 +174,7 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .move svg { width: 26px; height: 26px; stroke-width: 2.4; }
 .move:disabled { color: var(--faint); opacity: .4; }
 .av img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
-.av { width: 42px; height: 42px; border-radius: 50%; background: #ffffff; border: none; color: var(--link);
+.av { width: 42px; height: 42px; border-radius: 50%; background: #55554f; border: none; color: var(--accent); /* robot : cyan sur gris */
   display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
 .grow { flex: 1; min-width: 0; }
 .name { font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
@@ -563,13 +566,13 @@ function clickable(node, action) {
   node.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); action(); } });
   return node;
 }
-// Icônes des barres de titre (SVG, trait), en bleu système sur carré blanc
+// Icônes des barres de titre (SVG, trait), en gris clair sans fond
 const SECTION_ICONS = {
   frequence: ["M12 13m-8 0a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "M12 9v4l2.5 2.5", "M10 2h4", "M12 2v3"],
   relais: ["M12 12v9", "M8.5 8.5a5 5 0 0 1 7 0", "M5.6 5.6a9 9 0 0 1 12.8 0", "M12 12m-1.5 0a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"],
   connexion: ["M7 11h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2z", "M8 11v-4a4 4 0 1 1 8 0v4", "M12 16m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"],
   lancements: ["M7 4v16l13-8z"],
-  groupe: ["M4 6h16", "M4 12h16", "M4 18h10"],
+  groupe: ["M5 19m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "M4 4a16 16 0 0 1 16 16", "M4 11a9 9 0 0 1 9 9"], // symbole RSS
   tous: ["M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "M3.6 9h16.8", "M3.6 15h16.8", "M12 3a14 14 0 0 1 0 18", "M12 3a14 14 0 0 0 0 18"],
   compte: ["M8 8h8a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-5a3 3 0 0 1 3 -3z", "M12 5v3", "M12 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
            "M9 13h.01", "M15 13h.01", "M9.5 16.5h5", "M3 12v3", "M21 12v3"],
@@ -1048,8 +1051,8 @@ function renderRuns() {
   const st = $("run-status");
   const done = (runs || []).find((r) => r.status === "completed");
   if (!done) { st.textContent = ""; st.className = "status"; }
-  else if (done.conclusion === "success") { st.textContent = "● dernier lancement " + fmtTime(done.created_at); st.className = "status ok"; }
-  else { st.textContent = "● dernier lancement en échec"; st.className = "status bad"; }
+  else if (done.conclusion === "success") { st.textContent = "● Dernier lancement " + fmtTime(done.created_at); st.className = "status ok"; }
+  else { st.textContent = "● Dernier lancement en échec"; st.className = "status bad"; }
   const box = $("runs"); box.replaceChildren();
   if (runs === null) { box.append(el("div", { class: "muted small loading" }, "Chargement…")); return; }
   if (!runs.length) { box.append(el("div", { class: "muted small", style: "padding:10px 0" }, "Aucun lancement trouvé.")); return; }
@@ -1158,7 +1161,7 @@ function nostrNpub(account) {
   for (const g of groupsOf(account)) if (npubs[g]) return npubs[g];
   return npubs[account] || null;
 }
-const GROUP_PATHS = ["M4 6h16", "M4 12h16", "M4 18h10"];
+const GROUP_PATHS = SECTION_ICONS.groupe;
 function groupIcon() { return el("div", { class: "si" }, svgIcon(GROUP_PATHS)); } // même icône que les barres de titre des autres onglets
 function avatar(account, cls) {
   const p = profiles[nostrNpub(account)];
@@ -1171,7 +1174,6 @@ function avatar(account, cls) {
   return box;
 }
 function profileName(account) { const p = profiles[nostrNpub(account)]; return p && p.nom ? p.nom : ""; }
-// Ligne « Publié sur … » d'un groupe : compte Nostr choisi (photo, nom, clé) ou « non publié »
 // Rubrique « Publié sur » de la carte d'un groupe : avatar et nom du profil (sinon nom du compte) et clé
 function pubRow(group) {
   const account = nostrOf(group);
@@ -1436,6 +1438,7 @@ function activityStatus(acc, a) {
   return "g";
 }
 // « Dernière publication à 17:30 » (aujourd'hui) ou « le 26/12 à 17:30 » (un autre jour)
+const CLOCK_PATHS = ["M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "M12 7v5l3 2"];
 function lastPublication(t) {
   if (!t) return "Aucune publication";
   const d = new Date(t * 1000), now = new Date();
@@ -1733,7 +1736,8 @@ function renderToken() {
 
 function render() {
   $("repo-label").textContent = cfg.repo;
-  const fl = freqLabel(freqSaved); $("freq-label").textContent = fl.charAt(0).toUpperCase() + fl.slice(1);
+  const fl = freqLabel(freqSaved);
+  $("freq-label").replaceChildren(svgIcon(CLOCK_PATHS), fl.charAt(0).toUpperCase() + fl.slice(1)); // horloge + fréquence
   $("conn-repo").textContent = cfg.repo;
   renderAccounts();
   renderNostr();
