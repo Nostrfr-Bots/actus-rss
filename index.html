@@ -336,8 +336,8 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
     <!-- Réglages -->
     <div class="pane" id="tab-reglages">
       <div class="card">
-        <div class="sh"><div class="si" data-icon="frequence"></div><div><div class="st">Fréquence de publication</div><div class="sd">Intervalle entre deux publications</div></div></div>
-        <select id="s-freq" aria-label="Fréquence de publication" style="margin-top:12px">
+        <div class="sh"><div class="si" data-icon="frequence"></div><div><div class="st">Fréquence de lancement</div><div class="sd">Intervalle entre deux lancements du workflow</div></div></div>
+        <select id="s-freq" aria-label="Fréquence de lancement" style="margin-top:12px">
           <option value="10">Toutes les 10 minutes</option>
           <option value="20">Toutes les 20 minutes</option>
           <option value="30">Toutes les 30 minutes</option>
@@ -352,7 +352,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
       </div>
 
       <div class="card">
-        <div class="sh"><div class="si" data-icon="relais"></div><div><div class="st">Relais</div><div class="sd">Pour tous les comptes Nostr</div></div></div>
+        <div class="sh"><div class="si" data-icon="relais"></div><div><div class="st">Relais Nostr de publication</div><div class="sd">Utilisés par tous les comptes</div></div></div>
         <div id="relays-notice"></div>
         <div id="relays"></div>
         <button id="btn-new-relay" type="button" class="link add">+ Ajouter un relais</button>
@@ -1438,7 +1438,7 @@ function activityStatus(acc, a) {
   return "g";
 }
 // « Dernière publication à 17:30 » (aujourd'hui) ou « le 26/12 à 17:30 » (un autre jour)
-const CLOCK_PATHS = ["M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "M12 7v5l3 2"];
+const CLOCK_PATHS = SECTION_ICONS.frequence; // même chronomètre que la carte Fréquence de lancement
 function lastPublication(t) {
   if (!t) return "Aucune publication";
   const d = new Date(t * 1000), now = new Date();
