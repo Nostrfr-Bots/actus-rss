@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498712
+  1498714
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -232,6 +232,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/faits_divers/4272401-20261228-drome-homme-tue-balles-valence-trois-suspects-garde-vue?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272406-20261228-toute-info-2-minutes-etats-unis-frappent-cuba-fillette-meurt-manege-paracetamol-francais?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272389-20261228-disparition-joy-meurthe-moselle-recherches-ado-reprennent-lundi-canal?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272385-20261228-guerre-moyen-orient-iran-affirme-etats-unis-veulent-entamer-negociations-directes?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sante/4272374-20261228-medicament-boites-paracetamol-made-in-france-pharmacie-partir-juillet?at_medium=display&at_campaign=149",
@@ -667,6 +669,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/faits_divers/4272401-20261228-drome-homme-tue-balles-valence-trois-suspects-garde-vue",
    "https://www.20minutes.fr/faits_divers/4272389-20261228-disparition-joy-meurthe-moselle-recherches-ado-reprennent-lundi-canal",
    "https://www.20minutes.fr/monde/etats-unis/4272385-20261228-guerre-moyen-orient-iran-affirme-etats-unis-veulent-entamer-negociations-directes",
    "https://www.20minutes.fr/sante/4272374-20261228-medicament-boites-paracetamol-made-in-france-pharmacie-partir-juillet",
@@ -1493,21 +1496,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 7,
-     "exclus": 3,
+     "notes": 8,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798454492,
+    "t": 1798457331,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798454494,
+   "derniere": 1798457333,
    "relais": {
-    "t": 1798454494,
+    "t": 1798457332,
     "total": 4,
     "echec": []
    }

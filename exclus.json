@@ -1067,6 +1067,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798457332,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Toute l’info en 2 minutes : Les Etats-Unis frappent Cuba, une fillette meurt dans un manège, du paracétamol français",
+   "lien": "https://www.20minutes.fr/societe/4272406-20261228-toute-info-2-minutes-etats-unis-frappent-cuba-fillette-meurt-manege-paracetamol-francais",
+   "motif": "filtre",
+   "regle": "20minutes url: -toute-info-2-minutes-"
+  },
+  {
    "t": 1798451668,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "EN DIRECT Cuba : Des explosions à La Havane, les Etats-Unis revendiquent une frappe...",
