@@ -1649,6 +1649,14 @@
  ],
  "lexpress": [
   {
+   "t": 1798457361,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "Julia de Funès : de la folie du padel à cette jeunesse \"éduquée à se croire fragile\"… Les cinq chroniques de 2026 qui ont fait le plus débat",
+   "lien": "https://www.lexpress.fr/idees-et-debats/julia-de-funes-de-la-folie-du-padel-a-cette-jeunesse-eduquee-a-se-croire-fragile-les-cinq-chroniques-UFUP64GKABCMJLYTMNXTIHYFSM/",
+   "motif": "filtre",
+   "regle": "lexpress url: /idees-et-debats/"
+  },
+  {
    "t": 1798391663,
    "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
    "titre": "\"La Russie est plus puissante que son économie ne le laisse penser\" : l'analyse d'Ernest Liu, chercheur à Princeton",

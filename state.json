@@ -16,6 +16,8 @@
   "tvlibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/europe/radomir-saicic-le-professeur-de-chimie-propulse-a-la-tete-de-la-serbie-URDD2ZLJW5FBRC77UU57RBYXLE/",
+  "https://www.lexpress.fr/idees-et-debats/julia-de-funes-de-la-folie-du-padel-a-cette-jeunesse-eduquee-a-se-croire-fragile-les-cinq-chroniques-UFUP64GKABCMJLYTMNXTIHYFSM/",
   "https://www.lexpress.fr/monde/amerique/en-direct-les-etats-unis-annoncent-avoir-frappe-des-sites-militaires-a-cuba-URIZZHILUNHVXABYRWKALJKY6A/",
   "https://www.lexpress.fr/monde/amerique/cuba-les-etats-unis-ont-mene-des-frappes-de-precision-sur-la-havane-EZLUA4BRENBZPFRXQUAOVW2UKU/",
   "https://www.lexpress.fr/economie/high-tech/david-lisnard-et-la-tech-francaise-une-idylle-en-suspens-lecosysteme-observe-sa-montee-avec-interet-RS2FQVIY2ND5XCPWDPWFNZ5D2Y/",
@@ -854,6 +856,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/europe/radomir-saicic-le-professeur-de-chimie-propulse-a-la-tete-de-la-serbie-URDD2ZLJW5FBRC77UU57RBYXLE/",
    "https://www.lexpress.fr/monde/amerique/en-direct-les-etats-unis-annoncent-avoir-frappe-des-sites-militaires-a-cuba-URIZZHILUNHVXABYRWKALJKY6A/",
    "https://www.lexpress.fr/monde/amerique/cuba-les-etats-unis-ont-mene-des-frappes-de-precision-sur-la-havane-EZLUA4BRENBZPFRXQUAOVW2UKU/",
    "https://www.lexpress.fr/economie/high-tech/david-lisnard-et-la-tech-francaise-une-idylle-en-suspens-lecosysteme-observe-sa-montee-avec-interet-RS2FQVIY2ND5XCPWDPWFNZ5D2Y/",
@@ -1380,21 +1383,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 5,
-     "exclus": 0,
+     "notes": 6,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798454526,
+    "t": 1798457361,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798448247,
+   "derniere": 1798457363,
    "relais": {
-    "t": 1798448247,
+    "t": 1798457362,
     "total": 4,
     "echec": []
    }
