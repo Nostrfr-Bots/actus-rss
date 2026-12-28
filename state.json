@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997466
+  2997470
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -238,6 +238,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272448-20261228-accident-grande-motte-doit-tout-tester-avant-ouvrir-comment-maneges-controles?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sante/4272402-20261228-paracetamol-francais-pourra-demander-plus-cher-meilleure-qualite-fait-point?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272442-20261228-attaque-contre-cuba-entre-soutien-condamnation-point-reactions-monde?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272445-20261228-incendie-crans-montana-veut-voir-miroir-combat-pauline-26-ans-brulee-60?at_medium=display&at_campaign=149",
@@ -698,6 +699,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272448-20261228-accident-grande-motte-doit-tout-tester-avant-ouvrir-comment-maneges-controles",
    "https://www.20minutes.fr/sante/4272402-20261228-paracetamol-francais-pourra-demander-plus-cher-meilleure-qualite-fait-point",
    "https://www.20minutes.fr/monde/etats-unis/4272442-20261228-attaque-contre-cuba-entre-soutien-condamnation-point-reactions-monde",
    "https://www.20minutes.fr/monde/4272445-20261228-incendie-crans-montana-veut-voir-miroir-combat-pauline-26-ans-brulee-60",
@@ -1585,21 +1587,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 20,
+     "notes": 21,
      "exclus": 9,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798479769,
+    "t": 1798482259,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798479771,
+   "derniere": 1798482261,
    "relais": {
-    "t": 1798479774,
+    "t": 1798482260,
     "total": 4,
     "echec": []
    }
