@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997457
+  2997461
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -236,6 +236,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4272441-20261228-patron-onu-antonio-guterres-quitte-fonctions-jeudi-bilan-mitige-institution-fragilisee?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272408-20261228-attaque-contre-cuba-position-clef-revanche-historique-minerais-rares-cherche-vraiment-washington?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/serie/4272387-20261228-netflix-polyamour-fait-rever-documentaire-nick-cannon-va-questionner?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/television/4271184-20261228-money-drop-fait-grand-retour-olivier-minne-commandes-quelques-nouveautes?at_medium=display&at_campaign=149",
@@ -685,6 +686,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4272441-20261228-patron-onu-antonio-guterres-quitte-fonctions-jeudi-bilan-mitige-institution-fragilisee",
    "https://www.20minutes.fr/monde/etats-unis/4272408-20261228-attaque-contre-cuba-position-clef-revanche-historique-minerais-rares-cherche-vraiment-washington",
    "https://www.20minutes.fr/monde/etats-unis/4272415-20261228-attaque-contre-cuba-crains-plus-escalade-redoute-brayan-cubain-installe-france",
    "https://www.20minutes.fr/monde/etats-unis/4272427-20261228-attaque-contre-cuba-macron-deplore-violation-droit-international-appelle-trump-retenue",
@@ -1554,21 +1556,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 14,
+     "notes": 15,
      "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798474139,
+    "t": 1798477016,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798474143,
+   "derniere": 1798477018,
    "relais": {
-    "t": 1798474140,
+    "t": 1798477017,
     "total": 4,
     "echec": []
    }
