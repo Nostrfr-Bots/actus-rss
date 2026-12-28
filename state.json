@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997461
+  2997466
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -237,6 +237,13 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/sante/4272402-20261228-paracetamol-francais-pourra-demander-plus-cher-meilleure-qualite-fait-point?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4272442-20261228-attaque-contre-cuba-entre-soutien-condamnation-point-reactions-monde?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/4272445-20261228-incendie-crans-montana-veut-voir-miroir-combat-pauline-26-ans-brulee-60?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4272467-20261228-attaque-contre-cuba-trump-consulte-congres-americain-avant-frappe?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272464-20261228-mont-saint-michel-apres-avoir-vendu-biscuiterie-groupe-mere-poulard-change-nom?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/people/4272470-20261228-francois-hollande-julie-gayet-evelyne-dheliat-personnalites-reunies-paris-obseques-serge-moati?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/sport/cyclisme/paris-roubaix/4272468-20261228-enfer-vs-remco-si-evenepoel-decouvrait-finalement-paris-roubaix-2027?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272441-20261228-patron-onu-antonio-guterres-quitte-fonctions-jeudi-bilan-mitige-institution-fragilisee?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272408-20261228-attaque-contre-cuba-position-clef-revanche-historique-minerais-rares-cherche-vraiment-washington?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/serie/4272387-20261228-netflix-polyamour-fait-rever-documentaire-nick-cannon-va-questionner?at_medium=display&at_campaign=149",
@@ -689,6 +696,11 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/sante/4272402-20261228-paracetamol-francais-pourra-demander-plus-cher-meilleure-qualite-fait-point",
+   "https://www.20minutes.fr/monde/etats-unis/4272442-20261228-attaque-contre-cuba-entre-soutien-condamnation-point-reactions-monde",
+   "https://www.20minutes.fr/monde/4272445-20261228-incendie-crans-montana-veut-voir-miroir-combat-pauline-26-ans-brulee-60",
+   "https://www.20minutes.fr/monde/etats-unis/4272467-20261228-attaque-contre-cuba-trump-consulte-congres-americain-avant-frappe",
+   "https://www.20minutes.fr/societe/4272464-20261228-mont-saint-michel-apres-avoir-vendu-biscuiterie-groupe-mere-poulard-change-nom",
    "https://www.20minutes.fr/monde/etats-unis/4272441-20261228-patron-onu-antonio-guterres-quitte-fonctions-jeudi-bilan-mitige-institution-fragilisee",
    "https://www.20minutes.fr/monde/etats-unis/4272408-20261228-attaque-contre-cuba-position-clef-revanche-historique-minerais-rares-cherche-vraiment-washington",
    "https://www.20minutes.fr/monde/etats-unis/4272415-20261228-attaque-contre-cuba-crains-plus-escalade-redoute-brayan-cubain-installe-france",
@@ -1565,21 +1577,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 15,
-     "exclus": 7,
+     "notes": 20,
+     "exclus": 9,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798477016,
+    "t": 1798479769,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798477018,
+   "derniere": 1798479771,
    "relais": {
-    "t": 1798477017,
+    "t": 1798479774,
     "total": 4,
     "echec": []
    }

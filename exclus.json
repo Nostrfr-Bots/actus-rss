@@ -1267,6 +1267,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798479769,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Enfer vs Remco… » Et si Evenepoel découvrait finalement Paris-Roubaix en 2027 ?",
+   "lien": "https://www.20minutes.fr/sport/cyclisme/paris-roubaix/4272468-20261228-enfer-vs-remco-si-evenepoel-decouvrait-finalement-paris-roubaix-2027",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
+   "t": 1798479769,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "François Hollande, Julie Gayet, Évelyne Dhéliat… Les personnalités réunies à Paris pour les obsèques de Serge Moati",
+   "lien": "https://www.20minutes.fr/arts-stars/people/4272470-20261228-francois-hollande-julie-gayet-evelyne-dheliat-personnalites-reunies-paris-obseques-serge-moati",
+   "motif": "filtre",
+   "regle": "url: /people/"
+  },
+  {
    "t": 1798474140,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« Money Drop » fait son grand retour avec Olivier Minne aux commandes et quelques nouveautés",
