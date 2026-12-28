@@ -1,6 +1,78 @@
 {
  "france24": [
   {
+   "t": 1798460194,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : les États-Unis frappent des cibles militaires à La Havane",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-%C3%A0-la-havane-1",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798460194,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "L'ambassadrice de Cuba en France dénonce l'agression militaire des États-Unis",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-l-ambassadrice-de-cuba-en-france-d%C3%A9nonce-l-agression-militaire-des-%C3%A9tats-unis",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798460194,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba–États-Unis : jusqu'où Donald Trump peut-il aller ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba%E2%80%93%C3%A9tats-unis-jusqu-o%C3%B9-donald-trump-peut-il-aller",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798460194,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "🔴 En direct : le président Miguel Diaz-Canel affirme que Cuba fera tout pour éviter une escalade militaire",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-en-direct-trump-annonce-avoir-lanc%C3%A9-frappe-pr%C3%A9cision-la-havane-cuba",
+   "motif": "filtre",
+   "regle": "france24 titre: 🔴"
+  },
+  {
+   "t": 1798460194,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En Nouvelle-Calédonie, des centaines de convives réunis pour un réveillon solidaire",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261228-nouvelle-cal%C3%A9donie-centaines-convives-r%C3%A9unis-r%C3%A9veillon-solidaire",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
+   "t": 1798460194,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : une population prise entre crise économique et menace américaine",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-une-population-prise-entre-crise-%C3%A9conomique-et-menace-am%C3%A9ricaine",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798460194,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : à Miami, la diaspora célèbre les frappes américaines contre La Havane",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-%C3%A0-miami-la-diaspora-c%C3%A9l%C3%A8bre-les-frappes-am%C3%A9ricaines-contre-la-havane",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798460194,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "La réaction des cubains et de la diaspora aux frappes américaines à La Havane",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-la-r%C3%A9action-des-cubains-et-de-la-diaspora-aux-frappes-am%C3%A9ricaines-%C3%A0-la-havane",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798460194,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Ukraine : le missile FP-7, une nouvelle arme pour frapper la Russie",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-ukraine-le-missile-fp-7-une-nouvelle-arme-pour-frapper-la-russie",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798454510,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "🔴 En direct : Cuba \"ne représente aucune menace pour les États-Unis\", affirme le gouvernement cubain",

@@ -1032,6 +1032,15 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "43c692f0-02a9-11f2-bc54-1ff207abceca",
+  "3e661dc4-02ab-11f2-8e12-a96738aa9529",
+  "23b0a43a-02ac-11f2-9730-8b7e5fe743fd",
+  "b2e32218-02ac-11f2-af58-f5c3850731a4",
+  "62c3933c-0075-11f2-ba32-9749fc62c6dc",
+  "42b4e91e-02b0-11f2-9e02-4d5064cd7a92",
+  "bb70ed72-02af-11f2-8b8b-635e34b82e8e",
+  "470bdc42-02b1-11f2-b29d-35f89b233689",
+  "0c230638-02b5-11f2-acec-fb5e2c222baa",
   "2b70bb48-029c-11f2-9038-51d00b5bb55c",
   "5ea922fe-029f-11f2-913b-11063df8a90d",
   "fff8201a-0295-11f2-993f-15a2ac61fd07",
@@ -1562,20 +1571,15 @@
     },
     "2026-12-28": {
      "notes": 8,
-     "exclus": 14,
+     "exclus": 23,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798457347,
+    "t": 1798460194,
     "cle_manquante": false,
-    "flux_erreur": [
-     {
-      "url": "https://www.france24.com/fr/rss",
-      "raison": "réponse HTTP 403, erreur : <unknown>:10:2: mismatched tag"
-     }
-    ],
+    "flux_erreur": [],
     "nouveaux_flux": []
    },
    "derniere": 1798454511,
