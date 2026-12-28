@@ -1,5 +1,5 @@
 # actus-rss : réglages de publication
 #   frequence : minutes entre deux publications (multiple de 10 : 10, 20, 30, 60…)
 
-frequence: 20
+frequence: 10
 jeton_expire: 2027-03-20
