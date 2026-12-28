@@ -1026,6 +1026,8 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/ugo-bernalicis-acab-en-meeting-beauvau-en-ligne-de-mire/",
+   "https://www.bvoltaire.fr/duel-2-0-entre-azilis-le-corre-et-thais-descuffon-au-sujet-daya-nakamura/",
    "https://www.bvoltaire.fr/vu-dargentine-case-depart-de-la-campagne-presidentielle/",
    "https://www.bvoltaire.fr/le-sucre-plus-dangereux-que-le-djihadisme/",
    "https://www.bvoltaire.fr/point-de-vue-imperium-americain-apres-le-venezuela-et-liran-cuba/",
@@ -1793,21 +1795,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 7,
+     "notes": 9,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798477109,
+    "t": 1798479876,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798474242,
+   "derniere": 1798479879,
    "relais": {
-    "t": 1798474241,
+    "t": 1798479878,
     "total": 4,
     "echec": []
    }
@@ -2036,6 +2038,8 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940835",
+  "https://www.bvoltaire.fr/?p=940841",
   "https://www.bvoltaire.fr/?p=939439",
   "https://www.bvoltaire.fr/?p=940805",
   "https://www.bvoltaire.fr/?p=940816",
