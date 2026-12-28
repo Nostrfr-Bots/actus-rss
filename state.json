@@ -539,6 +539,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261228-aux-%C3%A9tats-unis-des-%C3%A9lus-mettent-en-garde-contre-une-offensive-militaire-%C3%A0-cuba",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle",
    "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
    "https://www.france24.com/fr/moyen-orient/20261227-au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apr%C3%A8s-la-mort-de-son-commandant",
@@ -987,6 +988,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "d21b1f8c-0261-11f2-ad86-0900236980e4",
   "00b1d15e-025a-11f2-b9e5-298bc15b5b94",
   "600dab5a-024b-11f2-986c-ef17e002e595",
   "73ed551e-01e0-11f2-85d8-c50d88b654a1",
@@ -1496,21 +1498,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 2,
+     "notes": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798422004,
+    "t": 1798425065,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798422005,
+   "derniere": 1798425066,
    "relais": {
-    "t": 1798422005,
+    "t": 1798425066,
     "total": 4,
     "echec": []
    }
