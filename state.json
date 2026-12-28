@@ -564,6 +564,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261228-mat%C3%A9riel-militaire-v%C3%A9tuste-population-exsangue-que-peut-cuba-face-puissance-am%C3%A9ricaine",
    "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-cuba-et-les-%C3%A9tats-unis-de-la-r%C3%A9volution-de-1959-%C3%A0-l-embargo-une-histoire-de-tensions",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-cuba-etats-unis-frappe-precision-trump-rubio",
@@ -1048,6 +1049,11 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "474a8b2c-02c5-11f2-a438-b1ac5801855f",
+  "e8d8253a-02ca-11f2-b8f3-f7a1a27081a6",
+  "c3a8ef06-02ca-11f2-9d7e-f7a1a27081a6",
+  "8215eb00-02cc-11f2-a1ce-695874276ce2",
+  "dbdc2a2e-02c6-11f2-8638-39913d4fbebd",
   "766b72dc-02bf-11f2-adf8-7d4ca47e3184",
   "da344858-02a5-11f2-be33-65df0ed54e60",
   "426c6dae-02bc-11f2-a1ac-9199d4b9e530",
@@ -1594,21 +1600,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 10,
-     "exclus": 29,
+     "notes": 11,
+     "exclus": 33,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798468113,
+    "t": 1798471022,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798468114,
+   "derniere": 1798471024,
    "relais": {
-    "t": 1798468115,
+    "t": 1798471023,
     "total": 4,
     "echec": []
    }
