@@ -2102,7 +2102,9 @@ function refreshAll() {
   if (refreshing) return refreshing;
   const btn = $("btn-refresh");
   btn.classList.add("busy", "spinner"); btn.replaceChildren(svgIcon(SPIN_PATHS)); btn.setAttribute("aria-busy", "true");
-  refreshing = Promise.allSettled([loadRuns(), loadEtat()]).finally(() => {
+  // Spinner visible au moins 2 secondes, même quand GitHub répond tout de suite
+  const minDelay = new Promise((r) => setTimeout(r, 2000));
+  refreshing = Promise.allSettled([loadRuns(), loadEtat(), minDelay]).finally(() => {
     refreshing = null;
     btn.classList.remove("busy", "spinner"); btn.textContent = "↻"; btn.removeAttribute("aria-busy");
   });
