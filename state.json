@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997500
+  2997503
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -240,6 +240,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4272490-20261229-etats-unis-femme-etat-critique-apres-avoir-aspergee-kerosene-compagnon?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272487-20261228-attaque-contre-cuba-emmanuel-devrait-concentrer-revolution-francaise-raille-donald-trump?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272486-20261228-rer-b-circulation-reste-interrompue-duree-indeterminee-sud-paris?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/4272483-20261228-cyberattaque-bercy-annonce-vol-donnees-service-consultation-plan-cadastral?at_medium=display&at_campaign=149",
@@ -713,6 +714,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4272490-20261229-etats-unis-femme-etat-critique-apres-avoir-aspergee-kerosene-compagnon",
    "https://www.20minutes.fr/monde/etats-unis/4272487-20261228-attaque-contre-cuba-emmanuel-devrait-concentrer-revolution-francaise-raille-donald-trump",
    "https://www.20minutes.fr/societe/4272486-20261228-rer-b-circulation-reste-interrompue-duree-indeterminee-sud-paris",
    "https://www.20minutes.fr/high-tech/4272483-20261228-cyberattaque-bercy-annonce-vol-donnees-service-consultation-plan-cadastral",
@@ -1641,21 +1643,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798500189,
+    "t": 1798502304,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798495034,
+   "derniere": 1798502305,
    "relais": {
-    "t": 1798495033,
+    "t": 1798502305,
     "total": 4,
     "echec": []
    }
