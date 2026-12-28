@@ -943,6 +943,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/tech/intelligence-artificielle/7313176356630/ia-victime-dune-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-lincident",
    "https://www.latribune.fr/article/banques-finance/industrie-financiere/39040710046949/cuba-les-marches-mondiaux-ne-repercutent-pas-le-risque-geopolitique-pour-linstant",
    "https://www.latribune.fr/article/economie/international/13545708391767/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-la-gauche-francaise-condamne-lintervention",
    "https://www.latribune.fr/article/tech/55728553242889/affaire-nvidia-ce-quil-faut-savoir-sur-megaspeed-la-societe-qui-va-etre-inculpee-a-singapour",
@@ -1674,21 +1675,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 2,
+     "notes": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798454543,
+    "t": 1798457380,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798454545,
+   "derniere": 1798457381,
    "relais": {
-    "t": 1798454544,
+    "t": 1798457381,
     "total": 4,
     "echec": []
    }
@@ -1905,6 +1906,7 @@
   "29986b8c-feea-11f1-83c2-4d1a12f24aad"
  ],
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/tech/intelligence-artificielle/7313176356630/ia-victime-dune-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-lincident",
   "https://www.latribune.fr/article/banques-finance/industrie-financiere/39040710046949/cuba-les-marches-mondiaux-ne-repercutent-pas-le-risque-geopolitique-pour-linstant",
   "https://www.latribune.fr/article/economie/international/13545708391767/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-la-gauche-francaise-condamne-lintervention",
   "https://www.latribune.fr/article/tech/55728553242889/affaire-nvidia-ce-quil-faut-savoir-sur-megaspeed-la-societe-qui-va-etre-inculpee-a-singapour",
