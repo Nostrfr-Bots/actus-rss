@@ -230,3 +230,4 @@ tvlibertes url: zoom-dete-
 tvlibertes url: -vous-souhaite-un-joyeux-noel
 tvlibertes url: /tvl-vous-souhaite-
 causeur url: /testtest/
+causeur ignorer url: la-chronique-
