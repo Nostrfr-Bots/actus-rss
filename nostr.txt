@@ -1,6 +1,7 @@
 # actus-rss : comptes Nostr, et compte Nostr de chaque groupe de flux (géré par la page d'administration).
 #   compte NOM          -> la clé de ce compte est dans le secret GitHub NOSTR_NSEC_NOM
 #   groupe G -> NOM     -> le groupe G publie sur ce compte (-> aucun : le groupe ne publie pas)
+#   client NOM -> Texte -> facultatif : mention « via Texte » jointe aux notes de ce compte
 #   renommage, reprise  -> consignes pour actus-rss, retirées une fois appliquées
 
 compte actusfr

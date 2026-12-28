@@ -201,3 +201,4 @@ france24 url: -2027-retro
 france24 url: -2028-retro
 france24 url: -2029-retro
 france24 url: -2030-retro
+lexpress url: /en-direct-
