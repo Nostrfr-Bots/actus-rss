@@ -48,6 +48,7 @@ url: notre-selection
 # Pour un compte seulement
 lincorrect inclusion: oui
 tvlibertes inclusion: oui
+causeur inclusion: oui
 20minutes url: -direct-
 20minutes url: -toute-info-2-minutes-
 20minutes url: -toute-info-deux-minutes-
@@ -228,3 +229,4 @@ tvlibertes url: /soutenez-tv-libertes
 tvlibertes url: zoom-dete-
 tvlibertes url: -vous-souhaite-un-joyeux-noel
 tvlibertes url: /tvl-vous-souhaite-
+causeur url: /testtest/

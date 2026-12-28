@@ -33,3 +33,5 @@ https://lincorrect.org/feed/ lincorrect categories=non
 
 https://tvl.fr/linfo-continue/feed tvlibertes categories=non
 https://tvl.fr/feed tvlibertes categories=non
+
+https://www.causeur.fr/feed causeur categories=non
