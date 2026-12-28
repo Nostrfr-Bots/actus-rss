@@ -257,3 +257,4 @@ causeur url: -fun-radio-
 causeur url: -assurer-tournee-
 causeur url: /mort-de-l-actrice-
 causeur url: /ballon-d-or-
+causeur ignorer url: la-chronique-
