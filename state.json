@@ -16,6 +16,8 @@
   "tvlibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/amerique/en-direct-les-etats-unis-annoncent-avoir-frappe-des-sites-militaires-a-cuba-URIZZHILUNHVXABYRWKALJKY6A/",
+  "https://www.lexpress.fr/monde/amerique/cuba-les-etats-unis-ont-mene-des-frappes-de-precision-sur-la-havane-EZLUA4BRENBZPFRXQUAOVW2UKU/",
   "https://www.lexpress.fr/economie/high-tech/david-lisnard-et-la-tech-francaise-une-idylle-en-suspens-lecosysteme-observe-sa-montee-avec-interet-RS2FQVIY2ND5XCPWDPWFNZ5D2Y/",
   "https://www.lexpress.fr/monde/europe/nous-navons-plus-les-moyens-ce-que-laide-a-lukraine-coute-reellement-aux-francais-et-aux-europeens-ETBKGCXWP5ABLAGNE6APBKNYUA/",
   "https://www.lexpress.fr/economie/politique-economique/francoise-benhamou-economiste-le-poids-politique-du-ministere-de-la-culture-est-devenu-tres-faible-YBXYGXKUJRBVDM2KIOWQXHVX34/",
@@ -841,6 +843,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/amerique/en-direct-les-etats-unis-annoncent-avoir-frappe-des-sites-militaires-a-cuba-URIZZHILUNHVXABYRWKALJKY6A/",
+   "https://www.lexpress.fr/monde/amerique/cuba-les-etats-unis-ont-mene-des-frappes-de-precision-sur-la-havane-EZLUA4BRENBZPFRXQUAOVW2UKU/",
    "https://www.lexpress.fr/economie/high-tech/david-lisnard-et-la-tech-francaise-une-idylle-en-suspens-lecosysteme-observe-sa-montee-avec-interet-RS2FQVIY2ND5XCPWDPWFNZ5D2Y/",
    "https://www.lexpress.fr/monde/europe/nous-navons-plus-les-moyens-ce-que-laide-a-lukraine-coute-reellement-aux-francais-et-aux-europeens-ETBKGCXWP5ABLAGNE6APBKNYUA/",
    "https://www.lexpress.fr/economie/politique-economique/francoise-benhamou-economiste-le-poids-politique-du-ministere-de-la-culture-est-devenu-tres-faible-YBXYGXKUJRBVDM2KIOWQXHVX34/",
@@ -1350,21 +1354,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 3,
+     "notes": 5,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798444791,
+    "t": 1798448245,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798444793,
+   "derniere": 1798448247,
    "relais": {
-    "t": 1798444794,
+    "t": 1798448247,
     "total": 4,
     "echec": []
    }
