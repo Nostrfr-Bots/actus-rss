@@ -587,6 +587,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261228-apr%C3%A8s-frappes-%C3%A9tats-uniennes-cuba-guerre-fausses-images-ligne",
+   "https://www.france24.com/fr/asie-pacifique/20261228-trafic-de-puces-nvidia-l-entreprise-megaspeed-inculp%C3%A9e-d-infractions-financi%C3%A8res-%C3%A0-singapour",
    "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-myst%C3%A9rieux-drones-cubains-%C3%A9voqu%C3%A9s-washington-bombarder-la-havane",
    "https://www.france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre",
@@ -1104,6 +1106,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "6a1abc2e-02f9-11f2-8a40-276f7f1b4986",
+  "a9b1cac6-02e0-11f2-b648-1751bbbc5c48",
   "a21c3dfe-02e1-11f2-b43a-19ccf6deeb25",
   "64630090-02e8-11f2-be95-851d53118641",
   "f06d569a-02dd-11f2-a6a6-87f2a388e44e",
@@ -1668,21 +1672,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 14,
+     "notes": 16,
      "exclus": 43,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798490311,
+    "t": 1798492625,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798479788,
+   "derniere": 1798492628,
    "relais": {
-    "t": 1798479788,
+    "t": 1798492627,
     "total": 4,
     "echec": []
    }
