@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798482278,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Guinée : les familles réticentes à confier leurs manuscrits au musée",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-guin%C3%A9e-les-familles-r%C3%A9ticentes-%C3%A0-confier-leurs-manuscrits-au-mus%C3%A9e",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798482278,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Frappes sur Cuba : Donald Trump se vante d'un succès total",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-frappes-sur-cuba-donald-trump-se-vante-d-un-succ%C3%A8s-total",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798479787,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Cuba : le régime communiste peut-il survivre à cette nouvelle crise ?",
