@@ -227,3 +227,4 @@ tvlibertes titre: (Rediffusion)
 tvlibertes url: /soutenez-tv-libertes
 tvlibertes url: zoom-dete-
 tvlibertes url: -vous-souhaite-un-joyeux-noel
+tvlibertes url: /tvl-vous-souhaite-
