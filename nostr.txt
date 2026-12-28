@@ -19,3 +19,5 @@ groupe ojim -> ledroitard
 groupe contrepoints -> ledroitard
 groupe lincorrect -> ledroitard
 groupe tvlibertes -> ledroitard
+
+client actusfr -> Libestria Bot — RSS 24/7
