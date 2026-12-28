@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498684
+  1498685
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -539,6 +539,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle",
    "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
    "https://www.france24.com/fr/moyen-orient/20261227-au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apr%C3%A8s-la-mort-de-son-commandant",
    "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
@@ -986,6 +987,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "00b1d15e-025a-11f2-b9e5-298bc15b5b94",
   "600dab5a-024b-11f2-986c-ef17e002e595",
   "73ed551e-01e0-11f2-85d8-c50d88b654a1",
   "8f615310-023d-11f2-b6ff-7bcc68df204a",
@@ -1494,21 +1496,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 1,
+     "notes": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798417308,
+    "t": 1798422004,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798415478,
+   "derniere": 1798422005,
    "relais": {
-    "t": 1798415477,
+    "t": 1798422005,
     "total": 4,
     "echec": []
    }
