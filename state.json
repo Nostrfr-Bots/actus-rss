@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498704
+  1498706
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -230,6 +230,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4272364-20261228-trump-pire-ennemi-etats-unis-russie-chine-propre-banque-centrale?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/russie/4272372-20261228-direct-guerre-ukraine-trois-morts-frappe-russe-zaporijjia?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/politique/4272378-20261228-direct-presidentielle-2027-lisnard-veut-retour-septennat-macron-prepare-derniers-voeux-francais?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272371-20261228-cuba-donald-trump-annonce-frappe-etats-unis-port-havane?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272370-20261228-eure-loir-labo-drogue-demantele-trois-personnes-mises-examen?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272223-20261227-cuba-trump-met-pression-elus-vent-debout-contre-intervention-militaire?at_medium=display&at_campaign=149",
@@ -656,6 +659,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4272364-20261228-trump-pire-ennemi-etats-unis-russie-chine-propre-banque-centrale",
    "https://www.20minutes.fr/monde/4272371-20261228-cuba-donald-trump-annonce-frappe-etats-unis-port-havane",
    "https://www.20minutes.fr/societe/4272370-20261228-eure-loir-labo-drogue-demantele-trois-personnes-mises-examen",
    "https://www.20minutes.fr/monde/etats-unis/4272223-20261227-cuba-trump-met-pression-elus-vent-debout-contre-intervention-militaire",
@@ -1460,23 +1464,25 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 3,
-     "exclus": 0,
+     "notes": 4,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798444761,
+    "t": 1798448206,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798444763,
+   "derniere": 1798448212,
    "relais": {
-    "t": 1798444763,
+    "t": 1798448207,
     "total": 4,
-    "echec": []
+    "echec": [
+     "wss://relay.nostrmap.net"
+    ]
    }
   },
   "france24": {

@@ -987,6 +987,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798448207,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN DIRECT Présidentielle 2027 : Lisnard veut le retour du septennat, Macron prépare ses derniers vœux aux Français...",
+   "lien": "https://www.20minutes.fr/politique/4272378-20261228-direct-presidentielle-2027-lisnard-veut-retour-septennat-macron-prepare-derniers-voeux-francais",
+   "motif": "filtre",
+   "regle": "20minutes url: -direct-"
+  },
+  {
+   "t": 1798448207,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN DIRECT Guerre en Ukraine : Trois morts dans une frappe russe à Zaporijjia...",
+   "lien": "https://www.20minutes.fr/monde/russie/4272372-20261228-direct-guerre-ukraine-trois-morts-frappe-russe-zaporijjia",
+   "motif": "filtre",
+   "regle": "20minutes url: -direct-"
+  },
+  {
    "t": 1798387529,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Orléans : Il s’apprête à battre le record du monde après avoir assisté à 1.375 séances de cinéma en 2026",
