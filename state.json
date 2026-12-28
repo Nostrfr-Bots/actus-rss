@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997484
+  2997487
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -239,6 +239,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272486-20261228-rer-b-circulation-reste-interrompue-duree-indeterminee-sud-paris?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/4272483-20261228-cyberattaque-bercy-annonce-vol-donnees-service-consultation-plan-cadastral?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sport/football/4272484-20261228-gens-besoin-paix-cristiano-ronaldo-lance-appel-dirigeants-monde?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272481-20261228-yvelines-doyenne-francais-morte-age-114-ans?at_medium=display&at_campaign=149",
@@ -706,6 +707,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272486-20261228-rer-b-circulation-reste-interrompue-duree-indeterminee-sud-paris",
    "https://www.20minutes.fr/high-tech/4272483-20261228-cyberattaque-bercy-annonce-vol-donnees-service-consultation-plan-cadastral",
    "https://www.20minutes.fr/societe/4272481-20261228-yvelines-doyenne-francais-morte-age-114-ans",
    "https://www.20minutes.fr/monde/ukraine/4272472-20261228-guerre-ukraine-poutine-rencontre-premier-ministre-slovaque-zelensky-craint-nouvelles-frappes-massives",
@@ -1608,21 +1610,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 26,
+     "notes": 27,
      "exclus": 10,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798490294,
+    "t": 1798492608,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798490296,
+   "derniere": 1798492609,
    "relais": {
-    "t": 1798490295,
+    "t": 1798492609,
     "total": 4,
     "echec": []
    }
