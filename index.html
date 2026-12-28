@@ -151,7 +151,8 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
   border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0; }
 .sh { display: flex; align-items: center; gap: 10px; }
 .fcard .sh { cursor: pointer; } .fcard .sh .chev { margin-left: auto; } .fcard .sh .chev.rot { transform: rotate(90deg); }
-.fcard.folded { padding-bottom: 0; overflow: hidden; } .fcard.folded .sh { margin-bottom: 0; border-bottom: none; }
+.fcard.folded { padding-bottom: 0; overflow: hidden; }
+.fcard.folded > #activity, .fcard.folded > #nostr-activity { display: none; } .fcard.folded .sh { margin-bottom: 0; border-bottom: none; }
 .si svg { width: 26px; height: 26px; }
 .si { width: 34px; height: 34px; border-radius: 10px; background: none; color: var(--muted); display: flex; /* icônes de section : gris clair, sans fond */
   align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; }
@@ -392,11 +393,11 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
         <div id="runs"><div class="muted small loading">Chargement…</div></div>
         <a id="runs-link" class="small more" target="_blank" rel="noopener">Tous les lancements sur GitHub ›</a>
       </div>
-      <div class="card">
+      <div class="card fcard folded" data-fold="activity">
         <div class="sh"><div class="si" data-icon="groupe"></div><div><div class="st">Activité des groupes de flux</div><div class="sd">Par jour, semaine et mois</div></div></div>
         <div id="activity"><div class="muted small loading">Chargement…</div></div>
       </div>
-      <div class="card">
+      <div class="card fcard folded" data-fold="nostr-activity">
         <div class="sh"><div class="si" data-icon="compte"></div><div><div class="st">Activité des comptes Nostr</div><div class="sd">Total de leurs groupes de flux</div></div></div>
         <div id="nostr-activity"><div class="muted small loading">Chargement…</div></div>
       </div>
@@ -1362,7 +1363,7 @@ function renderFilters() {
     const indexed = filters.map((f, i) => ({ f, i })).filter((x) => x.f.compte === g);
     const isOpen = openFilterCards.has(g);
     const head = g ? sectionHead("groupe", g, accountsInOrder().includes(g) ? "Filtres propres à ce groupe de flux" : "Groupe absent de la liste des flux")
-      : sectionHead("tous", "Filtres communs", "Pour tous les groupes de flux");
+      : sectionHead("tous", "Filtres communs", "Filtres communs à tous les groupes de flux");
     head.append(chevron(isOpen)); head.setAttribute("aria-expanded", String(isOpen));
     clickable(head, () => { isOpen ? openFilterCards.delete(g) : openFilterCards.add(g); renderFilters(); });
     const card = el("div", { class: "card fcard" + (isOpen ? "" : " folded"), "data-group": g }, head);
@@ -1765,6 +1766,8 @@ function showTab(name) {
   if (!["groupes", "filtres", "nostr", "reglages", "suivi"].includes(name)) name = "groupes";
   // Quitter l'onglet Filtres replie ses cartes (une carte modifiée depuis un autre onglet s'ouvrira à l'arrivée)
   if (currentTab === "filtres" && name !== "filtres") { openFilterCards.clear(); openCommons.clear(); renderFilters(); }
+  // Quitter le Suivi replie aussi ses deux cartes d'activité
+  if (currentTab === "suivi" && name !== "suivi") for (const c of document.querySelectorAll("[data-fold]")) setFold(c, false);
   currentTab = name;
   for (const t of document.querySelectorAll(".tab")) {
     const on = t.dataset.tab === name;
@@ -2111,6 +2114,17 @@ function refreshAll() {
   return refreshing;
 }
 $("btn-refresh").addEventListener("click", () => refreshAll());
+// Cartes d'activité du Suivi : repliées au départ, ouvertes ou fermées en touchant la barre de titre
+function setFold(card, open) {
+  card.classList.toggle("folded", !open);
+  const head = card.querySelector(".sh"); head.setAttribute("aria-expanded", String(open));
+  head.querySelector(".chev").classList.toggle("rot", open);
+}
+for (const card of document.querySelectorAll("[data-fold]")) {
+  const head = card.querySelector(".sh");
+  head.append(chevron(false)); head.setAttribute("aria-expanded", "false");
+  clickable(head, () => setFold(card, card.classList.contains("folded")));
+}
 (function pullToRefresh() {
   const ptr = $("ptr"), main = document.querySelector("main"), TH = 70, HOLD = 56;
   let y0 = null, d = 0;
