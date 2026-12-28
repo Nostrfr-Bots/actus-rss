@@ -1139,6 +1139,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798464717,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Slip de bain, squishy, sandwich à la pomme… Ces tendances dont on a (vraiment) hâte de se débarrasser en 2027",
+   "lien": "https://www.20minutes.fr/tempo/style/4271679-20261228-slip-bain-squishy-sandwich-pomme-tendances-dont-vraiment-hate-debarrasser-2027",
+   "motif": "filtre",
+   "regle": "20minutes url: /tempo/"
+  },
+  {
    "t": 1798457332,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Toute l’info en 2 minutes : Les Etats-Unis frappent Cuba, une fillette meurt dans un manège, du paracétamol français",
