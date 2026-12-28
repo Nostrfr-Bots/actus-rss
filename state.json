@@ -13,7 +13,8 @@
   "ojim": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "contrepoints": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
   "lincorrect": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
-  "tvlibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
+  "tvlibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
+  "causeur": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
   "https://www.lexpress.fr/sciences-sante/sciences/lavenir-de-lunivers-sera-tres-froid-tres-sombre-les-eclairages-du-celebre-astrophysicien-joe-silk-35CSH6MHQFC77COPYPSA6U7D2Q/",
@@ -1949,6 +1950,27 @@
     "flux_erreur": [],
     "nouveaux_flux": []
    }
+  },
+  "causeur": {
+   "jours": {
+    "2026-12-28": {
+     "notes": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798482460,
+    "cle_manquante": false,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://www.causeur.fr/feed",
+      "articles": 10
+     }
+    ]
+   }
   }
  },
  "_npub": {
@@ -1961,7 +1983,8 @@
   "ojim": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
   "contrepoints": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
   "lincorrect": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
-  "tvlibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
+  "tvlibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde",
+  "causeur": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
   "https://www.latribune.fr/article/tech/intelligence-artificielle/50840870543984/les-discussions-sont-au-point-mort-la-greve-senlise-au-datacenter-ovhcloud-de-gravelines",
@@ -2201,5 +2224,20 @@
   "https://tvl.fr/personne-a-qui-obeir-que-vive-l-information-libre",
   "https://tvl.fr/david-lisnard-le-macron-du-pauvre-jt-du-mardi-22-decembre-2026",
   "https://tvl.fr/chocs-du-monde-avec-regis-le-sommier-ukraine-le-tournant-ou-le-nouveau-point-de-blocage"
+ ],
+ "_consignes_faites": [
+  "reprise causeur 2026-12-28T17:52"
+ ],
+ "causeur|https://www.causeur.fr/feed": [
+  "https://www.causeur.fr/?p=339969",
+  "https://www.causeur.fr/?p=339964",
+  "https://www.causeur.fr/?p=339932",
+  "https://www.causeur.fr/?p=339940",
+  "https://www.causeur.fr/?p=339921",
+  "https://www.causeur.fr/?p=339915",
+  "https://www.causeur.fr/?p=339895",
+  "https://www.causeur.fr/?p=339908",
+  "https://www.causeur.fr/?p=339877",
+  "https://www.causeur.fr/?p=339871"
  ]
 }
