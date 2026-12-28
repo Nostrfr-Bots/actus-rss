@@ -19,6 +19,8 @@ groupe ojim -> ledroitard
 groupe contrepoints -> ledroitard
 groupe lincorrect -> ledroitard
 groupe tvlibertes -> ledroitard
-groupe causeur -> aucun
+groupe causeur -> ledroitard
 
 client actusfr -> Libestria Bot — RSS 24/7
+
+reprise causeur 2026-12-28T17:52
