@@ -547,6 +547,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes",
    "https://www.france24.com/fr/afrique/20261228-apr%C3%A8s-la-bousculade-mortelle-au-cameroun-les-organisateurs-du-concert-de-tiakola-appr%C3%A9hend%C3%A9s",
    "https://www.france24.com/fr/plan%C3%A8te/20261228-crash-test-imagination-exercice-confronter-autorit%C3%A9s-recul-amoc",
    "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere",
@@ -1005,6 +1006,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "af3ab9ac-028c-11f2-972c-778d0aea231c",
   "e3047c7a-0258-11f2-9f06-edede7d5149a",
   "8c9a0c52-028e-11f2-b259-b1a7b03bbd16",
   "95b41ecc-028e-11f2-b539-51921cb51c96",
@@ -1524,25 +1526,23 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 6,
+     "notes": 7,
      "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798444776,
+    "t": 1798448229,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798439681,
+   "derniere": 1798448231,
    "relais": {
-    "t": 1798439674,
+    "t": 1798448230,
     "total": 4,
-    "echec": [
-     "wss://nos.lol"
-    ]
+    "echec": []
    }
   },
   "test": {
