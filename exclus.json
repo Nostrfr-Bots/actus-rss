@@ -1,6 +1,54 @@
 {
  "france24": [
   {
+   "t": 1798468113,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : Donald Trump poursuit sa stratégie de pression militaire et politique",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-donald-trump-poursuit-sa-strat%C3%A9gie-de-pression-militaire-et-politique",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798468113,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : \"le droit international vole en éclats\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-le-droit-international-vole-en-%C3%A9clats",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798468113,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : les États-Unis frappent des cibles militaires sur l'île communiste",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-sur-l-%C3%AEle-communiste",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798468113,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : un blessé dans les frappes \"de précision\" menées par les États-Unis dans le port de La Havane",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-un-bless%C3%A9-dans-les-frappes-de-pr%C3%A9cision-men%C3%A9es-par-les-%C3%A9tats-unis-dans-le-port-de-la-havane",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798468113,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798468113,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : les États-Unis frappent des cibles militaires à La Havane",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-%C3%A0-la-havane-2",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798460194,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Cuba : les États-Unis frappent des cibles militaires à La Havane",

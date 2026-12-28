@@ -564,6 +564,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
+   "https://www.france24.com/fr/am%C3%A9riques/20261228-cuba-et-les-%C3%A9tats-unis-de-la-r%C3%A9volution-de-1959-%C3%A0-l-embargo-une-histoire-de-tensions",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-cuba-etats-unis-frappe-precision-trump-rubio",
    "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes",
    "https://www.france24.com/fr/afrique/20261228-apr%C3%A8s-la-bousculade-mortelle-au-cameroun-les-organisateurs-du-concert-de-tiakola-appr%C3%A9hend%C3%A9s",
@@ -1045,6 +1047,14 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "766b72dc-02bf-11f2-adf8-7d4ca47e3184",
+  "da344858-02a5-11f2-be33-65df0ed54e60",
+  "426c6dae-02bc-11f2-a1ac-9199d4b9e530",
+  "90a1982a-02bf-11f2-9fcd-ad8ff356d7ea",
+  "b96b3cca-02bf-11f2-be06-f7d9d2d5b7b8",
+  "73775a42-02c3-11f2-b80d-9593a7a96bd9",
+  "c52f56ba-02c2-11f2-9334-11af137392b7",
+  "82601e32-02c7-11f2-80e3-c547aa8baf49",
   "43c692f0-02a9-11f2-bc54-1ff207abceca",
   "3e661dc4-02ab-11f2-8e12-a96738aa9529",
   "23b0a43a-02ac-11f2-9730-8b7e5fe743fd",
@@ -1583,26 +1593,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 8,
-     "exclus": 23,
+     "notes": 10,
+     "exclus": 29,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798464742,
+    "t": 1798468113,
     "cle_manquante": false,
-    "flux_erreur": [
-     {
-      "url": "https://www.france24.com/fr/rss",
-      "raison": "réponse HTTP 403, erreur : <unknown>:10:2: mismatched tag"
-     }
-    ],
+    "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798454511,
+   "derniere": 1798468114,
    "relais": {
-    "t": 1798454511,
+    "t": 1798468115,
     "total": 4,
     "echec": []
    }
