@@ -47,6 +47,7 @@ url: notre-selection
 
 # Pour un compte seulement
 lincorrect inclusion: oui
+tvlibertes inclusion: oui
 20minutes url: -direct-
 20minutes url: -toute-info-2-minutes-
 20minutes url: -toute-info-deux-minutes-
@@ -202,3 +203,5 @@ france24 url: -2028-retro
 france24 url: -2029-retro
 france24 url: -2030-retro
 lexpress url: /en-direct-
+tvlibertes ignorer url: la-chronique-
+tvlibertes seulement url: tvl.fr/actus/
