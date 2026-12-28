@@ -1299,6 +1299,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798490294,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Les gens ont besoin de paix » : Cristiano Ronaldo lance un appel « aux dirigeants du monde »",
+   "lien": "https://www.20minutes.fr/sport/football/4272484-20261228-gens-besoin-paix-cristiano-ronaldo-lance-appel-dirigeants-monde",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
    "t": 1798479769,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« Enfer vs Remco… » Et si Evenepoel découvrait finalement Paris-Roubaix en 2027 ?",
