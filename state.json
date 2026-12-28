@@ -539,6 +539,9 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261228-apr%C3%A8s-la-bousculade-mortelle-au-cameroun-les-organisateurs-du-concert-de-tiakola-appr%C3%A9hend%C3%A9s",
+   "https://www.france24.com/fr/plan%C3%A8te/20261228-crash-test-imagination-exercice-confronter-autorit%C3%A9s-recul-amoc",
+   "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-aux-%C3%A9tats-unis-des-%C3%A9lus-mettent-en-garde-contre-une-offensive-militaire-%C3%A0-cuba",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle",
    "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
@@ -988,6 +991,9 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "0f3d31fa-0287-11f2-ab2b-131a6df0aaa0",
+  "80904382-fd29-11f1-b627-d953d9c89aad",
+  "0ddf31c8-0282-11f2-94e4-53e408162982",
   "45b1877a-0270-11f2-9f2a-dd9709178a00",
   "d21b1f8c-0261-11f2-ad86-0900236980e4",
   "00b1d15e-025a-11f2-b9e5-298bc15b5b94",
@@ -1499,23 +1505,25 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 3,
+     "notes": 6,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798436162,
+    "t": 1798439671,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798425066,
+   "derniere": 1798439681,
    "relais": {
-    "t": 1798425066,
+    "t": 1798439674,
     "total": 4,
-    "echec": []
+    "echec": [
+     "wss://nos.lol"
+    ]
    }
   },
   "test": {
