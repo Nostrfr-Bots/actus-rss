@@ -425,6 +425,9 @@ def secret_name_for(account):
 # groupe G -> NOM          le groupe de flux G publie sur ce compte (« aucun » : ne publie pas)
 # renommage A -> B         consigne de la page : le groupe A s'appelle désormais B (mémoire déplacée)
 # reprise G ID             consigne de la page : G revient de « aucun » (articles présents mémorisés)
+# client NOM -> Texte      facultatif : tag ["client", "Texte"] joint aux notes de ce compte (mention « via … »)
+CLIENT_LINE_RE = re.compile(r"^client\s+(?P<compte>\S+)\s*->\s*(?P<texte>\S.*)$", re.IGNORECASE)
+CLIENT_MAX = 50
 NOSTR_LINE_RE = re.compile(
     r"^(?:compte\s+(?P<compte>\S+)"
     r"|groupe\s+(?P<groupe>\S+)\s*->\s*(?P<cible>\S+)"
@@ -434,18 +437,25 @@ NOSTR_LINE_RE = re.compile(
 
 def load_nostr():
     """Lit nostr.txt (facultatif). Sans ce fichier, chaque groupe publie sur le compte de même nom."""
-    cfg = {"comptes": [], "groupes": {}, "renommages": [], "reprises": []}
+    cfg = {"comptes": [], "groupes": {}, "renommages": [], "reprises": [], "clients": {}}
     if not NOSTR_FILE.exists():
         return cfg
     for num, line in enumerate(NOSTR_FILE.read_text(encoding="utf-8").splitlines(), 1):
         line = line.strip()
         if not line or line.startswith("#"):
             continue
+        c = CLIENT_LINE_RE.match(line)
+        if c:
+            texte = c["texte"].strip()
+            if not ACCOUNT_RE.match(c["compte"].lower()) or len(texte) > CLIENT_MAX or any(ord(ch) < 32 for ch in texte):
+                sys.exit(f"nostr.txt ligne {num} : format attendu « client NOM -> Texte » ({CLIENT_MAX} caractères au plus) :\n  {line}")
+            cfg["clients"][c["compte"].lower()] = texte
+            continue
         m = NOSTR_LINE_RE.match(line)
         names = [v.lower() for k, v in (m.groupdict().items() if m else []) if v and k != "id"]
         if not m or not all(ACCOUNT_RE.match(n) for n in names) or (m["compte"] and m["compte"].lower() == "aucun"):
             sys.exit(f"nostr.txt ligne {num} : format attendu « compte NOM », « groupe G -> NOM » "
-                     f"(ou -> aucun), « renommage A -> B » ou « reprise G ID » :\n  {line}")
+                     f"(ou -> aucun), « renommage A -> B », « reprise G ID » ou « client NOM -> Texte » :\n  {line}")
         if m["compte"]:
             cfg["comptes"].append(m["compte"].lower())
         elif m["groupe"]:
@@ -855,6 +865,7 @@ def main():
     if not preview:
         rename_journal(apply_instructions(state, nostr, set(accounts), all_groups))
     for account, feeds in accounts.items():
+        client = nostr["clients"].get(nostr_for(account, nostr) or "")  # None : pas de tag client
         if preview:
             sk = 1  # clé factice : l'aperçu ne publie rien
             act = run = today = None
@@ -938,6 +949,8 @@ def main():
                     continue
                 known.add(link)
                 content, tags = format_note(e, feed)
+                if client:
+                    tags.append(["client", client])  # mention « via … » choisie pour ce compte Nostr
                 now += 1  # horodatages distincts : l'ordre est conservé
                 to_send.append((account, key, entry_id(e), link, make_event(sk, content, tags, now)))
             today["exclus"] += sum(excluded.values())

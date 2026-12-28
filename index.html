@@ -71,7 +71,8 @@ select { -webkit-appearance: none; appearance: none; padding-right: 40px;
 .notice.warn { background: var(--warn-bg); color: var(--warn); }
 .hidden { display: none !important; }
 .sdot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; background: var(--faint); }
-.mini.top { align-self: flex-start; margin-top: calc((1.35em - 26px) / 2); } /* avatar centré sur le nom */
+.avrow { display: flex; align-items: center; gap: 8px; }
+.sdot.avtop { align-self: flex-start; margin-top: 7px; } /* centré sur la ligne avatar + nom (26 px) */
 .sdot.top { align-self: flex-start; margin-top: calc((1.35em - 12px) / 2); } /* centré sur la 1re ligne (nom du groupe) */
 .sdot.g { background: var(--ok); } .sdot.o { background: var(--warn-dot); } .sdot.r { background: var(--danger); }
 .item .chev.rot { transform: rotate(90deg); }
@@ -148,13 +149,18 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .head + .notice { margin-top: 10px !important; }
 .av svg { width: 25px; height: 25px; }
 /* Ligne « Publié sur » : tout s'aligne sur la première ligne quand le nom passe sur plusieurs lignes */
-.pubrow { display: flex; align-items: flex-start; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 26px; }
-.pubrow > span, .pubrow > b { flex-shrink: 0; } .pubrow > b { flex-shrink: 1; min-width: 0; overflow-wrap: anywhere; }
 .mini { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: var(--link); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
 .mini svg { width: 17px; height: 17px; } .mini img { width: 100%; height: 100%; object-fit: cover; }
-.pubrow .key { margin-left: auto; margin-top: 3.5px; flex-shrink: 0; }
-.pubrow .badge { line-height: normal; margin-top: 3px; }
 .gchips { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 0 2px; } /* un badge par ligne */
+.krow { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.krow .kv2 { display: flex; align-items: center; gap: 8px; color: var(--text); font-size: 15px; min-width: 0; text-align: right; overflow-wrap: anywhere; }
+.krow .kv2.none { color: var(--faint); }
+.krow > span:first-child { white-space: nowrap; flex-shrink: 0; } /* l'étiquette ne se coupe pas */
+/* « Publié sur » : nom sur une ligne, coupé par « … » s'il est trop long ; l'avatar reste collé au nom */
+.krow.pubrow .kv2 { flex: 0 1 auto; min-width: 0; justify-content: flex-end; }
+.krow.pubrow .kv2 b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.krow.pubrow .mini, .krow.pubrow .key, .krow.pubrow .badge { flex-shrink: 0; }
+.krow .secret { color: var(--link); background: none; border: none; padding: 0; min-height: 0; cursor: pointer; font-size: 13.5px; }
 .gbadge { font-size: 15px; padding: 5px 12px; border-radius: 999px; color: #fff; background: var(--line); border: 1px solid #55554f; }
 .topbtns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
 .topbtns.one { grid-template-columns: 1fr; }
@@ -169,10 +175,6 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
   display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
 .grow { flex: 1; min-width: 0; }
 .name { font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
-.meta { display: flex; align-items: center; gap: 6px; margin-top: 2px; color: var(--muted); min-width: 0; }
-.meta .mono { overflow-wrap: anywhere; }
-.meta .key { margin-left: auto; margin-right: -39.5px; } /* sous le crayon, comme la clé de « Publié sur » */
-.meta .secret { color: var(--link); background: none; border: none; padding: 0; min-height: 0; text-align: left; cursor: pointer; }
 .key { width: 19px; height: 19px; flex-shrink: 0; }
 .key.ok { color: var(--ok); } .key.bad { color: var(--danger); } .key.unknown { color: var(--faint); }
 .npub { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--link);
@@ -183,8 +185,6 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .edit svg { width: 24px; height: 24px; }
 .head.mid { align-items: center; } .head.mid .edit { margin-top: 0; align-self: center; }
 .head.mid .name { line-height: 1.2; }
-.head.mid { flex-wrap: wrap; }
-.head.mid .pubrow { flex-basis: 100%; border-bottom: none; padding: 2px 0 0; } /* mêmes proportions que les barres de titre des cartes Filtres */
 .feeds { margin-top: 0; }
 .item { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); cursor: pointer; }
 .item:last-child { border-bottom: none; }
@@ -422,6 +422,9 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
       <label for="f-nname">Nom du compte Nostr</label>
       <input id="f-nname" placeholder="ex. france24" autocomplete="off" autocapitalize="none" spellcheck="false">
       <div class="muted small" id="f-nhint"></div>
+      <label for="f-nclient">Nom affiché comme client <span class="muted">(facultatif)</span></label>
+      <input id="f-nclient" maxlength="50" placeholder="ex. France 24 Bot" autocomplete="off" spellcheck="false">
+      <div class="muted small">Mention « via … » jointe aux notes de ce compte. Facultatif.</div>
     </div>
     <div id="form-feed-wrap">
       <label for="f-url">Adresse du flux RSS</label>
@@ -795,22 +798,26 @@ const NOSTR_HEADER = [
   "# actus-rss : comptes Nostr, et compte Nostr de chaque groupe de flux (géré par la page d'administration).",
   "#   compte NOM          -> la clé de ce compte est dans le secret GitHub NOSTR_NSEC_NOM",
   "#   groupe G -> NOM     -> le groupe G publie sur ce compte (-> aucun : le groupe ne publie pas)",
+  "#   client NOM -> Texte -> facultatif : mention « via Texte » jointe aux notes de ce compte",
   "#   renommage, reprise  -> consignes pour actus-rss, retirées une fois appliquées"];
 let nostrSha = null, nostrRepo = "", nostrSaved = "";
 let nostrAccounts = [];   // noms des comptes Nostr
 let groupNostr = {};      // groupe -> compte Nostr, ou null (« aucun »)
 let savedGroupNostr = {}; // la même chose, telle qu'enregistrée (pour détecter les retours de « aucun »)
+let nostrClients = {};      // compte Nostr -> nom affiché comme client (tag « client » des notes)
+let savedNostrClients = {};
 let savedNostrAccounts = []; // comptes Nostr tels qu'enregistrés (point orange de l'onglet)
 let instructions = [];    // consignes du fichier pas encore appliquées : {type, line, a, b}
 let renamedFrom = {};     // groupe renommé dans cette session -> nom enregistré
 let repriseIds = {};      // groupe -> identifiant de sa consigne de reprise (une par retour)
 let consignesFaites = []; // consignes déjà appliquées par actus-rss (state.json)
 function parseNostr(text, exists) {
-  nostrAccounts = []; groupNostr = {}; instructions = [];
+  nostrAccounts = []; groupNostr = {}; instructions = []; nostrClients = {};
   for (const raw of text.split(/\r?\n/)) {
     const line = raw.trim(); if (!line || line.startsWith("#")) continue;
     let m;
-    if ((m = line.match(/^compte\s+(\S+)$/i))) { const n = m[1].toLowerCase(); if (!nostrAccounts.includes(n)) nostrAccounts.push(n); }
+    if ((m = line.match(/^client\s+(\S+)\s*->\s*(\S.*)$/i))) nostrClients[m[1].toLowerCase()] = m[2].trim();
+    else if ((m = line.match(/^compte\s+(\S+)$/i))) { const n = m[1].toLowerCase(); if (!nostrAccounts.includes(n)) nostrAccounts.push(n); }
     else if ((m = line.match(/^groupe\s+(\S+)\s*->\s*(\S+)$/i))) groupNostr[m[1].toLowerCase()] = m[2].toLowerCase() === "aucun" ? null : m[2].toLowerCase();
     else if ((m = line.match(/^renommage\s+(\S+)\s*->\s*(\S+)$/i))) instructions.push({ type: "renommage", line, a: m[1].toLowerCase(), b: m[2].toLowerCase() });
     else if ((m = line.match(/^reprise\s+(\S+)\s+(\S+)$/i))) instructions.push({ type: "reprise", line, a: m[1].toLowerCase(), b: m[2] });
@@ -818,7 +825,7 @@ function parseNostr(text, exists) {
   // Groupes absents du fichier (ou fichier absent) : compte Nostr de même nom, comme actus-rss
   for (const g of accountsInOrder()) if (!(g in groupNostr)) groupNostr[g] = g;
   for (const n of Object.values(groupNostr)) if (n && !nostrAccounts.includes(n)) nostrAccounts.push(n);
-  savedGroupNostr = { ...groupNostr }; savedNostrAccounts = [...nostrAccounts]; renamedFrom = {}; repriseIds = {};
+  savedGroupNostr = { ...groupNostr }; savedNostrAccounts = [...nostrAccounts]; savedNostrClients = { ...nostrClients }; renamedFrom = {}; repriseIds = {};
 }
 function nostrOf(group) { return group in groupNostr ? groupNostr[group] : null; } // groupe nouveau : « aucun » tant qu'on n'a pas choisi
 function groupsOf(account) { return accountsInOrder().filter((g) => nostrOf(g) === account); }
@@ -829,6 +836,8 @@ function pendingOldNames() {
 function serializeNostr(forSave) {
   const out = [...NOSTR_HEADER, "", ...nostrAccounts.map((n) => "compte " + n), ""];
   for (const g of accountsInOrder()) out.push("groupe " + g + " -> " + (nostrOf(g) || "aucun"));
+  const clients = nostrAccounts.filter((n) => nostrClients[n]).map((n) => "client " + n + " -> " + nostrClients[n]);
+  if (clients.length) out.push("", ...clients);
   const lines = [];
   for (const x of instructions) {
     if (forSave && consignesFaites.includes(x.line)) continue; // déjà appliquée par actus-rss : retirée
@@ -1079,7 +1088,8 @@ function updateSavebar() {
     $("savebar-text").replaceChildren(el("b", {}, n + (n > 1 ? " modifications" : " modification")), " non enregistrée" + (n > 1 ? "s" : ""));
   }
   $("dot-groupes").classList.toggle("hidden", !feedsDirty() && !Object.keys(groupNostr).some((g) => groupNostr[g] !== savedGroupNostr[g]));
-  $("dot-nostr").classList.toggle("hidden", nostrAccounts.join() === savedNostrAccounts.join());
+  $("dot-nostr").classList.toggle("hidden", nostrAccounts.join() === savedNostrAccounts.join()
+    && JSON.stringify(nostrClients) === JSON.stringify(savedNostrClients));
   $("dot-filtres").classList.toggle("hidden", !filtersDirty());
   $("dot-reglages").classList.toggle("hidden", !(relaysDirty() || settingsDirty()));
   $("s-freq").style.backgroundColor = freq !== freqSaved ? "var(--warn-bg)" : "";
@@ -1162,13 +1172,14 @@ function avatar(account, cls) {
 }
 function profileName(account) { const p = profiles[nostrNpub(account)]; return p && p.nom ? p.nom : ""; }
 // Ligne « Publié sur … » d'un groupe : compte Nostr choisi (photo, nom, clé) ou « non publié »
+// Rubrique « Publié sur » de la carte d'un groupe : avatar et nom du profil (sinon nom du compte) et clé
 function pubRow(group) {
   const account = nostrOf(group);
-  if (!account) return el("div", { class: "pubrow" }, el("span", { class: "badge neutral" }, "non publié"), el("span", { class: "muted" }, "Aucun compte Nostr associé"));
-  // Profil trouvé sur Nostr : avatar et nom du profil ; sinon, le nom du compte dans l'appli
+  if (!account) return el("div", { class: "krow pubrow" }, el("span", {}, "Publié sur"),
+    el("span", { class: "kv2" }, el("span", { class: "badge neutral" }, "non publié"), el("span", { class: "muted" }, "Aucun compte Nostr")));
   const nom = profileName(account);
-  return el("div", { class: "pubrow" }, el("span", {}, "Publié sur"),
-    nom ? avatar(account, "mini") : null, el("b", {}, nom || account), keyIcon(account));
+  return el("div", { class: "krow pubrow" }, el("span", {}, "Publié sur"),
+    el("span", { class: "kv2" }, nom ? avatar(account, "mini") : null, el("b", {}, nom || account), keyIcon(account)));
 }
 function npubLine(account) {
   const npub = nostrNpub(account);
@@ -1237,8 +1248,8 @@ function renderAccounts() {
           inclusionOn.includes(acc) ? el("span", { class: "badge ok", style: "margin-left:6px" }, "inclusion") : null),
         el("div", { class: "sd" }, "Groupe de flux")),
       el("button", { type: "button", class: "edit", "aria-label": "Modifier le groupe " + acc,
-        onclick: () => openForm({ mode: "account-rename", account: acc }) }, svgIcon(PEN_PATHS)),
-      pubRow(acc)));  // « Publié sur … » dans la barre de titre, sous le nom du groupe
+        onclick: () => openForm({ mode: "account-rename", account: acc }) }, svgIcon(PEN_PATHS))));
+    card.append(pubRow(acc)); // rubrique « Publié sur », comme les rubriques des cartes de comptes Nostr
     const box = el("div", { class: "feeds" });
     for (const { f, i } of items) {
       const tags = f.tags.split(/\s+/).filter(Boolean);
@@ -1302,16 +1313,20 @@ function renderNostr() {
   if (!nostrAccounts.length) box.append(el("div", { class: "card muted" }, "Aucun compte Nostr pour l'instant. Commence par « Nouveau compte »."));
   nostrAccounts.forEach((account, i) => {
     const nom = profileName(account), groups = groupsOf(account), secret = secretNameFor(account);
-    const card = el("div", { class: "card" }, el("div", { class: "head" },
+    // En-tête : identité du compte ; corps : ses réglages en rubriques
+    const card = el("div", { class: "card" }, el("div", { class: "head mid" },
       avatar(account),
-      el("div", { class: "grow" }, el("div", { class: "name" }, nom || account),
-        el("div", { class: "meta" }, secretButton(account, secret), keyIcon(account)),
-        npubLine(account)),
+      el("div", { class: "grow" }, el("div", { class: "name" }, nom || account), npubLine(account)),
       el("button", { type: "button", class: "edit", "aria-label": "Modifier le compte Nostr " + account,
         onclick: () => openForm({ mode: "nostr-edit", index: i }) }, svgIcon(PEN_PATHS))));
+    card.append(el("div", { class: "krow" }, el("span", {}, "Secret GitHub"),
+      el("span", { class: "kv2" }, secretButton(account, secret), keyIcon(account))));
     if (secretNames !== null && !secretNames.has(secret))
-      card.append(el("div", { class: "notice warn", style: "margin:10px 0 0" }, "Crée le secret ", el("span", { class: "mono" }, secret),
+      card.append(el("div", { class: "notice warn", style: "margin:8px 0 0" }, "Crée le secret ", el("span", { class: "mono" }, secret),
         " dans GitHub avec la clé nsec de ce compte, sinon ses groupes ne publieront pas."));
+    const client = nostrClients[account];
+    card.append(el("div", { class: "krow" }, el("span", {}, "Mention client"),
+      el("span", { class: "kv2" + (client ? "" : " none") }, client ? "via " + client : "aucune")));
     card.append(el("div", { class: "muted small", style: "margin-top:10px" }, groups.length ? "Groupes de flux publiés sur ce compte" : "Aucun groupe ne publie sur ce compte."));
     if (groups.length) card.append(el("div", { class: "gchips" }, ...groups.map((g) => el("span", { class: "gbadge" }, g))));
     box.append(card);
@@ -1600,8 +1615,11 @@ function renderNostrActivity() {
       el("div", {}, lastPublication(n.derniere))]; // deux lignes, comme pour les groupes de flux
     const open = openNostrActivity.has(account);
     box.append(clickable(el("div", { class: "item" },
-      el("span", { class: "sdot top " + (n.groups.length ? n.status : "") }), avatar(account, "mini top"),
-      el("div", { class: "grow" }, el("div", { class: "line", style: "font-weight:600" }, profileName(account) || account), el("div", { class: "muted small" }, ...[sub].flat())),
+      el("span", { class: "sdot avtop " + (n.groups.length ? n.status : "") }),
+      // avatar et nom sur une ligne ; les infos dessous partent du bord gauche de l'avatar
+      el("div", { class: "grow" }, el("div", { class: "avrow" }, avatar(account, "mini"),
+        el("div", { class: "line", style: "font-weight:600" }, profileName(account) || account)),
+        el("div", { class: "muted small", style: "margin-top:3px" }, ...[sub].flat())),
       chevron(open)), () => { open ? openNostrActivity.delete(account) : openNostrActivity.add(account); renderNostrActivity(); }));
     if (open) box.append(nostrActivityDetail(account, n, today));
   }
@@ -1767,6 +1785,7 @@ function openForm(state) {
   $("form-account-wrap").classList.toggle("hidden", state.mode === "feed-new" || isRelay || isFilter || isExp || isNostr);
   $("form-nostr-wrap").classList.toggle("hidden", !isNostr);
   $("f-nname").value = state.mode === "nostr-edit" ? nostrAccounts[state.index] : "";
+  $("f-nclient").value = state.mode === "nostr-edit" ? nostrClients[nostrAccounts[state.index]] || "" : "";
   // Groupe : liste des comptes Nostr, plus « Aucun »
   $("f-gnostr-wrap").classList.toggle("hidden", !isGroup);
   if (isGroup) {
@@ -1868,6 +1887,10 @@ function submitForm() {
     if (!ACCOUNT_RE.test(name)) return err("Nom invalide : lettres minuscules, chiffres, - ou _ (40 caractères max).");
     if (name === "aucun") return err("« aucun » est réservé : choisis un autre nom.");
     if (name !== old && nostrAccounts.includes(name)) return err("Ce compte Nostr existe déjà.");
+    const client = $("f-nclient").value.trim().replace(/\s+/g, " ");
+    if (client.length > 50) return err("Le nom affiché comme client fait 50 caractères au plus.");
+    if (old !== null) delete nostrClients[old];
+    if (client) nostrClients[name] = client; else delete nostrClients[name];
     if (old === null) nostrAccounts.push(name);
     else {
       nostrAccounts[editing.index] = name;
@@ -1966,6 +1989,7 @@ function deleteFromForm() {
     if (!confirm(`Supprimer le compte Nostr « ${account} » ?` + (groups.length ? ` Ses groupes (${groups.join(", ")}) passeront sur « Aucun » et ne publieront plus.` : "")
         + " (Le secret GitHub et le profil Nostr ne sont pas supprimés.)")) return;
     nostrAccounts.splice(editing.index, 1);
+    delete nostrClients[account];
     for (const g of groups) groupNostr[g] = null;
     closeForm(); render(); return;
   }

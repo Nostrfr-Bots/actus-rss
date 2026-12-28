@@ -61,13 +61,14 @@ jeton_expire: 2027-03-20
 
 ## Format de nostr.txt
 
-Géré par la page d'administration (onglet Nostr, et compte Nostr dans le formulaire de chaque groupe).
+Géré par la page d'administration (onglet Comptes Nostr, et compte Nostr dans le formulaire de chaque groupe).
 
 ```
 compte france24                 un compte Nostr : sa clé est dans le secret NOSTR_NSEC_FRANCE24
 groupe france24 -> france24     le groupe france24 publie sur ce compte
 groupe france24-afp -> france24 un second groupe sur le même compte
 groupe essai -> aucun           ce groupe ne publie pas (Analyser et Aperçu restent possibles)
+client france24 -> France 24 Bot   facultatif : tag ["client", "France 24 Bot"] joint aux notes de ce compte
 renommage sport -> rugby        consigne : actus-rss déplace la mémoire du groupe renommé
 reprise essai 2026-12-27T15:00  consigne : retour de « aucun », articles présents mémorisés sans publication
 ```
@@ -76,6 +77,9 @@ reprise essai 2026-12-27T15:00  consigne : retour de « aucun », articles prés
 - Les consignes sont écrites par la page, appliquées une seule fois par actus-rss, puis retirées par la page.
 - Renommer un groupe conserve sa mémoire, ses filtres, son activité et son journal : aucun article republié.
 - Renommer un compte Nostr change le nom de son secret : crée le nouveau secret avec la même clé nsec.
+- La ligne `client` (50 caractères au plus) ajoute aux notes du compte le tag `client` de la NIP-89 : certains clients Nostr
+  affichent alors « via France 24 Bot » sous la note. Sans cette ligne, aucun tag `client` n'est ajouté.
+  Une version d'actus-rss antérieure à cette option refuse la ligne `client` : mets à jour `actus-rss.py` avant d'en saisir une.
 - La page enregistre tous les fichiers modifiés en un seul commit.
 
 ## Format de filtres.txt
