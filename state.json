@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997470
+  2997476
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -239,6 +239,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/ukraine/4272472-20261228-guerre-ukraine-poutine-rencontre-premier-ministre-slovaque-zelensky-craint-nouvelles-frappes-massives?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4272477-20261228-attaque-contre-cuba-drones-missiles-armes-sophistiquees-trump-justifie-intervention-americaine?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272476-20261228-valenciennes-gratuits-depuis-octobre-transports-commun-redeviendront-payants-1er-janvier?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272448-20261228-accident-grande-motte-doit-tout-tester-avant-ouvrir-comment-maneges-controles?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sante/4272402-20261228-paracetamol-francais-pourra-demander-plus-cher-meilleure-qualite-fait-point?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272442-20261228-attaque-contre-cuba-entre-soutien-condamnation-point-reactions-monde?at_medium=display&at_campaign=149",
@@ -700,6 +703,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/ukraine/4272472-20261228-guerre-ukraine-poutine-rencontre-premier-ministre-slovaque-zelensky-craint-nouvelles-frappes-massives",
+   "https://www.20minutes.fr/monde/etats-unis/4272477-20261228-attaque-contre-cuba-drones-missiles-armes-sophistiquees-trump-justifie-intervention-americaine",
+   "https://www.20minutes.fr/societe/4272476-20261228-valenciennes-gratuits-depuis-octobre-transports-commun-redeviendront-payants-1er-janvier",
    "https://www.20minutes.fr/societe/4272448-20261228-accident-grande-motte-doit-tout-tester-avant-ouvrir-comment-maneges-controles",
    "https://www.20minutes.fr/sante/4272402-20261228-paracetamol-francais-pourra-demander-plus-cher-meilleure-qualite-fait-point",
    "https://www.20minutes.fr/monde/etats-unis/4272442-20261228-attaque-contre-cuba-entre-soutien-condamnation-point-reactions-monde",
@@ -1592,21 +1598,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 21,
+     "notes": 24,
      "exclus": 9,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798482259,
+    "t": 1798485609,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798482261,
+   "derniere": 1798485611,
    "relais": {
-    "t": 1798482260,
+    "t": 1798485612,
     "total": 4,
     "echec": []
    }
