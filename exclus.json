@@ -1669,6 +1669,14 @@
  ],
  "latribune": [
   {
+   "t": 1798474205,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "VV31 : Avio réussit le neuvième lancement de Vega C, le troisième de l’année",
+   "lien": "https://air-cosmos.latribune.fr/article/espace/lanceurs/3522730644026214/vv31-avio-reussit-le-neuvieme-lancement-de-vega-c-le-troisieme-de-l-annee",
+   "motif": "filtre",
+   "regle": "latribune url: air-cosmos.latribune.fr/"
+  },
+  {
    "t": 1798460239,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "Les États-Unis lancent une attaque aérienne avec ses F-35 sur des installations militaires à Cuba",

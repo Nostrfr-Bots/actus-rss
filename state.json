@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997456
+  2997457
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -1724,13 +1724,13 @@
     },
     "2026-12-28": {
      "notes": 4,
-     "exclus": 1,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798471073,
+    "t": 1798474205,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
@@ -1926,6 +1926,7 @@
   "tvlibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://air-cosmos.latribune.fr/article/espace/lanceurs/3522730644026214/vv31-avio-reussit-le-neuvieme-lancement-de-vega-c-le-troisieme-de-l-annee",
   "https://www.latribune.fr/article/economie/finances-publiques/35600906374548/bercy-mise-sur-des-idees-de-letranger-pour-desamorcer-la-bombe-budgetaire-en-2027",
   "https://air-cosmos.latribune.fr/article/defense/armees-operations/2680931595576/les-etats-unis-lancent-une-attaque-aerienne-avec-ses-f-35-sur-des-installations-militaires-a-cuba",
   "https://www.latribune.fr/article/tech/intelligence-artificielle/7313176356630/ia-victime-dune-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-lincident",
