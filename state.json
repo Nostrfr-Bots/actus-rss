@@ -987,6 +987,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/tech/intelligence-artificielle/50840870543984/les-discussions-sont-au-point-mort-la-greve-senlise-au-datacenter-ovhcloud-de-gravelines",
    "https://www.latribune.fr/article/economie/finances-publiques/35600906374548/bercy-mise-sur-des-idees-de-letranger-pour-desamorcer-la-bombe-budgetaire-en-2027",
    "https://www.latribune.fr/article/tech/intelligence-artificielle/7313176356630/ia-victime-dune-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-lincident",
    "https://www.latribune.fr/article/banques-finance/industrie-financiere/39040710046949/cuba-les-marches-mondiaux-ne-repercutent-pas-le-risque-geopolitique-pour-linstant",
@@ -1759,21 +1760,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 4,
+     "notes": 5,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798479826,
+    "t": 1798482310,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798471075,
+   "derniere": 1798482311,
    "relais": {
-    "t": 1798471074,
+    "t": 1798482311,
     "total": 4,
     "echec": []
    }
@@ -1962,6 +1963,7 @@
   "tvlibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/tech/intelligence-artificielle/50840870543984/les-discussions-sont-au-point-mort-la-greve-senlise-au-datacenter-ovhcloud-de-gravelines",
   "https://air-cosmos.latribune.fr/article/espace/lanceurs/3522730644026214/vv31-avio-reussit-le-neuvieme-lancement-de-vega-c-le-troisieme-de-l-annee",
   "https://www.latribune.fr/article/economie/finances-publiques/35600906374548/bercy-mise-sur-des-idees-de-letranger-pour-desamorcer-la-bombe-budgetaire-en-2027",
   "https://air-cosmos.latribune.fr/article/defense/armees-operations/2680931595576/les-etats-unis-lancent-une-attaque-aerienne-avec-ses-f-35-sur-des-installations-militaires-a-cuba",
