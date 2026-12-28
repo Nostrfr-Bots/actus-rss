@@ -1907,10 +1907,15 @@
     }
    },
    "lancement": {
-    "t": 1798471195,
+    "t": 1798474342,
     "cle_manquante": false,
     "flux_erreur": [],
-    "nouveaux_flux": []
+    "nouveaux_flux": [
+     {
+      "url": "https://tvl.fr/feed",
+      "articles": 20
+     }
+    ]
    }
   }
  },
@@ -2137,5 +2142,27 @@
   "https://tvl.fr/actus/85-des-francais-favorables-a-l-emprisonnement-systematique-des-etrangers-sous-oqtf-auteurs-de-crimes-et-delits-selon-un-sondage",
   "https://tvl.fr/actus/prix-des-carburants-des-pecheurs-bloquent-un-depot-petrolier-a-frontignan",
   "https://tvl.fr/actus/83-des-francais-se-disent-favorables-a-des-peines-planchers-de-prison-pour-les-personnes-agressant-policiers-selon-un-sondage"
+ ],
+ "tvlibertes|https://tvl.fr/feed": [
+  "https://tvl.fr/zoom-pierre-jovanovic-guerre-contre-la-russie-la-preparation-des-esprits",
+  "https://tvl.fr/parlons-de-vos-impots-si-mal-employes-par-la-clique-au-pouvoir",
+  "https://tvl.fr/terres-de-mission-n0492-transmission-et-liberte-scolaire",
+  "https://tvl.fr/covid-ukraine-2027-nous-etions-la-nous-serons-la",
+  "https://tvl.fr/open-box-tv-avec-eric-branca-usa-colonisation-moyen-orient-la-diplomatie-du-general-de-gaulle",
+  "https://tvl.fr/je-suis-inquiete-elise-blaise-vous-parle-franchement",
+  "https://tvl.fr/seul-a-noel-elise-blaise-a-un-message-d-espoir-pour-vous",
+  "https://tvl.fr/zoom-reynald-secher-decrypte-la-revolution-en-une-bd",
+  "https://tvl.fr/lisnard-le-pen-en-justice-changement-de-dates-quel-jeu-du-systeme-pour-2027-jt-du-jeudi-24-decembre-2026",
+  "https://tvl.fr/derriere-le-decor-lfi-attaque-firode-et-l-humour",
+  "https://tvl.fr/le-proces-staline-le-film",
+  "https://tvl.fr/renverser-la-table-a-noel-pas-celle-du-reveillon",
+  "https://tvl.fr/zoom-laurent-fendt-technofascisme-le-projet-d-elon-musk-et-peter-thiel",
+  "https://tvl.fr/bistro-libertes-avec-richard-rouget-les-revelations-choc-d-un-mercenaire",
+  "https://tvl.fr/trump-menace-cuba-une-nouvelle-guerre-avant-2027-jt-du-mercredi-23-decembre-2026",
+  "https://tvl.fr/passe-present-avec-david-alliot-la-carlingue-des-truands-au-service-de-la-gestapo",
+  "https://tvl.fr/mes-libertes-politiques-macron-la-madone-des-aeroports",
+  "https://tvl.fr/personne-a-qui-obeir-que-vive-l-information-libre",
+  "https://tvl.fr/david-lisnard-le-macron-du-pauvre-jt-du-mardi-22-decembre-2026",
+  "https://tvl.fr/chocs-du-monde-avec-regis-le-sommier-ukraine-le-tournant-ou-le-nouveau-point-de-blocage"
  ]
 }
