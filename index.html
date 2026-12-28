@@ -81,6 +81,17 @@ select { -webkit-appearance: none; appearance: none; padding-right: 40px;
 .item .chev.rot { transform: rotate(90deg); }
 .chev { transition: transform .15s; }
 #btn-refresh { color: var(--link); }
+#btn-refresh.busy { pointer-events: none; }
+#btn-refresh svg { width: 22px; height: 22px; }
+.spinner svg { animation: spin .9s linear infinite; } .spinner path:first-of-type { opacity: .25; }
+/* Tirer pour actualiser (en haut de la page) : remplace le rechargement de Safari, garde les modifications */
+html, body { overscroll-behavior-y: none; }
+#ptr { position: fixed; left: 0; right: 0; top: 0; height: 0; z-index: 20; display: flex; align-items: flex-end; justify-content: center; overflow: hidden; pointer-events: none; }
+#ptr .ptr-box { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-bottom: 8px; font-size: 12px; color: var(--muted); }
+#ptr svg { width: 24px; height: 24px; color: var(--text); transition: transform .15s; }
+#ptr.ready #ptr-icon svg { transform: rotate(180deg); }
+main.ptr-move { transition: none !important; }
+main { transition: transform .25s; }
 .adet { padding: 2px 0 12px 18px; border-bottom: 1px solid var(--line); }
 .alab { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin: 10px 0 5px; }
 .bars { display: flex; align-items: flex-end; gap: 6px; height: 92px; }
@@ -252,6 +263,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 </style>
 </head>
 <body>
+<div id="ptr" aria-hidden="true"><div class="ptr-box"><span id="ptr-icon"></span><span id="ptr-label">Tirer pour actualiser</span></div></div>
 <main>
   <header>
     <h1>Administration</h1>
@@ -2082,7 +2094,53 @@ $("btn-new-relay").addEventListener("click", () => openForm({ mode: "relay-new" 
 $("btn-run-analyse").addEventListener("click", () => launch("analyse"));
 $("btn-run-apercu").addEventListener("click", () => launch("apercu"));
 $("btn-run-publier").addEventListener("click", () => launch("publier"));
-$("btn-refresh").addEventListener("click", () => { loadRuns(); loadEtat(); });
+// Actualiser : lancements, activité, journal, npub et profils (sans recharger la page : les modifications restent)
+const SPIN_PATHS = ["M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "M21 12a9 9 0 0 0 -9 -9"];
+const ARROW_PATHS = ["M12 5v14", "M6 13l6 6l6 -6"];
+let refreshing = null;
+function refreshAll() {
+  if (refreshing) return refreshing;
+  const btn = $("btn-refresh");
+  btn.classList.add("busy", "spinner"); btn.replaceChildren(svgIcon(SPIN_PATHS)); btn.setAttribute("aria-busy", "true");
+  refreshing = Promise.allSettled([loadRuns(), loadEtat()]).finally(() => {
+    refreshing = null;
+    btn.classList.remove("busy", "spinner"); btn.textContent = "↻"; btn.removeAttribute("aria-busy");
+  });
+  return refreshing;
+}
+$("btn-refresh").addEventListener("click", () => refreshAll());
+(function pullToRefresh() {
+  const ptr = $("ptr"), main = document.querySelector("main"), TH = 70, HOLD = 56;
+  let y0 = null, d = 0;
+  const show = (h) => { ptr.style.height = h + "px"; main.style.transform = h ? `translateY(${h}px)` : ""; };
+  const idle = () => !loaded || refreshing || !$("overlay").classList.contains("hidden");
+  document.addEventListener("touchstart", (e) => {
+    y0 = (window.scrollY <= 0 && e.touches.length === 1 && !idle()) ? e.touches[0].clientY : null; d = 0;
+  }, { passive: true });
+  document.addEventListener("touchmove", (e) => {
+    if (y0 === null) return;
+    const dy = e.touches[0].clientY - y0;
+    if (dy <= 0 || window.scrollY > 0) { if (d) show(0); y0 = d ? y0 : null; d = 0; return; }
+    e.preventDefault(); // pas de rechargement par Safari
+    d = Math.min(dy * 0.5, 120);
+    if (!$("ptr-icon").firstChild) $("ptr-icon").replaceChildren(svgIcon(ARROW_PATHS));
+    main.classList.add("ptr-move"); show(d);
+    ptr.classList.toggle("ready", d > TH);
+    $("ptr-label").textContent = d > TH ? "Relâcher pour actualiser" : "Tirer pour actualiser";
+  }, { passive: false });
+  document.addEventListener("touchend", () => {
+    if (y0 === null) return;
+    y0 = null; main.classList.remove("ptr-move");
+    if (d <= TH) { show(0); d = 0; return; }
+    d = 0; ptr.classList.remove("ready"); show(HOLD);
+    $("ptr-icon").replaceChildren(svgIcon(SPIN_PATHS)); $("ptr-icon").className = "spinner";
+    $("ptr-label").textContent = "Actualisation…";
+    refreshAll().then(() => {
+      show(0); $("ptr-icon").className = ""; $("ptr-icon").replaceChildren();
+      notify("Données actualisées.", "ok");
+    });
+  });
+})();
 $("btn-cancel").addEventListener("click", closeForm);
 $("btn-ok").addEventListener("click", submitForm);
 $("btn-delete").addEventListener("click", deleteFromForm);
