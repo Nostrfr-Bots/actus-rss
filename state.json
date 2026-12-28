@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   20,
-  1498699
+  1498703
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -227,6 +227,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/4272371-20261228-cuba-donald-trump-annonce-frappe-etats-unis-port-havane?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272370-20261228-eure-loir-labo-drogue-demantele-trois-personnes-mises-examen?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272223-20261227-cuba-trump-met-pression-elus-vent-debout-contre-intervention-militaire?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272219-20261227-engin-volant-abattu-finlande-enquete-confirme-agit-bien-missile-russe?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4272221-20261227-serbie-candidat-etudiants-radomir-saicic-elu-president?at_medium=display&at_campaign=149",
@@ -651,6 +653,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/4272371-20261228-cuba-donald-trump-annonce-frappe-etats-unis-port-havane",
+   "https://www.20minutes.fr/societe/4272370-20261228-eure-loir-labo-drogue-demantele-trois-personnes-mises-examen",
    "https://www.20minutes.fr/monde/etats-unis/4272223-20261227-cuba-trump-met-pression-elus-vent-debout-contre-intervention-militaire",
    "https://www.20minutes.fr/monde/4272219-20261227-engin-volant-abattu-finlande-enquete-confirme-agit-bien-missile-russe",
    "https://www.20minutes.fr/monde/4272221-20261227-serbie-candidat-etudiants-radomir-saicic-elu-president",
@@ -1447,21 +1451,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 1,
+     "notes": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798439641,
+    "t": 1798444761,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798413389,
+   "derniere": 1798444763,
    "relais": {
-    "t": 1798413388,
+    "t": 1798444763,
     "total": 4,
     "echec": []
    }
