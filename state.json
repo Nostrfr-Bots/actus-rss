@@ -16,6 +16,7 @@
   "tvlibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/amerique/le-mysterieux-bunker-du-patron-dopenai-sam-altman-revelateur-des-angoisses-de-la-silicon-valley-CNUVB5ROHVBHDBCKAW6ZSKTTCA/",
   "https://www.lexpress.fr/monde/amerique/cuba-derriere-miguel-diaz-canel-les-veritables-detenteurs-du-pouvoir-AKWZ3IUXEBGEHGH4KCPW2KST7E/",
   "https://www.lexpress.fr/monde/europe/radomir-saicic-le-professeur-de-chimie-propulse-a-la-tete-de-la-serbie-URDD2ZLJW5FBRC77UU57RBYXLE/",
   "https://www.lexpress.fr/idees-et-debats/julia-de-funes-de-la-folie-du-padel-a-cette-jeunesse-eduquee-a-se-croire-fragile-les-cinq-chroniques-UFUP64GKABCMJLYTMNXTIHYFSM/",
@@ -880,6 +881,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/amerique/le-mysterieux-bunker-du-patron-dopenai-sam-altman-revelateur-des-angoisses-de-la-silicon-valley-CNUVB5ROHVBHDBCKAW6ZSKTTCA/",
    "https://www.lexpress.fr/monde/amerique/cuba-derriere-miguel-diaz-canel-les-veritables-detenteurs-du-pouvoir-AKWZ3IUXEBGEHGH4KCPW2KST7E/",
    "https://www.lexpress.fr/monde/europe/radomir-saicic-le-professeur-de-chimie-propulse-a-la-tete-de-la-serbie-URDD2ZLJW5FBRC77UU57RBYXLE/",
    "https://www.lexpress.fr/monde/amerique/en-direct-les-etats-unis-annoncent-avoir-frappe-des-sites-militaires-a-cuba-URIZZHILUNHVXABYRWKALJKY6A/",
@@ -1447,21 +1449,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 7,
+     "notes": 8,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798474187,
+    "t": 1798477054,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798471045,
+   "derniere": 1798477056,
    "relais": {
-    "t": 1798471044,
+    "t": 1798477055,
     "total": 4,
     "echec": []
    }
