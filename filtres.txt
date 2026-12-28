@@ -229,5 +229,31 @@ tvlibertes url: /soutenez-tv-libertes
 tvlibertes url: zoom-dete-
 tvlibertes url: -vous-souhaite-un-joyeux-noel
 tvlibertes url: /tvl-vous-souhaite-
-causeur url: /testtest/
-causeur ignorer url: la-chronique-
+causeur seulement categorie: Politique
+causeur seulement categorie: Société
+causeur seulement categorie: Monde
+causeur seulement categorie: Médias
+causeur seulement categorie: Économie
+causeur seulement categorie: Féminisme
+causeur seulement categorie: Brèves
+causeur seulement categorie: Tendances
+causeur categorie: Édition Abonné
+causeur categorie: Podcast
+causeur categorie: Cinéma
+causeur categorie: Musique
+causeur categorie: Coupe du monde
+causeur categorie: Tour de France
+causeur categorie: People
+causeur categorie: Téléréalité
+causeur categorie: Jeux-vidéos
+causeur categorie: Jeux vidéo
+causeur url: /causeur-
+causeur url: podcast-
+causeur url: /atlanticauseur-
+causeur url: tour-de-france-
+causeur url: coupe-du-monde-
+causeur url: -confidences-intimes-
+causeur url: -fun-radio-
+causeur url: -assurer-tournee-
+causeur url: /mort-de-l-actrice-
+causeur url: /ballon-d-or-
