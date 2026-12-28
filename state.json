@@ -1787,13 +1787,13 @@
     },
     "2026-12-28": {
      "notes": 0,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798439809,
+    "t": 1798444888,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
@@ -2024,6 +2024,7 @@
   "https://contrepoints.org/?p=52405"
  ],
  "lincorrect|https://lincorrect.org/feed/": [
+  "https://lincorrect.org/?p=282795",
   "https://lincorrect.org/?p=282798",
   "https://lincorrect.org/?p=282904",
   "https://lincorrect.org/?p=283092",
