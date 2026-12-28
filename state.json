@@ -553,6 +553,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261228-cuba-etats-unis-frappe-precision-trump-rubio",
    "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes",
    "https://www.france24.com/fr/afrique/20261228-apr%C3%A8s-la-bousculade-mortelle-au-cameroun-les-organisateurs-du-concert-de-tiakola-appr%C3%A9hend%C3%A9s",
    "https://www.france24.com/fr/plan%C3%A8te/20261228-crash-test-imagination-exercice-confronter-autorit%C3%A9s-recul-amoc",
@@ -1019,6 +1020,17 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "2b70bb48-029c-11f2-9038-51d00b5bb55c",
+  "5ea922fe-029f-11f2-913b-11063df8a90d",
+  "fff8201a-0295-11f2-993f-15a2ac61fd07",
+  "090415f2-029f-11f2-89b4-c177775cae25",
+  "729efdaa-02a0-11f2-b43d-9d29c893badc",
+  "0114821a-02a3-11f2-8d30-450154dacb36",
+  "d41c64f2-02a3-11f2-b71b-9deada732c30",
+  "613f2662-02a4-11f2-9fcd-5f1347d0d131",
+  "a70b8664-02a8-11f2-8aa6-efc269c0d999",
+  "42651518-02a8-11f2-a713-6546051cec3a",
+  "23fba982-02aa-11f2-bc85-0f724b841c0a",
   "af3ab9ac-028c-11f2-972c-778d0aea231c",
   "e3047c7a-0258-11f2-9f06-edede7d5149a",
   "8c9a0c52-028e-11f2-b259-b1a7b03bbd16",
@@ -1537,26 +1549,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 7,
-     "exclus": 4,
+     "notes": 8,
+     "exclus": 14,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798451685,
+    "t": 1798454510,
     "cle_manquante": false,
-    "flux_erreur": [
-     {
-      "url": "https://www.france24.com/fr/rss",
-      "raison": "réponse HTTP 403, erreur : <unknown>:10:2: mismatched tag"
-     }
-    ],
+    "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798448231,
+   "derniere": 1798454511,
    "relais": {
-    "t": 1798448230,
+    "t": 1798454511,
     "total": 4,
     "echec": []
    }
