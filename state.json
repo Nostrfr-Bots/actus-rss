@@ -997,6 +997,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/point-de-vue-imperium-americain-apres-le-venezuela-et-liran-cuba/",
    "https://www.bvoltaire.fr/quel-avenir-pour-les-trophees-de-guerre-des-invalides/",
    "https://www.bvoltaire.fr/televioc-quand-les-boomers-decouvrent-que-la-vieillesse-existe/",
    "https://www.bvoltaire.fr/tribune-macronie-les-dix-piteuses-une-dette-publique-astronomique-et-dangereuse-1-3/",
@@ -1745,21 +1746,21 @@
      "max": 0
     },
     "2026-12-28": {
-     "notes": 4,
+     "notes": 5,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798464832,
+    "t": 1798468188,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798464834,
+   "derniere": 1798468190,
    "relais": {
-    "t": 1798464833,
+    "t": 1798468189,
     "total": 4,
     "echec": []
    }
@@ -2014,6 +2015,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940816",
   "https://www.bvoltaire.fr/?p=940782",
   "https://www.bvoltaire.fr/?p=940772",
   "https://www.bvoltaire.fr/?p=940565",
