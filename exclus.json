@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798432071,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En direct : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+   "lien": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel",
+   "motif": "filtre",
+   "regle": "france24 url: -en-direct-"
+  },
+  {
    "t": 1798409539,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Tiakola annule sa tournée africaine après la mort de 21 personnes avant son concert",
