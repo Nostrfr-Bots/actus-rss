@@ -1938,5 +1938,15 @@
    "motif": "selection",
    "regle": "hors sélection"
   }
+ ],
+ "tvlibertes": [
+  {
+   "t": 1798477184,
+   "flux": "https://tvl.fr/feed",
+   "titre": "Trump à Cuba : vers un nouveau bourbier ? - JT du lundi 28 décembre 2026",
+   "lien": "https://tvl.fr/trump-a-cuba-vers-un-nouveau-bourbier-jt-du-lundi-28-decembre-2026",
+   "motif": "selection",
+   "regle": "hors sélection"
+  }
  ]
 }
