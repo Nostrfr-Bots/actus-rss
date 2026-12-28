@@ -259,3 +259,4 @@ causeur url: /mort-de-l-actrice-
 causeur url: /ballon-d-or-
 causeur ignorer url: la-chronique-
 causeur url: /mort-de-l-acteur-
+institutdeslibertes ignorer url: la-chronique-

@@ -20,5 +20,6 @@ groupe contrepoints -> ledroitard
 groupe lincorrect -> ledroitard
 groupe tvlibertes -> ledroitard
 groupe causeur -> ledroitard
+groupe institutdeslibertes -> ledroitard
 
 client actusfr -> Libestria Bot — RSS 24/7

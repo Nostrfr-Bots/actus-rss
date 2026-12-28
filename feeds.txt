@@ -35,3 +35,5 @@ https://tvl.fr/linfo-continue/feed tvlibertes categories=non
 https://tvl.fr/feed tvlibertes categories=non
 
 https://www.causeur.fr/feed causeur categories=non
+
+https://institutdeslibertes.org/feed/ institutdeslibertes categories=non
