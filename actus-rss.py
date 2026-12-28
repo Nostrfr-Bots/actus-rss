@@ -517,6 +517,30 @@ def apply_instructions(state, cfg, groups, present):
     return moved
 
 
+def prune_removed_feeds(state, feeds_by_group, cfg):
+    """Efface la mémoire des articles vus (clés « groupe|adresse ») des flux qui ne sont plus dans
+    feeds.txt sous ce groupe : un flux remis plus tard repart comme un nouveau flux (mémorisé sans
+    publier) au lieu de republier tout ce qui est paru depuis son retrait.
+    Ne touche ni aux doublons (_liens), ni à l'activité, ni au journal.
+    Garde-fous : rien si feeds.txt ne contient aucun flux ; on garde la mémoire d'un ancien nom
+    de groupe tant que son renommage n'a pas été appliqué (elle doit être déplacée, pas effacée)."""
+    if not any(feeds_by_group.values()):
+        return []
+    present = {(g, f["url"]) for g, feeds in feeds_by_group.items() for f in feeds}
+    done = set(state.get("_consignes_faites", []))
+    pending_old = {old for old, new, line in cfg["renommages"] if line not in done}
+    removed = []
+    for key in [k for k in state if not k.startswith("_") and "|" in k]:
+        group, url = key.split("|", 1)
+        if (group, url) in present or group in pending_old:
+            continue
+        del state[key]
+        removed.append(key)
+    for key in removed:
+        print(color(f"  mémoire effacée (flux retiré du groupe) : {key}", GRAY))
+    return removed
+
+
 # ---------------------------------------------------------- mise en forme
 def entry_id(e):
     return e.get("id") or e.get("link") or e.get("title", "")
@@ -837,6 +861,7 @@ def main():
     import feedparser  # installé par le workflow (après l'étape de préparation)
     preview = "--apercu" in sys.argv
     accounts = load_feeds()
+    all_feeds = dict(accounts)  # tous les groupes de feeds.txt, même si ce lancement n'en traite qu'un
     all_groups = set(accounts)
     if "--compte" in sys.argv:
         # Le workflow traite un compte à la fois et ne lui donne que sa clé (NOSTR_NSEC).
@@ -864,6 +889,7 @@ def main():
     journal = {}      # compte -> articles écartés pendant ce lancement (exclus.json)
     if not preview:
         rename_journal(apply_instructions(state, nostr, set(accounts), all_groups))
+        prune_removed_feeds(state, all_feeds, nostr)  # après les renommages : leur mémoire est déjà déplacée
     for account, feeds in accounts.items():
         client = nostr["clients"].get(nostr_for(account, nostr) or "")  # None : pas de tag client
         if preview:

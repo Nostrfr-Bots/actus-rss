@@ -147,6 +147,8 @@ L'onglet Nostr de la page indique le secret à créer et affiche une clé verte 
 - Un groupe dont le compte Nostr n'a pas de clé est ignoré, sans erreur.
 - Nouveau flux ou flux déplacé dans un autre groupe : le premier lancement mémorise les articles
   déjà parus sans les publier. Pas de rafale, pas de doublon. Un groupe renommé garde sa mémoire.
+- La mémoire d'un flux retiré de son groupe est effacée au lancement suivant : s'il revient plus tard
+  (dans ce groupe ou un autre), il repart comme un nouveau flux au lieu de republier tout ce qui est paru entre-temps.
 - Le workflow se lance toutes les 10 minutes et publie seulement quand la fréquence choisie est atteinte ;
   les autres lancements s'arrêtent en quelques secondes. « Run workflow » publie tout de suite.
 - Chaque groupe est traité à son tour, dans sa propre étape, qui ne reçoit que la clé de son compte
