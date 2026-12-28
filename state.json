@@ -590,6 +590,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines",
    "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-apr%C3%A8s-frappes-%C3%A9tats-uniennes-cuba-guerre-fausses-images-ligne",
@@ -1113,6 +1114,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "3ab9a0ba-0300-11f2-8525-c1f34a8d4df7",
   "8a933d1c-030f-11f2-a3af-898d1f378b56",
   "08abc086-0309-11f2-b3d5-7f10848f9e9b",
   "705363c0-02fe-11f2-af55-c548eea8b36d",
@@ -1707,21 +1709,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798500221,
+    "t": 1798502321,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798495053,
+   "derniere": 1798502322,
    "relais": {
-    "t": 1798495052,
+    "t": 1798502322,
     "total": 4,
     "echec": []
    }
