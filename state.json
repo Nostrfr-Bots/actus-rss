@@ -622,6 +622,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261229-pourquoi-vladimir-poutine-reconnu-missiles-franchi-fronti%C3%A8re-otan",
    "https://www.france24.com/fr/info-en-continu/20261229-animaux-sauvages-coraux-ivoire-des-trafics-en-expansion-selon-les-douanes-fran%C3%A7aises",
    "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts",
    "https://www.france24.com/fr/%C3%A9co-tech/20261229-les-astronautes-de-l-iss-%C3%A0-nouveau-dans-l-espace-pour-r%C3%A9parer-le-syst%C3%A8me-de-refroidissement",
@@ -1196,6 +1197,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "22a9b5da-0398-11f2-bab0-efd964e17745",
+  "f5766028-03a0-11f2-9053-bf19f50c49fb",
   "712148f8-0371-11f2-9cf8-5d2afceec317",
   "8224ec40-0399-11f2-ab8e-c150dba7ca75",
   "7e6831d0-0393-11f2-807f-d140f0939d4f",
@@ -1827,21 +1830,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 12,
-     "exclus": 26,
+     "notes": 13,
+     "exclus": 27,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798557876,
+    "t": 1798560801,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798557878,
+   "derniere": 1798560802,
    "relais": {
-    "t": 1798557877,
+    "t": 1798560802,
     "total": 4,
     "echec": []
    }
