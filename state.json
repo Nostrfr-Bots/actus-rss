@@ -1114,6 +1114,9 @@
    "https://contrepoints.org/lart-et-la-liberte-se-forgent-reciproquement/",
    "https://contrepoints.org/lycees-bloques-pour-lunsa-le-scandale-cest-de-sanctionner-les-casseurs/",
    "https://contrepoints.org/sante-les-pays-bas-montrent-que-la-concurrence-fait-mieux-que-le-monopole/"
+  ],
+  "causeur": [
+   "https://www.causeur.fr/dominique-de-villepin-ne-jamais-le-mepriser-339981"
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
@@ -2061,17 +2064,23 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798514051,
+    "t": 1798520912,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
+   },
+   "derniere": 1798520915,
+   "relais": {
+    "t": 1798520913,
+    "total": 4,
+    "echec": []
    }
   },
   "institutdeslibertes": {
@@ -2353,6 +2362,7 @@
   "reprise causeur 2026-12-28T17:52"
  ],
  "causeur|https://www.causeur.fr/feed": [
+  "https://www.causeur.fr/?p=339981",
   "https://www.causeur.fr/?p=339969",
   "https://www.causeur.fr/?p=339964",
   "https://www.causeur.fr/?p=339932",
