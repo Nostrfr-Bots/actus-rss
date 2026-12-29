@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997591
+  2997596
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -246,6 +246,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4272597-20261229-attaque-cuba-conseil-securite-onu-utile-droit-international-droit-faible?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/high-tech/4272546-20261229-armageddon-hackers-profitent-fetes-fin-annee-multiplier-cyberattaques?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/sport/cyclisme/tour-france-femmes/4272604-20261229-regles-pendant-sept-ans-confie-triple-championne-monde-cyclo-cross-fem-van-empel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272599-20261229-disparition-joy-valentin-autopsie-confirme-mort-adolescente-origine-accidentelle?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272576-20261229-attaque-contre-cuba-alina-fernandez-fille-fidel-castro-farouche-opposante-regime?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272572-20261229-apres-deces-madeleine-dellamonica-114-ans-desormais-doyen-doyenne-francais?at_medium=display&at_campaign=149",
@@ -752,6 +755,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4272597-20261229-attaque-cuba-conseil-securite-onu-utile-droit-international-droit-faible",
+   "https://www.20minutes.fr/high-tech/4272546-20261229-armageddon-hackers-profitent-fetes-fin-annee-multiplier-cyberattaques",
    "https://www.20minutes.fr/societe/4272599-20261229-disparition-joy-valentin-autopsie-confirme-mort-adolescente-origine-accidentelle",
    "https://www.20minutes.fr/monde/etats-unis/4272576-20261229-attaque-contre-cuba-alina-fernandez-fille-fidel-castro-farouche-opposante-regime",
    "https://www.20minutes.fr/societe/4272572-20261229-apres-deces-madeleine-dellamonica-114-ans-desormais-doyen-doyenne-francais",
@@ -1750,21 +1755,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 15,
-     "exclus": 7,
+     "notes": 17,
+     "exclus": 8,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798554743,
+    "t": 1798557848,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798554745,
+   "derniere": 1798557850,
    "relais": {
-    "t": 1798554747,
+    "t": 1798557850,
     "total": 4,
     "echec": []
    }

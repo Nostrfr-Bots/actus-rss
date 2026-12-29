@@ -1507,6 +1507,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798557848,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Je n’ai pas eu mes règles pendant sept ans », confie la triple championne du monde de cyclo-cross Fem van Empel",
+   "lien": "https://www.20minutes.fr/sport/cyclisme/tour-france-femmes/4272604-20261229-regles-pendant-sept-ans-confie-triple-championne-monde-cyclo-cross-fem-van-empel",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
    "t": 1798543175,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Toute l’info en 2 minutes : Trump menace encore Cuba, un narcotrafiquant disparaît, mort de la doyenne des Français",
