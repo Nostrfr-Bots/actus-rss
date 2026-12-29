@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798586120,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Sénégal : Idrissa Seck, de retour en politique, veut former une coalition d'opposition",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-s%C3%A9n%C3%A9gal-idrissa-seck-de-retour-en-politique-veut-former-une-coalition-d-opposition",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798579622,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Crise cubaine : l'ONU prisonnière du droit de veto ?",

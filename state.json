@@ -641,6 +641,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261229-cuba-les-%C3%A9tats-unis-se-retrouvent-isol%C3%A9s-devant-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu",
    "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
    "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
    "https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026",
@@ -1244,6 +1245,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "59b2edf6-03ae-11f2-aa4c-d5eff4267b87",
+  "5d32cfb2-03ce-11f2-919b-1974e548d345",
   "d48c844a-03c9-11f2-823a-a1919ad04209",
   "3222ff8e-03b2-11f2-9ac5-3936decc4340",
   "645448e8-03bf-11f2-b5cb-c73e6e04f8f1",
@@ -1904,17 +1907,23 @@
      "exclus": 37,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-30": {
+     "notes": 1,
+     "exclus": 1,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798584130,
+    "t": 1798586120,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798577437,
+   "derniere": 1798586122,
    "relais": {
-    "t": 1798577438,
+    "t": 1798586121,
     "total": 4,
     "echec": []
    }
