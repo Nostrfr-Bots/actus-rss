@@ -2079,6 +2079,14 @@
  ],
  "bvoltaire": [
   {
+   "t": 1798545709,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[BRÈVE] La doyenne des Français est décédée à 114 ans",
+   "lien": "https://www.bvoltaire.fr/breve-la-doyenne-des-francais-est-decedee-a-114-ans/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: Brèves"
+  },
+  {
    "t": 1798540042,
    "flux": "https://www.bvoltaire.fr/feed/",
    "titre": "[BRÈVE] Profanation d’une église dans les Côtes-d’Armor",
