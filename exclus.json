@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798557876,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-arr%C3%AAtez-les-guerres-le-message-de-paix-de-cristiano-ronaldo",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798554763,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "L'Algérie se repositionne dans le Sahel",

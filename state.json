@@ -620,6 +620,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/info-en-continu/20261229-animaux-sauvages-coraux-ivoire-des-trafics-en-expansion-selon-les-douanes-fran%C3%A7aises",
    "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts",
    "https://www.france24.com/fr/%C3%A9co-tech/20261229-les-astronautes-de-l-iss-%C3%A0-nouveau-dans-l-espace-pour-r%C3%A9parer-le-syst%C3%A8me-de-refroidissement",
    "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-cuba-trump-poutine-xi-passe-force-droit-plus-fort",
@@ -1190,6 +1191,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "712148f8-0371-11f2-9cf8-5d2afceec317",
+  "8224ec40-0399-11f2-ab8e-c150dba7ca75",
   "7e6831d0-0393-11f2-807f-d140f0939d4f",
   "f9cc7734-038c-11f2-bace-391d1cc4e5a4",
   "9114970a-038a-11f2-95a2-d10b1e0ac4f9",
@@ -1819,21 +1822,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 11,
-     "exclus": 25,
+     "notes": 12,
+     "exclus": 26,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798554762,
+    "t": 1798557876,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798554764,
+   "derniere": 1798557878,
    "relais": {
-    "t": 1798554763,
+    "t": 1798557877,
     "total": 4,
     "echec": []
    }
