@@ -2367,6 +2367,14 @@
  ],
  "causeur": [
   {
+   "t": 1798561015,
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "J.K. Rowling : cessons de séparer l’oeuvre de son auteur",
+   "lien": "https://www.causeur.fr/j-k-rowling-cessons-de-separer-loeuvre-de-son-auteur-340005",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798552226,
    "flux": "https://www.causeur.fr/feed",
    "titre": "Une mécène au diapason",
