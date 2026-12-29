@@ -2268,5 +2268,15 @@
    "motif": "selection",
    "regle": "hors sélection"
   }
+ ],
+ "causeur": [
+  {
+   "t": 1798552226,
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Une mécène au diapason",
+   "lien": "https://www.causeur.fr/une-mecene-au-diapason-339995",
+   "motif": "selection",
+   "regle": "hors sélection"
+  }
  ]
 }

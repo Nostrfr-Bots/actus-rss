@@ -2136,13 +2136,13 @@
     },
     "2026-12-29": {
      "notes": 2,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798548918,
+    "t": 1798552224,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
@@ -2444,6 +2444,7 @@
   "reprise causeur 2026-12-28T17:52"
  ],
  "causeur|https://www.causeur.fr/feed": [
+  "https://www.causeur.fr/?p=339995",
   "https://www.causeur.fr/?p=339988",
   "https://www.causeur.fr/?p=339981",
   "https://www.causeur.fr/?p=339969",
