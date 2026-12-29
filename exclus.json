@@ -2213,6 +2213,14 @@
  ],
  "tvlibertes": [
   {
+   "t": 1798545776,
+   "flux": "https://tvl.fr/feed",
+   "titre": "Macron il y a 10 ans, qui en 2027 ? Ils nous refont le coup !",
+   "lien": "https://tvl.fr/macron-il-y-a-10-ans-qui-en-2027-ils-nous-refont-le-coup",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798526106,
    "flux": "https://tvl.fr/feed",
    "titre": "Zoom - Isabelle Talvande - Michel Menu, de résistant à meneur de jeunes",
