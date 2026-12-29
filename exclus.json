@@ -2059,6 +2059,14 @@
  ],
  "lincorrect": [
   {
+   "t": 1798533848,
+   "flux": "https://lincorrect.org/feed/",
+   "titre": "« The Ownership Society » de James Vitali : pour une démocratie de propriétaires",
+   "lien": "https://lincorrect.org/the-ownership-society-james-vitali-pour-une-democratie-de-proprietaires/",
+   "motif": "filtre",
+   "regle": "lincorrect categorie: Abonné"
+  },
+  {
    "t": 1798444889,
    "flux": "https://lincorrect.org/feed/",
    "titre": "Momotchi : Conspiracy Witch",
