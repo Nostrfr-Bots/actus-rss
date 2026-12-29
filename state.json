@@ -1139,6 +1139,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/domremy-le-maire-lance-un-appel-pour-sauver-lheritage-de-jeanne-darc/",
    "https://www.bvoltaire.fr/le-protoxyde-dazote-fabrique-des-automobilistes-tueurs-mais-le-gouvernement-regarde-ailleurs/",
    "https://www.bvoltaire.fr/point-de-vue-cuba-macron-donne-des-lecons-trump-le-renvoie-dans-ses-buts/",
    "https://www.bvoltaire.fr/nahel-un-enfant-assassine-la-siderante-sortie-danne-cecile-mailfert/",
@@ -2022,21 +2023,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 7,
+     "notes": 8,
      "exclus": 5,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798566160,
+    "t": 1798568671,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798566162,
+   "derniere": 1798568673,
    "relais": {
-    "t": 1798566162,
+    "t": 1798568672,
     "total": 4,
     "echec": []
    }
@@ -2347,6 +2348,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940980",
   "https://www.bvoltaire.fr/?p=940973",
   "https://www.bvoltaire.fr/?p=940965",
   "https://www.bvoltaire.fr/?p=940943",
