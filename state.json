@@ -612,6 +612,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/%C3%A9co-tech/20261229-les-astronautes-de-l-iss-%C3%A0-nouveau-dans-l-espace-pour-r%C3%A9parer-le-syst%C3%A8me-de-refroidissement",
    "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-cuba-trump-poutine-xi-passe-force-droit-plus-fort",
    "https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion",
    "https://www.france24.com/fr/am%C3%A9riques/20261229-marco-rubio-figure-centrale-des-frappes-am%C3%A9ricaines-contre-cuba",
@@ -1166,6 +1167,9 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "8b722326-0385-11f2-af02-dbf9ea179123",
+  "a739c282-0379-11f2-94ae-cffaf302bdaa",
+  "442d5046-0379-11f2-bdec-47ef535fd386",
   "008839d4-0381-11f2-9d48-c1e224ab4baa",
   "e45df15c-0382-11f2-8d40-bb2af95199f1",
   "992cc800-0375-11f2-9b12-9b34eaa2b16b",
@@ -1784,21 +1788,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 9,
-     "exclus": 16,
+     "notes": 10,
+     "exclus": 18,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798548728,
+    "t": 1798552037,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798543196,
+   "derniere": 1798552039,
    "relais": {
-    "t": 1798543195,
+    "t": 1798552038,
     "total": 4,
     "echec": []
    }

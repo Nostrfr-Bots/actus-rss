@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798552037,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : une vraie menace pour les États-Unis ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-une-vraie-menace-pour-les-%C3%A9tats-unis",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798552037,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Incendie de Crans-Montana, en Suisse : le témoignage d'un survivant de 20 ans",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-incendie-de-crans-montana-en-suisse-le-t%C3%A9moignage-d-un-survivant-de-20-ans",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798548729,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Cuba : des rassemblements de soutien partout dans le monde",
