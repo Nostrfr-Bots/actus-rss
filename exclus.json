@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798520761,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "À Miami, la diaspora cubaine se réjouit",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-%C3%A0-miami-la-diaspora-cubaine-se-r%C3%A9jouit",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798520761,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba en direct : l'île sous la menace de nouvelles frappes américaines",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-cuba-en-direct-sous-la-menace-nouvelles-frappes-americaines-etats-unis-europe-donald-trump-condamnation-onu",
+   "motif": "filtre",
+   "regle": "france24 url: -en-direct-"
+  },
+  {
    "t": 1798500221,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "USA / Cuba : le retour d'un bras de fer historique",
