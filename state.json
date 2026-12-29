@@ -627,6 +627,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20261229-pr%C3%A9sident-bhv-grand-magasin-jug%C3%A9-travail-dissimul%C3%A9-septembre-2027-proc%C3%A8s-justice",
    "https://www.france24.com/fr/europe/20261229-pourquoi-vladimir-poutine-reconnu-missiles-franchi-fronti%C3%A8re-otan",
    "https://www.france24.com/fr/info-en-continu/20261229-animaux-sauvages-coraux-ivoire-des-trafics-en-expansion-selon-les-douanes-fran%C3%A7aises",
    "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts",
@@ -1207,6 +1208,13 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "5518b834-03a9-11f2-9cce-e39c25f36fda",
+  "82586898-03a0-11f2-90a6-1b3cd9feb7a7",
+  "f83079b6-03a0-11f2-bc1f-1b3cd9feb7a7",
+  "448bf40c-03a1-11f2-a1fe-8b1bdcb3e1fa",
+  "7492cb56-03a3-11f2-ab22-4738b372bbdf",
+  "440eb9d6-03a3-11f2-8cd5-97aaa909c22c",
+  "01d6e772-03a4-11f2-856e-6980d67ca953",
   "9bd429b2-03a3-11f2-a3b7-97aaa909c22c",
   "22a9b5da-0398-11f2-bab0-efd964e17745",
   "f5766028-03a0-11f2-9053-bf19f50c49fb",
@@ -1841,21 +1849,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 13,
-     "exclus": 28,
+     "notes": 14,
+     "exclus": 34,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798563549,
+    "t": 1798566089,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798560802,
+   "derniere": 1798566090,
    "relais": {
-    "t": 1798560802,
+    "t": 1798566090,
     "total": 4,
     "echec": []
    }

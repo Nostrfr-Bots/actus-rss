@@ -1,6 +1,54 @@
 {
  "france24": [
   {
+   "t": 1798566089,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba-Venezuela : peut-on comparer Díaz-Canel et Maduro ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-venezuela-peut-on-comparer-d%C3%ADaz-canel-et-maduro",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798566089,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Frappes à Cuba : qui est le dirigeant de l'île, Miguel Diaz-Canel ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-qui-est-le-dirigeant-de-l-%C3%AEle-miguel-diaz-canel",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798566089,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "REPLAY : réunion du Conseil de sécurité de l'ONU après les frappes sur Cuba",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-replay-r%C3%A9union-du-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-apr%C3%A8s-les-frappes-sur-cuba",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798566089,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Quel est le coût économique du changement climatique ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-quel-est-le-co%C3%BBt-%C3%A9conomique-du-changement-climatique",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798566089,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "États-Unis : quelles règles encadrent l'action américaine à Cuba ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-%C3%A9tats-unis-quelles-r%C3%A8gles-encadrent-l-action-am%C3%A9ricaine-%C3%A0-cuba",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798566089,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : \"Nous n'engageons pas de dialogue sous la pression\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-nous-n-engageons-pas-de-dialogue-sous-la-pression",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798563549,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Cuba : le chef de l'ONU appelle à la retenue",
