@@ -598,6 +598,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261229-marco-rubio-figure-centrale-des-frappes-am%C3%A9ricaines-contre-cuba",
    "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re",
    "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-%C3%A0-new-york-zohran-mamdani-a-tenu-ses-premi%C3%A8res-promesses-apr%C3%A8s-un-an-%C3%A0-la-mairie",
@@ -1134,6 +1135,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "c3c9a168-0349-11f2-ae06-67c14950ec94",
+  "34a85490-035b-11f2-9906-77248c972bdd",
   "bbc46320-0350-11f2-a0e0-714ad900db06",
   "f9b360b4-0346-11f2-b70d-9567c900b4e7",
   "8437b770-02da-11f2-8e47-d5bf4b9bf264",
@@ -1737,21 +1740,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 6,
-     "exclus": 4,
+     "notes": 7,
+     "exclus": 5,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798530727,
+    "t": 1798533685,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798530729,
+   "derniere": 1798533686,
    "relais": {
-    "t": 1798530730,
+    "t": 1798533686,
     "total": 4,
     "echec": []
    }

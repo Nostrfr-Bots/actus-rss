@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798533685,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Le Mexique exige le \"respect\" de la \"souveraineté\" de Cuba après l'attaque américaine",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-le-mexique-exige-le-respect-de-la-souverainet%C3%A9-de-cuba-apr%C3%A8s-l-attaque-am%C3%A9ricaine",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798530728,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Kylian Mbappé récompensé pour sa saison aux Globe Soccer Awards à Dubaï",
