@@ -2045,6 +2045,14 @@
  ],
  "latribune": [
   {
+   "t": 1798563600,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "OPINION. « 2027, le carrefour des ambitions ou de la disparition de l’Europe politique », par Sébastien Boussois, docteur en sciences politiques",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/26541723236951/opinion-2027-le-carrefour-des-ambitions-ou-de-la-disparition-de-l-europe-politique-par-sebastien-boussois-docteur-en-sciences-politiques",
+   "motif": "filtre",
+   "regle": "latribune url: /opinions/"
+  },
+  {
    "t": 1798474205,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "VV31 : Avio réussit le neuvième lancement de Vega C, le troisième de l’année",
