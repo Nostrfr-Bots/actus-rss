@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798543194,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "\"Ici, personne ne se rend, merde !\" : le message de Cuba aux États-Unis après les frappes",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798543194,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En images : 2026, l'année où l'IA est (vraiment) entrée dans nos vies",
+   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261229-en-images-2026-ann%C3%A9e-o%C3%B9-ia-est-vraiment-entr%C3%A9e-dans-nos-vies-intelligence-artificielle-tech",
+   "motif": "filtre",
+   "regle": "france24 url: -en-images"
+  },
+  {
    "t": 1798539936,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Frappes à Cuba : que dit le droit international ?",

@@ -607,6 +607,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-cuba-trump-poutine-xi-passe-force-droit-plus-fort",
    "https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion",
    "https://www.france24.com/fr/am%C3%A9riques/20261229-marco-rubio-figure-centrale-des-frappes-am%C3%A9ricaines-contre-cuba",
    "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re",
@@ -1154,6 +1155,9 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "992cc800-0375-11f2-9b12-9b34eaa2b16b",
+  "d7fbfbb8-0371-11f2-97de-9faeb1abd9e0",
+  "13a9de5c-0375-11f2-bcae-5b3adce8a8f0",
   "d4628d98-0365-11f2-8d52-4de9bf2b2ddb",
   "67317248-036a-11f2-8d5d-27026b821a24",
   "1b035ca6-036a-11f2-afbd-052a5a42d737",
@@ -1767,21 +1771,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 8,
-     "exclus": 12,
+     "notes": 9,
+     "exclus": 14,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798539935,
+    "t": 1798543194,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798539937,
+   "derniere": 1798543196,
    "relais": {
-    "t": 1798539936,
+    "t": 1798543195,
     "total": 4,
     "echec": []
    }
