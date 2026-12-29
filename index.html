@@ -572,6 +572,8 @@ function decodeB64(b64) {
   const bin = atob(b64.replace(/\n/g, ""));
   return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
 }
+// Adresse venue d'un flux : seuls http et https sont acceptés (jamais « javascript: »)
+function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : ""; }
 // Rend une ligne cliquable (souris, doigt et clavier)
 function clickable(node, action) {
   node.setAttribute("role", "button"); node.setAttribute("tabindex", "0");
@@ -1689,7 +1691,7 @@ function journalSection(acc) {
     const go = x.motif === "doublon" ? null
       : el("button", { type: "button", class: "link go", onclick: () => showRule(acc, x) }, "Voir la règle ›");
     box.append(el("div", { class: "jrow" },
-      x.lien ? el("a", { class: "jt", href: x.lien, target: "_blank", rel: "noopener" }, x.titre || x.lien) : el("div", { class: "jt" }, x.titre),
+      safeUrl(x.lien) ? el("a", { class: "jt", href: x.lien, target: "_blank", rel: "noopener" }, x.titre || x.lien) : el("div", { class: "jt" }, x.titre),
       el("div", { class: "jm" }, el("span", {}, fmtTime(new Date(x.t * 1000).toISOString())), why, go)));
   }
   if (!view.all && list.length > 4)
