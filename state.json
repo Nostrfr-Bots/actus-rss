@@ -1067,6 +1067,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/economie/international/38365786829244/menace-russe-la-finlande-va-se-doter-dun-systeme-radar-antidrones",
    "https://www.latribune.fr/article/tech/intelligence-artificielle/48562003563204/ia-la-chine-presse-ses-entreprises-de-se-proteger-contre-les-cyberattaques",
    "https://www.latribune.fr/article/banques-finance/industrie-financiere/73258288940028/crise-a-cuba-le-roi-dollar-se-renforce-encore-sur-les-marches",
    "https://www.latribune.fr/article/tech/intelligence-artificielle/50840870543984/les-discussions-sont-au-point-mort-la-greve-senlise-au-datacenter-ovhcloud-de-gravelines",
@@ -1926,21 +1927,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 2,
+     "notes": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798552076,
+    "t": 1798554801,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798543240,
+   "derniere": 1798554802,
    "relais": {
-    "t": 1798543240,
+    "t": 1798554802,
     "total": 4,
     "echec": []
    }
@@ -2205,6 +2206,7 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/economie/international/38365786829244/menace-russe-la-finlande-va-se-doter-dun-systeme-radar-antidrones",
   "https://www.latribune.fr/article/tech/intelligence-artificielle/48562003563204/ia-la-chine-presse-ses-entreprises-de-se-proteger-contre-les-cyberattaques",
   "https://www.latribune.fr/article/banques-finance/industrie-financiere/73258288940028/crise-a-cuba-le-roi-dollar-se-renforce-encore-sur-les-marches",
   "https://www.latribune.fr/article/tech/intelligence-artificielle/50840870543984/les-discussions-sont-au-point-mort-la-greve-senlise-au-datacenter-ovhcloud-de-gravelines",
