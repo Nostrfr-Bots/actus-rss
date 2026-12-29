@@ -2055,6 +2055,22 @@
  ],
  "bvoltaire": [
   {
+   "t": 1798540042,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[BRÈVE] Profanation d’une église dans les Côtes-d’Armor",
+   "lien": "https://www.bvoltaire.fr/breve-profanation-dune-eglise-dans-les-cotes-darmor/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: Brèves"
+  },
+  {
+   "t": 1798540042,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[BRÈVE] Un prêtre agressé en pleine messe dans le Cher",
+   "lien": "https://www.bvoltaire.fr/breve-un-pretre-agresse-en-pleine-messe-dans-le-cher/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: Brèves"
+  },
+  {
    "t": 1798383826,
    "flux": "https://www.bvoltaire.fr/feed/",
    "titre": "[VOS COMMENTAIRES] « Ma fierté ultime, c’est d’être français ! »",
