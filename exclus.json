@@ -1331,6 +1331,38 @@
  ],
  "20minutes": [
   {
+   "t": 1798530707,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN DIRECT Attaque contre Cuba : Réunion du Conseil de sécurité ce mardi, les frappes risquent de « saper la paix » s'inquiète Pékin...",
+   "lien": "https://www.20minutes.fr/monde/etats-unis/4272491-20261229-direct-attaque-contre-cuba-reunion-conseil-securite-mardi-agression-injustifiee-inacceptable-havane",
+   "motif": "filtre",
+   "regle": "20minutes url: -direct-"
+  },
+  {
+   "t": 1798530707,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "En images : Sophie Adenot, Céline, des animaux… Les bonnes nouvelles de l’année 2026",
+   "lien": "https://www.20minutes.fr/monde/diaporama-4272392-images-sophie-adenot-celine-animaux-bonnes-nouvelles-annee-2026",
+   "motif": "filtre",
+   "regle": "url: diaporama-"
+  },
+  {
+   "t": 1798530707,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN DIRECT Guerre en Ukraine : Kiev redoute des bombardements massifs juste avant le Nouvel an…",
+   "lien": "https://www.20minutes.fr/monde/ukraine/4272469-20261229-direct-guerre-ukraine-kiev-redoute-bombardements-massifs-juste-avant-nouvel-an",
+   "motif": "filtre",
+   "regle": "20minutes url: -direct-"
+  },
+  {
+   "t": 1798530707,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Une série, un documentaire et maintenant un film... A-t-on encore des choses à apprendre sur Elizabeth Holmes ?",
+   "lien": "https://www.20minutes.fr/arts-stars/cinema/oscars/4271119-20261229-serie-documentaire-maintenant-film-encore-choses-apprendre-elizabeth-holmes",
+   "motif": "filtre",
+   "regle": "url: /cinema/"
+  },
+  {
    "t": 1798490294,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« Les gens ont besoin de paix » : Cristiano Ronaldo lance un appel « aux dirigeants du monde »",

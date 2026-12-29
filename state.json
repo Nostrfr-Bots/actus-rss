@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997543
+  2997551
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -240,6 +240,11 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4272405-20261229-frappes-americaines-cuba-malgre-promesses-campagne-donald-trump-plus-jamais-va-guerre?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/cinema/oscars/4271119-20261229-serie-documentaire-maintenant-film-encore-choses-apprendre-elizabeth-holmes?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4272469-20261229-direct-guerre-ukraine-kiev-redoute-bombardements-massifs-juste-avant-nouvel-an?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/diaporama-4272392-images-sophie-adenot-celine-animaux-bonnes-nouvelles-annee-2026?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4272491-20261229-direct-attaque-contre-cuba-reunion-conseil-securite-mardi-agression-injustifiee-inacceptable-havane?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/planete/4272506-20261229-etats-unis-violente-tempete-fait-moins-3-morts-menace-60-millions-personnes-cote?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272490-20261229-etats-unis-femme-etat-critique-apres-avoir-aspergee-kerosene-compagnon?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272487-20261228-attaque-contre-cuba-emmanuel-devrait-concentrer-revolution-francaise-raille-donald-trump?at_medium=display&at_campaign=149",
@@ -718,6 +723,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4272405-20261229-frappes-americaines-cuba-malgre-promesses-campagne-donald-trump-plus-jamais-va-guerre",
    "https://www.20minutes.fr/planete/4272506-20261229-etats-unis-violente-tempete-fait-moins-3-morts-menace-60-millions-personnes-cote",
    "https://www.20minutes.fr/monde/etats-unis/4272490-20261229-etats-unis-femme-etat-critique-apres-avoir-aspergee-kerosene-compagnon",
    "https://www.20minutes.fr/monde/etats-unis/4272487-20261228-attaque-contre-cuba-emmanuel-devrait-concentrer-revolution-francaise-raille-donald-trump",
@@ -1656,21 +1662,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 2,
-     "exclus": 0,
+     "notes": 3,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798525940,
+    "t": 1798530706,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798513852,
+   "derniere": 1798530708,
    "relais": {
-    "t": 1798513851,
+    "t": 1798530707,
     "total": 4,
     "echec": []
    }
