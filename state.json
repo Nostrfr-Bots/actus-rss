@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997566
+  2997571
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -243,6 +243,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272523-20261229-amendes-delai-supplementaire-accorde-payer-contraventions-raison-possible-cyberattaque?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272557-20261229-toute-info-2-minutes-trump-menace-encore-cuba-narcotrafiquant-disparait-mort-doyenne-francais?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/justice/4272542-20261229-libere-apres-erreur-judiciaire-important-narcotrafiquant-francais-disparu?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272524-20261229-etats-unis-boeing-777-air-france-reliant-paris-miami-immobilise-arrivee-apres-menace-potentielle?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272541-20261229-tgv-paris-marseille-arrive-pres-dix-heures-retard?at_medium=display&at_campaign=149",
@@ -737,6 +739,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272523-20261229-amendes-delai-supplementaire-accorde-payer-contraventions-raison-possible-cyberattaque",
    "https://www.20minutes.fr/justice/4272542-20261229-libere-apres-erreur-judiciaire-important-narcotrafiquant-francais-disparu",
    "https://www.20minutes.fr/monde/etats-unis/4272524-20261229-etats-unis-boeing-777-air-france-reliant-paris-miami-immobilise-arrivee-apres-menace-potentielle",
    "https://www.20minutes.fr/societe/4272541-20261229-tgv-paris-marseille-arrive-pres-dix-heures-retard",
@@ -1700,21 +1703,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 7,
-     "exclus": 6,
+     "notes": 8,
+     "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798539915,
+    "t": 1798543174,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798539917,
+   "derniere": 1798543177,
    "relais": {
-    "t": 1798539918,
+    "t": 1798543175,
     "total": 4,
     "echec": []
    }

@@ -1403,6 +1403,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798543175,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Toute l’info en 2 minutes : Trump menace encore Cuba, un narcotrafiquant disparaît, mort de la doyenne des Français",
+   "lien": "https://www.20minutes.fr/societe/4272557-20261229-toute-info-2-minutes-trump-menace-encore-cuba-narcotrafiquant-disparait-mort-doyenne-francais",
+   "motif": "filtre",
+   "regle": "20minutes url: -toute-info-2-minutes-"
+  },
+  {
    "t": 1798539916,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "PSG : Et si l’humoriste Kheiron avait joué un rôle clé dans le double sacre européen, via l’explosion de Dembélé ?",
