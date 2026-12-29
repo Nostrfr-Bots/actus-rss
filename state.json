@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997620
+  2997624
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -251,6 +251,10 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/high-tech/sciences/4272649-20261229-iss-apres-cinq-heures-espace-deux-astronautes-repare-systeme-refroidissement?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/faits_divers/4272650-20261229-mort-fillette-manege-trois-personnes-mises-examen-homicide-involontaire?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/4272636-20261229-apres-six-ans-absence-chanteur-americain-frank-ocean-devoile-ballade-fin-annee?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4272642-20261229-guerre-ukraine-nouvel-echange-prisonniers-vue-kiev-craint-etre-relayee-second-plan-apres-cuba?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272645-20261229-attaque-contre-cuba-oscar-perez-oliva-fraga-dirigeant-cubain-pourrait-avoir-faveurs-etats-unis?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272648-20261229-corse-figure-grand-banditisme-joseph-menconi-assassine-cannes?at_medium=display&at_campaign=149",
@@ -774,6 +778,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/high-tech/sciences/4272649-20261229-iss-apres-cinq-heures-espace-deux-astronautes-repare-systeme-refroidissement",
+   "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne",
+   "https://www.20minutes.fr/faits_divers/4272650-20261229-mort-fillette-manege-trois-personnes-mises-examen-homicide-involontaire",
    "https://www.20minutes.fr/monde/ukraine/4272642-20261229-guerre-ukraine-nouvel-echange-prisonniers-vue-kiev-craint-etre-relayee-second-plan-apres-cuba",
    "https://www.20minutes.fr/monde/etats-unis/4272645-20261229-attaque-contre-cuba-oscar-perez-oliva-fraga-dirigeant-cubain-pourrait-avoir-faveurs-etats-unis",
    "https://www.20minutes.fr/faits_divers/4272648-20261229-corse-figure-grand-banditisme-joseph-menconi-assassine-cannes",
@@ -1810,21 +1817,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 26,
-     "exclus": 8,
+     "notes": 29,
+     "exclus": 9,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798572178,
+    "t": 1798574960,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798572180,
+   "derniere": 1798574963,
    "relais": {
-    "t": 1798572184,
+    "t": 1798574963,
     "total": 4,
     "echec": []
    }
