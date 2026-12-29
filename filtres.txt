@@ -107,6 +107,7 @@ bvoltaire categorie: Sport
 bvoltaire categorie: People
 bvoltaire categorie: Gastronomie et terroir
 bvoltaire categorie: Vive la France
+bvoltaire titre: [BRÈVE]
 bvoltaire titre: [CINÉMA]
 bvoltaire titre: [PEOPLE]
 bvoltaire url: /breve-
