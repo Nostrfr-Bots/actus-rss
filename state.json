@@ -1100,6 +1100,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/tribune-noel-le-drame-des-chretiens-de-terre-sainte/",
    "https://www.bvoltaire.fr/les-dingueries-de-lfi-changer-de-sexe-aux-frais-de-la-secu-melenchon-veut-faire-sauter-la-condition-dald-2-5/",
    "https://www.bvoltaire.fr/en-cas-de-victoire-du-rn-t-guenole-enjoint-toutes-les-francaises-a-se-voiler/",
    "https://www.bvoltaire.fr/a-carcassonne-le-rn-prefere-investir-dans-des-fleurs-que-dans-les-panneaux-qui-les-annoncent/",
@@ -1952,21 +1953,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 1,
+     "notes": 2,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798548828,
+    "t": 1798552116,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798540044,
+   "derniere": 1798552117,
    "relais": {
-    "t": 1798540042,
+    "t": 1798552117,
     "total": 4,
     "echec": []
    }
@@ -2268,6 +2269,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940642",
   "https://www.bvoltaire.fr/?p=940924",
   "https://www.bvoltaire.fr/?p=938982",
   "https://www.bvoltaire.fr/?p=940898",
