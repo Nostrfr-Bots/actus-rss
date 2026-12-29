@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997625
+  2997629
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -251,6 +251,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4272652-20261229-attaque-contre-cuba-rivalite-entre-vance-marco-rubio-eclate-grand-jour?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/justice/4272654-20261229-kevin-escoffier-fait-appel-condamnation-agressions-sexuelles?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/sciences/4272649-20261229-iss-apres-cinq-heures-espace-deux-astronautes-repare-systeme-refroidissement?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272650-20261229-mort-fillette-manege-trois-personnes-mises-examen-homicide-involontaire?at_medium=display&at_campaign=149",
@@ -778,6 +780,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4272652-20261229-attaque-contre-cuba-rivalite-entre-vance-marco-rubio-eclate-grand-jour",
+   "https://www.20minutes.fr/justice/4272654-20261229-kevin-escoffier-fait-appel-condamnation-agressions-sexuelles",
    "https://www.20minutes.fr/high-tech/sciences/4272649-20261229-iss-apres-cinq-heures-espace-deux-astronautes-repare-systeme-refroidissement",
    "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne",
    "https://www.20minutes.fr/faits_divers/4272650-20261229-mort-fillette-manege-trois-personnes-mises-examen-homicide-involontaire",
@@ -1817,21 +1821,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 29,
+     "notes": 31,
      "exclus": 9,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798574960,
+    "t": 1798577419,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798574963,
+   "derniere": 1798577420,
    "relais": {
-    "t": 1798574963,
+    "t": 1798577421,
     "total": 4,
     "echec": []
    }
