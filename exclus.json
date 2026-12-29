@@ -1,6 +1,54 @@
 {
  "france24": [
   {
+   "t": 1798539936,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Frappes à Cuba : que dit le droit international ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-que-dit-le-droit-international",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798539936,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Des milliers de Cubains rassemblés à La Havane pour protester contre l'attaque des États-Unis",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-des-milliers-de-cubains-rassembl%C3%A9s-%C3%A0-la-havane-pour-protester-contre-l-attaque-des-%C3%A9tats-unis",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798539936,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Frappes à Cuba : que dit le droit des États-Unis ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-que-dit-le-droit-des-%C3%A9tats-unis",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798539936,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : scènes de liesse à Miami après les frappes américaines",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-sc%C3%A8nes-de-liesse-%C3%A0-miami-apr%C3%A8s-les-frappes-am%C3%A9ricaines",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798539936,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : des manifestations contre l'intervention américaine",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-des-manifestations-contre-l-intervention-am%C3%A9ricaine",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798539936,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Finlande : Poutine évoque une \"erreur technique\" après l'incursion d'un missile russe",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-finlande-poutine-%C3%A9voque-une-erreur-technique-apr%C3%A8s-l-incursion-d-un-missile-russe",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798536787,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "CAN 2027 : le patron de la CAF rassure sur la tenue de la compétition",

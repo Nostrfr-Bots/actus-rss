@@ -605,6 +605,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion",
    "https://www.france24.com/fr/am%C3%A9riques/20261229-marco-rubio-figure-centrale-des-frappes-am%C3%A9ricaines-contre-cuba",
    "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re",
    "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
@@ -1146,6 +1147,13 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "d4628d98-0365-11f2-8d52-4de9bf2b2ddb",
+  "67317248-036a-11f2-8d5d-27026b821a24",
+  "1b035ca6-036a-11f2-afbd-052a5a42d737",
+  "e6db5b90-0369-11f2-bcf5-6bd55bc573f7",
+  "8abddba8-0369-11f2-9f6c-0b56c52db257",
+  "e6fd023c-0368-11f2-9e09-6b15a84d8d58",
+  "944fa960-036b-11f2-9581-2b6832aa60f6",
   "8a3ad2aa-0362-11f2-a0a0-03be87306ccd",
   "c3c9a168-0349-11f2-ae06-67c14950ec94",
   "34a85490-035b-11f2-9906-77248c972bdd",
@@ -1752,21 +1760,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 7,
-     "exclus": 6,
+     "notes": 8,
+     "exclus": 12,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798536787,
+    "t": 1798539935,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798533686,
+   "derniere": 1798539937,
    "relais": {
-    "t": 1798533686,
+    "t": 1798539936,
     "total": 4,
     "echec": []
    }
