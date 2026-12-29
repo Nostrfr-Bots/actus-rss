@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997561
+  2997566
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -243,6 +243,11 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/justice/4272542-20261229-libere-apres-erreur-judiciaire-important-narcotrafiquant-francais-disparu?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4272524-20261229-etats-unis-boeing-777-air-france-reliant-paris-miami-immobilise-arrivee-apres-menace-potentielle?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272541-20261229-tgv-paris-marseille-arrive-pres-dix-heures-retard?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/sport/football/4272519-20261229-ana-gabriela-esparza-flores-epouse-attaquant-star-mexique-julian-quinones-brutalement-morte?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/sport/football/ligue_des_champions/4272528-20261229-psg-si-humoriste-kheiron-joue-role-cle-double-sacre-europeen-via-explosion-dembele?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/4272409-20261229-carte-principaux-sites-medicaments-fabriques-france?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272405-20261229-frappes-americaines-cuba-malgre-promesses-campagne-donald-trump-plus-jamais-va-guerre?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/cinema/oscars/4271119-20261229-serie-documentaire-maintenant-film-encore-choses-apprendre-elizabeth-holmes?at_medium=display&at_campaign=149",
@@ -731,6 +736,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/justice/4272542-20261229-libere-apres-erreur-judiciaire-important-narcotrafiquant-francais-disparu",
+   "https://www.20minutes.fr/monde/etats-unis/4272524-20261229-etats-unis-boeing-777-air-france-reliant-paris-miami-immobilise-arrivee-apres-menace-potentielle",
+   "https://www.20minutes.fr/societe/4272541-20261229-tgv-paris-marseille-arrive-pres-dix-heures-retard",
    "https://www.20minutes.fr/economie/4272409-20261229-carte-principaux-sites-medicaments-fabriques-france",
    "https://www.20minutes.fr/monde/etats-unis/4272405-20261229-frappes-americaines-cuba-malgre-promesses-campagne-donald-trump-plus-jamais-va-guerre",
    "https://www.20minutes.fr/planete/4272506-20261229-etats-unis-violente-tempete-fait-moins-3-morts-menace-60-millions-personnes-cote",
@@ -1680,21 +1688,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 4,
-     "exclus": 4,
+     "notes": 7,
+     "exclus": 6,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798536767,
+    "t": 1798539915,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798536768,
+   "derniere": 1798539917,
    "relais": {
-    "t": 1798536768,
+    "t": 1798539918,
     "total": 4,
     "echec": []
    }
