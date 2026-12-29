@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997503
+  2997504
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -1926,9 +1926,14 @@
     }
    },
    "lancement": {
-    "t": 1798500321,
+    "t": 1798502405,
     "cle_manquante": false,
-    "flux_erreur": [],
+    "flux_erreur": [
+     {
+      "url": "https://www.ojim.fr/feed/",
+      "raison": "réponse HTTP 522, erreur : <unknown>:26:113: not well-formed (invalid token)"
+     }
+    ],
     "nouveaux_flux": []
    },
    "derniere": 1798457437,
