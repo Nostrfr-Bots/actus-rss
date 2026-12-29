@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997581
+  2997586
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -245,6 +245,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272544-20261229-cyberattaque-retrouve-quoi-donnees-cadastrales-dont-site-pirate?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/4272582-20261229-pape-leon-xiv-adopte-max-chien-chow-chow-va-vivre-vatican?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272574-20261229-etats-unis-centrale-solaire-bunker-souterrain-quoi-prepare-donc-pdg-openai-sam-altman?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272523-20261229-amendes-delai-supplementaire-accorde-payer-contraventions-raison-possible-cyberattaque?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272557-20261229-toute-info-2-minutes-trump-menace-encore-cuba-narcotrafiquant-disparait-mort-doyenne-francais?at_medium=display&at_campaign=149",
@@ -743,6 +745,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272544-20261229-cyberattaque-retrouve-quoi-donnees-cadastrales-dont-site-pirate",
+   "https://www.20minutes.fr/monde/4272582-20261229-pape-leon-xiv-adopte-max-chien-chow-chow-va-vivre-vatican",
    "https://www.20minutes.fr/monde/etats-unis/4272574-20261229-etats-unis-centrale-solaire-bunker-souterrain-quoi-prepare-donc-pdg-openai-sam-altman",
    "https://www.20minutes.fr/societe/4272523-20261229-amendes-delai-supplementaire-accorde-payer-contraventions-raison-possible-cyberattaque",
    "https://www.20minutes.fr/justice/4272542-20261229-libere-apres-erreur-judiciaire-important-narcotrafiquant-francais-disparu",
@@ -1716,21 +1720,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 9,
+     "notes": 11,
      "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798548708,
+    "t": 1798552015,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798548710,
+   "derniere": 1798552017,
    "relais": {
-    "t": 1798548709,
+    "t": 1798552017,
     "total": 4,
     "echec": []
    }
