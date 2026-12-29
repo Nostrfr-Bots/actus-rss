@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/amerique/cuba-de-lasphyxie-economique-aux-frappes-sur-la-havane-12-mois-descalade-menee-par-donald-trump-LEHCT6MCZNDANENMHQNRVQBZHA/",
   "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-le-compromis-entre-giorgia-meloni-et-matteo-salvini-qui-prive-kiev-de-nouvelles-GIT6VCUJMNFPPB4ZCZSNU4COT4/",
   "https://www.lexpress.fr/monde/amerique/une-approche-tout-droit-sortie-du-manuel-de-vladimir-poutine-le-coup-de-force-de-trump-a-cuba-GSIQ4VTVRVEAJEJCLGB65N76CQ/",
   "https://www.lexpress.fr/economie/emploi/management/faire-revenir-les-salaries-pour-les-controler-nest-pas-une-solution-les-pieges-du-teletravail-selon-DUBTCSM6ORDNZEM3HJBMIACE24/",
@@ -978,6 +979,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/amerique/cuba-de-lasphyxie-economique-aux-frappes-sur-la-havane-12-mois-descalade-menee-par-donald-trump-LEHCT6MCZNDANENMHQNRVQBZHA/",
    "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-le-compromis-entre-giorgia-meloni-et-matteo-salvini-qui-prive-kiev-de-nouvelles-GIT6VCUJMNFPPB4ZCZSNU4COT4/",
    "https://www.lexpress.fr/monde/amerique/une-approche-tout-droit-sortie-du-manuel-de-vladimir-poutine-le-coup-de-force-de-trump-a-cuba-GSIQ4VTVRVEAJEJCLGB65N76CQ/",
    "https://www.lexpress.fr/economie/emploi/management/faire-revenir-les-salaries-pour-les-controler-nest-pas-une-solution-les-pieges-du-teletravail-selon-DUBTCSM6ORDNZEM3HJBMIACE24/",
@@ -1630,21 +1632,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 5,
+     "notes": 6,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798554783,
+    "t": 1798557894,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798554786,
+   "derniere": 1798557898,
    "relais": {
-    "t": 1798554784,
+    "t": 1798557895,
     "total": 4,
     "echec": []
    }
