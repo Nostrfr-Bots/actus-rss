@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/idees-et-debats/les-etats-unis-font-au-moins-bouger-les-choses-a-cuba-le-regard-decapant-delizabeth-burgos-grande-FYN2RXNLY5HZPKQUOS6Z6GWINM/",
   "https://www.lexpress.fr/economie/politique-economique/fusions-acquisitions-pourquoi-lannee-2027-devrait-nous-reserver-de-nouveaux-mega-deals-XKE4527RHBC3RKD7ZTGIVFBIRM/",
   "https://www.lexpress.fr/monde/europe/trahisons-et-premieres-mesures-chocs-en-allemagne-les-trois-mois-qui-ont-porte-lafd-au-pouvoir-en-ZJCIUZE4CJFL3FBS53L7PCAFFQ/",
   "https://www.lexpress.fr/sciences-sante/sciences/lavenir-de-lunivers-sera-tres-froid-tres-sombre-les-eclairages-du-celebre-astrophysicien-joe-silk-35CSH6MHQFC77COPYPSA6U7D2Q/",
@@ -1549,13 +1550,13 @@
     },
     "2026-12-29": {
      "notes": 2,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798530751,
+    "t": 1798533703,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []

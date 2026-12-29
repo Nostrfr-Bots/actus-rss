@@ -2025,6 +2025,14 @@
  ],
  "lexpress": [
   {
+   "t": 1798533704,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "\"Les Etats-Unis font au moins bouger les choses à Cuba\" : le regard décapant d'Elizabeth Burgos, grande spécialiste du castrisme",
+   "lien": "https://www.lexpress.fr/idees-et-debats/les-etats-unis-font-au-moins-bouger-les-choses-a-cuba-le-regard-decapant-delizabeth-burgos-grande-FYN2RXNLY5HZPKQUOS6Z6GWINM/",
+   "motif": "filtre",
+   "regle": "lexpress url: /idees-et-debats/"
+  },
+  {
    "t": 1798457361,
    "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
    "titre": "Julia de Funès : de la folie du padel à cette jeunesse \"éduquée à se croire fragile\"… Les cinq chroniques de 2026 qui ont fait le plus débat",
