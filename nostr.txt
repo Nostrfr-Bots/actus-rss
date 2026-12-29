@@ -5,7 +5,6 @@
 #   renommage, reprise  -> consignes pour actus-rss, retirées une fois appliquées
 
 compte actusfr
-compte ledroitard
 compte journalducoin
 compte tests
 
