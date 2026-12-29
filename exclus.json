@@ -2191,6 +2191,22 @@
  ],
  "bvoltaire": [
   {
+   "t": 1798560881,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[CINÉMA] I Play Rocky, comment est née la célèbre saga de Sylvester Stallone",
+   "lien": "https://www.bvoltaire.fr/cinema-i-play-rocky-comment-est-nee-la-celebre-saga-de-sylvester-stallone/",
+   "motif": "filtre",
+   "regle": "bvoltaire titre: [CINÉMA]"
+  },
+  {
+   "t": 1798560881,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[PEOPLE] « Jésus était un réfugié » : le prêchi-prêcha de George Clooney",
+   "lien": "https://www.bvoltaire.fr/people-jesus-etait-un-refugie-le-prechi-precha-de-george-clooney/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: People"
+  },
+  {
    "t": 1798545709,
    "flux": "https://www.bvoltaire.fr/feed/",
    "titre": "[BRÈVE] La doyenne des Français est décédée à 114 ans",

@@ -1999,13 +1999,13 @@
     },
     "2026-12-29": {
      "notes": 5,
-     "exclus": 3,
+     "exclus": 5,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798557955,
+    "t": 1798560880,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
@@ -2321,6 +2321,8 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940943",
+  "https://www.bvoltaire.fr/?p=940731",
   "https://www.bvoltaire.fr/?p=940931",
   "https://www.bvoltaire.fr/?p=940919",
   "https://www.bvoltaire.fr/?p=940913",
