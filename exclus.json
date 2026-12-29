@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798536787,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "CAN 2027 : le patron de la CAF rassure sur la tenue de la compétition",
+   "lien": "https://www.france24.com/fr/sports/20261229-can-2027-motsepe-confiance-competition-ouganda-kenya-tanzanie",
+   "motif": "filtre",
+   "regle": "url: /sports/"
+  },
+  {
    "t": 1798533685,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Le Mexique exige le \"respect\" de la \"souveraineté\" de Cuba après l'attaque américaine",
