@@ -1091,6 +1091,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/tech/92153990767637/vers-des-data-centers-flottants-les-start-up-misent-sur-lenergie-de-la-mer-et-du-vent",
    "https://www.latribune.fr/article/economie/international/38365786829244/menace-russe-la-finlande-va-se-doter-dun-systeme-radar-antidrones",
    "https://www.latribune.fr/article/tech/intelligence-artificielle/48562003563204/ia-la-chine-presse-ses-entreprises-de-se-proteger-contre-les-cyberattaques",
    "https://www.latribune.fr/article/banques-finance/industrie-financiere/73258288940028/crise-a-cuba-le-roi-dollar-se-renforce-encore-sur-les-marches",
@@ -1969,21 +1970,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 3,
+     "notes": 4,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798563599,
+    "t": 1798566123,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798554802,
+   "derniere": 1798566125,
    "relais": {
-    "t": 1798554802,
+    "t": 1798566124,
     "total": 4,
     "echec": []
    }
@@ -2254,6 +2255,7 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/tech/92153990767637/vers-des-data-centers-flottants-les-start-up-misent-sur-lenergie-de-la-mer-et-du-vent",
   "https://www.latribune.fr/article/la-tribune-dimanche/opinions/26541723236951/opinion-2027-le-carrefour-des-ambitions-ou-de-la-disparition-de-l-europe-politique-par-sebastien-boussois-docteur-en-sciences-politiques",
   "https://www.latribune.fr/article/economie/international/38365786829244/menace-russe-la-finlande-va-se-doter-dun-systeme-radar-antidrones",
   "https://www.latribune.fr/article/tech/intelligence-artificielle/48562003563204/ia-la-chine-presse-ses-entreprises-de-se-proteger-contre-les-cyberattaques",
