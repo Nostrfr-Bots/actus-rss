@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/cuba-les-etats-unis-ne-laisseront-pas-lile-devenir-les-houthistes-des-caraibes-XMDGZNCNPVESLD552HSVY7FFCA/",
   "https://www.lexpress.fr/monde/europe/russie-le-nouvel-avertissement-de-moscou-a-larmenie-tentee-par-lunion-europeenne-RYIDBCRA7JEJHPMNOICCEKAMDE/",
   "https://www.lexpress.fr/economie/high-tech/mistral-ai-la-fierte-francaise-qui-depend-de-largent-etranger-NGJLNZC2Z5EKXOFCYPVOT7YSWY/",
   "https://www.lexpress.fr/monde/amerique/cuba-de-lasphyxie-economique-aux-frappes-sur-la-havane-12-mois-descalade-menee-par-donald-trump-LEHCT6MCZNDANENMHQNRVQBZHA/",
@@ -988,6 +989,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/cuba-les-etats-unis-ne-laisseront-pas-lile-devenir-les-houthistes-des-caraibes-XMDGZNCNPVESLD552HSVY7FFCA/",
    "https://www.lexpress.fr/monde/europe/russie-le-nouvel-avertissement-de-moscou-a-larmenie-tentee-par-lunion-europeenne-RYIDBCRA7JEJHPMNOICCEKAMDE/",
    "https://www.lexpress.fr/economie/high-tech/mistral-ai-la-fierte-francaise-qui-depend-de-largent-etranger-NGJLNZC2Z5EKXOFCYPVOT7YSWY/",
    "https://www.lexpress.fr/monde/amerique/cuba-de-lasphyxie-economique-aux-frappes-sur-la-havane-12-mois-descalade-menee-par-donald-trump-LEHCT6MCZNDANENMHQNRVQBZHA/",
@@ -1647,21 +1649,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 8,
+     "notes": 9,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798560820,
+    "t": 1798563567,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798560822,
+   "derniere": 1798563570,
    "relais": {
-    "t": 1798560822,
+    "t": 1798563568,
     "total": 4,
     "echec": []
    }
