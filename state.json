@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997632
+  2997636
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -251,6 +251,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272655-20261229-cyberattaque-plus-35-millions-identifiants-proprietaires-potentiellement-voles-cadastre?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272652-20261229-attaque-contre-cuba-rivalite-entre-vance-marco-rubio-eclate-grand-jour?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/justice/4272654-20261229-kevin-escoffier-fait-appel-condamnation-agressions-sexuelles?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/sciences/4272649-20261229-iss-apres-cinq-heures-espace-deux-astronautes-repare-systeme-refroidissement?at_medium=display&at_campaign=149",
@@ -782,6 +783,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272655-20261229-cyberattaque-plus-35-millions-identifiants-proprietaires-potentiellement-voles-cadastre",
    "https://www.20minutes.fr/monde/etats-unis/4272652-20261229-attaque-contre-cuba-rivalite-entre-vance-marco-rubio-eclate-grand-jour",
    "https://www.20minutes.fr/justice/4272654-20261229-kevin-escoffier-fait-appel-condamnation-agressions-sexuelles",
    "https://www.20minutes.fr/high-tech/sciences/4272649-20261229-iss-apres-cinq-heures-espace-deux-astronautes-repare-systeme-refroidissement",
@@ -1826,23 +1828,25 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 31,
+     "notes": 32,
      "exclus": 9,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798579607,
+    "t": 1798582056,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798577420,
+   "derniere": 1798582061,
    "relais": {
-    "t": 1798577421,
+    "t": 1798582057,
     "total": 4,
-    "echec": []
+    "echec": [
+     "wss://nos.lol"
+    ]
    }
   },
   "france24": {
