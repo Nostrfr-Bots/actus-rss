@@ -640,6 +640,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
+   "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
    "https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026",
    "https://www.france24.com/fr/am%C3%A9riques/20261229-comment-%C3%A9tats-unis-cherchent-apprprier-nickel-cuba",
    "https://www.france24.com/fr/france/20261229-pr%C3%A9sident-bhv-grand-magasin-jug%C3%A9-travail-dissimul%C3%A9-septembre-2027-proc%C3%A8s-justice",
@@ -1240,6 +1242,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "3222ff8e-03b2-11f2-9ac5-3936decc4340",
+  "645448e8-03bf-11f2-b5cb-c73e6e04f8f1",
   "b6bd7170-03b2-11f2-9fae-15d75ca66da4",
   "fdedcb50-0306-11f2-93d2-2d5f94fcb1b1",
   "a4b08612-0389-11f2-82bb-1315dd27106c",
@@ -1885,21 +1889,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 16,
+     "notes": 18,
      "exclus": 36,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798574982,
+    "t": 1798577436,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798568567,
+   "derniere": 1798577437,
    "relais": {
-    "t": 1798568567,
+    "t": 1798577438,
     "total": 4,
     "echec": []
    }
