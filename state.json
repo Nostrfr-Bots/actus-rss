@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997571
+  2997572
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/emploi/management/faire-revenir-les-salaries-pour-les-controler-nest-pas-une-solution-les-pieges-du-teletravail-selon-DUBTCSM6ORDNZEM3HJBMIACE24/",
   "https://www.lexpress.fr/idees-et-debats/les-etats-unis-font-au-moins-bouger-les-choses-a-cuba-le-regard-decapant-delizabeth-burgos-grande-FYN2RXNLY5HZPKQUOS6Z6GWINM/",
   "https://www.lexpress.fr/economie/politique-economique/fusions-acquisitions-pourquoi-lannee-2027-devrait-nous-reserver-de-nouveaux-mega-deals-XKE4527RHBC3RKD7ZTGIVFBIRM/",
   "https://www.lexpress.fr/monde/europe/trahisons-et-premieres-mesures-chocs-en-allemagne-les-trois-mois-qui-ont-porte-lafd-au-pouvoir-en-ZJCIUZE4CJFL3FBS53L7PCAFFQ/",
@@ -953,6 +954,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/economie/emploi/management/faire-revenir-les-salaries-pour-les-controler-nest-pas-une-solution-les-pieges-du-teletravail-selon-DUBTCSM6ORDNZEM3HJBMIACE24/",
    "https://www.lexpress.fr/economie/politique-economique/fusions-acquisitions-pourquoi-lannee-2027-devrait-nous-reserver-de-nouveaux-mega-deals-XKE4527RHBC3RKD7ZTGIVFBIRM/",
    "https://www.lexpress.fr/monde/europe/trahisons-et-premieres-mesures-chocs-en-allemagne-les-trois-mois-qui-ont-porte-lafd-au-pouvoir-en-ZJCIUZE4CJFL3FBS53L7PCAFFQ/",
    "https://www.lexpress.fr/sciences-sante/sciences/lavenir-de-lunivers-sera-tres-froid-tres-sombre-les-eclairages-du-celebre-astrophysicien-joe-silk-35CSH6MHQFC77COPYPSA6U7D2Q/",
@@ -1579,21 +1581,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 2,
+     "notes": 3,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798539968,
+    "t": 1798543215,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798530753,
+   "derniere": 1798543218,
    "relais": {
-    "t": 1798530753,
+    "t": 1798543216,
     "total": 4,
     "echec": []
    }
