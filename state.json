@@ -1928,14 +1928,9 @@
     }
    },
    "lancement": {
-    "t": 1798502405,
+    "t": 1798507102,
     "cle_manquante": false,
-    "flux_erreur": [
-     {
-      "url": "https://www.ojim.fr/feed/",
-      "raison": "réponse HTTP 522, erreur : <unknown>:26:113: not well-formed (invalid token)"
-     }
-    ],
+    "flux_erreur": [],
     "nouveaux_flux": []
    },
    "derniere": 1798457437,
