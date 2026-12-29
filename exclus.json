@@ -2357,6 +2357,14 @@
  ],
  "tvlibertes": [
   {
+   "t": 1798563700,
+   "flux": "https://tvl.fr/feed",
+   "titre": "Cuba : L’ONU aboie, la caravane Trump passe ! - JT du mardi 29 décembre 2026",
+   "lien": "https://tvl.fr/cuba-l-onu-aboie-la-caravan-trump-passe-jt-du-mardi-29-decembre-2026",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798545776,
    "flux": "https://tvl.fr/feed",
    "titre": "Macron il y a 10 ans, qui en 2027 ? Ils nous refont le coup !",

@@ -2166,13 +2166,13 @@
     },
     "2026-12-29": {
      "notes": 1,
-     "exclus": 2,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798560973,
+    "t": 1798563698,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
@@ -2486,6 +2486,7 @@
   "https://tvl.fr/actus/83-des-francais-se-disent-favorables-a-des-peines-planchers-de-prison-pour-les-personnes-agressant-policiers-selon-un-sondage"
  ],
  "tvlibertes|https://tvl.fr/feed": [
+  "https://tvl.fr/cuba-l-onu-aboie-la-caravan-trump-passe-jt-du-mardi-29-decembre-2026",
   "https://tvl.fr/chocs-du-monde-avec-antoine-de-lacoste-changement-de-regime-a-cuba-ou-escalade-en-ukraine-que-nous-reserve-2027",
   "https://tvl.fr/macron-il-y-a-10-ans-qui-en-2027-ils-nous-refont-le-coup",
   "https://tvl.fr/zoom-isabelle-talvande-michel-menu-de-resistant-a-meneur-de-jeunes",
