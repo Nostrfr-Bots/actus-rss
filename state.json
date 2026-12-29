@@ -1130,6 +1130,7 @@
    "https://journalducoin.com/actualites/coinbase-bug-depots-vol-tresorerie-fonds-clients/"
   ],
   "ojim": [
+   "https://www.ojim.fr/doublement-de-la-tva-canal-annonce-une-hausse-de-ses-tarifs-en-fevrier/",
    "https://www.ojim.fr/larcom-recourt-aux-statistiques-ethniques-pour-denoncer-le-manque-de-visibilite-des-minorites/",
    "https://www.ojim.fr/portraits/regis-le-sommier/",
    "https://www.ojim.fr/une-belle-surprise-pour-noel/",
@@ -1972,21 +1973,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798536893,
+    "t": 1798540068,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798457437,
+   "derniere": 1798540070,
    "relais": {
-    "t": 1798457435,
+    "t": 1798540069,
     "total": 4,
     "echec": []
    }
@@ -2310,6 +2311,7 @@
   "https://www.bvoltaire.fr/?p=939964"
  ],
  "ojim|https://www.ojim.fr/feed/": [
+  "https://www.ojim.fr/?p=98597",
   "https://www.ojim.fr/?p=98593",
   "https://www.ojim.fr/?page_id=58801",
   "https://www.ojim.fr/?p=98585",
