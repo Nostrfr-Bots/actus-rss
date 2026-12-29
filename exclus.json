@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798548729,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : des rassemblements de soutien partout dans le monde",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-des-rassemblements-de-soutien-partout-dans-le-monde",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798548729,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cameroun : les organisateurs du concert de Tiakola interpellés",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cameroun-les-organisateurs-du-concert-de-tiakola-interpell%C3%A9s",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798543194,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "\"Ici, personne ne se rend, merde !\" : le message de Cuba aux États-Unis après les frappes",
