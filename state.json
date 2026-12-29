@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997614
+  2997620
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -251,6 +251,12 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/ukraine/4272642-20261229-guerre-ukraine-nouvel-echange-prisonniers-vue-kiev-craint-etre-relayee-second-plan-apres-cuba?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4272645-20261229-attaque-contre-cuba-oscar-perez-oliva-fraga-dirigeant-cubain-pourrait-avoir-faveurs-etats-unis?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/faits_divers/4272648-20261229-corse-figure-grand-banditisme-joseph-menconi-assassine-cannes?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/4272646-20261229-allemagne-suspect-identifie-apres-explosion-entraine-effondrement-dramatique-immeuble?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/4272589-20261229-prix-cigarettes-va-encore-augmenter-1er-janvier-depasser-souvent-13-50-euros?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/4272634-20261229-cuba-manuel-cuesta-figure-opposition-regime-ile-emprisonne-apres-frappe-americaine?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/consommation/4272551-20261229-noel-2026-voici-cadeaux-revendent-plus-leboncoin-vinted-derniers-jours?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/espagne/4272609-20261229-plus-5-700-migrants-morts-tentant-rejoindre-espagne-deux-fois-plus-2025?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272608-20261229-sncf-tarifs-tgv-vont-augmenter-2027-sauf-ouigo?at_medium=display&at_campaign=149",
@@ -768,6 +774,12 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/ukraine/4272642-20261229-guerre-ukraine-nouvel-echange-prisonniers-vue-kiev-craint-etre-relayee-second-plan-apres-cuba",
+   "https://www.20minutes.fr/monde/etats-unis/4272645-20261229-attaque-contre-cuba-oscar-perez-oliva-fraga-dirigeant-cubain-pourrait-avoir-faveurs-etats-unis",
+   "https://www.20minutes.fr/faits_divers/4272648-20261229-corse-figure-grand-banditisme-joseph-menconi-assassine-cannes",
+   "https://www.20minutes.fr/monde/4272646-20261229-allemagne-suspect-identifie-apres-explosion-entraine-effondrement-dramatique-immeuble",
+   "https://www.20minutes.fr/economie/4272589-20261229-prix-cigarettes-va-encore-augmenter-1er-janvier-depasser-souvent-13-50-euros",
+   "https://www.20minutes.fr/monde/4272634-20261229-cuba-manuel-cuesta-figure-opposition-regime-ile-emprisonne-apres-frappe-americaine",
    "https://www.20minutes.fr/consommation/4272551-20261229-noel-2026-voici-cadeaux-revendent-plus-leboncoin-vinted-derniers-jours",
    "https://www.20minutes.fr/monde/espagne/4272609-20261229-plus-5-700-migrants-morts-tentant-rejoindre-espagne-deux-fois-plus-2025",
    "https://www.20minutes.fr/societe/4272608-20261229-sncf-tarifs-tgv-vont-augmenter-2027-sauf-ouigo",
@@ -1795,21 +1807,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 20,
+     "notes": 26,
      "exclus": 8,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798568547,
+    "t": 1798572178,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798563533,
+   "derniere": 1798572180,
    "relais": {
-    "t": 1798563533,
+    "t": 1798572184,
     "total": 4,
     "echec": []
    }
