@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798563549,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : le chef de l'ONU appelle à la retenue",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-le-chef-de-l-onu-appelle-%C3%A0-la-retenue",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798560801,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé au Emmy Awards",
