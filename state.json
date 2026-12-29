@@ -596,6 +596,9 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re",
+   "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
+   "https://www.france24.com/fr/am%C3%A9riques/20261228-%C3%A0-new-york-zohran-mamdani-a-tenu-ses-premi%C3%A8res-promesses-apr%C3%A8s-un-an-%C3%A0-la-mairie",
    "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional",
    "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
    "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
@@ -1127,6 +1130,10 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "bbc46320-0350-11f2-a0e0-714ad900db06",
+  "f9b360b4-0346-11f2-b70d-9567c900b4e7",
+  "8437b770-02da-11f2-8e47-d5bf4b9bf264",
+  "118033d2-0326-11f2-b312-3b0db987f367",
   "e37ca32a-02e5-11f2-8e7a-9539f0a2a6a1",
   "eb9a3f12-0336-11f2-99b8-7d245ff661bc",
   "08457a04-0338-11f2-86a8-8b27fc7b6770",
@@ -1726,21 +1733,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 3,
-     "exclus": 3,
+     "notes": 6,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798525955,
+    "t": 1798530727,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798525957,
+   "derniere": 1798530729,
    "relais": {
-    "t": 1798525956,
+    "t": 1798530730,
     "total": 4,
     "echec": []
    }

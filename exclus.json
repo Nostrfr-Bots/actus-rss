@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798530728,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Kylian Mbappé récompensé pour sa saison aux Globe Soccer Awards à Dubaï",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261229-kylian-mbapp%C3%A9-r%C3%A9compens%C3%A9-pour-sa-saison-aux-globe-soccer-awards-%C3%A0-duba%C3%AF",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798520761,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "À Miami, la diaspora cubaine se réjouit",
