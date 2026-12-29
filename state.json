@@ -591,6 +591,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional",
    "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
    "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
    "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines",
@@ -1120,6 +1121,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "e37ca32a-02e5-11f2-8e7a-9539f0a2a6a1",
   "eb9a3f12-0336-11f2-99b8-7d245ff661bc",
   "08457a04-0338-11f2-86a8-8b27fc7b6770",
   "2d6f8876-031d-11f2-b338-e359ad237f86",
@@ -1718,21 +1720,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 2,
+     "notes": 3,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798520760,
+    "t": 1798525955,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798506991,
+   "derniere": 1798525957,
    "relais": {
-    "t": 1798506991,
+    "t": 1798525956,
     "total": 4,
     "echec": []
    }
