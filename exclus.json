@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798579622,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798572197,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Bousculade au concert de Tiakola : le Cameroun sous le choc, les familles en deuil",
