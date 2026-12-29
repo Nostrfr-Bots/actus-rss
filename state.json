@@ -1146,6 +1146,7 @@
    "https://contrepoints.org/sante-les-pays-bas-montrent-que-la-concurrence-fait-mieux-que-le-monopole/"
   ],
   "causeur": [
+   "https://www.causeur.fr/zaloujny-zelensky-les-tensions-ravivent-les-fractures-politiques-ukrainiennes-339988",
    "https://www.causeur.fr/dominique-de-villepin-ne-jamais-le-mepriser-339981"
   ]
  },
@@ -2109,21 +2110,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 1,
+     "notes": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798536993,
+    "t": 1798540151,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798520915,
+   "derniere": 1798540152,
    "relais": {
-    "t": 1798520913,
+    "t": 1798540152,
     "total": 4,
     "echec": []
    }
@@ -2414,6 +2415,7 @@
   "reprise causeur 2026-12-28T17:52"
  ],
  "causeur|https://www.causeur.fr/feed": [
+  "https://www.causeur.fr/?p=339988",
   "https://www.causeur.fr/?p=339981",
   "https://www.causeur.fr/?p=339969",
   "https://www.causeur.fr/?p=339964",
