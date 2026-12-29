@@ -14,12 +14,12 @@ groupe france24 -> actusfr
 groupe lexpress -> actusfr
 groupe latribune -> actusfr
 groupe journalducoin -> journalducoin
-groupe bvoltaire -> ledroitard
-groupe ojim -> ledroitard
-groupe contrepoints -> ledroitard
-groupe lincorrect -> ledroitard
-groupe tvlibertes -> ledroitard
-groupe causeur -> ledroitard
-groupe institutdeslibertes -> ledroitard
+groupe bvoltaire -> aucun
+groupe ojim -> aucun
+groupe contrepoints -> aucun
+groupe lincorrect -> aucun
+groupe tvlibertes -> aucun
+groupe causeur -> aucun
+groupe institutdeslibertes -> aucun
 
 client actusfr -> Libestria Bot — RSS 24/7
