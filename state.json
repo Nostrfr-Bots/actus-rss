@@ -1120,6 +1120,7 @@
    "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
   ],
   "bvoltaire": [
+   "https://www.bvoltaire.fr/nahel-un-enfant-assassine-la-siderante-sortie-danne-cecile-mailfert/",
    "https://www.bvoltaire.fr/entretien-il-ne-sagit-pas-de-choisir-entre-trump-et-le-castrisme-mais-entre-la-liberte-et-la-tyrannie/",
    "https://www.bvoltaire.fr/cuba-limpossible-pre-carre-americain/",
    "https://www.bvoltaire.fr/tribune-noel-le-drame-des-chretiens-de-terre-sainte/",
@@ -1988,21 +1989,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 4,
+     "notes": 5,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798554853,
+    "t": 1798557955,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798554855,
+   "derniere": 1798557957,
    "relais": {
-    "t": 1798554855,
+    "t": 1798557956,
     "total": 4,
     "echec": []
    }
@@ -2316,6 +2317,7 @@
   "https://www.latribune.fr/article/tech/3736211376420214/il-change-de-visage-des-quil-est-repere-comment-artex-mene-ses-cyberattaques"
  ],
  "bvoltaire|https://www.bvoltaire.fr/feed/": [
+  "https://www.bvoltaire.fr/?p=940931",
   "https://www.bvoltaire.fr/?p=940919",
   "https://www.bvoltaire.fr/?p=940913",
   "https://www.bvoltaire.fr/?p=940642",
