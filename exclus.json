@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798572197,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Bousculade au concert de Tiakola : le Cameroun sous le choc, les familles en deuil",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
+   "t": 1798572197,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Côte d'Ivoire : plus de 700 soldats déployés en Haïti pour la lutte anti-gang",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798566089,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Cuba-Venezuela : peut-on comparer Díaz-Canel et Maduro ?",
