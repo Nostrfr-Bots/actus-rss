@@ -616,6 +616,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts",
    "https://www.france24.com/fr/%C3%A9co-tech/20261229-les-astronautes-de-l-iss-%C3%A0-nouveau-dans-l-espace-pour-r%C3%A9parer-le-syst%C3%A8me-de-refroidissement",
    "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-cuba-trump-poutine-xi-passe-force-droit-plus-fort",
    "https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion",
@@ -1176,6 +1177,14 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "7e6831d0-0393-11f2-807f-d140f0939d4f",
+  "f9cc7734-038c-11f2-bace-391d1cc4e5a4",
+  "9114970a-038a-11f2-95a2-d10b1e0ac4f9",
+  "2e3b928c-038a-11f2-95f5-a3de86c97f9d",
+  "bd042f6c-038d-11f2-a7d3-c359bcbd1d8c",
+  "1cd3ae46-038d-11f2-8095-b57feb713e11",
+  "25367a80-038f-11f2-9ab4-696486a35a14",
+  "db6968e8-0390-11f2-89eb-2fb260810a94",
   "8b722326-0385-11f2-af02-dbf9ea179123",
   "a739c282-0379-11f2-94ae-cffaf302bdaa",
   "442d5046-0379-11f2-bdec-47ef535fd386",
@@ -1797,21 +1806,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 10,
-     "exclus": 18,
+     "notes": 11,
+     "exclus": 25,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798552037,
+    "t": 1798554762,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798552039,
+   "derniere": 1798554764,
    "relais": {
-    "t": 1798552038,
+    "t": 1798554763,
     "total": 4,
     "echec": []
    }

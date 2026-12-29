@@ -1,6 +1,62 @@
 {
  "france24": [
   {
+   "t": 1798554763,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "L'Algérie se repositionne dans le Sahel",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798554763,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Turquie : un immeuble de 11 étages s'effondre à Istanbul",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-turquie-un-immeuble-de-11-%C3%A9tages-s-effondre-%C3%A0-istanbul",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798554763,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Panne sur l'ISS : troisième sortie spatiale pour achever les réparations",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-panne-sur-l-iss-troisi%C3%A8me-sortie-spatiale-pour-achever-les-r%C3%A9parations",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798554763,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Frappes à Cuba : \"Les Cubains ont toujours eu ce fantôme derrière eux\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-les-cubains-ont-toujours-eu-ce-fant%C3%B4me-derri%C3%A8re-eux",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798554763,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "La présidente mexicaine Claudia Sheinbaum s'oppose aux frappes américaines",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-la-pr%C3%A9sidente-mexicaine-claudia-sheinbaum-s-oppose-aux-frappes-am%C3%A9ricaines",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798554763,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Guerre en Ukraine : au moins trois personnes tuées à Soumy",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-guerre-en-ukraine-au-moins-trois-personnes-tu%C3%A9es-%C3%A0-soumy",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798554763,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Frappes des États-Unis à Cuba : le jour d'après",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-frappes-des-%C3%A9tats-unis-%C3%A0-cuba-le-jour-d-apr%C3%A8s",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798552037,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Cuba : une vraie menace pour les États-Unis ?",
