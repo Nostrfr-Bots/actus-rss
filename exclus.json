@@ -2029,6 +2029,14 @@
  ],
  "tvlibertes": [
   {
+   "t": 1798526106,
+   "flux": "https://tvl.fr/feed",
+   "titre": "Zoom - Isabelle Talvande - Michel Menu, de résistant à meneur de jeunes",
+   "lien": "https://tvl.fr/zoom-isabelle-talvande-michel-menu-de-resistant-a-meneur-de-jeunes",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798477184,
    "flux": "https://tvl.fr/feed",
    "titre": "Trump à Cuba : vers un nouveau bourbier ? - JT du lundi 28 décembre 2026",
