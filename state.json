@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997596
+  2997601
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -247,6 +247,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272608-20261229-sncf-tarifs-tgv-vont-augmenter-2027-sauf-ouigo?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272597-20261229-attaque-cuba-conseil-securite-onu-utile-droit-international-droit-faible?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/4272546-20261229-armageddon-hackers-profitent-fetes-fin-annee-multiplier-cyberattaques?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sport/cyclisme/tour-france-femmes/4272604-20261229-regles-pendant-sept-ans-confie-triple-championne-monde-cyclo-cross-fem-van-empel?at_medium=display&at_campaign=149",
@@ -757,6 +758,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272608-20261229-sncf-tarifs-tgv-vont-augmenter-2027-sauf-ouigo",
    "https://www.20minutes.fr/monde/etats-unis/4272597-20261229-attaque-cuba-conseil-securite-onu-utile-droit-international-droit-faible",
    "https://www.20minutes.fr/high-tech/4272546-20261229-armageddon-hackers-profitent-fetes-fin-annee-multiplier-cyberattaques",
    "https://www.20minutes.fr/societe/4272599-20261229-disparition-joy-valentin-autopsie-confirme-mort-adolescente-origine-accidentelle",
@@ -1761,21 +1763,21 @@
      "max": 0
     },
     "2026-12-29": {
-     "notes": 17,
+     "notes": 18,
      "exclus": 8,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798557848,
+    "t": 1798560780,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798557850,
+   "derniere": 1798560782,
    "relais": {
-    "t": 1798557850,
+    "t": 1798560781,
     "total": 4,
     "echec": []
    }
