@@ -2149,13 +2149,13 @@
     },
     "2026-12-30": {
      "notes": 3,
-     "exclus": 1,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798638326,
+    "t": 1798641567,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
@@ -2433,6 +2433,8 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://air-cosmos.latribune.fr/article/espace/44034188498789/la-chine-bat-un-nouveau-record-annuel-de-lancements-orbitaux",
+  "https://www.latribune.fr/article/la-tribune-dimanche/opinions/37918591482715/opinion-et-si-la-percee-de-david-lisnard-redessinait-l-assemblee-nationale-par-clara-sabban-fondatrice-de-clara-decode",
   "https://www.latribune.fr/article/tech/90418134591598/les-humains-sont-tellement-stupides-le-patron-de-lia-de-meta-sexcuse-apres-ses-propos-sur-lavenir-de-la-technologie",
   "https://air-cosmos.latribune.fr/article/aviation-civile/aeroports-et-controle-aerien/27234655168623/les-etats-unis-assouplissent-l-acces-a-l-espace-aerien-cubain-pour-les-compagnies-americaines-mais-les-survols-restent-tres-limites",
   "https://www.latribune.fr/article/economie/23702841163558/paul-jorion-l-anthropologue-qui-avait-vu-venir-les-crises-est-mort",
