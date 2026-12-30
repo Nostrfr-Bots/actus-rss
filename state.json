@@ -653,6 +653,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261230-caf%C3%A9-soja-cacao-l-ue-durcit-les-r%C3%A8gles-contre-les-produits-issus-de-terres-d%C3%A9bois%C3%A9es",
+   "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
    "https://www.france24.com/fr/am%C3%A9riques/20261230-etats-unis-californie-attend-essuyer-violentes-tempetes-neige-vents-pluies-el-nino-meteo-los-angeles",
    "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
    "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
@@ -1269,6 +1271,9 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "5c8f4c2e-0424-11f2-bda4-bf3a76b6dea0",
+  "a956698c-0421-11f2-8109-b95378754514",
+  "0f39dffa-03ef-11f2-a3f5-4f38a99774c2",
   "bb0c7df8-03d9-11f2-a526-e95284d1326d",
   "86bef372-040c-11f2-8092-8dc1eb22c833",
   "47bce86c-040e-11f2-a95d-6b3f573fd2fa",
@@ -1951,21 +1956,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 4,
-     "exclus": 6,
+     "notes": 6,
+     "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798614763,
+    "t": 1798618752,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798604340,
+   "derniere": 1798618754,
    "relais": {
-    "t": 1798604340,
+    "t": 1798618754,
     "total": 4,
     "echec": []
    }

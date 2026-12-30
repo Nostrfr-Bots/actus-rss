@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798618753,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Le PSG prêt à passer à l’action pour recruter le Turc Kenan Yildiz",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261230-le-psg-pr%C3%AAt-%C3%A0-passer-%C3%A0-l-action-pour-recruter-le-turc-kenan-yildiz",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798607880,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Réunion d'urgence au Conseil de sécurité de l'ONU sur Cuba",
