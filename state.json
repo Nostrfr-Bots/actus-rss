@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/societe/ici-limmigration-est-consideree-comme-une-opportunite-cette-politique-migratoire-canadienne-qui-RD5XFZHAOBFUJNWEJNME2AQ5DM/",
   "https://www.lexpress.fr/sciences-sante/medicaments-crees-par-ia-deuxieme-terre-nouveaux-glp-1-les-dix-avancees-scientifiques-a-suivre-en-VSYJGWHP4RCAZAF5VHWVFPITRQ/",
   "https://www.lexpress.fr/monde/cuba-les-etats-unis-ne-laisseront-pas-lile-devenir-les-houthistes-des-caraibes-XMDGZNCNPVESLD552HSVY7FFCA/",
   "https://www.lexpress.fr/monde/europe/russie-le-nouvel-avertissement-de-moscou-a-larmenie-tentee-par-lunion-europeenne-RYIDBCRA7JEJHPMNOICCEKAMDE/",
@@ -1034,6 +1035,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/societe/ici-limmigration-est-consideree-comme-une-opportunite-cette-politique-migratoire-canadienne-qui-RD5XFZHAOBFUJNWEJNME2AQ5DM/",
    "https://www.lexpress.fr/sciences-sante/medicaments-crees-par-ia-deuxieme-terre-nouveaux-glp-1-les-dix-avancees-scientifiques-a-suivre-en-VSYJGWHP4RCAZAF5VHWVFPITRQ/",
    "https://www.lexpress.fr/monde/cuba-les-etats-unis-ne-laisseront-pas-lile-devenir-les-houthistes-des-caraibes-XMDGZNCNPVESLD552HSVY7FFCA/",
    "https://www.lexpress.fr/monde/europe/russie-le-nouvel-avertissement-de-moscou-a-larmenie-tentee-par-lunion-europeenne-RYIDBCRA7JEJHPMNOICCEKAMDE/",
@@ -1731,21 +1733,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798611047,
+    "t": 1798614778,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798566108,
+   "derniere": 1798614780,
    "relais": {
-    "t": 1798566107,
+    "t": 1798614779,
     "total": 4,
     "echec": []
    }
