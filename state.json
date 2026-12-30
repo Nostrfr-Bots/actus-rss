@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997711
+  2997715
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -257,6 +257,11 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/russie/4272692-20261230-plaire-etats-unis-turquie-separe-systemes-russes-defense-aerienne-400?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4271486-20261230-japon-interdit-grandes-mosquees-nourriture-halal-gare-fake?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272683-20261230-joseph-menconi-figure-grand-banditisme-corse-abattu-cannes?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/sport/4272719-20261230-canal-rend-hommage-assistant-realisateur-mort-tentant-sauver-femme-noyade-bretagne?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272713-20261230-toute-info-2-minutes-trump-evoque-discussions-cuba-menconi-abattu-35-millions-piratages-potentiels?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sport/football/mercato/4272698-20261230-mercato-psg-lance-pepite-turque-juve-kenan-yildiz-remplacer-doue-kvara?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/cinema/4272689-20261230-porte-spiderman-marsupilami-cinema-connait-annee-record-france?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/cinema/4271175-20261230-john-turturro-voleur-grand-coeur-the-last-pickpocket-in-new-york?at_medium=display&at_campaign=149",
@@ -814,6 +819,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/russie/4272692-20261230-plaire-etats-unis-turquie-separe-systemes-russes-defense-aerienne-400",
+   "https://www.20minutes.fr/societe/4271486-20261230-japon-interdit-grandes-mosquees-nourriture-halal-gare-fake",
+   "https://www.20minutes.fr/societe/4272683-20261230-joseph-menconi-figure-grand-banditisme-corse-abattu-cannes",
    "https://www.20minutes.fr/politique/4272680-20261230-site-assemblee-nationale-inaccessible-apres-cyberattaque",
    "https://www.20minutes.fr/economie/4272527-20261230-munster-neufchatel-comment-etats-unis-relancent-guerre-fromages",
    "https://www.20minutes.fr/societe/4272447-20261230-cyberattaques-peut-faire-indemniser-vol-donnees-personnelles",
@@ -1911,21 +1919,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 7,
-     "exclus": 8,
+     "notes": 10,
+     "exclus": 10,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798626827,
+    "t": 1798629391,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798618735,
+   "derniere": 1798629393,
    "relais": {
-    "t": 1798618735,
+    "t": 1798629394,
     "total": 4,
     "echec": []
    }

@@ -1675,6 +1675,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798629392,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Toute l’info en 2 minutes : Trump évoque des discussions avec Cuba, Menconi abattu, 35 millions de piratages potentiels",
+   "lien": "https://www.20minutes.fr/societe/4272713-20261230-toute-info-2-minutes-trump-evoque-discussions-cuba-menconi-abattu-35-millions-piratages-potentiels",
+   "motif": "filtre",
+   "regle": "20minutes url: -toute-info-2-minutes-"
+  },
+  {
+   "t": 1798629392,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Canal+ rend hommage à son assistant réalisateur, mort en tentant de sauver une femme de la noyade en Bretagne",
+   "lien": "https://www.20minutes.fr/sport/4272719-20261230-canal-rend-hommage-assistant-realisateur-mort-tentant-sauver-femme-noyade-bretagne",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
    "t": 1798624402,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Porté par « Spiderman » et « Marsupilami »… Le cinéma connaît une année record en France",
