@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798600870,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En direct : les États-Unis en pourparlers avec Cuba après les frappes, affirme Donald Trump",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes",
+   "motif": "filtre",
+   "regle": "france24 url: -en-direct-"
+  },
+  {
    "t": 1798597773,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Des canaux de discussions entre les États-Unis et Cuba",
