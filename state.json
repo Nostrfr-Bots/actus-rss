@@ -18,6 +18,9 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/sciences-sante/sante/huitres-et-fruits-de-mer-les-etonnants-bienfaits-dun-incontournable-des-fetes-par-le-pr-antoine-KLQTGONWCRCSTKUTFTX4UXMX4E/",
+  "https://www.lexpress.fr/economie/politique-economique/litalie-est-tombee-dans-la-stagnation-budgetaire-la-france-est-a-surveiller-la-mise-en-garde-de-OIZAVWFABJHODHR75WHLJYP7ZM/",
+  "https://www.lexpress.fr/environnement/il-y-a-autant-de-profils-que-de-forets-derriere-les-bois-francais-des-millions-de-proprietaires-46MNOPE4IVG45KJGJHASPUFWPQ/",
   "https://www.lexpress.fr/societe/ici-limmigration-est-consideree-comme-une-opportunite-cette-politique-migratoire-canadienne-qui-RD5XFZHAOBFUJNWEJNME2AQ5DM/",
   "https://www.lexpress.fr/sciences-sante/medicaments-crees-par-ia-deuxieme-terre-nouveaux-glp-1-les-dix-avancees-scientifiques-a-suivre-en-VSYJGWHP4RCAZAF5VHWVFPITRQ/",
   "https://www.lexpress.fr/monde/cuba-les-etats-unis-ne-laisseront-pas-lile-devenir-les-houthistes-des-caraibes-XMDGZNCNPVESLD552HSVY7FFCA/",
@@ -1045,6 +1048,9 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/sciences-sante/sante/huitres-et-fruits-de-mer-les-etonnants-bienfaits-dun-incontournable-des-fetes-par-le-pr-antoine-KLQTGONWCRCSTKUTFTX4UXMX4E/",
+   "https://www.lexpress.fr/economie/politique-economique/litalie-est-tombee-dans-la-stagnation-budgetaire-la-france-est-a-surveiller-la-mise-en-garde-de-OIZAVWFABJHODHR75WHLJYP7ZM/",
+   "https://www.lexpress.fr/environnement/il-y-a-autant-de-profils-que-de-forets-derriere-les-bois-francais-des-millions-de-proprietaires-46MNOPE4IVG45KJGJHASPUFWPQ/",
    "https://www.lexpress.fr/societe/ici-limmigration-est-consideree-comme-une-opportunite-cette-politique-migratoire-canadienne-qui-RD5XFZHAOBFUJNWEJNME2AQ5DM/",
    "https://www.lexpress.fr/sciences-sante/medicaments-crees-par-ia-deuxieme-terre-nouveaux-glp-1-les-dix-avancees-scientifiques-a-suivre-en-VSYJGWHP4RCAZAF5VHWVFPITRQ/",
    "https://www.lexpress.fr/monde/cuba-les-etats-unis-ne-laisseront-pas-lile-devenir-les-houthistes-des-caraibes-XMDGZNCNPVESLD552HSVY7FFCA/",
@@ -1746,21 +1752,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 1,
+     "notes": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798614778,
+    "t": 1798618773,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798614780,
+   "derniere": 1798618775,
    "relais": {
-    "t": 1798614779,
+    "t": 1798618776,
     "total": 4,
     "echec": []
    }
