@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997691
+  2997697
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -252,6 +252,11 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/politique/4272680-20261230-site-assemblee-nationale-inaccessible-apres-cyberattaque?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/4272527-20261230-munster-neufchatel-comment-etats-unis-relancent-guerre-fromages?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272447-20261230-cyberattaques-peut-faire-indemniser-vol-donnees-personnelles?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/serie/4272559-20261230-you-can-see-everything-pourquoi-devez-regarder-serie-the-dropout-avant-docu-elizabeth-holmes?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/cinema/4271176-20261230-filles-abraham-lecon-sororite-marseillaise?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/chine/4272585-20261230-cuba-chine-dernier-clou-cercueil-communisme-plante?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4272669-20261230-direct-guerre-ukraine-nouvel-echange-prisonniers-kiev-ciblee-frappes-nuit?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272670-20261230-direct-attaque-contre-cuba-intervention-americaine-largement-condamee-trump-evoque-bonnes-discussions-havane?at_medium=display&at_campaign=149",
@@ -794,6 +799,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/politique/4272680-20261230-site-assemblee-nationale-inaccessible-apres-cyberattaque",
+   "https://www.20minutes.fr/economie/4272527-20261230-munster-neufchatel-comment-etats-unis-relancent-guerre-fromages",
+   "https://www.20minutes.fr/societe/4272447-20261230-cyberattaques-peut-faire-indemniser-vol-donnees-personnelles",
    "https://www.20minutes.fr/monde/chine/4272585-20261230-cuba-chine-dernier-clou-cercueil-communisme-plante",
    "https://www.20minutes.fr/consommation/4272674-20261230-listeria-intermarche-rappelle-lot-saumon-fume-vendu-toute-france",
    "https://www.20minutes.fr/monde/etats-unis/4272672-20261230-etats-unis-deux-f-16-entrent-collision-arizona-pilotes-ejectent-juste-temps",
@@ -1873,21 +1881,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 4,
-     "exclus": 2,
+     "notes": 7,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798614743,
+    "t": 1798618732,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798614745,
+   "derniere": 1798618735,
    "relais": {
-    "t": 1798614744,
+    "t": 1798618735,
     "total": 4,
     "echec": []
    }

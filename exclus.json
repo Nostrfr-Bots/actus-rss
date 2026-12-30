@@ -1651,6 +1651,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798618733,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« Les Filles d’Abraham », une leçon de sororité à la marseillaise",
+   "lien": "https://www.20minutes.fr/arts-stars/cinema/4271176-20261230-filles-abraham-lecon-sororite-marseillaise",
+   "motif": "filtre",
+   "regle": "url: /cinema/"
+  },
+  {
+   "t": 1798618733,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "« You Can See Everything » : Pourquoi vous devez regarder la série « The Dropout » avant le docu sur Elizabeth Holmes",
+   "lien": "https://www.20minutes.fr/arts-stars/serie/4272559-20261230-you-can-see-everything-pourquoi-devez-regarder-serie-the-dropout-avant-docu-elizabeth-holmes",
+   "motif": "filtre",
+   "regle": "url: /serie/"
+  },
+  {
    "t": 1798614743,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "EN DIRECT Attaque contre Cuba : L'intervention américaine largement condamée, Trump évoque de bonnes discussions avec La Havane...",
