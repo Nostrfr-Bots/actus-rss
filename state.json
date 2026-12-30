@@ -18,6 +18,8 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/environnement/cacao-cafe-bois-lunion-europeenne-bannit-les-produits-issus-de-la-deforestation-5MFEFORPFBDYXP3EISITR4VRNE/",
+  "https://www.lexpress.fr/politique/antisemitisme-irresponsable-et-irresponsabilite-antisemite-par-jean-marc-fedida-4476EYDOJVGWDIY7QWUQIF72OA/",
   "https://www.lexpress.fr/sciences-sante/sante/huitres-et-fruits-de-mer-les-etonnants-bienfaits-dun-incontournable-des-fetes-par-le-pr-antoine-KLQTGONWCRCSTKUTFTX4UXMX4E/",
   "https://www.lexpress.fr/economie/politique-economique/litalie-est-tombee-dans-la-stagnation-budgetaire-la-france-est-a-surveiller-la-mise-en-garde-de-OIZAVWFABJHODHR75WHLJYP7ZM/",
   "https://www.lexpress.fr/environnement/il-y-a-autant-de-profils-que-de-forets-derriere-les-bois-francais-des-millions-de-proprietaires-46MNOPE4IVG45KJGJHASPUFWPQ/",
@@ -1056,6 +1058,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/environnement/cacao-cafe-bois-lunion-europeenne-bannit-les-produits-issus-de-la-deforestation-5MFEFORPFBDYXP3EISITR4VRNE/",
+   "https://www.lexpress.fr/politique/antisemitisme-irresponsable-et-irresponsabilite-antisemite-par-jean-marc-fedida-4476EYDOJVGWDIY7QWUQIF72OA/",
    "https://www.lexpress.fr/sciences-sante/sante/huitres-et-fruits-de-mer-les-etonnants-bienfaits-dun-incontournable-des-fetes-par-le-pr-antoine-KLQTGONWCRCSTKUTFTX4UXMX4E/",
    "https://www.lexpress.fr/economie/politique-economique/litalie-est-tombee-dans-la-stagnation-budgetaire-la-france-est-a-surveiller-la-mise-en-garde-de-OIZAVWFABJHODHR75WHLJYP7ZM/",
    "https://www.lexpress.fr/environnement/il-y-a-autant-de-profils-que-de-forets-derriere-les-bois-francais-des-millions-de-proprietaires-46MNOPE4IVG45KJGJHASPUFWPQ/",
@@ -1767,21 +1771,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 4,
+     "notes": 6,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798624431,
+    "t": 1798626896,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798618775,
+   "derniere": 1798626898,
    "relais": {
-    "t": 1798618776,
+    "t": 1798626898,
     "total": 4,
     "echec": []
    }
