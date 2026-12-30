@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997685
+  2997691
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -251,6 +251,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/chine/4272585-20261230-cuba-chine-dernier-clou-cercueil-communisme-plante?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4272669-20261230-direct-guerre-ukraine-nouvel-echange-prisonniers-kiev-ciblee-frappes-nuit?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4272670-20261230-direct-attaque-contre-cuba-intervention-americaine-largement-condamee-trump-evoque-bonnes-discussions-havane?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/consommation/4272674-20261230-listeria-intermarche-rappelle-lot-saumon-fume-vendu-toute-france?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272672-20261230-etats-unis-deux-f-16-entrent-collision-arizona-pilotes-ejectent-juste-temps?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149",
@@ -790,6 +793,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/chine/4272585-20261230-cuba-chine-dernier-clou-cercueil-communisme-plante",
    "https://www.20minutes.fr/consommation/4272674-20261230-listeria-intermarche-rappelle-lot-saumon-fume-vendu-toute-france",
    "https://www.20minutes.fr/monde/etats-unis/4272672-20261230-etats-unis-deux-f-16-entrent-collision-arizona-pilotes-ejectent-juste-temps",
    "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia",
@@ -1867,21 +1871,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 3,
-     "exclus": 0,
+     "notes": 4,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798611009,
+    "t": 1798614743,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798597756,
+   "derniere": 1798614745,
    "relais": {
-    "t": 1798597756,
+    "t": 1798614744,
     "total": 4,
     "echec": []
    }
