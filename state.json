@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997735
+  2997740
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -261,6 +261,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/arts-stars/culture/4272762-20261230-luxe-vaches-lait-malgre-propos-polemiques-luca-meo-toujours-confiance-famille-pinault?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/diaporama/diaporama-4272621-images-for-sure-macron-celine-dion-moments-pop-culture-fait-2026-mois-apres-mois?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272613-20261230-frappes-cuba-pretexte-grotesque-trump-doute-menti-faire-guerre-premier?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272746-20261230-nouvel-an-conducteurs-prevoient-boire-davantage-alcool-2025-selon-enquete-prevention-routiere?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/retraite/4272701-20261230-retraite-combien-allez-perdre-abattement-fiscal-plafonne-1-000-euros?at_medium=display&at_campaign=149",
@@ -1955,13 +1957,13 @@
     },
     "2026-12-30": {
      "notes": 15,
-     "exclus": 11,
+     "exclus": 13,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798641509,
+    "t": 1798644512,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
