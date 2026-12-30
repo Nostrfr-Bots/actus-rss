@@ -1659,6 +1659,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798621809,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "En images : « One Piece », « Frieren », « Jojo’s Bizarre adventure »… Les animés les plus attendus de 2027",
+   "lien": "https://www.20minutes.fr/diaporama/diaporama-4272411-images-one-piece-frieren-jojo-bizarre-adventure-animes-plus-attendus-2027",
+   "motif": "filtre",
+   "regle": "url: /diaporama/"
+  },
+  {
+   "t": 1798621809,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "John Turturro, voleur au grand cœur dans « The Last Pickpocket In New York »",
+   "lien": "https://www.20minutes.fr/arts-stars/cinema/4271175-20261230-john-turturro-voleur-grand-coeur-the-last-pickpocket-in-new-york",
+   "motif": "filtre",
+   "regle": "url: /cinema/"
+  },
+  {
    "t": 1798618733,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« Les Filles d’Abraham », une leçon de sororité à la marseillaise",
