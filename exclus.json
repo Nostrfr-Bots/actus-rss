@@ -1,6 +1,30 @@
 {
  "france24": [
   {
+   "t": 1798638295,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Frappes sur Cuba : les Cubains sont-ils toujours fidèles aux Castro ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-cubains-sont-ils-toujours-fid%C3%A8les-aux-castro",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798638295,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Namibie : des enfants atteints de bec-de-lièvre opérés gratuitement",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-namibie-des-enfants-atteints-de-bec-de-li%C3%A8vre-op%C3%A9r%C3%A9s-gratuitement",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798638295,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Ukraine : la bataille souterraine, nouveau visage du front",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-la-bataille-souterraine-nouveau-visage-du-front",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798634871,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Trump, au côté d'alliés d'Amérique latine, promet de \"libérer\" Cuba",
