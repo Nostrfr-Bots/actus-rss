@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997745
+  2997746
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -18,6 +18,8 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/amerique/il-est-assoiffe-de-sang-comment-donald-trump-a-decide-de-frapper-cuba-BLSEWMPHUVF6TJUPJWR2WANPTM/",
+  "https://www.lexpress.fr/idees-et-debats/une-possible-operation-de-grande-ampleur-a-cuba-en-fevrier-ou-en-mars-lanalyse-de-lexpert-militaire-BS3IWFNHBRGWRCUPN4UTVJGPPQ/",
   "https://www.lexpress.fr/monde/amerique/cuba-et-etats-unis-se-rapprochent_1633652.html",
   "https://www.lexpress.fr/monde/europe/a-cuba-nous-ne-verrons-pas-une-revolution-de-velours-par-lancien-ambassadeur-marek-magierowski-WLITGE6FLJFCRAYXIUY5MNJFFA/",
   "https://www.lexpress.fr/monde/europe/drones-missile-russe-la-finlande-renforce-la-surveillance-de-son-espace-aerien-NDL6OFWOD5DWPFTQKTCOANK7PQ/",
@@ -1092,6 +1094,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/amerique/il-est-assoiffe-de-sang-comment-donald-trump-a-decide-de-frapper-cuba-BLSEWMPHUVF6TJUPJWR2WANPTM/",
    "https://www.lexpress.fr/monde/amerique/cuba-et-etats-unis-se-rapprochent_1633652.html",
    "https://www.lexpress.fr/monde/europe/a-cuba-nous-ne-verrons-pas-une-revolution-de-velours-par-lancien-ambassadeur-marek-magierowski-WLITGE6FLJFCRAYXIUY5MNJFFA/",
    "https://www.lexpress.fr/monde/europe/drones-missile-russe-la-finlande-renforce-la-surveillance-de-son-espace-aerien-NDL6OFWOD5DWPFTQKTCOANK7PQ/",
@@ -1828,25 +1831,23 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 10,
-     "exclus": 0,
+     "notes": 11,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798644550,
+    "t": 1798647619,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798641553,
+   "derniere": 1798647621,
    "relais": {
-    "t": 1798641548,
+    "t": 1798647620,
     "total": 4,
-    "echec": [
-     "wss://relay.nostrmap.net"
-    ]
+    "echec": []
    }
   },
   "journalducoin": {

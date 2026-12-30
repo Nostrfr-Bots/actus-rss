@@ -2673,6 +2673,14 @@
  ],
  "lexpress": [
   {
+   "t": 1798647620,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "\"Une possible opération de grande ampleur à Cuba en février ou en mars\" : l’analyse de l’expert militaire Robert Evan Ellis",
+   "lien": "https://www.lexpress.fr/idees-et-debats/une-possible-operation-de-grande-ampleur-a-cuba-en-fevrier-ou-en-mars-lanalyse-de-lexpert-militaire-BS3IWFNHBRGWRCUPN4UTVJGPPQ/",
+   "motif": "filtre",
+   "regle": "lexpress url: /idees-et-debats/"
+  },
+  {
    "t": 1798533704,
    "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
    "titre": "\"Les Etats-Unis font au moins bouger les choses à Cuba\" : le regard décapant d'Elizabeth Burgos, grande spécialiste du castrisme",
