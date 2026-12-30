@@ -660,6 +660,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261230-aspergee-essence-rdc-agressions-soignants-ebola-hausse",
    "https://www.france24.com/fr/%C3%A9co-tech/20261230-des-secrets-de-l-ia-de-google-d%C3%A9rob%C3%A9s-l-ampleur-du-vol-inconnue",
    "https://www.france24.com/fr/europe/20261230-caf%C3%A9-soja-cacao-l-ue-durcit-les-r%C3%A8gles-contre-les-produits-issus-de-terres-d%C3%A9bois%C3%A9es",
    "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
@@ -1282,6 +1283,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "bdf9941c-02c4-11f2-887d-813609449a3c",
   "d1406dec-0428-11f2-9690-2d342607015c",
   "5c8f4c2e-0424-11f2-bda4-bf3a76b6dea0",
   "a956698c-0421-11f2-8109-b95378754514",
@@ -1968,21 +1970,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 7,
+     "notes": 8,
      "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798621827,
+    "t": 1798624416,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798621828,
+   "derniere": 1798624417,
    "relais": {
-    "t": 1798621828,
+    "t": 1798624417,
     "total": 4,
     "echec": []
    }
