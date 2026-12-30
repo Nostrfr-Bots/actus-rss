@@ -1795,6 +1795,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798655104,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Algérie : Le frère de Christophe Gleizes en appelle à Nasser Al-Khelaïfi pour « rendre un enfant au Parc des Princes »",
+   "lien": "https://www.20minutes.fr/sport/football/4272797-20261230-frere-christophe-gleizes-appelle-nasser-al-khelaifi-rendre-enfant-parc-princes",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
    "t": 1798644513,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "En images. Du « for sure » de Macron à Céline Dion… Ces moments de pop culture ont fait 2026, mois après mois",
