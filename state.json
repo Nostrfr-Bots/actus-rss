@@ -1237,6 +1237,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/economie/finances-publiques/28517457310696/budget-2027-les-sages-valident-le-texte-et-maintiennent-contre-toute-attente-le-tour-de-vis-fiscal-sur-les-indemnites-de-depart",
    "https://www.latribune.fr/article/tech/68673389257581/coup-de-pub-pour-le-hacker-echec-pour-letat-le-piratage-de-lassemblee-nationale-est-une-vitrine-dune-cybercriminalite-industrialisee",
    "https://www.latribune.fr/article/tech/33781163031921/huawei-a-lintention-de-quitter-lalsace-et-met-en-vente-son-usine",
    "https://www.latribune.fr/article/tech/90418134591598/les-humains-sont-tellement-stupides-le-patron-de-lia-de-meta-sexcuse-apres-ses-propos-sur-lavenir-de-la-technologie",
@@ -2208,21 +2209,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 5,
+     "notes": 6,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798661785,
+    "t": 1798664502,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798652969,
+   "derniere": 1798664504,
    "relais": {
-    "t": 1798652969,
+    "t": 1798664503,
     "total": 4,
     "echec": []
    }
@@ -2493,6 +2494,7 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/economie/finances-publiques/28517457310696/budget-2027-les-sages-valident-le-texte-et-maintiennent-contre-toute-attente-le-tour-de-vis-fiscal-sur-les-indemnites-de-depart",
   "https://www.latribune.fr/article/tech/68673389257581/coup-de-pub-pour-le-hacker-echec-pour-letat-le-piratage-de-lassemblee-nationale-est-une-vitrine-dune-cybercriminalite-industrialisee",
   "https://www.latribune.fr/article/tech/33781163031921/huawei-a-lintention-de-quitter-lalsace-et-met-en-vente-son-usine",
   "https://air-cosmos.latribune.fr/article/espace/44034188498789/la-chine-bat-un-nouveau-record-annuel-de-lancements-orbitaux",
