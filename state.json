@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/amerique/cuba-et-etats-unis-se-rapprochent_1633652.html",
   "https://www.lexpress.fr/monde/europe/a-cuba-nous-ne-verrons-pas-une-revolution-de-velours-par-lancien-ambassadeur-marek-magierowski-WLITGE6FLJFCRAYXIUY5MNJFFA/",
   "https://www.lexpress.fr/monde/europe/drones-missile-russe-la-finlande-renforce-la-surveillance-de-son-espace-aerien-NDL6OFWOD5DWPFTQKTCOANK7PQ/",
   "https://www.lexpress.fr/sciences-sante/cancer-du-pancreas-comment-sanofi-est-passe-a-cote-du-rasonque-nouveau-jackpot-de-la-cancerologie-7ZCEFSGDMRETFN6FPXTWC6BM3I/",
@@ -1083,6 +1084,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/amerique/cuba-et-etats-unis-se-rapprochent_1633652.html",
    "https://www.lexpress.fr/monde/europe/a-cuba-nous-ne-verrons-pas-une-revolution-de-velours-par-lancien-ambassadeur-marek-magierowski-WLITGE6FLJFCRAYXIUY5MNJFFA/",
    "https://www.lexpress.fr/monde/europe/drones-missile-russe-la-finlande-renforce-la-surveillance-de-son-espace-aerien-NDL6OFWOD5DWPFTQKTCOANK7PQ/",
    "https://www.lexpress.fr/sciences-sante/cancer-du-pancreas-comment-sanofi-est-passe-a-cote-du-rasonque-nouveau-jackpot-de-la-cancerologie-7ZCEFSGDMRETFN6FPXTWC6BM3I/",
@@ -1810,23 +1812,25 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 9,
+     "notes": 10,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798638311,
+    "t": 1798641547,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798631963,
+   "derniere": 1798641553,
    "relais": {
-    "t": 1798631963,
+    "t": 1798641548,
     "total": 4,
-    "echec": []
+    "echec": [
+     "wss://relay.nostrmap.net"
+    ]
    }
   },
   "journalducoin": {
