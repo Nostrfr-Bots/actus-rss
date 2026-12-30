@@ -2100,10 +2100,16 @@
      "exclus": 28,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798671492,
+    "t": 1798673522,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
