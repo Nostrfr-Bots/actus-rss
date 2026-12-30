@@ -1174,6 +1174,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/tech/90418134591598/les-humains-sont-tellement-stupides-le-patron-de-lia-de-meta-sexcuse-apres-ses-propos-sur-lavenir-de-la-technologie",
    "https://www.latribune.fr/article/economie/23702841163558/paul-jorion-l-anthropologue-qui-avait-vu-venir-les-crises-est-mort",
    "https://www.latribune.fr/article/entreprises-finance/industrie/20709211527607/bornes-de-recharge-cette-nouvelle-norme-europeenne-qui-impacte-une-jeune-pousse-dans-le-nord",
    "https://www.latribune.fr/article/tech/92153990767637/vers-des-data-centers-flottants-les-start-up-misent-sur-lenergie-de-la-mer-et-du-vent",
@@ -2115,21 +2116,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 2,
-     "exclus": 0,
+     "notes": 3,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798626917,
+    "t": 1798629480,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798624451,
+   "derniere": 1798629482,
    "relais": {
-    "t": 1798624450,
+    "t": 1798629481,
     "total": 4,
     "echec": []
    }
@@ -2400,6 +2401,8 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/tech/90418134591598/les-humains-sont-tellement-stupides-le-patron-de-lia-de-meta-sexcuse-apres-ses-propos-sur-lavenir-de-la-technologie",
+  "https://air-cosmos.latribune.fr/article/aviation-civile/aeroports-et-controle-aerien/27234655168623/les-etats-unis-assouplissent-l-acces-a-l-espace-aerien-cubain-pour-les-compagnies-americaines-mais-les-survols-restent-tres-limites",
   "https://www.latribune.fr/article/economie/23702841163558/paul-jorion-l-anthropologue-qui-avait-vu-venir-les-crises-est-mort",
   "https://www.latribune.fr/article/entreprises-finance/industrie/20709211527607/bornes-de-recharge-cette-nouvelle-norme-europeenne-qui-impacte-une-jeune-pousse-dans-le-nord",
   "https://www.latribune.fr/article/tech/92153990767637/vers-des-data-centers-flottants-les-start-up-misent-sur-lenergie-de-la-mer-et-du-vent",

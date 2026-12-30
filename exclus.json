@@ -2277,6 +2277,14 @@
  ],
  "latribune": [
   {
+   "t": 1798629481,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "Les États-Unis assouplissent l’accès à l’espace aérien cubain pour les compagnies américaines, mais les survols restent très limités",
+   "lien": "https://air-cosmos.latribune.fr/article/aviation-civile/aeroports-et-controle-aerien/27234655168623/les-etats-unis-assouplissent-l-acces-a-l-espace-aerien-cubain-pour-les-compagnies-americaines-mais-les-survols-restent-tres-limites",
+   "motif": "filtre",
+   "regle": "latribune url: air-cosmos.latribune.fr/"
+  },
+  {
    "t": 1798563600,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "OPINION. « 2027, le carrefour des ambitions ou de la disparition de l’Europe politique », par Sébastien Boussois, docteur en sciences politiques",
