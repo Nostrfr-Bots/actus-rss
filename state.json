@@ -644,6 +644,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261230-etats-unis-californie-attend-essuyer-violentes-tempetes-neige-vents-pluies-el-nino-meteo-los-angeles",
    "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
    "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
    "https://www.france24.com/fr/am%C3%A9riques/20261229-cuba-les-%C3%A9tats-unis-se-retrouvent-isol%C3%A9s-devant-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu",
@@ -1253,6 +1254,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "9985356c-0401-11f2-b783-e32b7bc07cbb",
   "64b1953a-03fa-11f2-9932-89bee3dfb9ff",
   "839731ea-03ea-11f2-b2f7-6dbc170de0f3",
   "e25ec8e4-03d8-11f2-9001-91f3ff460d0f",
@@ -1931,21 +1933,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 3,
+     "notes": 4,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798600870,
+    "t": 1798604339,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798597774,
+   "derniere": 1798604340,
    "relais": {
-    "t": 1798597774,
+    "t": 1798604340,
     "total": 4,
     "echec": []
    }
