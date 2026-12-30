@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798658846,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "🔴 L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
+   "lien": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel",
+   "motif": "filtre",
+   "regle": "france24 titre: 🔴"
+  },
+  {
    "t": 1798652930,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Ukraine : dernière phase du plus grand échange de prisonniers avec la Russie",
@@ -1759,38 +1767,6 @@
    "lien": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
    "motif": "doublon",
    "regle": ""
-  },
-  {
-   "t": 1798053789,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "TCHAD : la protection des enfants reste un défi majeur",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798053789,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Malawi : les mines artisanales, nouvel espoir de l'économie",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-malawi-les-mines-artisanales-nouvel-espoir-de-l-%C3%A9conomie",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798053789,
-   "flux": "https://www.france24.com/fr/info-en-continu/rss",
-   "titre": "TCHAD : la protection des enfants reste un défi majeur",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798053789,
-   "flux": "https://www.france24.com/fr/info-en-continu/rss",
-   "titre": "Malawi : les mines artisanales, nouvel espoir de l'économie",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-malawi-les-mines-artisanales-nouvel-espoir-de-l-%C3%A9conomie",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
   }
  ],
  "20minutes": [

@@ -692,6 +692,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel",
    "https://www.france24.com/fr/europe/20261230-allemagne-apr%C3%A8s-effondrement-immeuble-mandat-arr%C3%AAt-%C3%A9mis-contre-r%C3%A9sident",
    "https://www.france24.com/fr/afrique/20261230-comment-campagne-d%C3%A9sinformation-vis%C3%A9-france-apr%C3%A8s-attaque-boko-haram-tchad",
    "https://www.france24.com/fr/am%C3%A9riques/20261230-frappes-cuba-mar-a-lago-trump-obtient-soutien-mitig%C3%A9-ses-alli%C3%A9s-am%C3%A9rique-latine",
@@ -1354,6 +1355,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "17836a14-0480-11f2-ba9c-9f8a60b0731e",
+  "6d1b3902-0480-11f2-bef3-efd93c475b69",
   "ea149008-0475-11f2-a1da-85e28f2c7210",
   "d95165c0-046b-11f2-8a97-210a6de402d0",
   "726e604e-045a-11f2-b48f-0946c4db8477",
@@ -2069,21 +2072,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 19,
-     "exclus": 24,
+     "notes": 20,
+     "exclus": 25,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798655123,
+    "t": 1798658846,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798655124,
+   "derniere": 1798658848,
    "relais": {
-    "t": 1798655125,
+    "t": 1798658847,
     "total": 4,
     "echec": []
    }
