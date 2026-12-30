@@ -660,6 +660,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
+   "https://www.france24.com/fr/am%C3%A9riques/20261230-%C3%A0-miami-une-diaspora-cubaine-tiraill%C3%A9e-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-la-havane",
    "https://www.france24.com/fr/afrique/20261230-aspergee-essence-rdc-agressions-soignants-ebola-hausse",
    "https://www.france24.com/fr/%C3%A9co-tech/20261230-des-secrets-de-l-ia-de-google-d%C3%A9rob%C3%A9s-l-ampleur-du-vol-inconnue",
    "https://www.france24.com/fr/europe/20261230-caf%C3%A9-soja-cacao-l-ue-durcit-les-r%C3%A8gles-contre-les-produits-issus-de-terres-d%C3%A9bois%C3%A9es",
@@ -1284,6 +1286,10 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "2580d6e8-0439-11f2-a519-c107e15bd050",
+  "33e9114c-042e-11f2-a962-23188fa19127",
+  "f38e5320-043a-11f2-87f9-812bf35d3573",
+  "d1214248-043a-11f2-b11d-3d4600c44cdb",
   "bdf9941c-02c4-11f2-887d-813609449a3c",
   "d1406dec-0428-11f2-9690-2d342607015c",
   "5c8f4c2e-0424-11f2-bda4-bf3a76b6dea0",
@@ -1971,21 +1977,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 8,
-     "exclus": 7,
+     "notes": 10,
+     "exclus": 9,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798624416,
+    "t": 1798626861,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798624417,
+   "derniere": 1798626862,
    "relais": {
-    "t": 1798624417,
+    "t": 1798626863,
     "total": 4,
     "echec": []
    }

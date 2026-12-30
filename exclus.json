@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798626861,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Guerre en Ukraine : Kiev attaquée quelques heures avant la trêve de nouvel an",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798626861,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-%C3%A0-l-onu-les-%C3%A9tats-unis-exhort%C3%A9s-%C3%A0-s-abstenir-de-toute-nouvelle-attaque",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798618753,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Le PSG prêt à passer à l’action pour recruter le Turc Kenan Yildiz",
