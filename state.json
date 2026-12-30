@@ -18,6 +18,8 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/europe/a-cuba-nous-ne-verrons-pas-une-revolution-de-velours-par-lancien-ambassadeur-marek-magierowski-WLITGE6FLJFCRAYXIUY5MNJFFA/",
+  "https://www.lexpress.fr/monde/europe/drones-missile-russe-la-finlande-renforce-la-surveillance-de-son-espace-aerien-NDL6OFWOD5DWPFTQKTCOANK7PQ/",
   "https://www.lexpress.fr/sciences-sante/cancer-du-pancreas-comment-sanofi-est-passe-a-cote-du-rasonque-nouveau-jackpot-de-la-cancerologie-7ZCEFSGDMRETFN6FPXTWC6BM3I/",
   "https://www.lexpress.fr/environnement/cacao-cafe-bois-lunion-europeenne-bannit-les-produits-issus-de-la-deforestation-5MFEFORPFBDYXP3EISITR4VRNE/",
   "https://www.lexpress.fr/politique/antisemitisme-irresponsable-et-irresponsabilite-antisemite-par-jean-marc-fedida-4476EYDOJVGWDIY7QWUQIF72OA/",
@@ -1068,6 +1070,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/europe/a-cuba-nous-ne-verrons-pas-une-revolution-de-velours-par-lancien-ambassadeur-marek-magierowski-WLITGE6FLJFCRAYXIUY5MNJFFA/",
+   "https://www.lexpress.fr/monde/europe/drones-missile-russe-la-finlande-renforce-la-surveillance-de-son-espace-aerien-NDL6OFWOD5DWPFTQKTCOANK7PQ/",
    "https://www.lexpress.fr/sciences-sante/cancer-du-pancreas-comment-sanofi-est-passe-a-cote-du-rasonque-nouveau-jackpot-de-la-cancerologie-7ZCEFSGDMRETFN6FPXTWC6BM3I/",
    "https://www.lexpress.fr/environnement/cacao-cafe-bois-lunion-europeenne-bannit-les-produits-issus-de-la-deforestation-5MFEFORPFBDYXP3EISITR4VRNE/",
    "https://www.lexpress.fr/politique/antisemitisme-irresponsable-et-irresponsabilite-antisemite-par-jean-marc-fedida-4476EYDOJVGWDIY7QWUQIF72OA/",
@@ -1783,21 +1787,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 7,
+     "notes": 9,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798629441,
+    "t": 1798631961,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798629445,
+   "derniere": 1798631963,
    "relais": {
-    "t": 1798629442,
+    "t": 1798631963,
     "total": 4,
     "echec": []
    }
