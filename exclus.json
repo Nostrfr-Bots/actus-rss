@@ -1,6 +1,30 @@
 {
  "france24": [
   {
+   "t": 1798634871,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Trump, au côté d'alliés d'Amérique latine, promet de \"libérer\" Cuba",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798634871,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Présidentielle 2027 : les candidats à la recherche des 500 parrainages",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-pr%C3%A9sidentielle-2027-les-candidats-%C3%A0-la-recherche-des-500-parrainages",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798634871,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Frappes sur Cuba : les alliés de Donald Trump font front commun",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-alli%C3%A9s-de-donald-trump-font-front-commun",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798626861,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Guerre en Ukraine : Kiev attaquée quelques heures avant la trêve de nouvel an",

@@ -674,6 +674,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire",
    "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
    "https://www.france24.com/fr/am%C3%A9riques/20261230-%C3%A0-miami-une-diaspora-cubaine-tiraill%C3%A9e-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-la-havane",
    "https://www.france24.com/fr/afrique/20261230-aspergee-essence-rdc-agressions-soignants-ebola-hausse",
@@ -1312,6 +1313,10 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "acbcf0c4-03d5-11f2-b5d9-5342e578da5a",
+  "3823bd18-043b-11f2-a679-d10c5dfb9b59",
+  "c20101c0-0441-11f2-8f21-517df874803c",
+  "1033415a-0447-11f2-a96d-899d1ed3c2b3",
   "2580d6e8-0439-11f2-a519-c107e15bd050",
   "33e9114c-042e-11f2-a962-23188fa19127",
   "f38e5320-043a-11f2-87f9-812bf35d3573",
@@ -2003,26 +2008,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 10,
-     "exclus": 9,
+     "notes": 11,
+     "exclus": 12,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798631945,
+    "t": 1798634871,
     "cle_manquante": false,
-    "flux_erreur": [
-     {
-      "url": "https://www.france24.com/fr/rss",
-      "raison": "réponse HTTP 403, erreur : <unknown>:10:2: mismatched tag"
-     }
-    ],
+    "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798626862,
+   "derniere": 1798634872,
    "relais": {
-    "t": 1798626863,
+    "t": 1798634872,
     "total": 4,
     "echec": []
    }
