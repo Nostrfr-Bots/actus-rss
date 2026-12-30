@@ -676,6 +676,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261230-russie-dit-avoir-%C3%A9chang%C3%A9-ukraine-350-prisonniers-guerre-chaque-camp",
+   "https://www.france24.com/fr/am%C3%A9riques/20261230-you-can-see-everything-elisabeth-holmes-justice-theranos",
    "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire",
    "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
    "https://www.france24.com/fr/am%C3%A9riques/20261230-%C3%A0-miami-une-diaspora-cubaine-tiraill%C3%A9e-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-la-havane",
@@ -1317,6 +1319,9 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "d47bbb8e-0459-11f2-873a-a19419942ee0",
+  "6201458c-043c-11f2-88e1-c35825e9947e",
+  "c85dbb58-0455-11f2-8e93-95dd69ecb1db",
   "653861d2-044a-11f2-8df5-67ca64eb313a",
   "59ddd4dc-0451-11f2-a327-cb84635c0738",
   "5162f002-0452-11f2-9c6d-d708e724adb2",
@@ -2015,21 +2020,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 11,
-     "exclus": 15,
+     "notes": 13,
+     "exclus": 16,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798638295,
+    "t": 1798641528,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798634872,
+   "derniere": 1798641529,
    "relais": {
-    "t": 1798634872,
+    "t": 1798641530,
     "total": 4,
     "echec": []
    }

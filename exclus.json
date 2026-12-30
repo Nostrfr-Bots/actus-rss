@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798641528,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Sénégal : Idrissa Seck veut bâtir une coalition d’opposition pour son retour en politique",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-s%C3%A9n%C3%A9gal-idrissa-seck-veut-b%C3%A2tir-une-coalition-d-opposition-pour-son-retour-en-politique",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798638295,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Frappes sur Cuba : les Cubains sont-ils toujours fidèles aux Castro ?",
