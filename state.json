@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997758
+  2997764
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -265,6 +265,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/justice/4272814-20261230-apres-liberation-erreur-narcotrafiquant-chancellerie-evoque-faits-incomprehensibles?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272760-20261230-frappes-americaines-cuba-attention-videos-detournees?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4272775-20261230-cyberattaques-lecornu-veut-accelerer-securisation-sites-etat-apres-vague-precedent?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272789-20261230-cyberattaque-pourrez-echapper-service-paiement-ligne-amendes-antai-rouvert?at_medium=display&at_campaign=149",
@@ -852,6 +853,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/justice/4272814-20261230-apres-liberation-erreur-narcotrafiquant-chancellerie-evoque-faits-incomprehensibles",
    "https://www.20minutes.fr/societe/4272760-20261230-frappes-americaines-cuba-attention-videos-detournees",
    "https://www.20minutes.fr/politique/4272775-20261230-cyberattaques-lecornu-veut-accelerer-securisation-sites-etat-apres-vague-precedent",
    "https://www.20minutes.fr/societe/4272789-20261230-cyberattaque-pourrez-echapper-service-paiement-ligne-amendes-antai-rouvert",
@@ -1997,21 +1999,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 22,
+     "notes": 23,
      "exclus": 14,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798655103,
+    "t": 1798658811,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798655109,
+   "derniere": 1798658813,
    "relais": {
-    "t": 1798655108,
+    "t": 1798658812,
     "total": 4,
     "echec": []
    }
