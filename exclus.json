@@ -1,6 +1,30 @@
 {
  "france24": [
   {
+   "t": 1798644531,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "États-Unis : de violentes tempêtes frappent la Californie de plein fouet",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-%C3%A9tats-unis-de-violentes-temp%C3%AAtes-frappent-la-californie-de-plein-fouet",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798644531,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Chine : le ski, une nouvelle passion nationale ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-chine-le-ski-une-nouvelle-passion-nationale",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798644531,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-la-crainte-de-nouvelles-frappes-am%C3%A9ricaines-assombrit-le-nouvel-an",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798641528,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Sénégal : Idrissa Seck veut bâtir une coalition d’opposition pour son retour en politique",
