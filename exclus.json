@@ -2673,6 +2673,14 @@
  ],
  "lexpress": [
   {
+   "t": 1798650374,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "\"L’éclatement de la bulle de l’IA va bouleverser les grandes fortunes\": l’avertissement de Liaquat Ahamed, spécialiste des crises financières",
+   "lien": "https://www.lexpress.fr/idees-et-debats/leclatement-de-la-bulle-de-lia-va-bouleverser-les-grandes-fortunes-lavertissement-de-liaquat-ahamed-F3GJKDYWXRDFPPVXV4RCS6KV7I/",
+   "motif": "filtre",
+   "regle": "lexpress url: /idees-et-debats/"
+  },
+  {
    "t": 1798647620,
    "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
    "titre": "\"Une possible opération de grande ampleur à Cuba en février ou en mars\" : l’analyse de l’expert militaire Robert Evan Ellis",
