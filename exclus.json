@@ -1,6 +1,30 @@
 {
  "france24": [
   {
+   "t": 1798647599,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En RDC, de jeunes danseurs font vivre le Breakdance",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-en-rdc-de-jeunes-danseurs-font-vivre-le-breakdance",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798647599,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "France : Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-france-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798647599,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Israël : le nouveau gouvernement prend ses distances avec l'extrême droite européenne",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-isra%C3%ABl-le-nouveau-gouvernement-prend-ses-distances-avec-l-extr%C3%AAme-droite-europ%C3%A9enne",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798644531,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "États-Unis : de violentes tempêtes frappent la Californie de plein fouet",

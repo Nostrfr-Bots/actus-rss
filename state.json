@@ -681,6 +681,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261230-frappe-cuba-trump-peut-appliquer-m%C3%AAme-recette-venezuela",
+   "https://www.france24.com/fr/france/20261230-des-clients-fous-le-patron-de-kering-luca-de-meo-dit-%C3%AAtre-all%C3%A9-trop-loin",
    "https://www.france24.com/fr/europe/20261230-russie-dit-avoir-%C3%A9chang%C3%A9-ukraine-350-prisonniers-guerre-chaque-camp",
    "https://www.france24.com/fr/am%C3%A9riques/20261230-you-can-see-everything-elisabeth-holmes-justice-theranos",
    "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire",
@@ -1327,6 +1329,11 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "848f5c6a-045a-11f2-9d22-9de51d88c277",
+  "34de8e4c-044c-11f2-ac33-c30307140d04",
+  "16ea3c6a-0460-11f2-8952-454424702908",
+  "4f943826-0466-11f2-905c-179f5fb6ad32",
+  "bc5f02ae-0468-11f2-a632-eb5f2d16fc86",
   "05d0083a-0454-11f2-87bf-77dca24051db",
   "018ed3b8-0455-11f2-982b-a1bf4645cc75",
   "aaf3f060-045e-11f2-b706-cf36b0ef6d09",
@@ -2033,21 +2040,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 13,
-     "exclus": 19,
+     "notes": 15,
+     "exclus": 22,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798644531,
+    "t": 1798647598,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798641529,
+   "derniere": 1798647600,
    "relais": {
-    "t": 1798641530,
+    "t": 1798647600,
     "total": 4,
     "echec": []
    }
