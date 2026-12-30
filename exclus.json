@@ -1675,6 +1675,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798631930,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Cyril Hanouna, Karine Le Marchand, Faustine Bollaert… Qui sont les personnalités TV préférées des Français",
+   "lien": "https://www.20minutes.fr/arts-stars/television/4272717-20261230-cyril-hanouna-karine-marchand-faustine-bollaert-personnalites-tv-preferees-francais",
+   "motif": "filtre",
+   "regle": "20minutes url: /arts-stars/"
+  },
+  {
    "t": 1798629392,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Toute l’info en 2 minutes : Trump évoque des discussions avec Cuba, Menconi abattu, 35 millions de piratages potentiels",
