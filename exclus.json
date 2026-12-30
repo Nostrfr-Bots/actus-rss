@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798597773,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Des canaux de discussions entre les États-Unis et Cuba",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-des-canaux-de-discussions-entre-les-%C3%A9tats-unis-et-cuba",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798586120,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Sénégal : Idrissa Seck, de retour en politique, veut former une coalition d'opposition",
