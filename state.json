@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997658
+  2997662
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -251,6 +251,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/consommation/4272674-20261230-listeria-intermarche-rappelle-lot-saumon-fume-vendu-toute-france?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4272672-20261230-etats-unis-deux-f-16-entrent-collision-arizona-pilotes-ejectent-juste-temps?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272655-20261229-cyberattaque-plus-35-millions-identifiants-proprietaires-potentiellement-voles-cadastre?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272652-20261229-attaque-contre-cuba-rivalite-entre-vance-marco-rubio-eclate-grand-jour?at_medium=display&at_campaign=149",
@@ -786,6 +788,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/consommation/4272674-20261230-listeria-intermarche-rappelle-lot-saumon-fume-vendu-toute-france",
+   "https://www.20minutes.fr/monde/etats-unis/4272672-20261230-etats-unis-deux-f-16-entrent-collision-arizona-pilotes-ejectent-juste-temps",
    "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia",
    "https://www.20minutes.fr/societe/4272655-20261229-cyberattaque-plus-35-millions-identifiants-proprietaires-potentiellement-voles-cadastre",
    "https://www.20minutes.fr/monde/etats-unis/4272652-20261229-attaque-contre-cuba-rivalite-entre-vance-marco-rubio-eclate-grand-jour",
@@ -1853,21 +1857,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 1,
+     "notes": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798594780,
+    "t": 1798597754,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798588448,
+   "derniere": 1798597756,
    "relais": {
-    "t": 1798588447,
+    "t": 1798597756,
     "total": 4,
     "echec": []
    }
