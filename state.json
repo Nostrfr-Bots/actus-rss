@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997724
+  2997730
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -260,6 +260,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4272613-20261230-frappes-cuba-pretexte-grotesque-trump-doute-menti-faire-guerre-premier?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272746-20261230-nouvel-an-conducteurs-prevoient-boire-davantage-alcool-2025-selon-enquete-prevention-routiere?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/retraite/4272701-20261230-retraite-combien-allez-perdre-abattement-fiscal-plafonne-1-000-euros?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272708-20261230-stupefiants-poitiers-usager-perdu-permis-conduire-descendant-train-cause-loi-ripost?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/faits-divers-marseille/4272739-20261230-marseille-corps-calcine-decouvert-terrain-sport-cite?at_medium=display&at_campaign=149",
@@ -827,6 +829,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4272613-20261230-frappes-cuba-pretexte-grotesque-trump-doute-menti-faire-guerre-premier",
+   "https://www.20minutes.fr/societe/4272746-20261230-nouvel-an-conducteurs-prevoient-boire-davantage-alcool-2025-selon-enquete-prevention-routiere",
    "https://www.20minutes.fr/economie/retraite/4272701-20261230-retraite-combien-allez-perdre-abattement-fiscal-plafonne-1-000-euros",
    "https://www.20minutes.fr/faits_divers/4272708-20261230-stupefiants-poitiers-usager-perdu-permis-conduire-descendant-train-cause-loi-ripost",
    "https://www.20minutes.fr/faits_divers/faits-divers-marseille/4272739-20261230-marseille-corps-calcine-decouvert-terrain-sport-cite",
@@ -1938,21 +1942,21 @@
      "max": 0
     },
     "2026-12-30": {
-     "notes": 13,
+     "notes": 15,
      "exclus": 11,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798634853,
+    "t": 1798638277,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798634856,
+   "derniere": 1798638279,
    "relais": {
-    "t": 1798634856,
+    "t": 1798638279,
     "total": 4,
     "echec": []
    }
