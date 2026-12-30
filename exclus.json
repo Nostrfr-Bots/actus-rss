@@ -1,6 +1,30 @@
 {
  "france24": [
   {
+   "t": 1798666718,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
+   "t": 1798666718,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "🔴 Début de la trêve du Nouvel An après des frappes meurtrières entre l'Ukraine et la Russie",
+   "lien": "https://www.france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res",
+   "motif": "filtre",
+   "regle": "france24 titre: 🔴"
+  },
+  {
+   "t": 1798666718,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cyberattaques : la France à la merci des pirates ?",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798658846,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "🔴 L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
@@ -1759,14 +1783,6 @@
    "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
    "motif": "filtre",
    "regle": "url: /émissions/"
-  },
-  {
-   "t": 1798060641,
-   "flux": "https://www.france24.com/fr/info-en-continu/rss",
-   "titre": "L'Assemblée générale de l'ONU nomme Catherine Pollard secrétaire générale par intérim",
-   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
-   "motif": "doublon",
-   "regle": ""
   }
  ],
  "20minutes": [
@@ -2393,14 +2409,6 @@
    "lien": "https://www.20minutes.fr/monde/ukraine/4271935-20261224-direct-guerre-ukraine-cessez-feu-respecte-nuit-treve-reste-fragile",
    "motif": "filtre",
    "regle": "20minutes url: -direct-"
-  },
-  {
-   "t": 1798060622,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "« Emily in Paris » : Avec qui doit-elle terminer la série ? On a imaginé plusieurs scénarios",
-   "lien": "https://www.20minutes.fr/arts-stars/serie/4269363-20261223-emily-in-paris-doit-terminer-serie-imagine-plusieurs-scenarios",
-   "motif": "filtre",
-   "regle": "url: /serie/"
   }
  ],
  "latribune": [
