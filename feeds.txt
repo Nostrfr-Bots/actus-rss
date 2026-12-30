@@ -22,18 +22,3 @@ https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml lexpress 📎 #actusfr 
 https://www.latribune.fr/rss/homepage latribune 📎 #actusfr #latribune categories=non
 
 https://journalducoin.com/feed/ journalducoin 📎 #actuscryptosfr #bitcoin #journalducoin categories=non
-
-https://www.bvoltaire.fr/feed/ bvoltaire categories=non
-
-https://www.ojim.fr/feed/ ojim categories=non
-
-https://contrepoints.org/feed/ contrepoints categories=non
-
-https://lincorrect.org/feed/ lincorrect categories=non
-
-https://tvl.fr/linfo-continue/feed tvlibertes categories=non
-https://tvl.fr/feed tvlibertes categories=non
-
-https://www.causeur.fr/feed causeur categories=non
-
-https://institutdeslibertes.org/feed/ institutdeslibertes categories=non
