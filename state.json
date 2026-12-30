@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997703
+  2997707
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -255,6 +255,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/sport/football/mercato/4272698-20261230-mercato-psg-lance-pepite-turque-juve-kenan-yildiz-remplacer-doue-kvara?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/cinema/4272689-20261230-porte-spiderman-marsupilami-cinema-connait-annee-record-france?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/cinema/4271175-20261230-john-turturro-voleur-grand-coeur-the-last-pickpocket-in-new-york?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/diaporama/diaporama-4272411-images-one-piece-frieren-jojo-bizarre-adventure-animes-plus-attendus-2027?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4272680-20261230-site-assemblee-nationale-inaccessible-apres-cyberattaque?at_medium=display&at_campaign=149",
@@ -1897,13 +1899,13 @@
     },
     "2026-12-30": {
      "notes": 7,
-     "exclus": 6,
+     "exclus": 8,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798621809,
+    "t": 1798624402,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []

@@ -1659,6 +1659,22 @@
  ],
  "20minutes": [
   {
+   "t": 1798624402,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Porté par « Spiderman » et « Marsupilami »… Le cinéma connaît une année record en France",
+   "lien": "https://www.20minutes.fr/arts-stars/cinema/4272689-20261230-porte-spiderman-marsupilami-cinema-connait-annee-record-france",
+   "motif": "filtre",
+   "regle": "url: /cinema/"
+  },
+  {
+   "t": 1798624402,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Mercato : Le PSG se lance sur la pépite turque de la Juve Kenan Yildiz pour remplacer Doué et Kvara",
+   "lien": "https://www.20minutes.fr/sport/football/mercato/4272698-20261230-mercato-psg-lance-pepite-turque-juve-kenan-yildiz-remplacer-doue-kvara",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
    "t": 1798621809,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "En images : « One Piece », « Frieren », « Jojo’s Bizarre adventure »… Les animés les plus attendus de 2027",
