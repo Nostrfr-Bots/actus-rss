@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798678595,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798666718,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche",
@@ -1759,30 +1767,6 @@
    "lien": "https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
    "motif": "filtre",
    "regle": "france24 url: -en-direct-"
-  },
-  {
-   "t": 1798065099,
-   "flux": "https://www.france24.com/fr/info-en-continu/rss",
-   "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
-   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
-   "motif": "doublon",
-   "regle": ""
-  },
-  {
-   "t": 1798063085,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
-   "motif": "filtre",
-   "regle": "url: /émissions/"
-  },
-  {
-   "t": 1798063085,
-   "flux": "https://www.france24.com/fr/info-en-continu/rss",
-   "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
-   "motif": "filtre",
-   "regle": "url: /émissions/"
   }
  ],
  "20minutes": [

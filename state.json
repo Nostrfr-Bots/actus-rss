@@ -700,6 +700,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
    "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel",
    "https://www.france24.com/fr/europe/20261230-allemagne-apr%C3%A8s-effondrement-immeuble-mandat-arr%C3%AAt-%C3%A9mis-contre-r%C3%A9sident",
    "https://www.france24.com/fr/afrique/20261230-comment-campagne-d%C3%A9sinformation-vis%C3%A9-france-apr%C3%A8s-attaque-boko-haram-tchad",
@@ -1372,6 +1373,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "8a6f78a6-04a8-11f2-8f82-73adebc41a24",
+  "1a339d82-049a-11f2-982b-d9c9c0fc9053",
   "31e98c4a-0493-11f2-8641-4dc91d72df1f",
   "a3545142-0495-11f2-93eb-4d6fe73c6b92",
   "7b4598e6-0495-11f2-a56c-ff20ff1aa729",
@@ -2116,21 +2119,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 0,
-     "exclus": 0,
+     "notes": 1,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798675484,
+    "t": 1798678595,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798658848,
+   "derniere": 1798678596,
    "relais": {
-    "t": 1798658847,
+    "t": 1798678596,
     "total": 4,
     "echec": []
    }
