@@ -702,6 +702,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
    "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
    "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel",
    "https://www.france24.com/fr/europe/20261230-allemagne-apr%C3%A8s-effondrement-immeuble-mandat-arr%C3%AAt-%C3%A9mis-contre-r%C3%A9sident",
@@ -1377,6 +1378,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "09c0c540-04b5-11f2-a774-6dd155c4bbdc",
   "8a6f78a6-04a8-11f2-8f82-73adebc41a24",
   "1a339d82-049a-11f2-982b-d9c9c0fc9053",
   "31e98c4a-0493-11f2-8641-4dc91d72df1f",
@@ -2123,21 +2125,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 1,
+     "notes": 2,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798682057,
+    "t": 1798684697,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798678596,
+   "derniere": 1798684699,
    "relais": {
-    "t": 1798678596,
+    "t": 1798684698,
     "total": 4,
     "echec": []
    }
