@@ -1795,6 +1795,30 @@
  ],
  "20minutes": [
   {
+   "t": 1798698104,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN DIRECT Guerre en Ukraine : Kiev bombarde la région de Lougansk, début de la trêve de Nouvel An...",
+   "lien": "https://www.20minutes.fr/monde/ukraine/4272827-20261231-direct-guerre-ukraine-kiev-bombarde-region-lougansk-debut-treve-nouvel-an",
+   "motif": "filtre",
+   "regle": "20minutes url: -direct-"
+  },
+  {
+   "t": 1798698104,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN DIRECT Nouvel An : Les derniers vœux de Macron, un important dispositif de sécurité en place...",
+   "lien": "https://www.20minutes.fr/societe/4272842-20261231-direct-nouvel-an-derniers-voeux-macron-important-dispositif-securite-place",
+   "motif": "filtre",
+   "regle": "20minutes url: -direct-"
+  },
+  {
+   "t": 1798698104,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "25 ans d’euro : votre baguette a-t-elle pris plus cher que votre salaire ?",
+   "lien": "https://www.20minutes.fr/tv/videos/4271874-20261231-25-ans-euro-baguette-pris-plus-cher-salaire",
+   "motif": "filtre",
+   "regle": "url: /vidéos/"
+  },
+  {
    "t": 1798655104,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Algérie : Le frère de Christophe Gleizes en appelle à Nasser Al-Khelaïfi pour « rendre un enfant au Parc des Princes »",

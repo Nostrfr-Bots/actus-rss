@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997824
+  2997830
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -265,6 +265,11 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272602-20261231-chaudieres-loyers-soins-timbres-change-1er-janvier-2027?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272581-20261231-nouvelle-regle-stationnement-pourrait-couter-cher-1er-janvier?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/tv/videos/4271874-20261231-25-ans-euro-baguette-pris-plus-cher-salaire?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272842-20261231-direct-nouvel-an-derniers-voeux-macron-important-dispositif-securite-place?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/ukraine/4272827-20261231-direct-guerre-ukraine-kiev-bombarde-region-lougansk-debut-treve-nouvel-an?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272829-20261231-etats-unis-partir-dimanche-trump-va-faire-face-congres-democrate-largement-hostile?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4272828-20261231-proche-macron-sabrina-roubache-ministre-enseignement-professionnel-apprentissage-demissionne?at_medium=display&at_campaign=149",
@@ -868,6 +873,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272602-20261231-chaudieres-loyers-soins-timbres-change-1er-janvier-2027",
+   "https://www.20minutes.fr/societe/4272581-20261231-nouvelle-regle-stationnement-pourrait-couter-cher-1er-janvier",
    "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran",
    "https://www.20minutes.fr/monde/etats-unis/4272829-20261231-etats-unis-partir-dimanche-trump-va-faire-face-congres-democrate-largement-hostile",
    "https://www.20minutes.fr/politique/4272828-20261231-proche-macron-sabrina-roubache-ministre-enseignement-professionnel-apprentissage-demissionne",
@@ -2057,21 +2064,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 3,
-     "exclus": 0,
+     "notes": 5,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798694810,
+    "t": 1798698104,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798684680,
+   "derniere": 1798698109,
    "relais": {
-    "t": 1798684679,
+    "t": 1798698106,
     "total": 4,
     "echec": []
    }
