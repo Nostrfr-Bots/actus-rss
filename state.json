@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997896
+  2997900
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -275,6 +275,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/ukraine/4272949-20261231-guerre-ukraine-treve-globalement-respectee-ukrainiens-redoutent-frappes?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/monde/etats-unis/4272969-20261231-etats-unis-trump-signe-loi-interdisant-vente-voitures-chinoises-pendant-15-ans?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/high-tech/4272970-20261231-cyberattaque-hacker-origine-piratage-parcoursup-assemblee-ants-cadastre?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272950-20261231-tempete-eric-rer-transiliens-ter-consequences-transports?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/4272956-20261231-cyberattaques-cartes-identite-passeports-site-france-titres-suspendu-tour?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/tempo/4272917-20261231-reveillon-comment-passer-saint-sylvestre-peu-moins-tarte-moyenne?at_medium=display&at_campaign=149",
@@ -912,6 +915,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/ukraine/4272949-20261231-guerre-ukraine-treve-globalement-respectee-ukrainiens-redoutent-frappes",
+   "https://www.20minutes.fr/monde/etats-unis/4272969-20261231-etats-unis-trump-signe-loi-interdisant-vente-voitures-chinoises-pendant-15-ans",
+   "https://www.20minutes.fr/high-tech/4272970-20261231-cyberattaque-hacker-origine-piratage-parcoursup-assemblee-ants-cadastre",
    "https://www.20minutes.fr/societe/4272950-20261231-tempete-eric-rer-transiliens-ter-consequences-transports",
    "https://www.20minutes.fr/high-tech/4272956-20261231-cyberattaques-cartes-identite-passeports-site-france-titres-suspendu-tour",
    "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen",
@@ -2164,21 +2170,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 20,
+     "notes": 23,
      "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798738005,
+    "t": 1798740595,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798738007,
+   "derniere": 1798740597,
    "relais": {
-    "t": 1798738007,
+    "t": 1798740598,
     "total": 4,
     "echec": []
    }
