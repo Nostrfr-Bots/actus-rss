@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798708970,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Retrait des Casques bleus du Sud-Liban : quelle solution après la Finul ?",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/focus/20261231-retrait-des-casques-bleus-du-sud-liban-quelle-solution-apr%C3%A8s-la-finul",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
+   "t": 1798708970,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Début de la trêve du Nouvel An entre l'Ukraine et la Russie après des frappes meurtrières",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-l-ukraine-et-la-russie-apr%C3%A8s-des-frappes-meurtri%C3%A8res",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798702821,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Premier League : Arsenal reprend le large après sa victoire à Fulham",

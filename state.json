@@ -714,6 +714,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
    "https://www.france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation",
    "https://www.france24.com/fr/%C3%A9co-tech/20261231-cyberattaques-quelques-gestes-barri%C3%A8res-r%C3%A9duire-risques-intrusion",
    "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
@@ -1404,6 +1405,9 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "9bf29cca-04f8-11f2-a0d9-db6fe9fcb481",
+  "bab4346c-04ed-11f2-820b-519e0dac959c",
+  "8ecccd8c-02e5-11f2-a4b6-493f7f6febfb",
   "965095d6-04e6-11f2-8355-4f035cf49618",
   "fe4ce394-0494-11f2-89c9-dbec827523ac",
   "56b32c82-04b8-11f2-8668-31f977ef2375",
@@ -2161,21 +2165,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 7,
-     "exclus": 6,
+     "notes": 8,
+     "exclus": 8,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798706021,
+    "t": 1798708970,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798702823,
+   "derniere": 1798708972,
    "relais": {
-    "t": 1798702824,
+    "t": 1798708971,
     "total": 4,
     "echec": []
    }
