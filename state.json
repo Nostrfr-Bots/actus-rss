@@ -18,6 +18,8 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/a-cuba-une-economie-a-bout-de-souffle-les-dirigeants-lont-aneantie-dans-leur-seul-interet-SIVDDNP6CFGCXI4ISWSRNV7APA/",
+  "https://www.lexpress.fr/societe/cetait-une-course-contre-la-montre-lexpertise-medicale-francaise-a-lepreuve-des-grands-brules-de-4EDP5TNRAJHXZJ4BCLSM43RR6I/",
   "https://www.lexpress.fr/idees-et-debats/leclatement-de-la-bulle-de-lia-va-bouleverser-les-grandes-fortunes-lavertissement-de-liaquat-ahamed-F3GJKDYWXRDFPPVXV4RCS6KV7I/",
   "https://www.lexpress.fr/monde/amerique/il-est-assoiffe-de-sang-comment-donald-trump-a-decide-de-frapper-cuba-BLSEWMPHUVF6TJUPJWR2WANPTM/",
   "https://www.lexpress.fr/idees-et-debats/une-possible-operation-de-grande-ampleur-a-cuba-en-fevrier-ou-en-mars-lanalyse-de-lexpert-militaire-BS3IWFNHBRGWRCUPN4UTVJGPPQ/",
@@ -1152,6 +1154,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/economie/a-cuba-une-economie-a-bout-de-souffle-les-dirigeants-lont-aneantie-dans-leur-seul-interet-SIVDDNP6CFGCXI4ISWSRNV7APA/",
+   "https://www.lexpress.fr/societe/cetait-une-course-contre-la-montre-lexpertise-medicale-francaise-a-lepreuve-des-grands-brules-de-4EDP5TNRAJHXZJ4BCLSM43RR6I/",
    "https://www.lexpress.fr/monde/amerique/il-est-assoiffe-de-sang-comment-donald-trump-a-decide-de-frapper-cuba-BLSEWMPHUVF6TJUPJWR2WANPTM/",
    "https://www.lexpress.fr/monde/amerique/cuba-et-etats-unis-se-rapprochent_1633652.html",
    "https://www.lexpress.fr/monde/europe/a-cuba-nous-ne-verrons-pas-une-revolution-de-velours-par-lancien-ambassadeur-marek-magierowski-WLITGE6FLJFCRAYXIUY5MNJFFA/",
@@ -1924,21 +1928,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 0,
+     "notes": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798698145,
+    "t": 1798702841,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798647621,
+   "derniere": 1798702843,
    "relais": {
-    "t": 1798647620,
+    "t": 1798702843,
     "total": 4,
     "echec": []
    }
