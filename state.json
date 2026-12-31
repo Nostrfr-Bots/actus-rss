@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/france/outre-mer-ne-pas-commettre-la-faute-strategique-du-siecle-par-manuel-valls-6GAEKCC5C5FKNPPSNOCC4HAPLI/",
   "https://www.lexpress.fr/monde/amerique/frappes-a-cuba-la-menace-directe-brandie-par-donald-trump-remise-en-cause-par-la-cia-WNPMZHXVWZHPRNTPX7PN4AF3JQ/",
   "https://www.lexpress.fr/economie/politique-economique/productivite-comment-sortir-du-jeu-a-somme-nulle-les-pistes-dantonin-bergeaud-53R2P2HNUFHMDKVX6BBUBRJFZU/",
   "https://www.lexpress.fr/politique/la-france-aura-un-budget-au-1er-janvier-une-premiere-depuis-trois-ans-L3SEC7KKIZF5PGAANPM2XNTYYI/",
@@ -1171,6 +1172,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/france/outre-mer-ne-pas-commettre-la-faute-strategique-du-siecle-par-manuel-valls-6GAEKCC5C5FKNPPSNOCC4HAPLI/",
    "https://www.lexpress.fr/monde/amerique/frappes-a-cuba-la-menace-directe-brandie-par-donald-trump-remise-en-cause-par-la-cia-WNPMZHXVWZHPRNTPX7PN4AF3JQ/",
    "https://www.lexpress.fr/economie/politique-economique/productivite-comment-sortir-du-jeu-a-somme-nulle-les-pistes-dantonin-bergeaud-53R2P2HNUFHMDKVX6BBUBRJFZU/",
    "https://www.lexpress.fr/politique/la-france-aura-un-budget-au-1er-janvier-une-premiere-depuis-trois-ans-L3SEC7KKIZF5PGAANPM2XNTYYI/",
@@ -1959,21 +1961,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 6,
+     "notes": 7,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798716854,
+    "t": 1798719429,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798716857,
+   "derniere": 1798719431,
    "relais": {
-    "t": 1798716855,
+    "t": 1798719430,
     "total": 4,
     "echec": []
    }
