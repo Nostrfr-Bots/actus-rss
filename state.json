@@ -1279,6 +1279,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/entreprises-finance/energie-environnement/1724677935133914/geothermie-enogia-poursuit-son-deploiement-au-japon-un-marche-a-l-enorme-potentiel",
    "https://www.latribune.fr/article/defense-aerospatiale/defense/35971662542239/et-un-nouveau-joli-coup-commercial-pour-le-chantier-naval-ocea-qui-vend-deux-patrouilleurs-hauturiers-au-ghana",
    "https://www.latribune.fr/article/economie/finances-publiques/28517457310696/budget-2027-les-sages-valident-le-texte-et-maintiennent-contre-toute-attente-le-tour-de-vis-fiscal-sur-les-indemnites-de-depart",
    "https://www.latribune.fr/article/tech/68673389257581/coup-de-pub-pour-le-hacker-echec-pour-letat-le-piratage-de-lassemblee-nationale-est-une-vitrine-dune-cybercriminalite-industrialisee",
@@ -2303,21 +2304,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 1,
+     "notes": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798709012,
+    "t": 1798711860,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798694883,
+   "derniere": 1798711862,
    "relais": {
-    "t": 1798694882,
+    "t": 1798711861,
     "total": 4,
     "echec": []
    }
@@ -2588,6 +2589,7 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/entreprises-finance/energie-environnement/1724677935133914/geothermie-enogia-poursuit-son-deploiement-au-japon-un-marche-a-l-enorme-potentiel",
   "https://www.latribune.fr/article/defense-aerospatiale/defense/35971662542239/et-un-nouveau-joli-coup-commercial-pour-le-chantier-naval-ocea-qui-vend-deux-patrouilleurs-hauturiers-au-ghana",
   "https://www.latribune.fr/article/economie/finances-publiques/28517457310696/budget-2027-les-sages-valident-le-texte-et-maintiennent-contre-toute-attente-le-tour-de-vis-fiscal-sur-les-indemnites-de-depart",
   "https://www.latribune.fr/article/tech/68673389257581/coup-de-pub-pour-le-hacker-echec-pour-letat-le-piratage-de-lassemblee-nationale-est-une-vitrine-dune-cybercriminalite-industrialisee",
