@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997848
+  2997853
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -269,6 +269,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272865-20261231-nouvel-an-rares-villes-francaises-feu-artifice-jeudi-soir?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4271629-20261222-incendie-crans-montana-enquete-presque-an-apres-drame?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sport/football/ligue-1/4271449-20261231-mercato-gouiri-ipswich-cherki-psg-huit-transferts-hiver-pourraient-flinguer-ligue-1?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272848-20261231-tempete-eric-six-departements-places-vigilance-orange?at_medium=display&at_campaign=149",
@@ -885,6 +886,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272865-20261231-nouvel-an-rares-villes-francaises-feu-artifice-jeudi-soir",
    "https://www.20minutes.fr/monde/4271629-20261222-incendie-crans-montana-enquete-presque-an-apres-drame",
    "https://www.20minutes.fr/societe/4272848-20261231-tempete-eric-six-departements-places-vigilance-orange",
    "https://www.20minutes.fr/societe/4272759-20261231-cyberattaques-nouveau-peut-etre-reste-seul-francais-dont-donnees-piratees",
@@ -2091,21 +2093,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 8,
+     "notes": 9,
      "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798708940,
+    "t": 1798711806,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798708941,
+   "derniere": 1798711808,
    "relais": {
-    "t": 1798708941,
+    "t": 1798711807,
     "total": 4,
     "echec": []
    }
