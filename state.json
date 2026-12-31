@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997913
+  2997916
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -275,6 +275,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/politique/4272975-20261231-voeux-emmanuel-macron-faut-retenir-derniere-allocution-president?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272972-20261231-nice-homme-hospitalise-etat-grave-apres-interpellation?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4272949-20261231-guerre-ukraine-treve-globalement-respectee-ukrainiens-redoutent-frappes?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272969-20261231-etats-unis-trump-signe-loi-interdisant-vente-voitures-chinoises-pendant-15-ans?at_medium=display&at_campaign=149",
@@ -916,6 +917,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/politique/4272975-20261231-voeux-emmanuel-macron-faut-retenir-derniere-allocution-president",
    "https://www.20minutes.fr/faits_divers/4272972-20261231-nice-homme-hospitalise-etat-grave-apres-interpellation",
    "https://www.20minutes.fr/monde/ukraine/4272949-20261231-guerre-ukraine-treve-globalement-respectee-ukrainiens-redoutent-frappes",
    "https://www.20minutes.fr/monde/etats-unis/4272969-20261231-etats-unis-trump-signe-loi-interdisant-vente-voitures-chinoises-pendant-15-ans",
@@ -2174,21 +2176,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 24,
+     "notes": 25,
      "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798747821,
+    "t": 1798750040,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798745436,
+   "derniere": 1798750042,
    "relais": {
-    "t": 1798745436,
+    "t": 1798750041,
     "total": 4,
     "echec": []
    }
