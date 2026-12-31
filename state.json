@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997891
+  2997896
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -275,6 +275,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272950-20261231-tempete-eric-rer-transiliens-ter-consequences-transports?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/high-tech/4272956-20261231-cyberattaques-cartes-identite-passeports-site-france-titres-suspendu-tour?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/tempo/4272917-20261231-reveillon-comment-passer-saint-sylvestre-peu-moins-tarte-moyenne?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/diaporama/diaporama-4270284-images-pokemon-god-of-war-fable-annee-2027-annonce-riche-jeux-video?at_medium=display&at_campaign=149",
@@ -910,6 +912,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272950-20261231-tempete-eric-rer-transiliens-ter-consequences-transports",
+   "https://www.20minutes.fr/high-tech/4272956-20261231-cyberattaques-cartes-identite-passeports-site-france-titres-suspendu-tour",
    "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen",
    "https://www.20minutes.fr/economie/4272880-20261231-budget-2027-double-peine-chomeurs-davantage-taxes-indemnites-licenciement",
    "https://www.20minutes.fr/societe/4272947-20261231-strasbourg-homme-interpelle-apres-avoir-crie-allahou-akbar-cathedrale",
@@ -2159,21 +2163,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 18,
+     "notes": 20,
      "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798734899,
+    "t": 1798738005,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798732383,
+   "derniere": 1798738007,
    "relais": {
-    "t": 1798732382,
+    "t": 1798738007,
     "total": 4,
     "echec": []
    }
