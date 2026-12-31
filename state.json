@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997830
+  2997838
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -265,6 +265,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272848-20261231-tempete-eric-six-departements-places-vigilance-orange?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272759-20261231-cyberattaques-nouveau-peut-etre-reste-seul-francais-dont-donnees-piratees?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272602-20261231-chaudieres-loyers-soins-timbres-change-1er-janvier-2027?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272581-20261231-nouvelle-regle-stationnement-pourrait-couter-cher-1er-janvier?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/tv/videos/4271874-20261231-25-ans-euro-baguette-pris-plus-cher-salaire?at_medium=display&at_campaign=149",
@@ -873,6 +875,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272848-20261231-tempete-eric-six-departements-places-vigilance-orange",
+   "https://www.20minutes.fr/societe/4272759-20261231-cyberattaques-nouveau-peut-etre-reste-seul-francais-dont-donnees-piratees",
    "https://www.20minutes.fr/societe/4272602-20261231-chaudieres-loyers-soins-timbres-change-1er-janvier-2027",
    "https://www.20minutes.fr/societe/4272581-20261231-nouvelle-regle-stationnement-pourrait-couter-cher-1er-janvier",
    "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran",
@@ -2064,21 +2068,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 5,
+     "notes": 7,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798698104,
+    "t": 1798702806,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798698109,
+   "derniere": 1798702808,
    "relais": {
-    "t": 1798698106,
+    "t": 1798702808,
     "total": 4,
     "echec": []
    }
