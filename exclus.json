@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798756445,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798745449,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "🔴 En direct : Emmanuel Macron présente ses derniers vœux du Nouvel An avant la fin de son mandat",
@@ -1751,22 +1759,6 @@
    "lien": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
    "motif": "filtre",
    "regle": "france24 url: -en-direct-"
-  },
-  {
-   "t": 1798151147,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
-   "motif": "filtre",
-   "regle": "url: /émissions/"
-  },
-  {
-   "t": 1798141894,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Des célébrations de Noël plus festives à Bethléem",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-des-c%C3%A9l%C3%A9brations-de-no%C3%ABl-plus-festives-%C3%A0-bethl%C3%A9em",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
   }
  ],
  "20minutes": [

@@ -744,6 +744,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
    "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
    "https://www.france24.com/fr/%C3%A9co-tech/20261231-quel-point-vol-mod%C3%A8les-ia-google-dangereux",
    "https://www.france24.com/fr/france/20261231-temp%C3%AAte-eric-56-d%C3%A9partements-en-vigilance-orange-les-transports-perturb%C3%A9s",
@@ -1472,6 +1473,8 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "930b7bac-0563-11f2-9119-47e7404f7580",
+  "05f5cb86-055f-11f2-9805-fb16272a08b9",
   "67c2e044-055d-11f2-badc-4f5f7d5f51f9",
   "d74e4c80-0546-11f2-8912-7d9db1c398d0",
   "b799d10a-0543-11f2-bb05-1f070475bc20",
@@ -1969,9 +1972,7 @@
   "e706354e-fd52-11f1-99dd-fdfcfaa21520",
   "0f6d37de-fd4f-11f1-afa6-0999a905a062",
   "c201c2b0-fd50-11f1-8414-c3e509e20c1b",
-  "132ffed8-fd4f-11f1-8708-477c282355e2",
-  "1ede4e0a-fd46-11f1-997b-452b37426b49",
-  "9ac48a52-fd46-11f1-9177-ffb91849a713"
+  "132ffed8-fd4f-11f1-8708-477c282355e2"
  ],
  "_activite": {
   "lexpress": {
@@ -2259,21 +2260,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 15,
-     "exclus": 29,
+     "notes": 16,
+     "exclus": 30,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798754358,
+    "t": 1798756445,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798752254,
+   "derniere": 1798756446,
    "relais": {
-    "t": 1798752253,
+    "t": 1798756446,
     "total": 4,
     "echec": []
    }
