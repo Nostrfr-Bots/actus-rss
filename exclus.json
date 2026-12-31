@@ -2301,6 +2301,14 @@
  ],
  "latribune": [
   {
+   "t": 1798732445,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "Un essai nucléaire chinois révélé par l'IA sur des clichés de la mission Apollo 8",
+   "lien": "https://air-cosmos.latribune.fr/article/espace/15769855563790/un-essai-nucleaire-chinois-revele-par-lia-sur-des-cliches-de-la-mission-apollo-8",
+   "motif": "filtre",
+   "regle": "latribune url: air-cosmos.latribune.fr/"
+  },
+  {
    "t": 1798641567,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "OPINION. « Et si la percée de David Lisnard redessinait l’Assemblée nationale ? », par Clara Sabban, fondatrice de Clara Décode",
