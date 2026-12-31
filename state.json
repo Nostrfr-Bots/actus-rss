@@ -730,6 +730,9 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/%C3%A9co-tech/20261231-quel-point-vol-mod%C3%A8les-ia-google-dangereux",
+   "https://www.france24.com/fr/france/20261231-temp%C3%AAte-eric-56-d%C3%A9partements-en-vigilance-orange-les-transports-perturb%C3%A9s",
+   "https://www.france24.com/fr/france/20261231-saint-sylvestre-un-dispositif-de-s%C3%A9curit%C3%A9-cons%C3%A9quent-avec-93-000-policiers-et-gendarmes-mobilis%C3%A9s",
    "https://www.france24.com/fr/moyen-orient/20261231-finul-liban-bilan-mandat-israel-casques-bleus-maintien-paix-onu",
    "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
    "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
@@ -1440,6 +1443,11 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "1afeb1de-0521-11f2-97e2-0d96651738e8",
+  "f32e61ac-050e-11f2-aa70-e980778030a6",
+  "86b30000-04f5-11f2-996c-6b31f5dacf4c",
+  "845e8316-0526-11f2-9e55-613f84960e9e",
+  "e78484c2-0526-11f2-afac-91a2e9aaccf6",
   "4cc45982-04f7-11f2-9eb4-57619d2c84ff",
   "92e9c188-051d-11f2-b967-5fdcdfdbbe33",
   "fa1a7068-fae7-11f1-831f-d148884935a7",
@@ -2215,21 +2223,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 11,
-     "exclus": 20,
+     "notes": 14,
+     "exclus": 22,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798726711,
+    "t": 1798729745,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798726712,
+   "derniere": 1798729749,
    "relais": {
-    "t": 1798726712,
+    "t": 1798729748,
     "total": 4,
     "echec": []
    }

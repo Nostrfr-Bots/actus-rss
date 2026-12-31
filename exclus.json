@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798729746,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Rétrospective 2026 : les événements qui ont fait l'actualité",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-r%C3%A9trospective-2026-les-%C3%A9v%C3%A9nements-qui-ont-fait-l-actualit%C3%A9",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798729746,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cuba : après les frappes, les inquiétudes des habitants",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-cuba-apr%C3%A8s-les-frappes-les-inqui%C3%A9tudes-des-habitants",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798726711,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Le paradoxe des femmes d'extrême droite",
@@ -1767,22 +1783,6 @@
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-d%C3%A9tresse-des-palestiniens-%C3%A0-gaza-submerg%C3%A9s-par-les-intemp%C3%A9ries",
    "motif": "filtre",
    "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798122915,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Présidentielle française avancée d'une semaine, des réactions mitigées",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-pr%C3%A9sidentielle-fran%C3%A7aise-avanc%C3%A9e-d-une-semaine-des-r%C3%A9actions-mitig%C3%A9es",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798122915,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Le cessez-le-feu de Noël en place entre la Russie et l'Ukraine",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-cessez-le-feu-de-no%C3%ABl-en-place-entre-la-russie-et-l-ukraine",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
   }
  ],
  "20minutes": [
@@ -2337,22 +2337,6 @@
    "lien": "https://www.20minutes.fr/arts-stars/insolite/4272024-20261224-pere-noel-tournee-cadeaux-sites-suivre-direct",
    "motif": "filtre",
    "regle": "20minutes url: /arts-stars/"
-  },
-  {
-   "t": 1798122886,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "Jeux de carte, cahier de vacances, jeux vidéos...Comment les candidats à la présidentielle essaient de s'emparer de Noël",
-   "lien": "https://www.20minutes.fr/tv/videos/4271990-20261224-jeux-carte-cahier-vacances-jeux-videos-comment-candidats-presidentielle-essaient-emparer-noel",
-   "motif": "filtre",
-   "regle": "url: /vidéos/"
-  },
-  {
-   "t": 1798122886,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "« La magie m’a sauvé », confie Kader Bueno, le grand gagnant de « La France a un incroyable talent » sur M6",
-   "lien": "https://www.20minutes.fr/arts-stars/television/4271973-20261224-magie-sauve-confie-kader-bueno-grand-gagnant-france-incroyable-talent-m6",
-   "motif": "filtre",
-   "regle": "20minutes url: /arts-stars/"
   }
  ],
  "latribune": [
@@ -2531,14 +2515,6 @@
    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/56473170795284/j-ai-decouvert-les-legumes-a-20-ans-comment-jimmy-gressier-champion-du-monde-du-10-000-metres-concilie-performance-et-plaisir",
    "motif": "filtre",
    "regle": "url: /sports/"
-  },
-  {
-   "t": 1798122944,
-   "flux": "https://www.latribune.fr/rss/homepage",
-   "titre": "« Les bonnes manières », « Mon amour », « Joyeux Noël, Chien pourri »… Notre sélection de livres qui ramènent en enfance",
-   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/livres/53565025301146/les-bonnes-manieres-mon-amour-joyeux-noel-chien-pourri-notre-selection-de-livres-qui-ramenent-en-enfance",
-   "motif": "filtre",
-   "regle": "url: /livres/"
   }
  ],
  "bvoltaire": [
