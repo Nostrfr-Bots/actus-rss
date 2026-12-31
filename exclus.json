@@ -1,6 +1,38 @@
 {
  "france24": [
   {
+   "t": 1798714424,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En Bulgarie, la bataille pour les archives de la police secrète communiste",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
+   "t": 1798714424,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Drame de Crans-Montana : des survivants toujours hantés par cette nuit",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-drame-de-crans-montana-des-survivants-toujours-hant%C3%A9s-par-cette-nuit",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798714424,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Liban : le mandat de la Finul arrive à son terme",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-liban-le-mandat-de-la-finul-arrive-%C3%A0-son-terme-1",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798714424,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-turquie-un-autocar-de-tourisme-chute-dans-un-ravin-23-morts",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798711825,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Guerre en Ukraine : début de la trêve sous médiation américaine",
@@ -1743,46 +1775,6 @@
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-sommet-de-l-aes-la-tentative-de-rapprochement-de-pays-europ%C3%A9ens-critiqu%C3%A9e",
    "motif": "filtre",
    "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798108408,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798108408,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Début de la trêve de 48 heures pour Noël entre la Russie et l'Ukraine",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798108408,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Bethléem : la ville sainte de Cisjordanie désertée par les pèlerins",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-bethl%C3%A9em-la-ville-sainte-de-cisjordanie-d%C3%A9sert%C3%A9e-par-les-p%C3%A8lerins",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798108408,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "El Niño : un état de \"catastrophe climatique\" après inondations et tempête",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-el-ni%C3%B1o-un-%C3%A9tat-de-catastrophe-climatique-apr%C3%A8s-inondations-et-temp%C3%AAte",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798108408,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "2026, année faste pour le cinéma: 165 millions d'entrées recensées en France",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-2026-ann%C3%A9e-faste-pour-le-cin%C3%A9ma-165-millions-d-entr%C3%A9es-recens%C3%A9es-en-france",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
   }
  ],
  "20minutes": [
@@ -2385,30 +2377,6 @@
    "lien": "https://www.20minutes.fr/arts-stars/serie/4271955-20261224-ouverts-idee-lily-collins-tease-deja-suite-serie-emily-in-paris",
    "motif": "filtre",
    "regle": "url: /serie/"
-  },
-  {
-   "t": 1798108392,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "« C’est un film pour les adultes, non ? »… « Le père Noël est une ordure » fait-il toujours autant rire les ados ?",
-   "lien": "https://www.20minutes.fr/arts-stars/cinema/4271030-20261224-film-adultes-non-pere-noel-ordure-fait-toujours-autant-rire-ados",
-   "motif": "filtre",
-   "regle": "url: /cinema/"
-  },
-  {
-   "t": 1798108392,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "Les jeux vidéo qui rassemblent les familles à Noël… ou les détruisent",
-   "lien": "https://www.20minutes.fr/gaming/jeux_video/4270214-20261224-jeux-video-rassemblent-familles-noel-detruisent",
-   "motif": "filtre",
-   "regle": "20minutes url: /gaming/"
-  },
-  {
-   "t": 1798108392,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "En République tchèque, cette tradition de Noël insolite pourrait prédire votre avenir amoureux",
-   "lien": "https://www.20minutes.fr/tempo/4267667-20261224-republique-tcheque-tradition-noel-insolite-pourrait-predire-avenir-amoureux",
-   "motif": "filtre",
-   "regle": "20minutes url: /tempo/"
   }
  ],
  "latribune": [
