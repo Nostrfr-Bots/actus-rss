@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997887
+  2997891
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -274,6 +274,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/tempo/4272917-20261231-reveillon-comment-passer-saint-sylvestre-peu-moins-tarte-moyenne?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/diaporama/diaporama-4270284-images-pokemon-god-of-war-fable-annee-2027-annonce-riche-jeux-video?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/4272880-20261231-budget-2027-double-peine-chomeurs-davantage-taxes-indemnites-licenciement?at_medium=display&at_campaign=149",
@@ -2152,13 +2153,13 @@
     },
     "2026-12-31": {
      "notes": 18,
-     "exclus": 6,
+     "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798732381,
+    "t": 1798734899,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
