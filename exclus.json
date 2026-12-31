@@ -1,6 +1,46 @@
 {
  "france24": [
   {
+   "t": 1798734913,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Les événements qui ont marqué l’actualité en 2026",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-les-%C3%A9v%C3%A9nements-qui-ont-marqu%C3%A9-l-actualit%C3%A9-en-2026",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798734913,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "2027 ! Les premières festivités en Australie et Nouvelle-Zélande",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-2027-les-premi%C3%A8res-festivit%C3%A9s-en-australie-et-nouvelle-z%C3%A9lande",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798734913,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Sénégal : une jeune pâtissière met en valeur les produits locaux",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-s%C3%A9n%C3%A9gal-une-jeune-p%C3%A2tissi%C3%A8re-met-en-valeur-les-produits-locaux",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798734913,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Edwin Yansané dévoile les secrets du chocolat chez Edwart",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-edwin-yansan%C3%A9-d%C3%A9voile-les-secrets-du-chocolat-chez-edwart",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798734913,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Inde : au moins 65 morts dans une avalanche dans le Cachemire",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-inde-au-moins-65-morts-dans-une-avalanche-dans-le-cachemire",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798729746,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Rétrospective 2026 : les événements qui ont fait l'actualité",
