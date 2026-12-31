@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/politique-economique/productivite-comment-sortir-du-jeu-a-somme-nulle-les-pistes-dantonin-bergeaud-53R2P2HNUFHMDKVX6BBUBRJFZU/",
   "https://www.lexpress.fr/politique/la-france-aura-un-budget-au-1er-janvier-une-premiere-depuis-trois-ans-L3SEC7KKIZF5PGAANPM2XNTYYI/",
   "https://www.lexpress.fr/economie/high-tech/data-centers-les-gigawatts-francais-suscitent-des-convoitises-3EOFXT2OEFFEFHBCII7KKK6JBM/",
   "https://www.lexpress.fr/economie/a-cuba-une-economie-a-bout-de-souffle-les-dirigeants-lont-aneantie-dans-leur-seul-interet-SIVDDNP6CFGCXI4ISWSRNV7APA/",
@@ -1162,6 +1163,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/economie/politique-economique/productivite-comment-sortir-du-jeu-a-somme-nulle-les-pistes-dantonin-bergeaud-53R2P2HNUFHMDKVX6BBUBRJFZU/",
    "https://www.lexpress.fr/politique/la-france-aura-un-budget-au-1er-janvier-une-premiere-depuis-trois-ans-L3SEC7KKIZF5PGAANPM2XNTYYI/",
    "https://www.lexpress.fr/economie/high-tech/data-centers-les-gigawatts-francais-suscitent-des-convoitises-3EOFXT2OEFFEFHBCII7KKK6JBM/",
    "https://www.lexpress.fr/economie/a-cuba-une-economie-a-bout-de-souffle-les-dirigeants-lont-aneantie-dans-leur-seul-interet-SIVDDNP6CFGCXI4ISWSRNV7APA/",
@@ -1943,21 +1945,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 4,
+     "notes": 5,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798708992,
+    "t": 1798711841,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798708996,
+   "derniere": 1798711843,
    "relais": {
-    "t": 1798708993,
+    "t": 1798711842,
     "total": 4,
     "echec": []
    }
