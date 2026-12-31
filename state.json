@@ -742,6 +742,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
    "https://www.france24.com/fr/%C3%A9co-tech/20261231-quel-point-vol-mod%C3%A8les-ia-google-dangereux",
    "https://www.france24.com/fr/france/20261231-temp%C3%AAte-eric-56-d%C3%A9partements-en-vigilance-orange-les-transports-perturb%C3%A9s",
    "https://www.france24.com/fr/france/20261231-saint-sylvestre-un-dispositif-de-s%C3%A9curit%C3%A9-cons%C3%A9quent-avec-93-000-policiers-et-gendarmes-mobilis%C3%A9s",
@@ -1467,6 +1468,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "67c2e044-055d-11f2-badc-4f5f7d5f51f9",
   "d74e4c80-0546-11f2-8912-7d9db1c398d0",
   "b799d10a-0543-11f2-bb05-1f070475bc20",
   "28656e88-052d-11f2-a8b2-f98cd9c88ee5",
@@ -1965,8 +1967,7 @@
   "c201c2b0-fd50-11f1-8414-c3e509e20c1b",
   "132ffed8-fd4f-11f1-8708-477c282355e2",
   "1ede4e0a-fd46-11f1-997b-452b37426b49",
-  "9ac48a52-fd46-11f1-9177-ffb91849a713",
-  "d7a060dc-fd45-11f1-99b7-61f3614a453c"
+  "9ac48a52-fd46-11f1-9177-ffb91849a713"
  ],
  "_activite": {
   "lexpress": {
@@ -2254,21 +2255,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 14,
+     "notes": 15,
      "exclus": 29,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798750055,
+    "t": 1798752252,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798729749,
+   "derniere": 1798752254,
    "relais": {
-    "t": 1798729748,
+    "t": 1798752253,
     "total": 4,
     "echec": []
    }
