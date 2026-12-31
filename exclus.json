@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798702821,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Premier League : Arsenal reprend le large après sa victoire à Fulham",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261231-premier-league-arsenal-reprend-le-large-apr%C3%A8s-sa-victoire-%C3%A0-fulham",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
+   "t": 1798702821,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798691308,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Nouvelle frappe au Liban, \"une continuité de la politique de Benjamin Netanyahu\"",
@@ -1783,14 +1799,6 @@
    "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261224-cristiano-ronaldo-encore-un-peu-plus-pr%C3%A8s-des-1-000-buts-en-carri%C3%A8re",
    "motif": "filtre",
    "regle": "url: /émissions/"
-  },
-  {
-   "t": 1798095376,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "En direct : un gouverneur russe fait état d'une frappe ukrainienne meurtrière, trêve de Noël en vigueur",
-   "lien": "https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
-   "motif": "filtre",
-   "regle": "france24 url: -en-direct-"
   }
  ],
  "20minutes": [
@@ -2417,30 +2425,6 @@
    "lien": "https://www.20minutes.fr/arts-stars/serie/4271455-20261224-emily-in-paris-final-prouve-encore-fois-sylvie-veritable-star-serie",
    "motif": "filtre",
    "regle": "url: /serie/"
-  },
-  {
-   "t": 1798095360,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "En images : Que proposent les candidats à l’élection présidentielle pour les Outre-mer ?",
-   "lien": "https://www.20minutes.fr/diaporama/diaporama-4271364-images-proposent-candidats-election-presidentielle-outre-mer",
-   "motif": "filtre",
-   "regle": "url: /diaporama/"
-  },
-  {
-   "t": 1798095360,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "EN DIRECT Présidentielle 2027 : Les deux tours auront lieu les 11 et 25 avril, grosse colère de LFI et des Ecologistes…",
-   "lien": "https://www.20minutes.fr/politique/4271934-20261224-direct-presidentielle-2027-deux-tours-lieu-11-25-avril-grosse-colere-lfi-ecologistes",
-   "motif": "filtre",
-   "regle": "20minutes url: -direct-"
-  },
-  {
-   "t": 1798095360,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "EN DIRECT Guerre en Ukraine : Le cessez-le-feu respecté cette nuit, la trêve reste fragile…",
-   "lien": "https://www.20minutes.fr/monde/ukraine/4271935-20261224-direct-guerre-ukraine-cessez-feu-respecte-nuit-treve-reste-fragile",
-   "motif": "filtre",
-   "regle": "20minutes url: -direct-"
   }
  ],
  "latribune": [

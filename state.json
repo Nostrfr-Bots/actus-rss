@@ -709,6 +709,9 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation",
+   "https://www.france24.com/fr/%C3%A9co-tech/20261231-cyberattaques-quelques-gestes-barri%C3%A8res-r%C3%A9duire-risques-intrusion",
+   "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
    "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
    "https://www.france24.com/fr/moyen-orient/20261230-isra%C3%ABl-a-frapp%C3%A9-un-car-transportant-des-armes-du-hezbollah-au-liban-le-mouvement-d%C3%A9ment",
    "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
@@ -1392,6 +1395,11 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "965095d6-04e6-11f2-8355-4f035cf49618",
+  "fe4ce394-0494-11f2-89c9-dbec827523ac",
+  "56b32c82-04b8-11f2-8668-31f977ef2375",
+  "0e6b1540-04e3-11f2-b2e2-736f7ea6c066",
+  "f747a912-04c6-11f2-bab2-b598b045b048",
   "57063276-04d4-11f2-81a2-bd71d8993979",
   "63048e64-0471-11f2-a447-659920b8d377",
   "56cef6c2-04c4-11f2-b1b2-47c520c2114f",
@@ -2144,21 +2152,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 4,
-     "exclus": 4,
+     "notes": 7,
+     "exclus": 6,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798698124,
+    "t": 1798702821,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798694831,
+   "derniere": 1798702823,
    "relais": {
-    "t": 1798694830,
+    "t": 1798702824,
     "total": 4,
     "echec": []
    }
