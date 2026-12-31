@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/high-tech/data-centers-les-gigawatts-francais-suscitent-des-convoitises-3EOFXT2OEFFEFHBCII7KKK6JBM/",
   "https://www.lexpress.fr/economie/a-cuba-une-economie-a-bout-de-souffle-les-dirigeants-lont-aneantie-dans-leur-seul-interet-SIVDDNP6CFGCXI4ISWSRNV7APA/",
   "https://www.lexpress.fr/societe/cetait-une-course-contre-la-montre-lexpertise-medicale-francaise-a-lepreuve-des-grands-brules-de-4EDP5TNRAJHXZJ4BCLSM43RR6I/",
   "https://www.lexpress.fr/idees-et-debats/leclatement-de-la-bulle-de-lia-va-bouleverser-les-grandes-fortunes-lavertissement-de-liaquat-ahamed-F3GJKDYWXRDFPPVXV4RCS6KV7I/",
@@ -1154,6 +1155,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/economie/high-tech/data-centers-les-gigawatts-francais-suscitent-des-convoitises-3EOFXT2OEFFEFHBCII7KKK6JBM/",
    "https://www.lexpress.fr/economie/a-cuba-une-economie-a-bout-de-souffle-les-dirigeants-lont-aneantie-dans-leur-seul-interet-SIVDDNP6CFGCXI4ISWSRNV7APA/",
    "https://www.lexpress.fr/societe/cetait-une-course-contre-la-montre-lexpertise-medicale-francaise-a-lepreuve-des-grands-brules-de-4EDP5TNRAJHXZJ4BCLSM43RR6I/",
    "https://www.lexpress.fr/monde/amerique/il-est-assoiffe-de-sang-comment-donald-trump-a-decide-de-frapper-cuba-BLSEWMPHUVF6TJUPJWR2WANPTM/",
@@ -1928,21 +1930,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 2,
+     "notes": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798702841,
+    "t": 1798706037,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798702843,
+   "derniere": 1798706039,
    "relais": {
-    "t": 1798702843,
+    "t": 1798706038,
     "total": 4,
     "echec": []
    }
