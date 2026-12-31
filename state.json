@@ -702,6 +702,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/moyen-orient/20261230-isra%C3%ABl-a-frapp%C3%A9-un-car-transportant-des-armes-du-hezbollah-au-liban-le-mouvement-d%C3%A9ment",
    "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
    "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
    "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel",
@@ -1378,6 +1379,10 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "63048e64-0471-11f2-a447-659920b8d377",
+  "56cef6c2-04c4-11f2-b1b2-47c520c2114f",
+  "431a71aa-0498-11f2-bd08-a30031d70a48",
+  "fe2d411c-0488-11f2-b914-6982692f54df",
   "09c0c540-04b5-11f2-a774-6dd155c4bbdc",
   "8a6f78a6-04a8-11f2-8f82-73adebc41a24",
   "1a339d82-049a-11f2-982b-d9c9c0fc9053",
@@ -2125,21 +2130,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 2,
-     "exclus": 1,
+     "notes": 3,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798687866,
+    "t": 1798691308,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798684699,
+   "derniere": 1798691309,
    "relais": {
-    "t": 1798684698,
+    "t": 1798691309,
     "total": 4,
     "echec": []
    }

@@ -1,6 +1,30 @@
 {
  "france24": [
   {
+   "t": 1798691308,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Nouvelle frappe au Liban, \"une continuité de la politique de Benjamin Netanyahu\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-nouvelle-frappe-au-liban-une-continuit%C3%A9-de-la-politique-de-benjamin-netanyahu",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798691308,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Coupures de courant et frappes avant le début de la trêve du Nouvel An",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-coupures-de-courant-et-frappes-avant-le-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798691308,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter",
+   "lien": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
+   "motif": "filtre",
+   "regle": "france24 url: -en-direct-"
+  },
+  {
    "t": 1798678595,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
