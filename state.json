@@ -724,6 +724,8 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
+   "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
    "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
    "https://www.france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation",
    "https://www.france24.com/fr/%C3%A9co-tech/20261231-cyberattaques-quelques-gestes-barri%C3%A8res-r%C3%A9duire-risques-intrusion",
@@ -1425,6 +1427,12 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "538cd70c-0516-11f2-bad4-6321e1d7ce38",
+  "a4885a0e-04fe-11f2-8008-4fe8a12d939b",
+  "cf79809a-050c-11f2-abfb-ad505758372f",
+  "2ba772aa-0512-11f2-bf09-0597980f92b5",
+  "2f691eac-0508-11f2-8c03-55a2443ff61d",
+  "a0490f6c-0510-11f2-9929-2f78c6ce3be6",
   "c4671f14-0502-11f2-bfde-f1f3386ab7a2",
   "062ede32-0503-11f2-aa7c-c70a45fd1772",
   "48b968ac-0504-11f2-8c22-33c9a0e4d3f3",
@@ -2191,21 +2199,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 8,
-     "exclus": 14,
+     "notes": 10,
+     "exclus": 18,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798719413,
+    "t": 1798723324,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798708972,
+   "derniere": 1798723328,
    "relais": {
-    "t": 1798708971,
+    "t": 1798723326,
     "total": 4,
     "echec": []
    }

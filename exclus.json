@@ -1,6 +1,38 @@
 {
  "france24": [
   {
+   "t": 1798723324,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Niger : les Mahamid sommés de quitter le pays avant le 31 décembre",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-niger-les-mahamid-somm%C3%A9s-de-quitter-le-pays-avant-le-31-d%C3%A9cembre",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798723324,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Sénégal : le bouye et le bissap au cœur des douceurs de fin d'année",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-s%C3%A9n%C3%A9gal-le-bouye-et-le-bissap-au-c%C5%93ur-des-douceurs-de-fin-d-ann%C3%A9e",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798723324,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Présidentielle 2027 : le temps des parrainages",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-pr%C3%A9sidentielle-2027-le-temps-des-parrainages",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798723324,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Iran : Donald Trump envisage de nouvelles frappes, selon plusieurs médias",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798714424,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "En Bulgarie, la bataille pour les archives de la police secrète communiste",
@@ -1767,14 +1799,6 @@
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-no%C3%ABl-en-ukraine-reportage-aupr%C3%A8s-d-une-ong-d-aide-aux-enfants",
    "motif": "filtre",
    "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798116760,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Sommet de l'AES : la tentative de rapprochement de pays européens critiquée",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-sommet-de-l-aes-la-tentative-de-rapprochement-de-pays-europ%C3%A9ens-critiqu%C3%A9e",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
   }
  ],
  "20minutes": [
@@ -2345,14 +2369,6 @@
    "lien": "https://www.20minutes.fr/arts-stars/television/4271973-20261224-magie-sauve-confie-kader-bueno-grand-gagnant-france-incroyable-talent-m6",
    "motif": "filtre",
    "regle": "20minutes url: /arts-stars/"
-  },
-  {
-   "t": 1798116744,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "« Nous regrettons profondément »… Shakira contrainte d’annuler deux concerts au Brésil",
-   "lien": "https://www.20minutes.fr/arts-stars/culture/4271981-20261224-regrettons-profondement-shakira-contrainte-annuler-deux-concerts-bresil",
-   "motif": "filtre",
-   "regle": "url: /culture/"
   }
  ],
  "latribune": [
