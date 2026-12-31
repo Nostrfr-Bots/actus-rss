@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798711825,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Guerre en Ukraine : début de la trêve sous médiation américaine",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-guerre-en-ukraine-d%C3%A9but-de-la-tr%C3%AAve-sous-m%C3%A9diation-am%C3%A9ricaine",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798711825,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Trump, canicule, Coupe du monde et guerre en Iran : retour sur les temps forts de 2026",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261231-trump-canicule-coupe-du-monde-guerre-iran-retour-sur-les-temps-forts-de-2026-retro",
+   "motif": "filtre",
+   "regle": "france24 url: -2026-retro"
+  },
+  {
    "t": 1798708970,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Retrait des Casques bleus du Sud-Liban : quelle solution après la Finul ?",
@@ -1767,46 +1783,6 @@
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-2026-ann%C3%A9e-faste-pour-le-cin%C3%A9ma-165-millions-d-entr%C3%A9es-recens%C3%A9es-en-france",
    "motif": "filtre",
    "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798105160,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "2027: l'avancée du scrutin pour éviter le 1er mai indigne LFI",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-2027-l-avanc%C3%A9e-du-scrutin-pour-%C3%A9viter-le-1er-mai-indigne-lfi",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798105160,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Trump mène des exercices militaires près de Cuba sur fond de tensions accrues",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-trump-m%C3%A8ne-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions-accrues",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798105160,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798105160,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Ukraine : entrée en vigueur d'un cessez-le-feu de 48h pour Noël",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-entr%C3%A9e-en-vigueur-d-un-cessez-le-feu-de-48h-pour-no%C3%ABl",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798105160,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "🔴 Ukraine en direct : cinq pays de l'UE, dont la France, appellent à un cessez-le-feu en continu jusqu'au 8 janvier",
-   "lien": "https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
-   "motif": "filtre",
-   "regle": "france24 titre: 🔴"
   }
  ],
  "20minutes": [
@@ -2433,14 +2409,6 @@
    "lien": "https://www.20minutes.fr/tempo/4267667-20261224-republique-tcheque-tradition-noel-insolite-pourrait-predire-avenir-amoureux",
    "motif": "filtre",
    "regle": "20minutes url: /tempo/"
-  },
-  {
-   "t": 1798105143,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "« Emily in Paris » : Le final nous prouve (encore une fois) que Sylvie est la véritable star de la série",
-   "lien": "https://www.20minutes.fr/arts-stars/serie/4271455-20261224-emily-in-paris-final-prouve-encore-fois-sylvie-veritable-star-serie",
-   "motif": "filtre",
-   "regle": "url: /serie/"
   }
  ],
  "latribune": [
