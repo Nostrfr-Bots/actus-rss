@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/amerique/une-avocate-des-diplomates-americains-et-une-operation-de-seduction-les-dessous-de-laffaire-tingting-YLQ2CLGEIVEQDEXNMPFOA6G34Q/",
   "https://www.lexpress.fr/monde/proche-moyen-orient/guerre-en-iran-teheran-se-dit-pret-a-reprendre-le-conflit-alors-que-donald-trump-envisagerait-de-7T3PV6KBF5GODNZCLD5JEVHYF4/",
   "https://www.lexpress.fr/monde/europe/allemagne-ce-plan-militaire-secret-que-berlin-a-voulu-mettre-a-labri-de-lafd-GO3YOAR6BZHANCVU4Z4KXHB63Y/",
   "https://www.lexpress.fr/france/outre-mer-ne-pas-commettre-la-faute-strategique-du-siecle-par-manuel-valls-6GAEKCC5C5FKNPPSNOCC4HAPLI/",
@@ -1194,6 +1195,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/amerique/une-avocate-des-diplomates-americains-et-une-operation-de-seduction-les-dessous-de-laffaire-tingting-YLQ2CLGEIVEQDEXNMPFOA6G34Q/",
    "https://www.lexpress.fr/monde/proche-moyen-orient/guerre-en-iran-teheran-se-dit-pret-a-reprendre-le-conflit-alors-que-donald-trump-envisagerait-de-7T3PV6KBF5GODNZCLD5JEVHYF4/",
    "https://www.lexpress.fr/monde/europe/allemagne-ce-plan-militaire-secret-que-berlin-a-voulu-mettre-a-labri-de-lafd-GO3YOAR6BZHANCVU4Z4KXHB63Y/",
    "https://www.lexpress.fr/france/outre-mer-ne-pas-commettre-la-faute-strategique-du-siecle-par-manuel-valls-6GAEKCC5C5FKNPPSNOCC4HAPLI/",
@@ -2005,21 +2007,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 9,
+     "notes": 10,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798732431,
+    "t": 1798734927,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798726726,
+   "derniere": 1798734929,
    "relais": {
-    "t": 1798726726,
+    "t": 1798734928,
     "total": 4,
     "echec": []
    }
