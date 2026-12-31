@@ -702,6 +702,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
    "https://www.france24.com/fr/moyen-orient/20261230-isra%C3%ABl-a-frapp%C3%A9-un-car-transportant-des-armes-du-hezbollah-au-liban-le-mouvement-d%C3%A9ment",
    "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
    "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
@@ -1379,6 +1380,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "57063276-04d4-11f2-81a2-bd71d8993979",
   "63048e64-0471-11f2-a447-659920b8d377",
   "56cef6c2-04c4-11f2-b1b2-47c520c2114f",
   "431a71aa-0498-11f2-bd08-a30031d70a48",
@@ -2130,21 +2132,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 3,
+     "notes": 4,
      "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798691308,
+    "t": 1798694829,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798691309,
+   "derniere": 1798694831,
    "relais": {
-    "t": 1798691309,
+    "t": 1798694830,
     "total": 4,
     "echec": []
    }
