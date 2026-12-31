@@ -18,6 +18,8 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/proche-moyen-orient/guerre-en-iran-teheran-se-dit-pret-a-reprendre-le-conflit-alors-que-donald-trump-envisagerait-de-7T3PV6KBF5GODNZCLD5JEVHYF4/",
+  "https://www.lexpress.fr/monde/europe/allemagne-ce-plan-militaire-secret-que-berlin-a-voulu-mettre-a-labri-de-lafd-GO3YOAR6BZHANCVU4Z4KXHB63Y/",
   "https://www.lexpress.fr/france/outre-mer-ne-pas-commettre-la-faute-strategique-du-siecle-par-manuel-valls-6GAEKCC5C5FKNPPSNOCC4HAPLI/",
   "https://www.lexpress.fr/monde/amerique/frappes-a-cuba-la-menace-directe-brandie-par-donald-trump-remise-en-cause-par-la-cia-WNPMZHXVWZHPRNTPX7PN4AF3JQ/",
   "https://www.lexpress.fr/economie/politique-economique/productivite-comment-sortir-du-jeu-a-somme-nulle-les-pistes-dantonin-bergeaud-53R2P2HNUFHMDKVX6BBUBRJFZU/",
@@ -1179,6 +1181,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/proche-moyen-orient/guerre-en-iran-teheran-se-dit-pret-a-reprendre-le-conflit-alors-que-donald-trump-envisagerait-de-7T3PV6KBF5GODNZCLD5JEVHYF4/",
+   "https://www.lexpress.fr/monde/europe/allemagne-ce-plan-militaire-secret-que-berlin-a-voulu-mettre-a-labri-de-lafd-GO3YOAR6BZHANCVU4Z4KXHB63Y/",
    "https://www.lexpress.fr/france/outre-mer-ne-pas-commettre-la-faute-strategique-du-siecle-par-manuel-valls-6GAEKCC5C5FKNPPSNOCC4HAPLI/",
    "https://www.lexpress.fr/monde/amerique/frappes-a-cuba-la-menace-directe-brandie-par-donald-trump-remise-en-cause-par-la-cia-WNPMZHXVWZHPRNTPX7PN4AF3JQ/",
    "https://www.lexpress.fr/economie/politique-economique/productivite-comment-sortir-du-jeu-a-somme-nulle-les-pistes-dantonin-bergeaud-53R2P2HNUFHMDKVX6BBUBRJFZU/",
@@ -1977,21 +1981,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 7,
+     "notes": 9,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798723359,
+    "t": 1798726724,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798719431,
+   "derniere": 1798726726,
    "relais": {
-    "t": 1798719430,
+    "t": 1798726726,
     "total": 4,
     "echec": []
    }
