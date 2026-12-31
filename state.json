@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997924
+  2997927
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -276,6 +276,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272981-20261231-prisons-91-606-detenus-france-bat-enieme-record-carceral?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272974-20261231-attaque-contre-cuba-dialogue-respectueux-possible-etats-unis-dit-president-diaz-canel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4272975-20261231-voeux-emmanuel-macron-faut-retenir-derniere-allocution-president?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272972-20261231-nice-homme-hospitalise-etat-grave-apres-interpellation?at_medium=display&at_campaign=149",
@@ -920,6 +921,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272981-20261231-prisons-91-606-detenus-france-bat-enieme-record-carceral",
    "https://www.20minutes.fr/monde/etats-unis/4272974-20261231-attaque-contre-cuba-dialogue-respectueux-possible-etats-unis-dit-president-diaz-canel",
    "https://www.20minutes.fr/politique/4272975-20261231-voeux-emmanuel-macron-faut-retenir-derniere-allocution-president",
    "https://www.20minutes.fr/faits_divers/4272972-20261231-nice-homme-hospitalise-etat-grave-apres-interpellation",
@@ -2181,21 +2183,21 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 26,
+     "notes": 27,
      "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798754342,
+    "t": 1798756433,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798752235,
+   "derniere": 1798756434,
    "relais": {
-    "t": 1798752234,
+    "t": 1798756434,
     "total": 4,
     "echec": []
    }
