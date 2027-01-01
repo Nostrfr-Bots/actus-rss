@@ -18,6 +18,9 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-accuse-la-russie-davoir-tue-six-civils-en-violation-du-cessez-le-feu-IDYIKNBM4FCURH7WUM5ELMK6AA/",
+  "https://www.lexpress.fr/economie/meme-la-chine-ne-construit-pas-aussi-vite-adani-le-pari-indien-pour-concurrencer-pekin-dans-les-IZKE7R3NOJDLPGRFNOV6YOLVMY/",
+  "https://www.lexpress.fr/economie/high-tech/vague-de-cyberattaques-sans-precedent-en-france-derriere-lalerte-de-sebastien-lecornu-les-chantiers-5PP4BUPTGJCGJLYPAXWRQTJ6NQ/",
   "https://www.lexpress.fr/monde/europe/pourquoi-2027-sera-lannee-de-la-defense-europeenne-CLHGQJ7RDBGB7ESJEHLB3JRVS4/",
   "https://www.lexpress.fr/monde/amerique/apres-les-frappes-contre-cuba-marco-rubio-joue-son-avenir-politique-a-quitte-ou-double-HWJGQDJN7FCV5HJIL37YRDHGSM/",
   "https://www.lexpress.fr/culture/art/un-jour-le-qatar-ne-le-rendra-pas-ces-chefs-doeuvre-que-la-france-a-perdus-et-ceux-quelle-a-sauves-63CKDLC5GNCYNFEAC32QH67YGQ/",
@@ -1244,6 +1247,9 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-accuse-la-russie-davoir-tue-six-civils-en-violation-du-cessez-le-feu-IDYIKNBM4FCURH7WUM5ELMK6AA/",
+   "https://www.lexpress.fr/economie/meme-la-chine-ne-construit-pas-aussi-vite-adani-le-pari-indien-pour-concurrencer-pekin-dans-les-IZKE7R3NOJDLPGRFNOV6YOLVMY/",
+   "https://www.lexpress.fr/economie/high-tech/vague-de-cyberattaques-sans-precedent-en-france-derriere-lalerte-de-sebastien-lecornu-les-chantiers-5PP4BUPTGJCGJLYPAXWRQTJ6NQ/",
    "https://www.lexpress.fr/monde/europe/pourquoi-2027-sera-lannee-de-la-defense-europeenne-CLHGQJ7RDBGB7ESJEHLB3JRVS4/",
    "https://www.lexpress.fr/monde/amerique/apres-les-frappes-contre-cuba-marco-rubio-joue-son-avenir-politique-a-quitte-ou-double-HWJGQDJN7FCV5HJIL37YRDHGSM/",
    "https://www.lexpress.fr/politique/voeux-aux-francais-emmanuel-macron-mise-sur-la-nostalgie-et-sur-le-pari-de-lepoque-macron-VBZYEGLOORAQ5FUMIZT4X4XFCE/",
@@ -2068,21 +2074,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 2,
+     "notes": 5,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798789151,
+    "t": 1798792356,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798789153,
+   "derniere": 1798792358,
    "relais": {
-    "t": 1798789153,
+    "t": 1798792359,
     "total": 4,
     "echec": []
    }
