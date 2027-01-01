@@ -268,6 +268,7 @@
   "https://www.lexpress.fr/styles/plaisirs/vin-alcool/en-espagne-lalliance-ambitieuse-des-rothschild-et-de-vega-sicilia-RAGY4SDOKVFZRG7P6EELQKPES4/"
  ],
  "journalducoin|https://journalducoin.com/feed/": [
+  "https://journalducoin.com/?p=832497",
   "https://journalducoin.com/?p=832494",
   "https://journalducoin.com/?p=832488",
   "https://journalducoin.com/?p=832455",
@@ -1484,6 +1485,7 @@
    "https://www.bvoltaire.fr/25-decembre-1811-le-cadeau-de-napoleon-aux-armees-de-lempire-et-daujourdhui/"
   ],
   "journalducoin": [
+   "https://journalducoin.com/actualites/bittensor-piratage-portefeuilles-19-incidents-arisk/",
    "https://journalducoin.com/actualites/initia-ferme-blockchain-trois-piratages-init-ethereum/",
    "https://journalducoin.com/actualites/bitcoin-difficulte-minage-baisse-2026-premiere/",
    "https://journalducoin.com/actualites/coinbase-bug-depots-vol-tresorerie-fonds-clients/"
@@ -2160,21 +2162,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798792385,
+    "t": 1798795457,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798647657,
+   "derniere": 1798795459,
    "relais": {
-    "t": 1798647657,
+    "t": 1798795458,
     "total": 4,
     "echec": []
    }
