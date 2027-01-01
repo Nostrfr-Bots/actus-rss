@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997981
+  2997987
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -279,6 +279,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4273008-20270101-vents-violents-fortes-pluies-neige-tempete-eric-abat-france?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/television/4269977-20270101-annule-hellfest-ca-pourquoi-mcfly-carlito-dit-oui-tf1-commenter-minigolf-geant?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/arts-stars/television/4269082-20270101-40-ressenti-50-expedition-groenland-tournage-hors-normes-conditions-extremes?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4273003-20270101-sait-terrible-deflagration-oise-lors-nouvel-an?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272716-20270101-souvent-periode-passe-deux-fait-davantage-amour-lendemain-fete-donc-1er-janvier?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/diaporama/diaporama-4272738-images-eclipse-coupes-monde-star-wars-peut-attendre-rejouissant-2027?at_medium=display&at_campaign=149",
@@ -938,6 +941,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4273008-20270101-vents-violents-fortes-pluies-neige-tempete-eric-abat-france",
    "https://www.20minutes.fr/faits_divers/4273003-20270101-sait-terrible-deflagration-oise-lors-nouvel-an",
    "https://www.20minutes.fr/societe/4272716-20270101-souvent-periode-passe-deux-fait-davantage-amour-lendemain-fete-donc-1er-janvier",
    "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro",
@@ -2228,21 +2232,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 8,
-     "exclus": 2,
+     "notes": 9,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798789114,
+    "t": 1798792331,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798789117,
+   "derniere": 1798792333,
    "relais": {
-    "t": 1798789116,
+    "t": 1798792332,
     "total": 4,
     "echec": []
    }
