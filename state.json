@@ -1405,6 +1405,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/climat/transitions-ecologiques/44375472141639/la-tempete-eric-plonge-400-000-foyers-dans-le-noir-les-landes-et-la-gironde-en-vigilance-rouge",
    "https://www.latribune.fr/article/entreprises-finance/3366553622707/donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre",
    "https://www.latribune.fr/article/entreprises-finance/energie-environnement/87915944196321/la-liberte-de-choisir-notre-propre-destin-lunion-europeenne-met-fin-a-ses-importations-de-gnl-russe",
    "https://www.latribune.fr/article/transports/automobile/1741968625704/une-annee-hautement-incertaine-le-secteur-automobile-francais-se-projette-en-2027-avec-prudence",
@@ -2495,21 +2496,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 7,
+     "notes": 8,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798821304,
+    "t": 1798823871,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798821306,
+   "derniere": 1798823873,
    "relais": {
-    "t": 1798821305,
+    "t": 1798823872,
     "total": 4,
     "echec": []
    }
@@ -2780,6 +2781,7 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/climat/transitions-ecologiques/44375472141639/la-tempete-eric-plonge-400-000-foyers-dans-le-noir-les-landes-et-la-gironde-en-vigilance-rouge",
   "https://www.latribune.fr/article/entreprises-finance/3366553622707/donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre",
   "https://www.latribune.fr/article/entreprises-finance/energie-environnement/87915944196321/la-liberte-de-choisir-notre-propre-destin-lunion-europeenne-met-fin-a-ses-importations-de-gnl-russe",
   "https://www.latribune.fr/article/transports/automobile/1741968625704/une-annee-hautement-incertaine-le-secteur-automobile-francais-se-projette-en-2027-avec-prudence",
