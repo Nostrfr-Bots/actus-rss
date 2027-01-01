@@ -2269,6 +2269,14 @@
  ],
  "latribune": [
   {
+   "t": 1798813313,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "OPINION. « Journalistes, si vous doutez de votre métier, allez l’expliquer », par Mariana Grépinet, ancienne grand reporter à « Paris Match »",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/18097691920112/opinion-journalistes-si-vous-doutez-de-votre-metier-allez-l-expliquer-par-mariana-grepinet-ancienne-grand-reporter-a-paris-match",
+   "motif": "filtre",
+   "regle": "latribune url: /opinions/"
+  },
+  {
    "t": 1798800928,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "Le bouillon de volaille. La recette d’Anne Etorre",
