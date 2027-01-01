@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/amerique/face-aux-drones-les-etats-unis-misent-sur-les-lasers-pour-defendre-leur-arsenal-nucleaire-KQ3A6QKLBFBRLOCSA53IUGEVN4/",
   "https://www.lexpress.fr/monde/les-etats-unis-interdisent-la-vente-de-voitures-chinoises-jusquen-2042-au-moins-pekin-promet-de-4L7BAXMEINBKHFADJ7AZGMY2KU/",
   "https://www.lexpress.fr/politique/jouer-sans-regles-et-sans-arbitre-encore-une-contradiction-dans-les-programmes-presidentiels-P7PDID2NTFH2FBFTNVTLO2K6PI/",
   "https://www.lexpress.fr/monde/europe/tabac-le-royaume-uni-interdit-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-TFBZ27WNIBBVXB2ZJDQM3E2XUU/",
@@ -1268,6 +1269,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/amerique/face-aux-drones-les-etats-unis-misent-sur-les-lasers-pour-defendre-leur-arsenal-nucleaire-KQ3A6QKLBFBRLOCSA53IUGEVN4/",
    "https://www.lexpress.fr/monde/les-etats-unis-interdisent-la-vente-de-voitures-chinoises-jusquen-2042-au-moins-pekin-promet-de-4L7BAXMEINBKHFADJ7AZGMY2KU/",
    "https://www.lexpress.fr/politique/jouer-sans-regles-et-sans-arbitre-encore-une-contradiction-dans-les-programmes-presidentiels-P7PDID2NTFH2FBFTNVTLO2K6PI/",
    "https://www.lexpress.fr/monde/europe/tabac-le-royaume-uni-interdit-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-TFBZ27WNIBBVXB2ZJDQM3E2XUU/",
@@ -2102,21 +2104,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 8,
+     "notes": 9,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798809953,
+    "t": 1798813299,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798803604,
+   "derniere": 1798813301,
    "relais": {
-    "t": 1798803602,
+    "t": 1798813300,
     "total": 4,
     "echec": []
    }
