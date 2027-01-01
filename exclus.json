@@ -1,6 +1,30 @@
 {
  "france24": [
   {
+   "t": 1798827709,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798827709,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Retro 2026 : nos correspondants racontent leur événement marquant de l'année",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-retro-2026-nos-correspondants-racontent-leur-%C3%A9v%C3%A9nement-marquant-de-l-ann%C3%A9e",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798827709,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798818800,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Guerre en Ukraine : une trêve de Nouvel an fragile",
