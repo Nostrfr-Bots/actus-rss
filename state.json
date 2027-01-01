@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2998016
+  2998022
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -287,6 +287,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/planete/canicule/4273013-20270101-tempete-eric-1er-janvier-annonce-annee-2027-catastrophes-naturelles?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/sante/4272531-20270101-fertilite-maladie-medicaments-envisagez-avoir-bebe-faut-faire-cpc-avant-voici-pourquoi?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4273015-20270101-incendie-crans-montana-droit-justice-assure-president-suisse-proches-victimes?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/television/4273012-20270101-derniers-voeux-emmanuel-macron-suivis-9-5-millions-telespectateurs?at_medium=display&at_campaign=149",
@@ -959,6 +961,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/planete/canicule/4273013-20270101-tempete-eric-1er-janvier-annonce-annee-2027-catastrophes-naturelles",
+   "https://www.20minutes.fr/sante/4272531-20270101-fertilite-maladie-medicaments-envisagez-avoir-bebe-faut-faire-cpc-avant-voici-pourquoi",
    "https://www.20minutes.fr/societe/4273015-20270101-incendie-crans-montana-droit-justice-assure-president-suisse-proches-victimes",
    "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu",
    "https://www.20minutes.fr/societe/4273008-20270101-vents-violents-fortes-pluies-neige-tempete-eric-abat-france",
@@ -2262,21 +2266,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 11,
+     "notes": 13,
      "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798809886,
+    "t": 1798813274,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798803575,
+   "derniere": 1798813276,
    "relais": {
-    "t": 1798803575,
+    "t": 1798813276,
     "total": 4,
     "echec": []
    }
