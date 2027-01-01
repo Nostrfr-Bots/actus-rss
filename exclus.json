@@ -1,6 +1,46 @@
 {
  "france24": [
   {
+   "t": 1798800902,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Cyberattaques en série en France : que deviennent nos données volées ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-cyberattaques-en-s%C3%A9rie-en-france-que-deviennent-nos-donn%C3%A9es-vol%C3%A9es",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798800902,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Macron concède n'avoir pas \"tout réussi\" mais proclame sa \"fidélité\" à la France",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-conc%C3%A8de-n-avoir-pas-tout-r%C3%A9ussi-mais-proclame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798800902,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Crans-Montana : \"Vous avez droit à la justice\", assure le président suisse",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-crans-montana-vous-avez-droit-%C3%A0-la-justice-assure-le-pr%C3%A9sident-suisse",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798800902,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Hommages officiels en Suisse un an après l'incendie de Crans-Montana",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-hommages-officiels-en-suisse-un-an-apr%C3%A8s-l-incendie-de-crans-montana",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798800902,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "A Crans-Montana un \"terrible anniversaire\" entre pleurs et recueillement",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-a-crans-montana-un-terrible-anniversaire-entre-pleurs-et-recueillement",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798798329,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Congo Brazza : vers un apaisement du climat politique ?",
