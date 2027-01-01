@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2998001
+  2998005
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -286,6 +286,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4273015-20270101-incendie-crans-montana-droit-justice-assure-president-suisse-proches-victimes?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/television/4273012-20270101-derniers-voeux-emmanuel-macron-suivis-9-5-millions-telespectateurs?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/serie/diaporama-4272641-images-kennedy-the-white-lotus-heated-rivalry-series-plus-attendues-2027?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4273009-20270101-direct-tempete-eric-deja-venst-plus-120-km-h-ouessant-pire-venir?at_medium=display&at_campaign=149",
@@ -955,6 +957,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4273015-20270101-incendie-crans-montana-droit-justice-assure-president-suisse-proches-victimes",
+   "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu",
    "https://www.20minutes.fr/societe/4273008-20270101-vents-violents-fortes-pluies-neige-tempete-eric-abat-france",
    "https://www.20minutes.fr/faits_divers/4273003-20270101-sait-terrible-deflagration-oise-lors-nouvel-an",
    "https://www.20minutes.fr/societe/4272716-20270101-souvent-periode-passe-deux-fait-davantage-amour-lendemain-fete-donc-1er-janvier",
@@ -2254,21 +2258,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 9,
+     "notes": 11,
      "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798800890,
+    "t": 1798803573,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798792333,
+   "derniere": 1798803575,
    "relais": {
-    "t": 1798792332,
+    "t": 1798803575,
     "total": 4,
     "echec": []
    }
