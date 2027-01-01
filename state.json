@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997962
+  2997967
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -276,6 +276,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/diaporama/diaporama-4273000-images-feux-artifice-illuminations-monde-fete-beaute-2027?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272998-20270101-oise-explosion-lors-feu-joie-fait-vingtaine-blesses?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4272995-20270101-guerre-ukraine-voeux-zelensky-tacle-trump-promet-victoire-face-poule-russe?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272996-20270101-etats-unis-projet-golf-haut-gamme-trump-washington-approuve?at_medium=display&at_campaign=149",
@@ -2213,13 +2214,13 @@
     },
     "2027-01-01": {
      "notes": 5,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798777131,
+    "t": 1798780744,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []

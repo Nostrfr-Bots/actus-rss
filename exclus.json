@@ -1763,6 +1763,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798780745,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "En images : Feux d’artifice, illuminations… Le monde fête en beauté 2027",
+   "lien": "https://www.20minutes.fr/diaporama/diaporama-4273000-images-feux-artifice-illuminations-monde-fete-beaute-2027",
+   "motif": "filtre",
+   "regle": "url: /diaporama/"
+  },
+  {
    "t": 1798734899,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Réveillon : Comment passer une Saint-Sylvestre un peu moins tarte que la moyenne",
@@ -2297,14 +2305,6 @@
    "lien": "https://www.20minutes.fr/tempo/4270413-20261225-japon-dinde-ni-saumon-feter-noel-poulet-frit-kfc",
    "motif": "filtre",
    "regle": "20minutes url: /tempo/"
-  },
-  {
-   "t": 1798158267,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "Boxe : Cédric Doumbé met K.-O. l’influenceur Jake Paul avec un violent crochet du droit",
-   "lien": "https://www.20minutes.fr/sport/boxe/4272063-20261225-boxe-cedric-doumbe-met-k-o-influenceur-jake-paul-violent-crochet-droit",
-   "motif": "filtre",
-   "regle": "url: /sport/"
   }
  ],
  "latribune": [
