@@ -18,6 +18,8 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/politique/jouer-sans-regles-et-sans-arbitre-encore-une-contradiction-dans-les-programmes-presidentiels-P7PDID2NTFH2FBFTNVTLO2K6PI/",
+  "https://www.lexpress.fr/monde/europe/tabac-le-royaume-uni-interdit-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-TFBZ27WNIBBVXB2ZJDQM3E2XUU/",
   "https://www.lexpress.fr/culture/livre/de-gaulle-2027-quand-le-general-revient-sauver-la-france-UBU4UBRNG5DODHDRXNKZGBRS2Y/",
   "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-accuse-la-russie-davoir-tue-six-civils-en-violation-du-cessez-le-feu-IDYIKNBM4FCURH7WUM5ELMK6AA/",
   "https://www.lexpress.fr/economie/meme-la-chine-ne-construit-pas-aussi-vite-adani-le-pari-indien-pour-concurrencer-pekin-dans-les-IZKE7R3NOJDLPGRFNOV6YOLVMY/",
@@ -1256,6 +1258,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/politique/jouer-sans-regles-et-sans-arbitre-encore-une-contradiction-dans-les-programmes-presidentiels-P7PDID2NTFH2FBFTNVTLO2K6PI/",
+   "https://www.lexpress.fr/monde/europe/tabac-le-royaume-uni-interdit-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-TFBZ27WNIBBVXB2ZJDQM3E2XUU/",
    "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-accuse-la-russie-davoir-tue-six-civils-en-violation-du-cessez-le-feu-IDYIKNBM4FCURH7WUM5ELMK6AA/",
    "https://www.lexpress.fr/economie/meme-la-chine-ne-construit-pas-aussi-vite-adani-le-pari-indien-pour-concurrencer-pekin-dans-les-IZKE7R3NOJDLPGRFNOV6YOLVMY/",
    "https://www.lexpress.fr/economie/high-tech/vague-de-cyberattaques-sans-precedent-en-france-derriere-lalerte-de-sebastien-lecornu-les-chantiers-5PP4BUPTGJCGJLYPAXWRQTJ6NQ/",
@@ -2086,21 +2090,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 5,
+     "notes": 7,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798798341,
+    "t": 1798800914,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798792358,
+   "derniere": 1798800917,
    "relais": {
-    "t": 1798792359,
+    "t": 1798800916,
     "total": 4,
     "echec": []
    }
