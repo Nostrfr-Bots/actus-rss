@@ -1393,6 +1393,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/transports/automobile/56640043456148/washington-augmente-les-droits-de-douane-sur-les-voitures-canadiennes-ottawa-denonce-des-mesures-injustifiees",
    "https://www.latribune.fr/article/banques-finance/industrie-financiere/52239144736832/bourses-mondiales-des-gains-en-2026-mais-a-geometrie-variable",
    "https://www.latribune.fr/article/entreprises-finance/2592523061380414/petrole-les-prix-ont-bondi-de-plus-de-40-en-2026-propulses-par-la-guerre-au-moyen-orient",
    "https://www.latribune.fr/article/economie/23629238064244/hauts-de-france-autour-de-10-de-chomage-un-bilan-negatif-sur-lemploi-en-2026",
@@ -2478,21 +2479,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 2,
+     "notes": 3,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798800928,
+    "t": 1798803631,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798798357,
+   "derniere": 1798803633,
    "relais": {
-    "t": 1798798357,
+    "t": 1798803632,
     "total": 4,
     "echec": []
    }
@@ -2763,6 +2764,7 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/transports/automobile/56640043456148/washington-augmente-les-droits-de-douane-sur-les-voitures-canadiennes-ottawa-denonce-des-mesures-injustifiees",
   "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/gastronomie-sorties/14349528157557/le-bouillon-de-volaille-la-recette-d-anne-etorre",
   "https://www.latribune.fr/article/banques-finance/industrie-financiere/52239144736832/bourses-mondiales-des-gains-en-2026-mais-a-geometrie-variable",
   "https://www.latribune.fr/article/entreprises-finance/2592523061380414/petrole-les-prix-ont-bondi-de-plus-de-40-en-2026-propulses-par-la-guerre-au-moyen-orient",
