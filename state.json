@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/culture/livre/de-gaulle-2027-quand-le-general-revient-sauver-la-france-UBU4UBRNG5DODHDRXNKZGBRS2Y/",
   "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-accuse-la-russie-davoir-tue-six-civils-en-violation-du-cessez-le-feu-IDYIKNBM4FCURH7WUM5ELMK6AA/",
   "https://www.lexpress.fr/economie/meme-la-chine-ne-construit-pas-aussi-vite-adani-le-pari-indien-pour-concurrencer-pekin-dans-les-IZKE7R3NOJDLPGRFNOV6YOLVMY/",
   "https://www.lexpress.fr/economie/high-tech/vague-de-cyberattaques-sans-precedent-en-france-derriere-lalerte-de-sebastien-lecornu-les-chantiers-5PP4BUPTGJCGJLYPAXWRQTJ6NQ/",
@@ -2078,13 +2079,13 @@
     },
     "2027-01-01": {
      "notes": 5,
-     "exclus": 1,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798792356,
+    "t": 1798795432,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
