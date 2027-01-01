@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/europe/cest-un-drole-dendroit-pour-passer-un-reveillon-jai-fete-le-nouvel-an-a-kiev-Q4CYLJ7OL5EJFFP2Q6SWUY554E/",
   "https://www.lexpress.fr/economie/emploi/management/ces-huit-erreurs-que-nous-commettons-au-travail-sans-meme-nous-en-rendre-compte-4GAGMVYMA5GQXBOJAC3KH6L364/",
   "https://www.lexpress.fr/monde/amerique/face-aux-drones-les-etats-unis-misent-sur-les-lasers-pour-defendre-leur-arsenal-nucleaire-KQ3A6QKLBFBRLOCSA53IUGEVN4/",
   "https://www.lexpress.fr/monde/les-etats-unis-interdisent-la-vente-de-voitures-chinoises-jusquen-2042-au-moins-pekin-promet-de-4L7BAXMEINBKHFADJ7AZGMY2KU/",
@@ -1271,6 +1272,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/europe/cest-un-drole-dendroit-pour-passer-un-reveillon-jai-fete-le-nouvel-an-a-kiev-Q4CYLJ7OL5EJFFP2Q6SWUY554E/",
    "https://www.lexpress.fr/economie/emploi/management/ces-huit-erreurs-que-nous-commettons-au-travail-sans-meme-nous-en-rendre-compte-4GAGMVYMA5GQXBOJAC3KH6L364/",
    "https://www.lexpress.fr/monde/amerique/face-aux-drones-les-etats-unis-misent-sur-les-lasers-pour-defendre-leur-arsenal-nucleaire-KQ3A6QKLBFBRLOCSA53IUGEVN4/",
    "https://www.lexpress.fr/monde/les-etats-unis-interdisent-la-vente-de-voitures-chinoises-jusquen-2042-au-moins-pekin-promet-de-4L7BAXMEINBKHFADJ7AZGMY2KU/",
@@ -2110,21 +2112,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 10,
+     "notes": 11,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798818822,
+    "t": 1798821289,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798816138,
+   "derniere": 1798821291,
    "relais": {
-    "t": 1798816137,
+    "t": 1798821290,
     "total": 4,
     "echec": []
    }
