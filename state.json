@@ -18,6 +18,9 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/europe/pourquoi-2027-sera-lannee-de-la-defense-europeenne-CLHGQJ7RDBGB7ESJEHLB3JRVS4/",
+  "https://www.lexpress.fr/monde/amerique/apres-les-frappes-contre-cuba-marco-rubio-joue-son-avenir-politique-a-quitte-ou-double-HWJGQDJN7FCV5HJIL37YRDHGSM/",
+  "https://www.lexpress.fr/culture/art/un-jour-le-qatar-ne-le-rendra-pas-ces-chefs-doeuvre-que-la-france-a-perdus-et-ceux-quelle-a-sauves-63CKDLC5GNCYNFEAC32QH67YGQ/",
   "https://www.lexpress.fr/politique/voeux-aux-francais-emmanuel-macron-mise-sur-la-nostalgie-et-sur-le-pari-de-lepoque-macron-VBZYEGLOORAQ5FUMIZT4X4XFCE/",
   "https://www.lexpress.fr/monde/amerique/une-avocate-des-diplomates-americains-et-une-operation-de-seduction-les-dessous-de-laffaire-tingting-YLQ2CLGEIVEQDEXNMPFOA6G34Q/",
   "https://www.lexpress.fr/monde/proche-moyen-orient/guerre-en-iran-teheran-se-dit-pret-a-reprendre-le-conflit-alors-que-donald-trump-envisagerait-de-7T3PV6KBF5GODNZCLD5JEVHYF4/",
@@ -1237,6 +1240,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/europe/pourquoi-2027-sera-lannee-de-la-defense-europeenne-CLHGQJ7RDBGB7ESJEHLB3JRVS4/",
+   "https://www.lexpress.fr/monde/amerique/apres-les-frappes-contre-cuba-marco-rubio-joue-son-avenir-politique-a-quitte-ou-double-HWJGQDJN7FCV5HJIL37YRDHGSM/",
    "https://www.lexpress.fr/politique/voeux-aux-francais-emmanuel-macron-mise-sur-la-nostalgie-et-sur-le-pari-de-lepoque-macron-VBZYEGLOORAQ5FUMIZT4X4XFCE/",
    "https://www.lexpress.fr/monde/amerique/une-avocate-des-diplomates-americains-et-une-operation-de-seduction-les-dessous-de-laffaire-tingting-YLQ2CLGEIVEQDEXNMPFOA6G34Q/",
    "https://www.lexpress.fr/monde/proche-moyen-orient/guerre-en-iran-teheran-se-dit-pret-a-reprendre-le-conflit-alors-que-donald-trump-envisagerait-de-7T3PV6KBF5GODNZCLD5JEVHYF4/",
@@ -2059,21 +2064,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 0,
-     "exclus": 0,
+     "notes": 2,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798784145,
+    "t": 1798789151,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798754384,
+   "derniere": 1798789153,
    "relais": {
-    "t": 1798754382,
+    "t": 1798789153,
     "total": 4,
     "echec": []
    }

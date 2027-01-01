@@ -2577,6 +2577,14 @@
  ],
  "lexpress": [
   {
+   "t": 1798789151,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "\"Un jour, le Qatar ne le rendra pas\" : ces chefs-d’œuvre que la France a perdus, et ceux qu'elle a sauvés",
+   "lien": "https://www.lexpress.fr/culture/art/un-jour-le-qatar-ne-le-rendra-pas-ces-chefs-doeuvre-que-la-france-a-perdus-et-ceux-quelle-a-sauves-63CKDLC5GNCYNFEAC32QH67YGQ/",
+   "motif": "filtre",
+   "regle": "url: /culture/"
+  },
+  {
    "t": 1798650374,
    "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
    "titre": "\"L’éclatement de la bulle de l’IA va bouleverser les grandes fortunes\": l’avertissement de Liaquat Ahamed, spécialiste des crises financières",
