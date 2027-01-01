@@ -1381,6 +1381,8 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/banques-finance/industrie-financiere/52239144736832/bourses-mondiales-des-gains-en-2026-mais-a-geometrie-variable",
+   "https://www.latribune.fr/article/entreprises-finance/2592523061380414/petrole-les-prix-ont-bondi-de-plus-de-40-en-2026-propulses-par-la-guerre-au-moyen-orient",
    "https://www.latribune.fr/article/economie/23629238064244/hauts-de-france-autour-de-10-de-chomage-un-bilan-negatif-sur-lemploi-en-2026",
    "https://www.latribune.fr/article/tech/10093627106169/services-publics-en-pause-la-panne-preventive-devient-la-nouvelle-doctrine-de-letat-face-a-la-nouvelle-vague-de-cyberattaque",
    "https://www.latribune.fr/article/entreprises-finance/energie-environnement/1724677935133914/geothermie-enogia-poursuit-son-deploiement-au-japon-un-marche-a-l-enorme-potentiel",
@@ -2464,21 +2466,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 0,
+     "notes": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798795445,
+    "t": 1798798355,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798738074,
+   "derniere": 1798798357,
    "relais": {
-    "t": 1798738074,
+    "t": 1798798357,
     "total": 4,
     "echec": []
    }
@@ -2749,6 +2751,8 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/banques-finance/industrie-financiere/52239144736832/bourses-mondiales-des-gains-en-2026-mais-a-geometrie-variable",
+  "https://www.latribune.fr/article/entreprises-finance/2592523061380414/petrole-les-prix-ont-bondi-de-plus-de-40-en-2026-propulses-par-la-guerre-au-moyen-orient",
   "https://www.latribune.fr/article/economie/23629238064244/hauts-de-france-autour-de-10-de-chomage-un-bilan-negatif-sur-lemploi-en-2026",
   "https://www.latribune.fr/article/tech/10093627106169/services-publics-en-pause-la-panne-preventive-devient-la-nouvelle-doctrine-de-letat-face-a-la-nouvelle-vague-de-cyberattaque",
   "https://air-cosmos.latribune.fr/article/espace/15769855563790/un-essai-nucleaire-chinois-revele-par-lia-sur-des-cliches-de-la-mission-apollo-8",
