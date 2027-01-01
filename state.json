@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997973
+  2997981
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -276,6 +276,9 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/faits_divers/4273003-20270101-sait-terrible-deflagration-oise-lors-nouvel-an?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4272716-20270101-souvent-periode-passe-deux-fait-davantage-amour-lendemain-fete-donc-1er-janvier?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/diaporama/diaporama-4272738-images-eclipse-coupes-monde-star-wars-peut-attendre-rejouissant-2027?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/diaporama/diaporama-4273000-images-feux-artifice-illuminations-monde-fete-beaute-2027?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272998-20270101-oise-explosion-lors-feu-joie-fait-vingtaine-blesses?at_medium=display&at_campaign=149",
@@ -930,6 +933,8 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/faits_divers/4273003-20270101-sait-terrible-deflagration-oise-lors-nouvel-an",
+   "https://www.20minutes.fr/societe/4272716-20270101-souvent-periode-passe-deux-fait-davantage-amour-lendemain-fete-donc-1er-janvier",
    "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro",
    "https://www.20minutes.fr/faits_divers/4272998-20270101-oise-explosion-lors-feu-joie-fait-vingtaine-blesses",
    "https://www.20minutes.fr/monde/ukraine/4272995-20270101-guerre-ukraine-voeux-zelensky-tacle-trump-promet-victoire-face-poule-russe",
@@ -2216,21 +2221,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 6,
-     "exclus": 1,
+     "notes": 8,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798784113,
+    "t": 1798789114,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798784114,
+   "derniere": 1798789117,
    "relais": {
-    "t": 1798784114,
+    "t": 1798789116,
     "total": 4,
     "echec": []
    }
