@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997968
+  2997973
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -276,6 +276,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/diaporama/diaporama-4273000-images-feux-artifice-illuminations-monde-fete-beaute-2027?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4272998-20270101-oise-explosion-lors-feu-joie-fait-vingtaine-blesses?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/ukraine/4272995-20270101-guerre-ukraine-voeux-zelensky-tacle-trump-promet-victoire-face-poule-russe?at_medium=display&at_campaign=149",
@@ -928,6 +929,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro",
    "https://www.20minutes.fr/faits_divers/4272998-20270101-oise-explosion-lors-feu-joie-fait-vingtaine-blesses",
    "https://www.20minutes.fr/monde/ukraine/4272995-20270101-guerre-ukraine-voeux-zelensky-tacle-trump-promet-victoire-face-poule-russe",
    "https://www.20minutes.fr/monde/etats-unis/4272996-20270101-etats-unis-projet-golf-haut-gamme-trump-washington-approuve",
@@ -2213,21 +2215,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 5,
+     "notes": 6,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798780744,
+    "t": 1798784113,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798770507,
+   "derniere": 1798784114,
    "relais": {
-    "t": 1798770508,
+    "t": 1798784114,
     "total": 4,
     "echec": []
    }
