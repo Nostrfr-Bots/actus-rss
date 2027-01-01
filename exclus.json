@@ -1,6 +1,22 @@
 {
  "france24": [
   {
+   "t": 1798841883,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Voyager en Afrique en 2027 : les destinations incontournables de Sandy Abena",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-voyager-en-afrique-en-2027-les-destinations-incontournables-de-sandy-abena",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798841883,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
    "t": 1798827709,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
@@ -1703,22 +1719,6 @@
    "lien": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl",
    "motif": "filtre",
    "regle": "france24 url: -en-direct-"
-  },
-  {
-   "t": 1798233498,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
-   "lien": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
-   "motif": "filtre",
-   "regle": "url: /sports/"
-  },
-  {
-   "t": 1798231436,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
   }
  ],
  "20minutes": [
@@ -2249,14 +2249,6 @@
    "lien": "https://www.20minutes.fr/diaporama/diaporama-4269446-images-widow-bay-the-pitt-off-campus-meilleure-serie-annee-2026",
    "motif": "filtre",
    "regle": "url: /diaporama/"
-  },
-  {
-   "t": 1798224362,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "« Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à Saint-Ouen",
-   "lien": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen",
-   "motif": "filtre",
-   "regle": "20minutes url: /arts-stars/"
   }
  ],
  "latribune": [
