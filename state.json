@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2998005
+  2998006
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/les-etats-unis-interdisent-la-vente-de-voitures-chinoises-jusquen-2042-au-moins-pekin-promet-de-4L7BAXMEINBKHFADJ7AZGMY2KU/",
   "https://www.lexpress.fr/politique/jouer-sans-regles-et-sans-arbitre-encore-une-contradiction-dans-les-programmes-presidentiels-P7PDID2NTFH2FBFTNVTLO2K6PI/",
   "https://www.lexpress.fr/monde/europe/tabac-le-royaume-uni-interdit-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-TFBZ27WNIBBVXB2ZJDQM3E2XUU/",
   "https://www.lexpress.fr/culture/livre/de-gaulle-2027-quand-le-general-revient-sauver-la-france-UBU4UBRNG5DODHDRXNKZGBRS2Y/",
@@ -1262,6 +1263,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/les-etats-unis-interdisent-la-vente-de-voitures-chinoises-jusquen-2042-au-moins-pekin-promet-de-4L7BAXMEINBKHFADJ7AZGMY2KU/",
    "https://www.lexpress.fr/politique/jouer-sans-regles-et-sans-arbitre-encore-une-contradiction-dans-les-programmes-presidentiels-P7PDID2NTFH2FBFTNVTLO2K6PI/",
    "https://www.lexpress.fr/monde/europe/tabac-le-royaume-uni-interdit-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-TFBZ27WNIBBVXB2ZJDQM3E2XUU/",
    "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-accuse-la-russie-davoir-tue-six-civils-en-violation-du-cessez-le-feu-IDYIKNBM4FCURH7WUM5ELMK6AA/",
@@ -2094,21 +2096,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 7,
+     "notes": 8,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798800914,
+    "t": 1798803601,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798800917,
+   "derniere": 1798803604,
    "relais": {
-    "t": 1798800916,
+    "t": 1798803602,
     "total": 4,
     "echec": []
    }
