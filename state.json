@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/idees-et-debats/antonio-damasio-neuroscientifique-lorigine-de-notre-conscience-est-plus-ancienne-que-notre-cortex-HATG2JEIDJCUDIQDDMU77KEQMI/",
   "https://www.lexpress.fr/monde/europe/cest-un-drole-dendroit-pour-passer-un-reveillon-jai-fete-le-nouvel-an-a-kiev-Q4CYLJ7OL5EJFFP2Q6SWUY554E/",
   "https://www.lexpress.fr/economie/emploi/management/ces-huit-erreurs-que-nous-commettons-au-travail-sans-meme-nous-en-rendre-compte-4GAGMVYMA5GQXBOJAC3KH6L364/",
   "https://www.lexpress.fr/monde/amerique/face-aux-drones-les-etats-unis-misent-sur-les-lasers-pour-defendre-leur-arsenal-nucleaire-KQ3A6QKLBFBRLOCSA53IUGEVN4/",
@@ -2117,13 +2118,13 @@
     },
     "2027-01-01": {
      "notes": 11,
-     "exclus": 2,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798823859,
+    "t": 1798826010,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []

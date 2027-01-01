@@ -1703,22 +1703,6 @@
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
    "motif": "filtre",
    "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798215049,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798215049,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
   }
  ],
  "20minutes": [
@@ -2512,6 +2496,14 @@
   }
  ],
  "lexpress": [
+  {
+   "t": 1798826010,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "\"Je sais désormais comment résoudre le mystère de la conscience\" : quand le neuroscientifique Antonio Damasio se livrait à L'Express",
+   "lien": "https://www.lexpress.fr/idees-et-debats/antonio-damasio-neuroscientifique-lorigine-de-notre-conscience-est-plus-ancienne-que-notre-cortex-HATG2JEIDJCUDIQDDMU77KEQMI/",
+   "motif": "filtre",
+   "regle": "lexpress url: /idees-et-debats/"
+  },
   {
    "t": 1798795433,
    "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
