@@ -1695,17 +1695,17 @@
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9",
    "motif": "filtre",
    "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798221749,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Victor Wembanyama de retour à New York pour les Christmas Games",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
   }
  ],
  "20minutes": [
+  {
+   "t": 1798827695,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Vous cherchez l’amour en 2027 ? On vous explique pourquoi vous devriez aller sur les applis de rencontre le 3 janvier",
+   "lien": "https://www.20minutes.fr/tempo/4272452-20270101-cherchez-amour-2027-explique-pourquoi-devriez-aller-applis-rencontre-3-janvier",
+   "motif": "filtre",
+   "regle": "20minutes url: /tempo/"
+  },
   {
    "t": 1798818788,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
