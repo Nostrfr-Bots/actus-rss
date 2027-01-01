@@ -751,6 +751,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20270101-la-temp%C3%AAte-%C3%A9ric-d%C3%A9ferle-sur-la-france-appels-%C3%A0-la-vigilance-pour-le-jour-de-l-an",
    "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
    "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
    "https://www.france24.com/fr/%C3%A9co-tech/20261231-quel-point-vol-mod%C3%A8les-ia-google-dangereux",
@@ -1486,6 +1487,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "7a2fd61e-057c-11f2-8042-99059194dade",
   "930b7bac-0563-11f2-9119-47e7404f7580",
   "05f5cb86-055f-11f2-9805-fb16272a08b9",
   "67c2e044-055d-11f2-badc-4f5f7d5f51f9",
@@ -1984,8 +1986,7 @@
   "c0ec14fe-fd53-11f1-91ce-99bdc008b3b6",
   "e706354e-fd52-11f1-99dd-fdfcfaa21520",
   "0f6d37de-fd4f-11f1-afa6-0999a905a062",
-  "c201c2b0-fd50-11f1-8414-c3e509e20c1b",
-  "132ffed8-fd4f-11f1-8708-477c282355e2"
+  "c201c2b0-fd50-11f1-8414-c3e509e20c1b"
  ],
  "_activite": {
   "lexpress": {
@@ -2297,21 +2298,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798780768,
+    "t": 1798784128,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798756446,
+   "derniere": 1798784132,
    "relais": {
-    "t": 1798756446,
+    "t": 1798784129,
     "total": 4,
     "echec": []
    }
