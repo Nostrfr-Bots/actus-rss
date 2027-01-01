@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2997987
+  2997992
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -282,6 +282,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/serie/diaporama-4272641-images-kennedy-the-white-lotus-heated-rivalry-series-plus-attendues-2027?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4273009-20270101-direct-tempete-eric-deja-venst-plus-120-km-h-ouessant-pire-venir?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4273008-20270101-vents-violents-fortes-pluies-neige-tempete-eric-abat-france?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/television/4269977-20270101-annule-hellfest-ca-pourquoi-mcfly-carlito-dit-oui-tf1-commenter-minigolf-geant?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/television/4269082-20270101-40-ressenti-50-expedition-groenland-tournage-hors-normes-conditions-extremes?at_medium=display&at_campaign=149",
@@ -2239,13 +2241,13 @@
     },
     "2027-01-01": {
      "notes": 9,
-     "exclus": 4,
+     "exclus": 6,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798792331,
+    "t": 1798795405,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
