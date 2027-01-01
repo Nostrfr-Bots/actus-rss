@@ -1402,6 +1402,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/entreprises-finance/energie-environnement/87915944196321/la-liberte-de-choisir-notre-propre-destin-lunion-europeenne-met-fin-a-ses-importations-de-gnl-russe",
    "https://www.latribune.fr/article/transports/automobile/1741968625704/une-annee-hautement-incertaine-le-secteur-automobile-francais-se-projette-en-2027-avec-prudence",
    "https://www.latribune.fr/article/transports/automobile/2745737168042714/pekin-prevoit-une-riposte-apres-linterdiction-de-la-vente-de-voitures-chinoises-aux-etats-unis-pendant-quinze-ans",
    "https://www.latribune.fr/article/transports/automobile/56640043456148/washington-augmente-les-droits-de-douane-sur-les-voitures-canadiennes-ottawa-denonce-des-mesures-injustifiees",
@@ -2490,21 +2491,21 @@
      "max": 0
     },
     "2027-01-01": {
-     "notes": 5,
+     "notes": 6,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798813313,
+    "t": 1798816151,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798813315,
+   "derniere": 1798816153,
    "relais": {
-    "t": 1798813315,
+    "t": 1798816152,
     "total": 4,
     "echec": []
    }
@@ -2775,6 +2776,7 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/entreprises-finance/energie-environnement/87915944196321/la-liberte-de-choisir-notre-propre-destin-lunion-europeenne-met-fin-a-ses-importations-de-gnl-russe",
   "https://www.latribune.fr/article/transports/automobile/1741968625704/une-annee-hautement-incertaine-le-secteur-automobile-francais-se-projette-en-2027-avec-prudence",
   "https://www.latribune.fr/article/transports/automobile/2745737168042714/pekin-prevoit-une-riposte-apres-linterdiction-de-la-vente-de-voitures-chinoises-aux-etats-unis-pendant-quinze-ans",
   "https://www.latribune.fr/article/la-tribune-dimanche/opinions/18097691920112/opinion-journalistes-si-vous-doutez-de-votre-metier-allez-l-expliquer-par-mariana-grepinet-ancienne-grand-reporter-a-paris-match",
