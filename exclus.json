@@ -1,6 +1,38 @@
 {
  "france24": [
   {
+   "t": 1798803586,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
+   "lien": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique",
+   "motif": "filtre",
+   "regle": "france24 url: -hebdo-afrique"
+  },
+  {
+   "t": 1798803586,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Rétrospective 2026 : les meilleurs moments de sport de l'année",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20270101-r%C3%A9trospective-2026-les-meilleurs-moments-de-sport-de-l-ann%C3%A9e",
+   "motif": "filtre",
+   "regle": "url: /émissions/"
+  },
+  {
+   "t": 1798803586,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Pluies, inondations et glissements de terrain : chaos en Californie",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-pluies-inondations-et-glissements-de-terrain-chaos-en-californie",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798803586,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Le monde accueille 2027, découvrez les festivités en images !",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-le-monde-accueille-2027-d%C3%A9couvrez-les-festivit%C3%A9s-en-images",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798800902,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Cyberattaques en série en France : que deviennent nos données volées ?",
@@ -1743,46 +1775,6 @@
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9-%C3%A0-madagascar-un-task-force-contre-la-criminalit%C3%A9",
    "motif": "filtre",
    "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798196528,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798196528,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798196528,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798196528,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Premier League : l'étrange Noël de Manchester United, entre crise et festivités",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
-   "motif": "filtre",
-   "regle": "url: /émissions/"
-  },
-  {
-   "t": 1798196528,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "\"La peur\" ne doit pas déterminer notre avenir : célébrations de Noël à Bethléem",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-peur-ne-doit-pas-d%C3%A9terminer-notre-avenir-c%C3%A9l%C3%A9brations-de-no%C3%ABl-%C3%A0-bethl%C3%A9em",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
   }
  ],
  "20minutes": [
@@ -2303,22 +2295,6 @@
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "« Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à Saint-Ouen",
    "lien": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen",
-   "motif": "filtre",
-   "regle": "20minutes url: /arts-stars/"
-  },
-  {
-   "t": 1798196511,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "« J’ai gagné, non ? »… Mis KO par Cédric Doumbé, Jake Paul ironise",
-   "lien": "https://www.20minutes.fr/sport/boxe/4272086-20261225-gagne-non-mis-ko-cedric-doumbe-jake-paul-ironise",
-   "motif": "filtre",
-   "regle": "url: /sport/"
-  },
-  {
-   "t": 1798196511,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "Tout sur le repas de Noël de la famille royale britannique",
-   "lien": "https://www.20minutes.fr/arts-stars/people/4269476-20261225-tout-repas-noel-famille-royale-britannique",
    "motif": "filtre",
    "regle": "20minutes url: /arts-stars/"
   }
