@@ -2325,6 +2325,14 @@
  ],
  "latribune": [
   {
+   "t": 1798800928,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "Le bouillon de volaille. La recette d’Anne Etorre",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/gastronomie-sorties/14349528157557/le-bouillon-de-volaille-la-recette-d-anne-etorre",
+   "motif": "filtre",
+   "regle": "latribune url: /culture-lifestyle/"
+  },
+  {
    "t": 1798732445,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "Un essai nucléaire chinois révélé par l'IA sur des clichés de la mission Apollo 8",
