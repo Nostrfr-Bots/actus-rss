@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2998073
+  2998076
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -291,6 +291,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/monde/4273043-20270101-portugal-plus-vieux-pretre-activite-monde-decede-age-100-ans?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4273037-20270101-etats-unis-explosion-camion-fait-huit-blesses-dont-deux-graves-rues-new-york?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4273038-20270101-nouvel-an-ministere-interieur-recense-821-vehicules-incendies-plus-550-interpellations?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4273034-20270101-veuve-michel-delpech-proteste-apres-elysee-utilise-classique-chanteur?at_medium=display&at_campaign=149",
@@ -974,6 +975,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/monde/4273043-20270101-portugal-plus-vieux-pretre-activite-monde-decede-age-100-ans",
    "https://www.20minutes.fr/monde/etats-unis/4273037-20270101-etats-unis-explosion-camion-fait-huit-blesses-dont-deux-graves-rues-new-york",
    "https://www.20minutes.fr/faits_divers/4273038-20270101-nouvel-an-ministere-interieur-recense-821-vehicules-incendies-plus-550-interpellations",
    "https://www.20minutes.fr/societe/4273034-20270101-veuve-michel-delpech-proteste-apres-elysee-utilise-classique-chanteur",
@@ -2296,17 +2298,23 @@
      "exclus": 9,
      "doublons": 0,
      "max": 0
+    },
+    "2027-01-02": {
+     "notes": 1,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798844051,
+    "t": 1798845675,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798844053,
+   "derniere": 1798845676,
    "relais": {
-    "t": 1798844052,
+    "t": 1798845676,
     "total": 4,
     "echec": []
    }
