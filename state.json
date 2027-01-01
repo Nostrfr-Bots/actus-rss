@@ -2134,10 +2134,16 @@
      "exclus": 3,
      "doublons": 0,
      "max": 0
+    },
+    "2027-01-02": {
+     "notes": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798844076,
+    "t": 1798845700,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
