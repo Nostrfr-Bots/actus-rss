@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798792345,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En direct : la trêve se poursuit en Ukraine, les Russes n'ont quasiment pas progressé en 2026",
+   "lien": "https://www.france24.com/fr/europe/20270101-en-direct-la-tr%C3%AAve-se-pousuit-en-ukraine-les-russes-n-ont-quasiment-pas-progress%C3%A9-en-2026",
+   "motif": "filtre",
+   "regle": "france24 url: -en-direct-"
+  },
+  {
    "t": 1798756445,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
