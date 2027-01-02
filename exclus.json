@@ -1779,6 +1779,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798899873,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "Mort de Diógenes : Le pilote du bateau donne sa version des faits trois jours après le drame",
+   "lien": "https://www.20minutes.fr/sport/football/4273076-20270102-mort-diogenes-pilote-bateau-donne-version-faits-trois-jours-apres-drame",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
    "t": 1798895657,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "EN DIRECT Biathlon : La dream team française sur sa lancée ? Suivez le relais (F) de Pokljuka avec nous…",
