@@ -797,6 +797,7 @@
  ],
  "_liens": {
   "france24": [
+   "https://www.france24.com/fr/france/20270102-temp%C3%AAte-eric-fin-de-vigilance-rouge-gironde-landes-13-d%C3%A9partements-orange",
    "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
    "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
    "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes",
@@ -1584,6 +1585,7 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "48f2e67c-0685-11f2-8378-d9edd436024e",
   "480fcd80-0683-11f2-bfe8-692990bf878d",
   "69a02d64-064c-11f2-a254-195a133d4a75",
   "a9dd35a6-0643-11f2-a340-f165b849da22",
@@ -2082,8 +2084,7 @@
   "969abe56-fdff-11f1-ad31-29c8b397aa58",
   "a6ef00ea-fdfb-11f1-83e9-83b69e06301a",
   "edbf010c-fdf9-11f1-8672-350409c1e03f",
-  "3c564e52-fdf9-11f1-a54c-1d1c06f96908",
-  "959e8bd8-fdf8-11f1-aba3-a91abbfa070e"
+  "3c564e52-fdf9-11f1-a54c-1d1c06f96908"
  ],
  "_activite": {
   "lexpress": {
@@ -2419,21 +2420,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798878212,
+    "t": 1798880721,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798835536,
+   "derniere": 1798880722,
    "relais": {
-    "t": 1798835536,
+    "t": 1798880722,
     "total": 4,
     "echec": []
    }
