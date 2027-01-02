@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2998141
+  2998145
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -300,6 +300,8 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/faits_divers/4273071-20270102-voulaient-feter-nouvel-an-marrakech-passe-bloques-avion?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/sport/basketball/nba/4273074-20270102-fin-serie-wembanyama-lors-victoire-spurs-contre-wizards?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4273070-20270102-colombie-armee-bombarde-narcotrafiquants-moins-31-morts-passe-nuit-nouvel-an?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/diaporama/diaporama-4272463-images-presidentielle-2027-tva-isf-droits-succession-proposent-candidats-fiscalite?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4273068-20270102-tempete-eric-cinq-blesses-dont-deux-graves-350-000-foyers-encore-prives-electricite-matin?at_medium=display&at_campaign=149",
@@ -797,9 +799,7 @@
   "https://www.20minutes.fr/sport/athletisme/4271173-20261220-athletisme-allure-folie-ancienne-arbitre-stephanie-frappart-sacree-championne-france-5-km?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/politique/4271177-20261220-deces-age-95-ans-jacques-peyrat-ancien-maire-nice-entre-1995-2008?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/tempo/bien-etre/4270387-20261220-convainc-personne-repas-comment-gerer-debats-politiques-table-reveillon-noel?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/sport/football/4271033-20261220-girondins-bordeaux-dela-folie-renaissance-bordelais-30-000-supporters-sixieme-division?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/societe/4271174-20261220-vase-herite-mere-estime-moins-2-000-euros-finalement-vendu-plus-9-millions-encheres?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/faits_divers/4271167-20261220-morbihan-nouvelles-violences-apres-placement-enfant-gens-voyage?at_medium=display&at_campaign=149"
+  "https://www.20minutes.fr/sport/football/4271033-20261220-girondins-bordeaux-dela-folie-renaissance-bordelais-30-000-supporters-sixieme-division?at_medium=display&at_campaign=149"
  ],
  "_liens": {
   "france24": [
@@ -992,6 +992,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/faits_divers/4273071-20270102-voulaient-feter-nouvel-an-marrakech-passe-bloques-avion",
    "https://www.20minutes.fr/monde/4273070-20270102-colombie-armee-bombarde-narcotrafiquants-moins-31-morts-passe-nuit-nouvel-an",
    "https://www.20minutes.fr/societe/4273068-20270102-tempete-eric-cinq-blesses-dont-deux-graves-350-000-foyers-encore-prives-electricite-matin",
    "https://www.20minutes.fr/monde/etats-unis/4273066-20270102-mere-toutes-bombes-quoi-bombe-gbu-43-utilisee-etats-unis-iran",
@@ -2342,21 +2343,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 7,
-     "exclus": 2,
+     "notes": 8,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798885012,
+    "t": 1798887197,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798885014,
+   "derniere": 1798887198,
    "relais": {
-    "t": 1798885013,
+    "t": 1798887198,
     "total": 4,
     "echec": []
    }
