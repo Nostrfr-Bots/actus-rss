@@ -1723,6 +1723,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798849573,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN DIRECT Guerre au Moyen-Orient : Les Etats-Unis et Israël frappent l’Iran, Téhéran réplique…",
+   "lien": "https://www.20minutes.fr/monde/etats-unis/4273045-20270102-direct-guerre-moyen-orient-etats-unis-israel-frappent-iran-teheran-replique",
+   "motif": "filtre",
+   "regle": "20minutes url: -direct-"
+  },
+  {
    "t": 1798827695,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Vous cherchez l’amour en 2027 ? On vous explique pourquoi vous devriez aller sur les applis de rencontre le 3 janvier",
