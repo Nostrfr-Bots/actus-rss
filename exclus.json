@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798897822,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Les frappes israélo-américaines en Iran visent les plus hauts responsables du régime",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-en-iran-visent-les-plus-hauts-responsables-du-r%C3%A9gime",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798895672,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "L’Iran riposte aux frappes israélo-américaines, la population prise entre deux feux",
