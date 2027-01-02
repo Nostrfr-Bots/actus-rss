@@ -18,6 +18,9 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/monde/proche-moyen-orient/les-etats-unis-et-israel-bombardent-un-nouveau-liran-qui-riposte-au-moyen-orient-557HGXJH2VCF7JX2F74MTQK3KM/",
+  "https://www.lexpress.fr/monde/europe/leurope-face-au-tournant-de-lextreme-droite-ces-scrutins-qui-feront-trembler-lue-en-2027-SAFZJEELFJCRXE55ILDXFLLELQ/",
+  "https://www.lexpress.fr/idees-et-debats/candidats-prenez-une-resolution-pour-le-sport-par-amelie-oudea-castera-3W2ADMBZBZF5PABP3TQCMM3JXY/",
   "https://www.lexpress.fr/economie/retour-du-chomage-boom-des-agents-ia-assurances-plus-cheres-ce-que-nous-reserve-leconomie-en-2027-EKXB5ZI3G5DNDA2AJC6EJVJHSE/",
   "https://www.lexpress.fr/economie/entreprises/zambon-un-fleuron-pharmaceutique-italien-a-la-renommee-internationale-OX75CMTVKZH4HA46SZ6IXHDJ3A/",
   "https://www.lexpress.fr/monde/europe/une-strategie-de-pression-maximale-leurope-plus-que-jamais-terrain-de-chasse-de-poutine-FCTEYLCIT5HVXIJL25RA4MR6DY/",
@@ -1298,6 +1301,8 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/monde/proche-moyen-orient/les-etats-unis-et-israel-bombardent-un-nouveau-liran-qui-riposte-au-moyen-orient-557HGXJH2VCF7JX2F74MTQK3KM/",
+   "https://www.lexpress.fr/monde/europe/leurope-face-au-tournant-de-lextreme-droite-ces-scrutins-qui-feront-trembler-lue-en-2027-SAFZJEELFJCRXE55ILDXFLLELQ/",
    "https://www.lexpress.fr/economie/retour-du-chomage-boom-des-agents-ia-assurances-plus-cheres-ce-que-nous-reserve-leconomie-en-2027-EKXB5ZI3G5DNDA2AJC6EJVJHSE/",
    "https://www.lexpress.fr/economie/entreprises/zambon-un-fleuron-pharmaceutique-italien-a-la-renommee-internationale-OX75CMTVKZH4HA46SZ6IXHDJ3A/",
    "https://www.lexpress.fr/monde/europe/une-strategie-de-pression-maximale-leurope-plus-que-jamais-terrain-de-chasse-de-poutine-FCTEYLCIT5HVXIJL25RA4MR6DY/",
@@ -2150,21 +2155,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 3,
-     "exclus": 0,
+     "notes": 5,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798875595,
+    "t": 1798878241,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798875597,
+   "derniere": 1798878243,
    "relais": {
-    "t": 1798875598,
+    "t": 1798878243,
     "total": 4,
     "echec": []
    }

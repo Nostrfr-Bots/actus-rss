@@ -2545,6 +2545,14 @@
  ],
  "lexpress": [
   {
+   "t": 1798878241,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "Candidats, prenez une résolution pour le sport ! Par Amélie Oudéa-Castéra",
+   "lien": "https://www.lexpress.fr/idees-et-debats/candidats-prenez-une-resolution-pour-le-sport-par-amelie-oudea-castera-3W2ADMBZBZF5PABP3TQCMM3JXY/",
+   "motif": "filtre",
+   "regle": "lexpress url: /idees-et-debats/"
+  },
+  {
    "t": 1798826010,
    "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
    "titre": "\"Je sais désormais comment résoudre le mystère de la conscience\" : quand le neuroscientifique Antonio Damasio se livrait à L'Express",
