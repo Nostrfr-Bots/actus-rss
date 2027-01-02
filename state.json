@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/sciences-sante/la-matiere-noire-et-lenergie-noire-seront-remplacees-les-mysteres-de-lunivers-selon-le-prix-nobel-de-ATEDHXOXXZB3LKRBCNHC75HNNY/",
   "https://www.lexpress.fr/monde/proche-moyen-orient/frappes-sur-liran-en-israel-gadi-eisenkot-confronte-a-une-guerre-quil-na-pas-choisie-mais-dont-il-MWVVHBHGEBE53GWI6PQVFT7V74/",
   "https://www.lexpress.fr/culture/art/surreelles-au-musee-darts-de-nantes-lexposition-qui-conjugue-le-surrealisme-au-feminin-553SY5AFIBDY7J2NXC2E5ENGZY/",
   "https://www.lexpress.fr/monde/proche-moyen-orient/en-direct-frappes-en-iran-israel-affirme-avoir-cible-le-guide-supreme-mojtaba-khamenei-son-sort-52IAGUJFIFCKXG63SX4GIE545Q/",
@@ -1329,6 +1330,7 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/sciences-sante/la-matiere-noire-et-lenergie-noire-seront-remplacees-les-mysteres-de-lunivers-selon-le-prix-nobel-de-ATEDHXOXXZB3LKRBCNHC75HNNY/",
    "https://www.lexpress.fr/monde/proche-moyen-orient/frappes-sur-liran-en-israel-gadi-eisenkot-confronte-a-une-guerre-quil-na-pas-choisie-mais-dont-il-MWVVHBHGEBE53GWI6PQVFT7V74/",
    "https://www.lexpress.fr/monde/proche-moyen-orient/les-etats-unis-et-israel-bombardent-un-nouveau-liran-qui-riposte-au-moyen-orient-557HGXJH2VCF7JX2F74MTQK3KM/",
    "https://www.lexpress.fr/monde/europe/leurope-face-au-tournant-de-lextreme-droite-ces-scrutins-qui-feront-trembler-lue-en-2027-SAFZJEELFJCRXE55ILDXFLLELQ/",
@@ -2188,21 +2190,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 6,
+     "notes": 7,
      "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798902144,
+    "t": 1798904072,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798902146,
+   "derniere": 1798904074,
    "relais": {
-    "t": 1798902145,
+    "t": 1798904073,
     "total": 4,
     "echec": []
    }
