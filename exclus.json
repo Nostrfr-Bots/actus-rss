@@ -1739,6 +1739,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798895657,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN DIRECT Biathlon : La dream team française sur sa lancée ? Suivez le relais (F) de Pokljuka avec nous…",
+   "lien": "https://www.20minutes.fr/sport/biathlon/4273081-20270102-direct-biathlon-dream-team-francaise-lancee-suivez-relais-f-pokljuka",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
    "t": 1798890719,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "En images : Habitations détruites, voitures inondées… La Californie passe le Nouvel An en pleine tempête",
@@ -2257,14 +2265,6 @@
    "lien": "https://www.20minutes.fr/arts-stars/cinema/4271448-20261227-vingt-films-vont-donner-envie-aller-cinema-2027",
    "motif": "filtre",
    "regle": "url: /cinema/"
-  },
-  {
-   "t": 1798287243,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "« La Chronique des Bridgerton » : Netflix dévoile la date de sortie de la saison 5 et réserve une bonne surprise",
-   "lien": "https://www.20minutes.fr/arts-stars/serie/4272142-20261226-chronique-bridgerton-netflix-devoile-date-sortie-saison-5-reserve-bonne-surprise",
-   "motif": "filtre",
-   "regle": "url: /serie/"
   }
  ],
  "latribune": [
@@ -2501,14 +2501,6 @@
    "lien": "https://www.bvoltaire.fr/votre-avis-approuvez-vous-le-changement-des-dates-de-la-presidentielle/",
    "motif": "filtre",
    "regle": "bvoltaire url: /votre-avis-"
-  },
-  {
-   "t": 1798290060,
-   "flux": "https://www.bvoltaire.fr/feed/",
-   "titre": "[CHANTER NOËL] Minuit, chrétiens : la « Marseillaise religieuse » !",
-   "lien": "https://www.bvoltaire.fr/chanter-noel-minuit-chretiens-la-marseillaise-religieuse/",
-   "motif": "filtre",
-   "regle": "bvoltaire url: /chanter-noel-"
   }
  ],
  "lexpress": [

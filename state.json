@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2998154
+  2998159
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -300,6 +300,11 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/politique/4273083-20270102-herault-pastilles-vichy-haleine-memoire-voeux-tres-politiques-maire?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/high-tech/by-the-web/4273080-20270102-casino-lisnard-camping-car-attal-2027-raffarin-adresse-voeux-brin-humour?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4273082-20270102-noel-offre-enfants-chasse-tresor-jackpot-12-millions-euros?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/high-tech/by-the-web/4273086-20270102-scandale-cambridge-analytica-meta-va-payer-150-millions-dollars-texas?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/sport/biathlon/4273081-20270102-direct-biathlon-dream-team-francaise-lancee-suivez-relais-f-pokljuka?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4272647-20270102-presqu-ile-lyon-catastrophe-pietonnisation-fait-vraiment-mal-commercants?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/by-the-web/4273075-20270102-cyberattaque-pirate-revendique-vol-1-5-milliard-donnees-liees-ministere-logement?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4273077-20270102-lorraine-pompier-29-ans-meurt-intervenant-incendie-autre-grievement-blesse?at_medium=display&at_campaign=149",
@@ -794,12 +799,7 @@
   "https://www.20minutes.fr/societe/4271198-20261220-cyberattaque-e-leclerc-vise-donnees-cartes-fidelite-compromises?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/diaporama/diaporama-4269254-images-casting-saison-16-danse-stars-devoile?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4271165-20261220-versailles-gendarme-elysee-percute-mortellement-pieton-pres-lanterne?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/politique/4270903-20261220-presidentielle-2027-difficulte-sondages-edouard-philippe-paye-campagne-papa?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/diaporama/diaporama-4270120-images-oiseaux-cours-eau-institutions-voila-quoi-vont-ressembler-futurs-billets-euros?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/diaporama/diaporama-4268647-images-friends-only-murders-in-the-building-series-americaines-mis-cap-londres?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/economie/4271183-20261220-val-oise-plus-dangereux-passage-niveaux-france-ferme-apres-quatre-morts-70-collisions?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/societe/4268460-20261220-beaucoup-jeunes-adorent-patchouli-condamne-rester-parfum-grands-meres?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/justice/4271186-20261220-pres-strasbourg-sequestrent-menacent-machette-ado-prendre-veste-vendait?at_medium=display&at_campaign=149"
+  "https://www.20minutes.fr/politique/4270903-20261220-presidentielle-2027-difficulte-sondages-edouard-philippe-paye-campagne-papa?at_medium=display&at_campaign=149"
  ],
  "_liens": {
   "france24": [
@@ -994,6 +994,10 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/politique/4273083-20270102-herault-pastilles-vichy-haleine-memoire-voeux-tres-politiques-maire",
+   "https://www.20minutes.fr/high-tech/by-the-web/4273080-20270102-casino-lisnard-camping-car-attal-2027-raffarin-adresse-voeux-brin-humour",
+   "https://www.20minutes.fr/societe/4273082-20270102-noel-offre-enfants-chasse-tresor-jackpot-12-millions-euros",
+   "https://www.20minutes.fr/high-tech/by-the-web/4273086-20270102-scandale-cambridge-analytica-meta-va-payer-150-millions-dollars-texas",
    "https://www.20minutes.fr/societe/4272647-20270102-presqu-ile-lyon-catastrophe-pietonnisation-fait-vraiment-mal-commercants",
    "https://www.20minutes.fr/high-tech/by-the-web/4273075-20270102-cyberattaque-pirate-revendique-vol-1-5-milliard-donnees-liees-ministere-logement",
    "https://www.20minutes.fr/faits_divers/4273077-20270102-lorraine-pompier-29-ans-meurt-intervenant-incendie-autre-grievement-blesse",
@@ -2350,21 +2354,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 11,
-     "exclus": 4,
+     "notes": 15,
+     "exclus": 5,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798892430,
+    "t": 1798895657,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798890720,
+   "derniere": 1798895659,
    "relais": {
-    "t": 1798890721,
+    "t": 1798895661,
     "total": 4,
     "echec": []
    }
