@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798902129,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "🔴 En direct : Donald Trump affirme que \"si l'Iran avait l'arme nucléaire, il l'utiliserait en 24 heures\"",
+   "lien": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+   "motif": "filtre",
+   "regle": "france24 titre: 🔴"
+  },
+  {
    "t": 1798899888,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Sandy Abena, une globe-trotteuse à la découverte de l’Afrique en 16 pays et 16 mois",
