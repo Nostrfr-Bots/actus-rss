@@ -1445,6 +1445,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/economie/36580257401413/tempete-eric-encore-350-000-foyers-prives-d-electricite",
    "https://www.latribune.fr/article/defense-aerospatiale/spatial/21216125244021/connectivite-spatiale-securisee-ses-eutelsat-et-hispasat-vont-se-partager-un-contrat-astronomique-de-22-7-milliards-deuros-sur-12-ans",
    "https://www.latribune.fr/article/climat/transitions-ecologiques/44375472141639/la-tempete-eric-plonge-400-000-foyers-dans-le-noir-les-landes-et-la-gironde-en-vigilance-rouge",
    "https://www.latribune.fr/article/entreprises-finance/3366553622707/donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre",
@@ -2567,21 +2568,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 1,
+     "notes": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798880750,
+    "t": 1798883129,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798875633,
+   "derniere": 1798883130,
    "relais": {
-    "t": 1798875633,
+    "t": 1798883130,
     "total": 4,
     "echec": []
    }
@@ -2852,6 +2853,7 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/economie/36580257401413/tempete-eric-encore-350-000-foyers-prives-d-electricite",
   "https://www.latribune.fr/article/defense-aerospatiale/spatial/21216125244021/connectivite-spatiale-securisee-ses-eutelsat-et-hispasat-vont-se-partager-un-contrat-astronomique-de-22-7-milliards-deuros-sur-12-ans",
   "https://www.latribune.fr/article/climat/transitions-ecologiques/44375472141639/la-tempete-eric-plonge-400-000-foyers-dans-le-noir-les-landes-et-la-gironde-en-vigilance-rouge",
   "https://www.latribune.fr/article/entreprises-finance/3366553622707/donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre",
