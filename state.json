@@ -1452,6 +1452,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/defense-aerospatiale/defense/89761377338914/la-mere-de-toutes-les-bombes-quest-ce-que-la-moab-utilisee-contre-liran",
    "https://www.latribune.fr/article/transports/38369594766161/frappes-contre-l-iran-air-france-lufthansa-et-british-airways-suspendent-leurs-vols-au-moyen-orient",
    "https://www.latribune.fr/article/economie/36580257401413/tempete-eric-encore-350-000-foyers-prives-d-electricite",
    "https://www.latribune.fr/article/defense-aerospatiale/spatial/21216125244021/connectivite-spatiale-securisee-ses-eutelsat-et-hispasat-vont-se-partager-un-contrat-astronomique-de-22-7-milliards-deuros-sur-12-ans",
@@ -2576,21 +2577,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 3,
+     "notes": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798887235,
+    "t": 1798888772,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798887236,
+   "derniere": 1798888774,
    "relais": {
-    "t": 1798887236,
+    "t": 1798888773,
     "total": 4,
     "echec": []
    }
@@ -2861,6 +2862,7 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/defense-aerospatiale/defense/89761377338914/la-mere-de-toutes-les-bombes-quest-ce-que-la-moab-utilisee-contre-liran",
   "https://www.latribune.fr/article/transports/38369594766161/frappes-contre-l-iran-air-france-lufthansa-et-british-airways-suspendent-leurs-vols-au-moyen-orient",
   "https://www.latribune.fr/article/economie/36580257401413/tempete-eric-encore-350-000-foyers-prives-d-electricite",
   "https://www.latribune.fr/article/defense-aerospatiale/spatial/21216125244021/connectivite-spatiale-securisee-ses-eutelsat-et-hispasat-vont-se-partager-un-contrat-astronomique-de-22-7-milliards-deuros-sur-12-ans",
