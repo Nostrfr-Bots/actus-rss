@@ -1607,6 +1607,10 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "c952b808-06a6-11f2-a7c0-d50ac2797245",
+  "837cf52c-06a7-11f2-af16-8bf71a394f3a",
+  "6e26e06e-06a9-11f2-bb22-63619f0ca458",
+  "198ed39a-06a9-11f2-b783-3f039190ea89",
   "529fc342-069f-11f2-8d47-152ad528cb5c",
   "89d454da-06a0-11f2-a0cb-abef3675b26e",
   "aa17eaa2-0698-11f2-8984-73d39837f521",
@@ -2102,11 +2106,7 @@
   "56e8fd8a-fe1e-11f1-8428-d1326eee4ac2",
   "aeff9c08-fe29-11f1-9692-077d2e3c0b00",
   "55b62d88-fe29-11f1-b755-a17e54534d5a",
-  "283d3c1e-fe21-11f1-9f37-2f874667ac97",
-  "b31bd16a-fe21-11f1-ab32-f7e17d269501",
-  "32079b8c-fe1b-11f1-8fa4-4761fb54d0bb",
-  "410eb348-fac6-11f1-9684-25ff1240cd1c",
-  "d6e5a1f4-fe1a-11f1-a130-759ad05ec70e"
+  "283d3c1e-fe21-11f1-9f37-2f874667ac97"
  ],
  "_activite": {
   "lexpress": {
@@ -2443,13 +2443,13 @@
     },
     "2027-01-02": {
      "notes": 3,
-     "exclus": 15,
+     "exclus": 19,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798892443,
+    "t": 1798895672,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []

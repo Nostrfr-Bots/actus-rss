@@ -1,6 +1,38 @@
 {
  "france24": [
   {
+   "t": 1798895672,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "L’Iran riposte aux frappes israélo-américaines, la population prise entre deux feux",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-riposte-aux-frappes-isra%C3%A9lo-am%C3%A9ricaines-la-population-prise-entre-deux-feux",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798895672,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Face à la riposte iranienne, les Israéliens entre vigilance et sentiment de sécurité",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-face-%C3%A0-la-riposte-iranienne-les-isra%C3%A9liens-entre-vigilance-et-sentiment-de-s%C3%A9curit%C3%A9",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798895672,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Iran : au moins 97 morts dans les frappes israélo-américaines, le site nucléaire de Natanz visé",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-au-moins-97-morts-dans-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-le-site-nucl%C3%A9aire-de-natanz-vis%C3%A9",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798895672,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Guerre en Iran : des frappes massives des États-Unis et Israël",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-guerre-en-iran-des-frappes-massives-des-%C3%A9tats-unis-et-isra%C3%ABl",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798890734,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "🔴 En direct : 97 morts et 389 blessés en Iran selon le ministère de la Santé",
