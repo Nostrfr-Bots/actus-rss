@@ -1711,25 +1711,17 @@
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
    "motif": "filtre",
    "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798277489,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "La Finlande suspecte une nouvelle violation russe de son espace aérien",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-a%C3%A9rien",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798277489,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Guerre en Ukraine : reprise des bombardements russes dès la fin de la trêve",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-reprise-des-bombardements-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve",
-   "motif": "filtre",
-   "regle": "url: /vidéo/"
   }
  ],
  "20minutes": [
+  {
+   "t": 1798885012,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "En images - Présidentielle 2027 : TVA, ISF, droits de succession… Que proposent les candidats sur la fiscalité ?",
+   "lien": "https://www.20minutes.fr/diaporama/diaporama-4272463-images-presidentielle-2027-tva-isf-droits-succession-proposent-candidats-fiscalite",
+   "motif": "filtre",
+   "regle": "url: /diaporama/"
+  },
   {
    "t": 1798849573,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
@@ -2233,14 +2225,6 @@
    "lien": "https://www.20minutes.fr/arts-stars/serie/4272142-20261226-chronique-bridgerton-netflix-devoile-date-sortie-saison-5-reserve-bonne-surprise",
    "motif": "filtre",
    "regle": "url: /serie/"
-  },
-  {
-   "t": 1798279602,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "Vous aimez « Orgueil et Préjugés » ? Sur Arte, « North and South » est la série romantique parfaite pour les fêtes",
-   "lien": "https://www.20minutes.fr/arts-stars/serie/4271827-20261226-aimez-orgueil-prejuges-arte-north-and-south-serie-romantique-parfaite-fetes",
-   "motif": "filtre",
-   "regle": "url: /serie/"
   }
  ],
  "latribune": [
@@ -2419,14 +2403,6 @@
    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/gastronomie-sorties/18957655839447/le-tiramisu-aux-litchis-la-recette-d-anne-etorre",
    "motif": "filtre",
    "regle": "latribune url: /culture-lifestyle/"
-  },
-  {
-   "t": 1798277519,
-   "flux": "https://www.latribune.fr/rss/homepage",
-   "titre": "Base lunaire : la Nasa étend ses partenariats industriels",
-   "lien": "https://air-cosmos.latribune.fr/article/espace/31240122299552/base-lunaire-la-nasa-etend-ses-partenariats-industriels",
-   "motif": "filtre",
-   "regle": "latribune url: air-cosmos.latribune.fr/"
   }
  ],
  "bvoltaire": [
