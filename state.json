@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2998148
+  2998151
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -300,6 +300,10 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/societe/4272647-20270102-presqu-ile-lyon-catastrophe-pietonnisation-fait-vraiment-mal-commercants?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/high-tech/by-the-web/4273075-20270102-cyberattaque-pirate-revendique-vol-1-5-milliard-donnees-liees-ministere-logement?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/faits_divers/4273077-20270102-lorraine-pompier-29-ans-meurt-intervenant-incendie-autre-grievement-blesse?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/planete/diaporama-4273073-images-habitations-detruites-voitures-inondees-californie-passe-nouvel-an-pleine-tempete?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4273071-20270102-voulaient-feter-nouvel-an-marrakech-passe-bloques-avion?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sport/basketball/nba/4273074-20270102-fin-serie-wembanyama-lors-victoire-spurs-contre-wizards?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4273070-20270102-colombie-armee-bombarde-narcotrafiquants-moins-31-morts-passe-nuit-nouvel-an?at_medium=display&at_campaign=149",
@@ -795,11 +799,7 @@
   "https://www.20minutes.fr/diaporama/diaporama-4268647-images-friends-only-murders-in-the-building-series-americaines-mis-cap-londres?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/4271183-20261220-val-oise-plus-dangereux-passage-niveaux-france-ferme-apres-quatre-morts-70-collisions?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4268460-20261220-beaucoup-jeunes-adorent-patchouli-condamne-rester-parfum-grands-meres?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/justice/4271186-20261220-pres-strasbourg-sequestrent-menacent-machette-ado-prendre-veste-vendait?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/sport/athletisme/4271173-20261220-athletisme-allure-folie-ancienne-arbitre-stephanie-frappart-sacree-championne-france-5-km?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/politique/4271177-20261220-deces-age-95-ans-jacques-peyrat-ancien-maire-nice-entre-1995-2008?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/tempo/bien-etre/4270387-20261220-convainc-personne-repas-comment-gerer-debats-politiques-table-reveillon-noel?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/sport/football/4271033-20261220-girondins-bordeaux-dela-folie-renaissance-bordelais-30-000-supporters-sixieme-division?at_medium=display&at_campaign=149"
+  "https://www.20minutes.fr/justice/4271186-20261220-pres-strasbourg-sequestrent-menacent-machette-ado-prendre-veste-vendait?at_medium=display&at_campaign=149"
  ],
  "_liens": {
   "france24": [
@@ -994,6 +994,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/societe/4272647-20270102-presqu-ile-lyon-catastrophe-pietonnisation-fait-vraiment-mal-commercants",
+   "https://www.20minutes.fr/high-tech/by-the-web/4273075-20270102-cyberattaque-pirate-revendique-vol-1-5-milliard-donnees-liees-ministere-logement",
+   "https://www.20minutes.fr/faits_divers/4273077-20270102-lorraine-pompier-29-ans-meurt-intervenant-incendie-autre-grievement-blesse",
    "https://www.20minutes.fr/faits_divers/4273071-20270102-voulaient-feter-nouvel-an-marrakech-passe-bloques-avion",
    "https://www.20minutes.fr/monde/4273070-20270102-colombie-armee-bombarde-narcotrafiquants-moins-31-morts-passe-nuit-nouvel-an",
    "https://www.20minutes.fr/societe/4273068-20270102-tempete-eric-cinq-blesses-dont-deux-graves-350-000-foyers-encore-prives-electricite-matin",
@@ -2347,21 +2350,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 8,
-     "exclus": 3,
+     "notes": 11,
+     "exclus": 4,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798888733,
+    "t": 1798890718,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798887198,
+   "derniere": 1798890720,
    "relais": {
-    "t": 1798887198,
+    "t": 1798890721,
     "total": 4,
     "echec": []
    }

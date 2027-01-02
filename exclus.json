@@ -1723,6 +1723,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798890719,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "En images : Habitations détruites, voitures inondées… La Californie passe le Nouvel An en pleine tempête",
+   "lien": "https://www.20minutes.fr/planete/diaporama-4273073-images-habitations-detruites-voitures-inondees-californie-passe-nouvel-an-pleine-tempete",
+   "motif": "filtre",
+   "regle": "url: diaporama-"
+  },
+  {
    "t": 1798887197,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "Fin de série pour Wembanyama lors de la victoire des Spurs contre les Wizards",
