@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2998125
+  2998126
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -1432,6 +1432,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/defense-aerospatiale/spatial/21216125244021/connectivite-spatiale-securisee-ses-eutelsat-et-hispasat-vont-se-partager-un-contrat-astronomique-de-22-7-milliards-deuros-sur-12-ans",
    "https://www.latribune.fr/article/climat/transitions-ecologiques/44375472141639/la-tempete-eric-plonge-400-000-foyers-dans-le-noir-les-landes-et-la-gironde-en-vigilance-rouge",
    "https://www.latribune.fr/article/entreprises-finance/3366553622707/donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre",
    "https://www.latribune.fr/article/entreprises-finance/energie-environnement/87915944196321/la-liberte-de-choisir-notre-propre-destin-lunion-europeenne-met-fin-a-ses-importations-de-gnl-russe",
@@ -2553,21 +2554,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 0,
+     "notes": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798872429,
+    "t": 1798875632,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798823873,
+   "derniere": 1798875633,
    "relais": {
-    "t": 1798823872,
+    "t": 1798875633,
     "total": 4,
     "echec": []
    }
@@ -2838,6 +2839,7 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/defense-aerospatiale/spatial/21216125244021/connectivite-spatiale-securisee-ses-eutelsat-et-hispasat-vont-se-partager-un-contrat-astronomique-de-22-7-milliards-deuros-sur-12-ans",
   "https://www.latribune.fr/article/climat/transitions-ecologiques/44375472141639/la-tempete-eric-plonge-400-000-foyers-dans-le-noir-les-landes-et-la-gironde-en-vigilance-rouge",
   "https://www.latribune.fr/article/entreprises-finance/3366553622707/donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre",
   "https://www.latribune.fr/article/entreprises-finance/energie-environnement/87915944196321/la-liberte-de-choisir-notre-propre-destin-lunion-europeenne-met-fin-a-ses-importations-de-gnl-russe",
