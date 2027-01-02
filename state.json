@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2998166
+  2998170
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -300,6 +300,10 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/justice/4273091-20270102-chauffeur-ratp-arret-maladie-pris-flag-train-vendre-steaks-marche?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/planete/4273089-20270102-tempete-eric-automobiliste-disparu-intemperies-lot-garonne?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/high-tech/by-the-web/4273067-20270102-apres-meta-snapchat-va-limiter-temps-ecran-ados-americains-90-minutes-jour?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/diaporama/diaporama-4272965-images-presidentielle-eclipse-proces-actus-plus-attendues-2027?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/etats-unis/4272922-20270102-etats-unis-deteste-etre-antiheros-democrates-prennent-congres-va-pouvoir-faire-donald-trump?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/monde/4273088-20270102-suisse-trafic-aerien-fortement-perturbe-probleme-communications-radio?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/sport/football/4273076-20270102-mort-diogenes-pilote-bateau-donne-version-faits-trois-jours-apres-drame?at_medium=display&at_campaign=149",
@@ -795,11 +799,7 @@
   "https://www.20minutes.fr/faits_divers/4271172-20261220-deux-jeunes-17-18-ans-mis-examen-projet-terroriste-siege-lfi-parmi-cibles-envisagees?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/serie/4270776-20261220-heated-rivalry-off-campus-comment-series-romantiques-faconne-playlists-2026?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/societe/4271168-20261220-manifestations-commercants-perdu-40-chiffre-affaires-samedi-rapport-an-dernier?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/monde/ukraine/4271181-20261220-guerre-ukraine-pont-crimee-nouveau-attaque-maire-sloviansk-appelle-evacuer?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/faits_divers/4271180-20261220-seine-saint-denis-causes-mort-angolais-commissariat-encore-determinees?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/justice/4270989-20261220-periscolaire-comme-si-detruisait-preuves-immense-desarroi-familles-face-delais-justice?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/monde/chine/4271199-20261220-chine-trois-cas-coronavirus-mers-dont-mortel-detectes?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/societe/4271198-20261220-cyberattaque-e-leclerc-vise-donnees-cartes-fidelite-compromises?at_medium=display&at_campaign=149"
+  "https://www.20minutes.fr/monde/ukraine/4271181-20261220-guerre-ukraine-pont-crimee-nouveau-attaque-maire-sloviansk-appelle-evacuer?at_medium=display&at_campaign=149"
  ],
  "_liens": {
   "france24": [
@@ -995,6 +995,9 @@
    "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques"
   ],
   "20minutes": [
+   "https://www.20minutes.fr/justice/4273091-20270102-chauffeur-ratp-arret-maladie-pris-flag-train-vendre-steaks-marche",
+   "https://www.20minutes.fr/planete/4273089-20270102-tempete-eric-automobiliste-disparu-intemperies-lot-garonne",
+   "https://www.20minutes.fr/high-tech/by-the-web/4273067-20270102-apres-meta-snapchat-va-limiter-temps-ecran-ados-americains-90-minutes-jour",
    "https://www.20minutes.fr/monde/etats-unis/4272922-20270102-etats-unis-deteste-etre-antiheros-democrates-prennent-congres-va-pouvoir-faire-donald-trump",
    "https://www.20minutes.fr/monde/4273088-20270102-suisse-trafic-aerien-fortement-perturbe-probleme-communications-radio",
    "https://www.20minutes.fr/politique/4273083-20270102-herault-pastilles-vichy-haleine-memoire-voeux-tres-politiques-maire",
@@ -2358,21 +2361,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 17,
-     "exclus": 6,
+     "notes": 20,
+     "exclus": 7,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798899872,
+    "t": 1798902114,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798899874,
+   "derniere": 1798902118,
    "relais": {
-    "t": 1798899874,
+    "t": 1798902117,
     "total": 4,
     "echec": []
    }
