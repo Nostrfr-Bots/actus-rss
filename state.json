@@ -18,6 +18,7 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/culture/livre/jean-baptiste-andrea-monica-sabolo-camille-de-peretti-cinq-vedettes-de-la-rentree-litteraire-de-ZU2GPOX2GZFUHAZIBKHUSXZSBM/",
   "https://www.lexpress.fr/monde/proche-moyen-orient/les-etats-unis-et-israel-bombardent-un-nouveau-liran-qui-riposte-au-moyen-orient-557HGXJH2VCF7JX2F74MTQK3KM/",
   "https://www.lexpress.fr/monde/europe/leurope-face-au-tournant-de-lextreme-droite-ces-scrutins-qui-feront-trembler-lue-en-2027-SAFZJEELFJCRXE55ILDXFLLELQ/",
   "https://www.lexpress.fr/idees-et-debats/candidats-prenez-une-resolution-pour-le-sport-par-amelie-oudea-castera-3W2ADMBZBZF5PABP3TQCMM3JXY/",
@@ -2157,13 +2158,13 @@
     },
     "2027-01-02": {
      "notes": 5,
-     "exclus": 1,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798878241,
+    "t": 1798880736,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []

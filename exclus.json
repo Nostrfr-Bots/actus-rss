@@ -1727,22 +1727,6 @@
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-reprise-des-bombardements-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve",
    "motif": "filtre",
    "regle": "url: /vidéo/"
-  },
-  {
-   "t": 1798275601,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "🔴 Ukraine en direct : Kiev ciblée par des missiles balistiques russes après la fin de la trêve de Noël",
-   "lien": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl",
-   "motif": "filtre",
-   "regle": "france24 titre: 🔴"
-  },
-  {
-   "t": 1798275601,
-   "flux": "https://www.france24.com/fr/rss",
-   "titre": "Santé mentale noire : briser les tabous",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier-au-micro/20261226-sant%C3%A9-mentale-noire-briser-les-tabous",
-   "motif": "filtre",
-   "regle": "url: /émissions/"
   }
  ],
  "20minutes": [
@@ -2257,30 +2241,6 @@
    "lien": "https://www.20minutes.fr/arts-stars/serie/4271827-20261226-aimez-orgueil-prejuges-arte-north-and-south-serie-romantique-parfaite-fetes",
    "motif": "filtre",
    "regle": "url: /serie/"
-  },
-  {
-   "t": 1798275583,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "Pourquoi « l’âge biologique » calculé par la nouvelle app « Santé » d’Apple peut faire peur ?",
-   "lien": "https://www.20minutes.fr/tempo/bien-etre/4271471-20261226-pourquoi-age-biologique-calcule-nouvelle-app-sante-apple-peut-faire-peur",
-   "motif": "filtre",
-   "regle": "20minutes url: /tempo/"
-  },
-  {
-   "t": 1798275583,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "Noël en Ukraine : Pourquoi on accroche des toiles d’araignée dans le sapin",
-   "lien": "https://www.20minutes.fr/tempo/4267657-20261226-noel-ukraine-pourquoi-accroche-toiles-araignee-sapin",
-   "motif": "filtre",
-   "regle": "20minutes url: /tempo/"
-  },
-  {
-   "t": 1798275583,
-   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
-   "titre": "EN IMAGES. « Widow’s Bay », « The Pitt » ou « Off Campus » ? La meilleure série de l’année 2026 est…",
-   "lien": "https://www.20minutes.fr/diaporama/diaporama-4269446-images-widow-bay-the-pitt-off-campus-meilleure-serie-annee-2026",
-   "motif": "filtre",
-   "regle": "url: /diaporama/"
   }
  ],
  "latribune": [
@@ -2544,6 +2504,14 @@
   }
  ],
  "lexpress": [
+  {
+   "t": 1798880737,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "Jean-Baptiste Andrea, Monica Sabolo, Camille de Peretti : cinq vedettes de la rentrée littéraire de janvier à lire... ou pas",
+   "lien": "https://www.lexpress.fr/culture/livre/jean-baptiste-andrea-monica-sabolo-camille-de-peretti-cinq-vedettes-de-la-rentree-litteraire-de-ZU2GPOX2GZFUHAZIBKHUSXZSBM/",
+   "motif": "filtre",
+   "regle": "url: /culture/"
+  },
   {
    "t": 1798878241,
    "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
