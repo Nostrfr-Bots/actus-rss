@@ -2521,6 +2521,22 @@
  ],
  "lexpress": [
   {
+   "t": 1798885039,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "EN DIRECT. Frappes en Iran : Israël affirme avoir ciblé le Guide suprême Mojtaba Khamenei, son sort incertain",
+   "lien": "https://www.lexpress.fr/monde/proche-moyen-orient/en-direct-frappes-en-iran-israel-affirme-avoir-cible-le-guide-supreme-mojtaba-khamenei-son-sort-52IAGUJFIFCKXG63SX4GIE545Q/",
+   "motif": "filtre",
+   "regle": "lexpress url: /en-direct-"
+  },
+  {
+   "t": 1798885039,
+   "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
+   "titre": "\"Surréelles\" : au Musée d'arts de Nantes, l'exposition qui conjugue le surréalisme au féminin",
+   "lien": "https://www.lexpress.fr/culture/art/surreelles-au-musee-darts-de-nantes-lexposition-qui-conjugue-le-surrealisme-au-feminin-553SY5AFIBDY7J2NXC2E5ENGZY/",
+   "motif": "filtre",
+   "regle": "url: /culture/"
+  },
+  {
    "t": 1798880737,
    "flux": "https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml",
    "titre": "Jean-Baptiste Andrea, Monica Sabolo, Camille de Peretti : cinq vedettes de la rentrée littéraire de janvier à lire... ou pas",
