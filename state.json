@@ -1470,6 +1470,7 @@
    "https://www.lexpress.fr/secret-defense/en-vingt-quatre-heures-on-peut-faire-des-tests-le-maroc-nouveau-terrain-de-jeu-des-dronistes-3CH3LNA5AJCEZLUIUNEMNQI4QY/"
   ],
   "latribune": [
+   "https://www.latribune.fr/article/transports/automobile/3683391865895814/tesla-rebondit-et-bat-son-record-mondial-de-ventes-en-2026",
    "https://www.latribune.fr/article/economie/3621183807249314/frappes-contre-l-iran-le-risque-dun-nouveau-choc-energetique-plane-sur-l-economie-mondiale",
    "https://www.latribune.fr/article/defense-aerospatiale/defense/89761377338914/la-mere-de-toutes-les-bombes-quest-ce-que-la-moab-utilisee-contre-liran",
    "https://www.latribune.fr/article/transports/38369594766161/frappes-contre-l-iran-air-france-lufthansa-et-british-airways-suspendent-leurs-vols-au-moyen-orient",
@@ -2596,21 +2597,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 5,
+     "notes": 6,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798904087,
+    "t": 1798906058,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798899921,
+   "derniere": 1798906060,
    "relais": {
-    "t": 1798899920,
+    "t": 1798906059,
     "total": 4,
     "echec": []
    }
@@ -2881,6 +2882,7 @@
   "institutdeslibertes": "npub1x6mggvygwkt0q4zzg9gk8yaerjjnuqhxz6svy8tv6nvchcxgm25sh68kde"
  },
  "latribune|https://www.latribune.fr/rss/homepage": [
+  "https://www.latribune.fr/article/transports/automobile/3683391865895814/tesla-rebondit-et-bat-son-record-mondial-de-ventes-en-2026",
   "https://www.latribune.fr/article/la-tribune-dimanche/opinions/38238389488025/opinion-les-cyberattaques-continueront-en-2027-mais-il-depend-de-nous-quelles-cessent-de-reussir-par-jean-noel-de-galzain-pdg-de-wallix",
   "https://www.latribune.fr/article/economie/3621183807249314/frappes-contre-l-iran-le-risque-dun-nouveau-choc-energetique-plane-sur-l-economie-mondiale",
   "https://www.latribune.fr/article/defense-aerospatiale/defense/89761377338914/la-mere-de-toutes-les-bombes-quest-ce-que-la-moab-utilisee-contre-liran",
