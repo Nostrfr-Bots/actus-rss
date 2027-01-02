@@ -1610,6 +1610,12 @@
   ]
  },
  "france24|https://www.france24.com/fr/rss": [
+  "343f060e-06b5-11f2-a28d-e16d9e60f704",
+  "22a8cc4c-06b3-11f2-a1fc-0927ba45f00f",
+  "0909b35e-06b4-11f2-b43f-47d450fe4119",
+  "c8b7d424-06b4-11f2-9bca-df180943e277",
+  "09fa872e-06b5-11f2-9958-df180943e277",
+  "cbd2a3e0-06b5-11f2-b2db-e16d9e60f704",
   "4e986cda-06a5-11f2-9456-7fdb61551c15",
   "c681d1fa-06af-11f2-8925-e56688007c53",
   "c952b808-06a6-11f2-a7c0-d50ac2797245",
@@ -2103,13 +2109,7 @@
   "5579bb5a-fe33-11f1-a885-11aa89c1cf33",
   "b3a624a0-fe35-11f1-b376-b3a5d27e30ad",
   "d69f7ae8-fe2f-11f1-ad69-417539005a38",
-  "90131a04-fe33-11f1-b5ef-0ff48d3c9f67",
-  "05defb4a-fe25-11f1-8136-ff7a748b006e",
-  "31b3c9ae-fe24-11f1-8bc5-21d8840a9b55",
-  "a4dd019c-fe25-11f1-87a8-bdb908fac735",
-  "d6b146de-fe24-11f1-a292-b51074ad44a4",
-  "56e8fd8a-fe1e-11f1-8428-d1326eee4ac2",
-  "aeff9c08-fe29-11f1-9692-077d2e3c0b00"
+  "90131a04-fe33-11f1-b5ef-0ff48d3c9f67"
  ],
  "_activite": {
   "lexpress": {
@@ -2446,13 +2446,13 @@
     },
     "2027-01-02": {
      "notes": 4,
-     "exclus": 20,
+     "exclus": 26,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798897822,
+    "t": 1798899888,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []

@@ -1,6 +1,54 @@
 {
  "france24": [
   {
+   "t": 1798899888,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Sandy Abena, une globe-trotteuse à la découverte de l’Afrique en 16 pays et 16 mois",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-sandy-abena-une-globe-trotteuse-%C3%A0-la-d%C3%A9couverte-de-l-afrique-en-16-pays-et-16-mois",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798899888,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "En Côte d’Ivoire, Ouattara annonce une hausse du salaire minimum et des grâces présidentielles",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-en-c%C3%B4te-d-ivoire-ouattara-annonce-une-hausse-du-salaire-minimum-et-des-gr%C3%A2ces-pr%C3%A9sidentielles",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798899888,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Au Sénégal, Bassirou Diomaye Faye veut faire de 2027 une année charnière pour la jeunesse",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-au-s%C3%A9n%C3%A9gal-bassirou-diomaye-faye-veut-faire-de-2027-une-ann%C3%A9e-charni%C3%A8re-pour-la-jeunesse",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798899888,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Israël renoue avec un quotidien de guerre sur fond d’incertitude quant aux objectifs de l’offensive",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-isra%C3%ABl-renoue-avec-un-quotidien-de-guerre-sur-fond-d-incertitude-quant-aux-objectifs-de-l-offensive",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798899888,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Les États-Unis larguent leur \"mère de toutes les bombes\" sur une île iranienne",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-les-%C3%A9tats-unis-larguent-leur-m%C3%A8re-de-toutes-les-bombes-sur-une-%C3%AEle-iranienne",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798899888,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Moyen-Orient : l’espace aérien au-dessus de l’Iran vide après les frappes américano-israéliennes",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-moyen-orient-l-espace-a%C3%A9rien-au-dessus-de-l-iran-vide-apr%C3%A8s-les-frappes-am%C3%A9ricano-isra%C3%A9liennes",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798897822,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "Les frappes israélo-américaines en Iran visent les plus hauts responsables du régime",
