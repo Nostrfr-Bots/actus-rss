@@ -2373,6 +2373,14 @@
  ],
  "latribune": [
   {
+   "t": 1798910143,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "Alexandre de La Patellière et Matthieu Delaporte, réalisateurs : « Après “Le Comte de Monte-Cristo”, il faut à nouveau séduire le public »",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/11512456162526/alexandre-de-la-patelliere-et-matthieu-delaporte-realisateurs-apres-le-comte-de-monte-cristo-il-faut-a-nouveau-seduire-le-public",
+   "motif": "filtre",
+   "regle": "latribune url: /culture-lifestyle/"
+  },
+  {
    "t": 1798904087,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "OPINION. « Les cyberattaques continueront en 2027, mais il dépend de nous qu'elles cessent de réussir », par Jean-Noël de Galzain, PDG de Wallix",
