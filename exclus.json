@@ -1,6 +1,14 @@
 {
  "france24": [
   {
+   "t": 1798856502,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798853637,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "🔴 En direct : les États-Unis et Israël frappent l'Iran, Téhéran avertit de \"lourdes conséquences\"",
