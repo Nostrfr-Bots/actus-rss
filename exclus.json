@@ -1,6 +1,46 @@
 {
  "france24": [
   {
+   "t": 1798885026,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Moscou et Kiev s’accusent de violations de la trêve du Nouvel An",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-moscou-et-kiev-s-accusent-de-violations-de-la-tr%C3%AAve-du-nouvel-an",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798885026,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "L’Iran riposte après une nouvelle offensive des États-Unis et d’Israël",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-riposte-apr%C3%A8s-une-nouvelle-offensive-des-%C3%A9tats-unis-et-d-isra%C3%ABl",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798885026,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "Iran : Donald Trump justifie la reprise des hostilités et défie les démocrates au Congrès",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-donald-trump-justifie-la-reprise-des-hostilit%C3%A9s-et-d%C3%A9fie-les-d%C3%A9mocrates-au-congr%C3%A8s",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798885026,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "L'Iran massivement bombardé par les États-Unis et Israël",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-massivement-bombard%C3%A9-par-les-%C3%A9tats-unis-et-isra%C3%ABl",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
+   "t": 1798885026,
+   "flux": "https://www.france24.com/fr/rss",
+   "titre": "L’Irak touché par l’escalade régionale après les frappes israélo-américaines sur l’Iran",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-irak-touch%C3%A9-par-l-escalade-r%C3%A9gionale-apr%C3%A8s-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran",
+   "motif": "filtre",
+   "regle": "url: /vidéo/"
+  },
+  {
    "t": 1798878213,
    "flux": "https://www.france24.com/fr/rss",
    "titre": "🔴 Arabie saoudite, Bahreïn, Irak, Oman… L'Iran riposte aux frappes américano-israéliennes. Suivez notre direct",
