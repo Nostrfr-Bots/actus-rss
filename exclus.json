@@ -1819,6 +1819,14 @@
  ],
  "20minutes": [
   {
+   "t": 1798905979,
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "titre": "EN DIRECT Brest - OM : Marseille sur sa lancée de fin 2026 pour la nouvelle année ?…. Suivez le match avec nous",
+   "lien": "https://www.20minutes.fr/sport/football/4273084-20270102-direct-brest-om-marseille-lancee-fin-2026-nouvelle-annee-suivez-match",
+   "motif": "filtre",
+   "regle": "url: /sport/"
+  },
+  {
    "t": 1798902115,
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "titre": "En images : Présidentielle, éclipse, procès… Les actus les plus attendues de 2027",
@@ -2597,14 +2605,6 @@
    "lien": "https://www.bvoltaire.fr/le-genie-francais-belmondo-magnifique-au-cinema-comme-dans-la-vie/",
    "motif": "filtre",
    "regle": "bvoltaire url: /le-genie-francais-"
-  },
-  {
-   "t": 1798300565,
-   "flux": "https://www.bvoltaire.fr/feed/",
-   "titre": "[VOTRE AVIS] Approuvez-vous le changement des dates de la présidentielle ?",
-   "lien": "https://www.bvoltaire.fr/votre-avis-approuvez-vous-le-changement-des-dates-de-la-presidentielle/",
-   "motif": "filtre",
-   "regle": "bvoltaire url: /votre-avis-"
   }
  ],
  "lexpress": [

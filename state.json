@@ -1,7 +1,7 @@
 {
  "_dernier_creneau": [
   10,
-  2998173
+  2998176
  ],
  "_relais_declares": {
   "lexpress": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net",
@@ -302,6 +302,7 @@
   "https://journalducoin.com/crypto-le-senat-rejette-les-amendements-crypto-du-plf-2027/"
  ],
  "20minutes|https://www.20minutes.fr/feeds/rss-une.xml": [
+  "https://www.20minutes.fr/sport/football/4273084-20270102-direct-brest-om-marseille-lancee-fin-2026-nouvelle-annee-suivez-match?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/justice/4273091-20270102-chauffeur-ratp-arret-maladie-pris-flag-train-vendre-steaks-marche?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/planete/4273089-20270102-tempete-eric-automobiliste-disparu-intemperies-lot-garonne?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/high-tech/by-the-web/4273067-20270102-apres-meta-snapchat-va-limiter-temps-ecran-ados-americains-90-minutes-jour?at_medium=display&at_campaign=149",
@@ -800,8 +801,7 @@
   "https://www.20minutes.fr/diaporama/diaporama-4270965-images-nouveau-top-20-villes-plus-peuplees-france?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/faits_divers/4271172-20261220-deux-jeunes-17-18-ans-mis-examen-projet-terroriste-siege-lfi-parmi-cibles-envisagees?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/arts-stars/serie/4270776-20261220-heated-rivalry-off-campus-comment-series-romantiques-faconne-playlists-2026?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/societe/4271168-20261220-manifestations-commercants-perdu-40-chiffre-affaires-samedi-rapport-an-dernier?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/monde/ukraine/4271181-20261220-guerre-ukraine-pont-crimee-nouveau-attaque-maire-sloviansk-appelle-evacuer?at_medium=display&at_campaign=149"
+  "https://www.20minutes.fr/societe/4271168-20261220-manifestations-commercants-perdu-40-chiffre-affaires-samedi-rapport-an-dernier?at_medium=display&at_campaign=149"
  ],
  "_liens": {
   "france24": [
@@ -2367,13 +2367,13 @@
     },
     "2027-01-02": {
      "notes": 20,
-     "exclus": 7,
+     "exclus": 8,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798904048,
+    "t": 1798905979,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
