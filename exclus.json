@@ -2365,6 +2365,14 @@
  ],
  "latribune": [
   {
+   "t": 1798904087,
+   "flux": "https://www.latribune.fr/rss/homepage",
+   "titre": "OPINION. « Les cyberattaques continueront en 2027, mais il dépend de nous qu'elles cessent de réussir », par Jean-Noël de Galzain, PDG de Wallix",
+   "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/38238389488025/opinion-les-cyberattaques-continueront-en-2027-mais-il-depend-de-nous-quelles-cessent-de-reussir-par-jean-noel-de-galzain-pdg-de-wallix",
+   "motif": "filtre",
+   "regle": "latribune url: /opinions/"
+  },
+  {
    "t": 1798813313,
    "flux": "https://www.latribune.fr/rss/homepage",
    "titre": "OPINION. « Journalistes, si vous doutez de votre métier, allez l’expliquer », par Mariana Grépinet, ancienne grand reporter à « Paris Match »",
