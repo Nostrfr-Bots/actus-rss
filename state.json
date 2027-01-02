@@ -18,6 +18,9 @@
   "institutdeslibertes": "wss://nos.lol wss://relay.ditto.pub wss://relay.noeudlibre.fr wss://relay.nostrmap.net"
  },
  "lexpress|https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml": [
+  "https://www.lexpress.fr/economie/retour-du-chomage-boom-des-agents-ia-assurances-plus-cheres-ce-que-nous-reserve-leconomie-en-2027-EKXB5ZI3G5DNDA2AJC6EJVJHSE/",
+  "https://www.lexpress.fr/economie/entreprises/zambon-un-fleuron-pharmaceutique-italien-a-la-renommee-internationale-OX75CMTVKZH4HA46SZ6IXHDJ3A/",
+  "https://www.lexpress.fr/monde/europe/une-strategie-de-pression-maximale-leurope-plus-que-jamais-terrain-de-chasse-de-poutine-FCTEYLCIT5HVXIJL25RA4MR6DY/",
   "https://www.lexpress.fr/idees-et-debats/antonio-damasio-neuroscientifique-lorigine-de-notre-conscience-est-plus-ancienne-que-notre-cortex-HATG2JEIDJCUDIQDDMU77KEQMI/",
   "https://www.lexpress.fr/monde/europe/cest-un-drole-dendroit-pour-passer-un-reveillon-jai-fete-le-nouvel-an-a-kiev-Q4CYLJ7OL5EJFFP2Q6SWUY554E/",
   "https://www.lexpress.fr/economie/emploi/management/ces-huit-erreurs-que-nous-commettons-au-travail-sans-meme-nous-en-rendre-compte-4GAGMVYMA5GQXBOJAC3KH6L364/",
@@ -1293,6 +1296,9 @@
    "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire"
   ],
   "lexpress": [
+   "https://www.lexpress.fr/economie/retour-du-chomage-boom-des-agents-ia-assurances-plus-cheres-ce-que-nous-reserve-leconomie-en-2027-EKXB5ZI3G5DNDA2AJC6EJVJHSE/",
+   "https://www.lexpress.fr/economie/entreprises/zambon-un-fleuron-pharmaceutique-italien-a-la-renommee-internationale-OX75CMTVKZH4HA46SZ6IXHDJ3A/",
+   "https://www.lexpress.fr/monde/europe/une-strategie-de-pression-maximale-leurope-plus-que-jamais-terrain-de-chasse-de-poutine-FCTEYLCIT5HVXIJL25RA4MR6DY/",
    "https://www.lexpress.fr/monde/europe/cest-un-drole-dendroit-pour-passer-un-reveillon-jai-fete-le-nouvel-an-a-kiev-Q4CYLJ7OL5EJFFP2Q6SWUY554E/",
    "https://www.lexpress.fr/economie/emploi/management/ces-huit-erreurs-que-nous-commettons-au-travail-sans-meme-nous-en-rendre-compte-4GAGMVYMA5GQXBOJAC3KH6L364/",
    "https://www.lexpress.fr/monde/amerique/face-aux-drones-les-etats-unis-misent-sur-les-lasers-pour-defendre-leur-arsenal-nucleaire-KQ3A6QKLBFBRLOCSA53IUGEVN4/",
@@ -2141,21 +2147,21 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 0,
+     "notes": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798872416,
+    "t": 1798875595,
     "cle_manquante": false,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798821291,
+   "derniere": 1798875597,
    "relais": {
-    "t": 1798821290,
+    "t": 1798875598,
     "total": 4,
     "echec": []
    }
